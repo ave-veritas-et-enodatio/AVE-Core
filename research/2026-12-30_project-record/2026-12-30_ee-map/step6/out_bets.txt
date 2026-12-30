@@ -1,0 +1,39 @@
+--- B1, the ring, tau
+  tau 1776.9690 MeV, told numbers move it by 0.00004; now 1776.93 +- 0.09, off 0.43
+  Super Tau-Charm, 0.012   wrong rule still stands 19 %, is sunk 72 %; it stands between 1776.945 and 1776.993
+  FCC-ee, 0.02             wrong rule still stands 31 %, is sunk 55 %; it stands between 1776.929 and 1777.009
+  BESIII-like, 0.07        wrong rule still stands 75 %, is sunk 8 %; it stands between 1776.829 and 1777.109
+--- neutrino spacings: JUNO 7.388(78)e-5 and 2.509(26)e-3 eV2 (first and THIRD against the first, usual order)
+  B2 ring, one root turned: lightest 0.00036 +- 0.00001, middle 0.00860, heaviest 0.05009, sum 0.05905 +- 0.00026 eV; least sum any rule can have 0.05869 +- 0.00026
+  other order (JUNO 2.482e-3): lightest and sum [(0.00296, 0.1035)]
+  sum minus floor 0.37 meV; the sky plans +- 15 meV (2412.04959), so the ring and "lightest one weighs nothing" are 0.024 of a planned uncertainty apart
+--- B3 root of 2: x = 3-2*root2 = 0.171573; read 0.17160 +- 0.00127, off -0.02; spacing over spacing 0.029437, read 0.029446 +- 0.000436
+  told the second spacing it gives the first 7.386 +- 0.077 e-5, read 7.388 +- 0.078
+  100 days in JUNO's plan  x to +- 0.00110 (0.64 %): wrong rule still stands 81 %, sunk 5 %
+  6 years                  x to +- 0.00031 (0.18 %): wrong rule still stands 36 %, sunk 48 %
+  20 years                 x to +- 0.00019 (0.11 %): wrong rule still stands 23 %, sunk 65 %
+--- B4 alpha mode: first angle 0.3180 +- 0.0004, read 0.3036 +- 0.0064, off 2.25
+  JUNO 6 years +- 0.0016: wrong rule still stands 4 %, sunk 93 %
+  3 off if the middle stays and the reading gets to +- 0.0048: 370 live days if it falls with the root of the time (207 so far)
+--- B5 whole-number tables (2610.28143): lightest 16.77 to 17.22 meV
+  lightest 16.77 meV: sum 88.4 meV
+  lightest 17.22 meV: sum 89.4 meV
+  against the sky, +- 15 meV: 2.0 from the least sum; +- 10 would be needed for 3
+--- double decay without neutrinos, effective weight for a lightest of 0, 0.4 (ring) and 17 meV (tables), usual order
+  lightest 0.00 meV: 1.42 to 3.68 meV
+  lightest 0.36 meV: 1.18 to 3.92 meV
+  lightest 17.00 meV: 4.73 to 18.42 meV
+  other order, lightest 0: 18.9 to 48.9 meV
+--- C2 muon into electron: the board through the neutrinos' weights only
+  share of muons about 3e-55 (3 x 1/137 / 32 pi times the square of 3.9e-26)
+  how much heavier a stage a sharper meter reaches (fourth root): Run-1A 2.5e-14 against 7e-13 2.3 times, full 8.4e-17 9.6 times, COMET first phase 1e-15 5.1
+--- S7 the unwatched parts the board has a number for
+  Higgs-electron tie: root2 x weight over 246.22 GeV = 2.9350e-06
+  Higgs's pull on itself: 0.1293; the top's load on it -9.5 %
+  weak part in the electron's magnet: 3.05e-14 in print, one loop here 4.56e-14; reading +- 1.3e-13
+  light's first load on the tau's magnet: 0.001161, whole 0.00117721(5) in print
+  corner in the muon's own decay: rate up by 1.037e-06
+--- A8 the atom of a muon and an antimuon
+  weight 211.3168 MeV less 1406.6 eV; split 42.261 THz at first order (42.33 in print); life of the long one 1.806 ps; width of the ground state 512 fm
+--- S8 who excludes whom
+  ring 0.4 meV against tables 17 meV: both can't be true. Ring and root of 2 together: middle over lightest 23.99, heaviest over middle 5.824, so one weight would fix all three

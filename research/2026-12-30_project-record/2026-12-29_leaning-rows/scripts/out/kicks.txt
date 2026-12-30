@@ -1,0 +1,12 @@
+SPACE
+  along a row       sigma 0.953, slopes of the slope 2.02 2.02, 6 such directions, chance 0.37/R^2
+  across two        sigma 1.348, slopes of the slope -4.76 2.86, 12 such directions, chance 0.22/R^2
+  corner to corner  sigma 1.651, slopes of the slope -5.83 -5.83, 8 such directions, chance 0.06/R^2
+  first return in all: 0.65/R^2
+PLANE
+  along a row       sigma 0.953, slope of the slope 2.02, chance 0.315/R
+  corner to corner  sigma 1.348, slope of the slope -4.76, chance 0.134/R
+  first return in all: 0.449/R
+swing on the way in, largest lean 1.5, core 0.3: 2.87 rad = 165 degrees
+swing on the way in, largest lean 3, core 0.1: 3.73 rad = 214 degrees
+swing on the way in, largest lean 1000, core 0.001: 4.65 rad = 266 degrees

@@ -1,0 +1,11 @@
+# 157m, my guess before any sum, Sun Dec 27 09:42:14 UTC 2026. Author's note, test note, section 9MC, picture not opened
+SEEN BY ACCIDENT: the picture's file name "the_flip_rule_wins_whatever_the_walls.png"; the project's memory note on the flip rule, which the system showed me at 07:45Z today: "Closest rival (+ - +): 285 to 376 J a corner and kind higher" and "five-sided walls ...: it wins there too, without the quarter". So I know the answer's direction and size. My sums have to stand by themselves.
+Ways to count: (- - -) exclusion, (- - +), (+ - -), (+ - +), first sign two corners, second one charge at one corner, third electron with positron at one corner.
+1. A wall with five sides needs five crossings, so it comes in at 1/x^4, with 2 pair moves and 3 steps (t^3) or 4 pair moves and 1 step (t). With kept signs of plus or minus only, electron loops and positron loops may cancel or add by the sign of the positron's step; with the quarter the other way round. Without the quarter each way can choose its wall's sign, so all four may win something at 1/x^4, the leader's lead at 1/x^3 (6, 12, 18 over x^3) stays. So for a costly electron nothing turns, with or without the quarter; unlike walls of three (1/x^2).
+2. One wall of five at price 3: a few hundredths of a pair for each way, most for exclusion with the quarter.
+3. 120-cell: exclusion lowest at both prices, lead some 0.16 to 0.21 at 3 and 0.02 to 0.04 at 6.
+4. Without the quarter: lead a little smaller, still there at both prices.
+5. Weaire and Phelan: the same.
+6. The corners carry the lead (order x^-3 from two pairs on two seams of one corner), walls of four add, walls of five hardly.
+7. Nobody pays, two vacua compared.
+Fair? Four ways are not all (F8: room for one electron and one positron with a minus between corners). A closed space of 120 cells is curved: angles 109.47 at each corner exactly, walls regular with 108; carrying a spin: along the arc without torsion (left or right turn alone would do, too, with other holonomy). Holonomy round a five-sided wall is a turn by its excess of angle: 5 x 109.47... the wall's own plane curvature; that changes ring weights. Golden ratio: cos 36 = 0.809 in the wall's own numbers, nothing deep.

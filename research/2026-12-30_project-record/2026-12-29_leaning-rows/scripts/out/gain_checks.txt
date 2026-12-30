@@ -1,0 +1,28 @@
+(a) gain x beat^2 at slow beats, straight-in waves, open outside, against (R/r1)^(d-1) x kap1 kap2/pi^2 ; r1 = inner edge, kap = slope of the lean at the edges
+   d=3 largest lean 1.5 core 0.30:    6.332 against    6.333
+   d=3 largest lean 1.3 core 0.35:    2.595 against    2.596
+   d=3 largest lean 2.0 core 0.20:   50.546 against   50.661
+   d=3 largest lean 3.0 core 0.09: 1872.275 against 1876.318
+   d=3 largest lean 1.5 core 0.15:   50.614 against   50.661
+   d=2 largest lean 1.5 core 0.30:    1.258 against    1.267
+   d=2 largest lean 1.3 core 0.35:    0.694 against    0.699
+   d=2 largest lean 2.0 core 0.20:    5.032 against    5.066
+   d=2 largest lean 3.0 core 0.09:   55.922 against   56.290
+   d=2 largest lean 1.5 core 0.15:    5.032 against    5.066
+(b) waves with turning number l, beat 0.01, W=32000: gain, and gain x l^2
+   l=  1 gain 0.38915  x l^2 = 0.389
+   l=  2 gain 0.05318  x l^2 = 0.213
+   l=  3 gain 0.01035  x l^2 = 0.093
+   l=  4 gain 0.00319  x l^2 = 0.051
+   l=  5 gain 0.00384  x l^2 = 0.096
+   l=  6 gain 0.00627  x l^2 = 0.226
+   l=  8 gain 0.00771  x l^2 = 0.493
+   l= 10 gain 0.00399  x l^2 = 0.399
+   l= 14 gain 0.00062  x l^2 = 0.121
+   l= 20 gain 0.00060  x l^2 = 0.240
+   l= 30 gain 0.00011  x l^2 = 0.099
+   l= 45 gain 0.00026  x l^2 = 0.517
+   l= 70 gain 0.00010  x l^2 = 0.502
+   l=100 gain 0.00003  x l^2 = 0.318
+   l=200 gain 0.00000  x l^2 = 0.078
+   l=400 gain 0.00000  x l^2 = 0.466

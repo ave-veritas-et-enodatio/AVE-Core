@@ -1,0 +1,9 @@
+a wave at rest: cosh E = [1. 3.]  second level: E = 1.763 a step. A link is 1.414 steps long
+20000 waves of all lengths: 4285 have two real levels, one with a chance under nought (the lowest at 1.75 a step). 15715 have no real beat at all
+(1, 0, 0) the two levels meet, and stop being real, never
+(1, 1, 0) the two levels meet, and stop being real, for waves under 3.1 links long
+(1, 1, 1) the two levels meet, and stop being real, for waves under 3.2 links long
+pace of the light level less 1, wave 0.3 a step along the body's diagonal: +2.40e-04
+pace of the light level less 1, wave 0.1 a step along the body's diagonal: +2.96e-06
+Energy: a level with a chance under nought, or a beat that isn't real, is a wave that could come out of nothing, with nobody paying.
+Not said: that no other step rule can do without it. Two doors named on December 26 are still unworked.

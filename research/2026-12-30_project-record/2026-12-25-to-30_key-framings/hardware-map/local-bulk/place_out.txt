@@ -1,0 +1,11 @@
+smooth    {'everywhere': 13, 'follows': 3, 'whole': 1} | bulk only:  | missing:  | out: 
+links_on  {'everywhere': 12, 'follows': 3, 'whole': 1, 'out': 1} | bulk only:  | missing:  | out: m
+strings   {'everywhere': 12, 'follows': 3, 'whole': 1, 'out': 1} | bulk only:  | missing:  | out: m
+readings  {'part': 7, 'bulk': 2, 'whole': 2, 'open': 6} | bulk only: cj | missing:  | out: 
+rows      {'out': 2, 'part': 8, 'whole': 2, 'follows': 1, 'missing': 4} | bulk only:  | missing: hijm | out: ac
+flashes   {'open': 13, 'part': 1, 'whole': 1, 'bulk': 2} | bulk only: jm | missing:  | out: 
+ours      {'part': 3, 'bulk': 7, 'everywhere': 6, 'whole': 1} | bulk only: cfgjmno | missing:  | out: 
+ours in full: told to a voxel, wall, seam or corner 22 | to the whole 1 | at every size 6 | to the bulk only 11 | together 40
+ours, to the bulk only, by who sorts: 11 here, 14 and 16 by the two blind readers, 10 if g follows on ours as it does on rows. The three sorts share nine
+rows (first count): told to a part 12 | to the whole 2 | follows 1 | missing altogether 4 | together 19
+ours at the depth of rows: told to a part 8 | at every size 6 | to the whole 1 | to the bulk only 9 | together 24

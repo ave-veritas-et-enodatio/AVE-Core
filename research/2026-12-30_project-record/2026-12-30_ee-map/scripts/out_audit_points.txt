@@ -1,0 +1,14 @@
+W in the PDG package: weight 80.3620, width 2.1400
+corner from muon life + W door: 80.99 +- 0.67 GeV (package), found 80.36
+corner from muon life + W door: 80.95 +- 0.67 GeV (as in the template), found 80.36
+top: W at one weight 1484 MeV, W spread over its own width 1461 MeV, with color 1324 ; lengthwise share 0.698
+power between muon and tau: 5.0007 +- 0.0010
+ratio 0.6666645 +- 0.0000051, off 2/3 by -2.2e-06
+  one formula, one number fixed beforehand, as close as it is: 1 in 151291 ; a thousand of them: 1 in 152 ; a thousand with 32 fractions each: 0.19
+  one formula, one number fixed beforehand, within one uncertainty: 1 in 65606 ; a thousand of them: 1 in 66 ; a thousand with 32 fractions each: 0.39
+at one common rate (91 GeV): 0.667929, off by 0.19 %, 248 uncertainties
+first row adds to 0.9984 +- 0.0007
+tau moves by 0.02 % when the corner goes 80.4 -> 60 at the same constant
+bottom moves by 0.16 % when the corner goes 80.4 -> 60 at the same constant
+18/49 over 0.37367 = 0.983
+T2 miss: ratio from weights 0.9957289416, measured minus that 220.2 MHz, 22 of its 9.8 MHz uncertainties

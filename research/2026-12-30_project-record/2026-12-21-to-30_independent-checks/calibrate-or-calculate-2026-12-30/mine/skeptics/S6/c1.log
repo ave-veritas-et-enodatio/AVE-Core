@@ -1,0 +1,44 @@
+   54.5 s  graded
+   87.8 s  combined, tested
+build 06a737d0076f in 87.8 s; 42 tests failed [('Smooth space', 'T5'), ('Smooth space', 'T12'), ("Links laid on a space that's there", 'T5'), ("Links laid on a space that's there", 'T12'), ('Neat rows with depth', 'T5'), ('Neat rows with depth', 'T12'), ('Our voxels', 'T5'), ('Our voxels', 'T12'), ('Only readings', 'T5'), ('Links with nothing under them', 'T5')]
+  moved: Smooth space color c f
+  moved: Smooth space f_proton from color, charm, bottom from alpha, weak, charm, bottom
+  moved: Smooth space T5 pass fail
+  moved: Smooth space T12 pass fail
+  moved: Links laid on a space that's there color c f
+  moved: Links laid on a space that's there f_proton from color, charm, bottom from alpha, weak, charm, bottom
+  moved: Links laid on a space that's there T5 pass fail
+  moved: Links laid on a space that's there T12 pass fail
+  moved: Neat rows with depth bottom c f
+  moved: Neat rows with depth f_proton from color, charm, bottom from alpha, me, weak, color, mu, tau, charm
+  moved: Neat rows with depth T5 pass fail
+  moved: Neat rows with depth T12 pass fail
+  moved: Our voxels color c f
+  moved: Our voxels f_proton from color, charm, bottom from alpha, weak, charm, bottom
+  moved: Our voxels T5 pass fail
+  moved: Our voxels T12 pass fail
+  moved: Only readings T5 pass fail
+  moved: Links with nothing under them T5 pass fail
+  moved: An uneven foam that stands still color c f
+  moved: An uneven foam that stands still f_proton from color, charm, bottom from alpha, weak, charm, bottom
+  moved: An uneven foam that stands still T5 pass fail
+  moved: An uneven foam that stands still T12 pass fail
+  moved: A fixed number of parts that stretch bottom c f
+  moved: A fixed number of parts that stretch f_proton from color, charm, bottom from alpha, me, weak, color, mu, tau, charm
+  moved: A fixed number of parts that stretch T5 pass fail
+  moved: A fixed number of parts that stretch T12 pass fail
+  moved: Leaning rows bottom c f
+  moved: Leaning rows f_proton from color, charm, bottom from alpha, me, weak, color, mu, tau, charm
+  moved: Leaning rows T5 pass fail
+  moved: Leaning rows T12 pass fail
+  moved: Pumped rows bottom c f
+  moved: Pumped rows f_proton from color, charm, bottom from alpha, me, weak, color, mu, tau, charm
+  moved: Pumped rows T5 pass fail
+  moved: Pumped rows T12 pass fail
+  moved: Powered rows bottom c f
+  moved: Powered rows f_proton from color, charm, bottom from alpha, me, weak, color, mu, tau, charm
+  moved: Powered rows T5 pass fail
+  moved: Powered rows T12 pass fail
+  moved: Negative or resonant rows bottom c f
+  moved: Negative or resonant rows f_proton from color, charm, bottom from alpha, me, weak, color, mu, tau, charm
+  THE PAGE SAYS SOMETHING THIS BUILD DOES NOT BEAR OUT: No set of the 26 gives another one of them

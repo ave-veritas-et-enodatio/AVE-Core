@@ -1,0 +1,16 @@
+1. Dear ends, by hand: how much lower all flip lies for each two seams that meet at a corner, in units of 1/x^3, on a net where every corner has four even seams
+   against sharing, positrons with the other sign: C=0x O=infx +1.0000; C=0x O=0x -2.0000; C=0x O=8x +0.0000; C=4x O=4x -1.0000; C=4x O=20x +0.0000
+   against sharing, positrons alike: C=0x O=infx +1.3750; C=0x O=0x -1.6250; C=0x O=8x +0.3750; C=4x O=4x -0.6250; C=4x O=20x +0.3750
+   against a minus for two unlike ends only, positrons with the other sign: C=0x O=infx +3.0000; C=0x O=0x -0.0000; C=0x O=8x +2.0000; C=4x O=4x +1.0000; C=4x O=20x +2.0000
+   against a minus for two unlike ends only, positrons alike: C=0x O=infx +3.3750; C=0x O=0x +0.3750; C=0x O=8x +2.3750; C=4x O=4x +1.3750; C=4x O=20x +2.3750
+   the formula 1/(1+C/4x) - 3/(1+O/4x) says +1, -2, +0, -1, +0
+2. A light electron, x = 3: level at one corner of the endless net, added up from pieces with one and two seams, then three
+   all flip, positrons +1, C = 0.1, O = 0.1: -1.4004, -1.2949, -1.3598   (thread: -1.4004, -1.2949, -1.3598)
+   all flip, positrons +1, C = 0, O = 12: -1.3324, -1.2690, -1.2963
+   all flip, positrons +1, C = 0, O = 24: -1.3187, -1.2612, -1.2812
+   sharing, positrons -1, C = 0.1, O = 0.1: -1.4004, -1.7392, -1.8389   (thread: -1.4004, -1.7392, -1.8389)
+   sharing, positrons -1, C = 0, O = 12: -1.3324, -1.3618, -1.3673
+   sharing, positrons -1, C = 0, O = 24: -1.3187, -1.2528, -1.2732
+   sharing, positrons +1, C = 0.1, O = 0.1: -1.5067, -1.7088, -1.6971   (thread: -1.5067, -1.7088, -1.6971)
+   sharing, positrons +1, C = 0, O = 12: -1.4105, -1.2806, -1.3153
+   sharing, positrons +1, C = 0, O = 24: -1.3921, -1.1615, -1.2502

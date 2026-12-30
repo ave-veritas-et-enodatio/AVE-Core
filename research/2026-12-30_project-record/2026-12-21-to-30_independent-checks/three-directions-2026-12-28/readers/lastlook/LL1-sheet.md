@@ -1,0 +1,8 @@
+# LL1: last look at the list (out/CHECK.md) and the page texts (out/PAGE-TEXTS.md)
+The list goes to its author after you. Two skeptics (run3/S1.md, S2.md) went at an earlier draft (out/draft1.md, out/page-texts1.md), and it was rewritten since. The rules in sk/common.md hold, but read out/CHECK.md and out/PAGE-TEXTS.md in place of the drafts. No web needed. Newer than the skeptics are the last lines of mine/life2.txt (third seeds, and one net at g = 0.3, b = 0.4 on 1,024 voxels).
+1. Go through the skeptics' must-change points one by one. Was each taken over rightly? Name the ones that were left out, and say if leaving them out does harm.
+2. Every number and every quotation in CHECK.md against its source file (run/*/report.md, run3/*.md, mine/life*.txt, the author's files in src/). Do it by program where you can. Quotations have to be word for word.
+3. Do any two places in CHECK.md or PAGE-TEXTS.md contradict each other? "In short", "Your eight questions", the rows, "What stands", "Energy", the page texts?
+4. Is "What stands" fair to the author? Is there any sentence that says more than its evidence? Look hard at "far outweigh", "none came back", "the dice leave a long thin thread of the same price for your foam", "about the same".
+5. Read the new page texts as somebody who isn't a physicist would (the reader is an electrical engineer and wants it plain and short). Which one is unclear or longer than it has to be? Give a shorter one.
+Report to run3/LL1.md. Only what's wrong, too strong or unclear, each with new wording that's no longer than the old. At most 14 points, ranked. Then a short list of what you checked and found right.

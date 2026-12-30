@@ -1,0 +1,91 @@
+-- turned settings when one number moves alone (new ones held)
+smooth alpha [('coil', 1.0731), ('cap', -1.0731)] miss 2e-15
+smooth dark [('level', 1.0)] miss 6e-16
+smooth me [('tie_me', 1.0037)] miss 3e-16
+smooth bias [('steep', -2.0), ('trough', 1.0), ('tie_down', -1.0), ('tie_up', -1.0)] miss 4e-16
+smooth higgs [('steep', 2.0)] miss 4e-16
+smooth numbers whose si setting is not among those that turn: [('color', [('tie_charm', -1.9981), ('tie_up', -1.2574), ('tie_down', -1.2574), ('tie_strange', -1.2574)], ['colorloop'])]
+links_on alpha [('cap', -1.0731), ('coil', 1.0731)] miss 8e-16
+links_on dark [('level', 0.5152), ('links', -0.2424), ('trough', -0.1212)] miss 7e-16
+links_on me [('tie_me', 1.0037)] miss 3e-16
+links_on bias [('steep', -2.0), ('tie_nu1', -1.0), ('tie_tau', -1.0), ('tie_mu', -1.0)] miss 6e-16
+links_on higgs [('steep', 2.0)] miss 6e-16
+links_on numbers whose si setting is not among those that turn: [('bias', [('steep', -2.0), ('tie_nu1', -1.0), ('tie_tau', -1.0), ('tie_mu', -1.0)], ['trough']), ('color', [('tie_charm', -1.9981), ('tie_down', -1.2574), ('tie_up', -1.2574), ('tie_strange', -1.2574)], ['colorloop'])]
+rows alpha [('coil', 1.2522), ('cap', -1.2522), ('weakloop', 0.5443), ('steep', 0.0993)] miss 3e-15
+rows dark [('level', 1.0)] miss 4e-16
+rows me [('share_me', 0.0166), ('coil', -0.0019), ('cap', 0.0019), ('weakloop', -0.0008)] miss 6e-16
+rows bias [('balance', 2.0), ('steep', 0.6892)] miss 8e-16
+rows higgs [('steep', 0.3807)] miss 4e-16
+rows numbers whose si setting is not among those that turn: [('top', [('steep', -1.07)], ['share_top'])]
+ours alpha [('cap', -1.2522), ('coil', 1.2522), ('weakloop', 0.5443), ('left_tau', -0.3155)] miss 1e-15
+ours dark [('level', 1.0)] miss 7e-16
+ours me [('left_me', 1.0042)] miss 7e-16
+ours bias [('balance', 2.0), ('left_top', -0.9507), ('steep', 0.6892), ('left_charm', -0.6172)] miss 1e-15
+ours higgs [('steep', 0.3807)] miss 4e-16
+ours numbers whose si setting is not among those that turn: [('color', [('left_charm', -2.5927), ('left_down', -1.8527), ('left_strange', -1.8524), ('left_up', -1.8521)], ['colorloop'])]
+readings alpha [('coil', 1.0731), ('cap', -1.0731)] miss 2e-15
+readings dark [('level', 1.0)] miss 6e-16
+readings me [('tie_me', 1.0037)] miss 3e-16
+readings bias [('steep', -2.0), ('trough', 1.0), ('tie_down', -1.0), ('tie_up', -1.0)] miss 4e-16
+readings higgs [('steep', 2.0)] miss 4e-16
+readings numbers whose si setting is not among those that turn: [('color', [('tie_charm', -1.9981), ('tie_up', -1.2574), ('tie_down', -1.2574), ('tie_strange', -1.2574)], ['colorloop'])]
+flashes dark [('middle', 1.0)] miss 0e+00
+flashes numbers whose si setting is not among those that turn: [('dark', [('middle', 1.0)], [])]
+links alpha [('coil', 1.0731), ('cap', -1.0731)] miss 2e-15
+links dark [('level', 1.0)] miss 6e-16
+links me [('tie_me', 1.0037)] miss 3e-16
+links bias [('steep', -2.0), ('trough', 1.0), ('tie_down', -1.0), ('tie_up', -1.0)] miss 4e-16
+links higgs [('steep', 2.0)] miss 4e-16
+links numbers whose si setting is not among those that turn: [('color', [('tie_charm', -1.9981), ('tie_up', -1.2574), ('tie_down', -1.2574), ('tie_strange', -1.2574)], ['colorloop'])]
+-- does every blue box have a setting tagged as its own (si or moves)?
+rows x_pace calibrate by hop si none, moves ['hop']
+ours x_pace calibrate by hop si none, moves ['hop']
+ours x_gravity calibrate by gwave si none, moves ['gwave']
+flashes dark calibrate by throw si none, moves []
+uneven x_gravity calibrate by gwave si none, moves ['gwave']
+stretch x_pace calibrate by hop si none, moves ['hop']
+t1 x_pace calibrate by hop si none, moves ['hop']
+t1 x_way calibrate by lean si none, moves ['lean']
+t2 x_pace calibrate by hop si none, moves ['hop']
+t3 x_pace calibrate by hop si none, moves ['hop']
+t4 x_light calibrate by stopband si none, moves ['stopband']
+t4 x_pace calibrate by hop si none, moves ['hop']
+t5 x_pace calibrate by hop si none, moves ['hop']
+t6 x_pace calibrate by hop si none, moves ['hop']
+t6 x_way calibrate by skew si none, moves ['skew']
+t7 x_pace calibrate by hop si none, moves ['hop']
+t7 x_hands calibrate by hand si none, moves ['hand']
+t8 x_pace calibrate by hop si none, moves ['hop']
+t9 x_pace calibrate by hop si none, moves ['hop']
+t10 x_pace calibrate by hop si none, moves ['hop']
+t11 x_pace calibrate by hop si none, moves ['hop']
+t11b x_pace calibrate by hop si none, moves ['hop']
+t12 x_pace calibrate by hop si none, moves ['hop']
+t13 x_pace calibrate by hop si none, moves ['hop']
+-- tally on all 26 vacuums
+smooth kept blue 26 other 15 | not shown with a setting 0 other 0 {'calibrate/cap': ['dark', 'me', 'bias', 'higgs', 'mu', 'tau', 'bottom', 'top', 'nu1', 'nu2', 'nu3'], 'calibrate/colorloop': ['up', 'down', 'strange', 'charm']}
+links_on kept blue 26 other 14 | not shown with a setting 0 other 0 {'calibrate/links': ['dark'], 'calibrate/trough': ['me', 'higgs', 'mu', 'tau', 'bottom', 'top', 'nu1', 'nu2', 'nu3'], 'calibrate/colorloop': ['up', 'down', 'strange', 'charm']}
+rows kept blue 14 other 0 | not shown with a setting 12 other 3 {'not shown/size': ['dark', 'bias'], 'not shown/share_top': ['higgs']}
+ours kept blue 15 other 13 | not shown with a setting 0 other 0 {'calibrate/size': ['dark', 'me', 'mu', 'tau', 'top', 'nu1', 'nu2', 'nu3'], 'calibrate/colorloop': ['up', 'down', 'strange', 'charm', 'bottom']}
+readings kept blue 13 other 13 | not shown with a setting 13 other 2 {'calibrate/cap': ['dark', 'me', 'mu', 'tau', 'bottom', 'top', 'nu1', 'nu2', 'nu3'], 'not shown/cap': ['bias', 'higgs'], 'calibrate/colorloop': ['up', 'down', 'strange', 'charm']}
+flashes kept blue 1 other 1 | not shown with a setting 0 other 0 {'calibrate/throw': ['dark']}
+links kept blue 2 other 1 | not shown with a setting 23 other 13 {'calibrate/cap': ['me'], 'not shown/cap': ['bias', 'higgs', 'mu', 'tau', 'bottom', 'top', 'nu1', 'nu2', 'nu3'], 'not shown/colorloop': ['up', 'down', 'strange', 'charm']}
+strings kept blue 0 other 0 | not shown with a setting 0 other 0 {}
+waterlike out blue 0 other 0 | not shown with a setting 0 other 0 
+swinging out blue 0 other 0 | not shown with a setting 0 other 0 
+uneven out blue 15 other 13 | not shown with a setting 0 other 0 
+stretch out blue 14 other 0 | not shown with a setting 12 other 3 
+t1 trick blue 14 other 0 | not shown with a setting 12 other 3 
+t2 trick blue 14 other 0 | not shown with a setting 12 other 3 
+t3 trick blue 14 other 0 | not shown with a setting 12 other 3 
+t4 trick blue 13 other 0 | not shown with a setting 12 other 3 
+t5 trick blue 14 other 0 | not shown with a setting 12 other 3 
+t6 trick blue 13 other 0 | not shown with a setting 12 other 3 
+t7 trick blue 14 other 0 | not shown with a setting 12 other 3 
+t8 trick blue 14 other 0 | not shown with a setting 12 other 3 
+t9 trick blue 14 other 0 | not shown with a setting 12 other 3 
+t10 trick blue 14 other 0 | not shown with a setting 12 other 3 
+t11 trick blue 14 other 0 | not shown with a setting 12 other 3 
+t11b trick blue 14 other 0 | not shown with a setting 12 other 3 
+t12 trick blue 14 other 0 | not shown with a setting 12 other 3 
+t13 trick blue 14 other 0 | not shown with a setting 12 other 3 

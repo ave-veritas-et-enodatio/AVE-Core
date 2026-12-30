@@ -1,0 +1,5 @@
+five corners one frame t' +0.75 at most 4 ends cos T 0.25 level -5.44186 right sort 0.9509
+five corners one frame t' +0.75 at most 4 ends cos T 0.50 level -5.17014 right sort 0.7376
+five corners one frame t' +0.75 at most 4 ends cos T 1.00 level -4.96378 right sort 0.6118
+five corners one frame t' +0.75 at most 4 ends sq T 0.50 level -5.38206 right sort 0.9268
+five corners one frame t' +0.75 at most 4 ends sq T 1.00 level -5.13088 right sort 0.6429

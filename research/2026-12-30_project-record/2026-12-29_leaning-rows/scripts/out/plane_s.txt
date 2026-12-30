@@ -1,0 +1,14 @@
+160 1.45 1 fastest 0.0799 at 0.17 | next 0.051 0.038 0.015 | growing 10 found 40 reach 0.83 n=67896 8s round
+160 1.5 1 fastest 0.1142 at 0.17 | next 0.071 0.016 0.014 | growing 11 found 40 reach 0.79 n=67896 9s round
+160 1.55 1 fastest 0.1337 at 0.00 | next 0.031 0.024 0.018 | growing 10 found 40 reach 0.80 n=67896 9s round
+226 1.45 1 fastest 0.1059 at 0.16 | next 0.040 0.015 0.008 | growing 9 found 40 reach 0.59 n=135460 20s round
+226 1.5 1 fastest 0.0962 at 0.17 | next 0.020 0.009 0.005 | growing 9 found 40 reach 0.58 n=135460 19s round
+226 1.55 1 fastest 0.0791 at 0.15 | next 0.053 0.006 0.005 | growing 8 found 40 reach 0.61 n=135460 17s round
+320 1.45 1 fastest 0.1166 at 0.00 | next 0.068 0.009 0.006 | growing 11 found 40 reach 0.41 n=271216 23s round
+320 1.5 1 fastest 0.0537 at 0.20 | next 0.025 0.016 0.012 | growing 10 found 40 reach 0.43 n=271216 23s round
+320 1.55 1 fastest 0.0822 at 0.00 | next 0.042 0.034 0.002 | growing 10 found 40 reach 0.44 n=271216 22s round
+452 1.45 1 fastest 0.0607 at 0.08 | next 0.026 0.012 0.007 | growing 9 found 40 reach 0.29 n=541320 37s round
+452 1.5 1 fastest 0.0625 at 0.00 | next 0.030 0.022 0.007 | growing 9 found 40 reach 0.28 n=541320 62s round
+452 1.45 1 fastest 0.0607 at 0.08 | next 0.026 0.012 0.007 | growing 9 found 40 reach 0.29 n=541320 73s round
+452 1.5 1 fastest 0.0625 at 0.00 | next 0.030 0.022 0.007 | growing 9 found 40 reach 0.28 n=541320 47s round
+452 1.55 1 fastest 0.0478 at 0.04 | next 0.040 0.010 0.009 | growing 8 found 40 reach 0.30 n=541320 44s round

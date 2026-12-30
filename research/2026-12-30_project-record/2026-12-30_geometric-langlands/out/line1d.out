@@ -1,0 +1,6 @@
+electrons: 1353 kinds of state (charge, current, energy) up to level 20, 1182013 states
+line at 12,906 ohm, charge and current counts both even or both odd: 1182013 states, 0 of 1353 entries differ
+line at 12,906 ohm, no such rule: 2148385 states, 1288 of 2641 entries differ
+line at 12,906 ohm, opposite rule: 966372 states, 2641 of 2641 entries differ
+same rule, line 5 per cent off 12,906 ohm: 2624 of 2645 entries differ
+h/2e^2 = 12906.404 ohm

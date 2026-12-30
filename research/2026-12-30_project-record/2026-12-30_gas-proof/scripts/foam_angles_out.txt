@@ -1,0 +1,4 @@
+Kelvin's cells: angles between faces [90. 60. 60. 60. 60. 90.] | largest angle in a face 70.5 | middle inside: True
+A15 foam: 46 pyramids in a box, volume 1.0000, angles between faces 53.13 to 78.46, middle inside in 100 percent
+cells dropped at random: 3940 pyramids, all angles below 90 in 10 percent, middle inside in 28 percent, largest angle 178
+cells pushed apart first: 3587 pyramids, all angles below 90 in 33 percent, middle inside in 72 percent, largest angle 177

@@ -1,0 +1,37 @@
+evened law 1 step x 1.0 S .5: least weight at rest, own price [np.float64(1.5687), np.float64(1.6492)] x step factor [np.float64(1.569), np.float64(1.649)] wave length in voxels [np.float64(2.5), np.float64(1.9)]
+evened law 1 step x 3.0 S .5: least weight at rest, own price [np.float64(0.3355), np.float64(0.3242)] x step factor [np.float64(1.006), np.float64(0.973)] wave length in voxels [np.float64(5.6), np.float64(5.8)]
+evened law 1 step x 10.0 S .5: least weight at rest, own price [np.float64(0.0988), np.float64(0.0954)] x step factor [np.float64(0.988), np.float64(0.954)] wave length in voxels [np.float64(18.9), np.float64(19.6)]
+evened law 1 step x 30.0 S .5: least weight at rest, own price [np.float64(0.0329), np.float64(0.0318)] x step factor [np.float64(0.987), np.float64(0.953)] wave length in voxels [np.float64(56.6), np.float64(58.8)]
+evened law 2 step x 1.0 S .5: least weight at rest, own price [np.float64(1.1723), np.float64(1.1129)] x step factor [np.float64(1.172), np.float64(1.113)] wave length in voxels [np.float64(3.1), np.float64(3.1)]
+Traceback (most recent call last):
+  File "/home/user/audit41/mine/share4.py", line 20, in <module>
+    r=[lw(net(kind,24,s,law),.5,fac) for s in (0,1)]; print(kind,"law",law,"step x",fac,"S .5: least weight at rest, own price",[round(q[0],4) for q in r],"x step factor",[round(q[0]*fac,3) for q in r],"wave length in voxels",[round(2*np.pi/max(q[1],1e-9),1) for q in r],flush=True)
+       ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/audit41/mine/share4.py", line 13, in lw
+    q=minimize(f,rng.normal(size=3)*1.2/fac,args=(s,),method="Nelder-Mead",options=dict(xatol=1e-3,fatol=1e-7,maxiter=60))
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_minimize.py", line 772, in minimize
+    res = _minimize_neldermead(fun, x0, args, callback, bounds=bounds,
+                               **options)
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_optimize.py", line 877, in _minimize_neldermead
+    fxr = func(xr)
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_optimize.py", line 561, in function_wrapper
+    fx = function(np.copy(x), *(wrapper_args + args))
+  File "/home/user/audit41/mine/share4.py", line 9, in f
+    return -sl.eigsh(H,k=1,which="LA",tol=1e-8,return_eigenvectors=False)[0] if N*d>250 else -np.linalg.eigvalsh(H)[-1]
+            ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 1664, in eigsh
+    ret = eigs(A, k, M=M, sigma=sigma, which=which, v0=v0,
+               ncv=ncv, maxiter=maxiter, tol=tol,
+               return_eigenvectors=return_eigenvectors, Minv=Minv,
+               OPinv=OPinv)
+  File "/usr/local/lib/python3.13/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 1438, in eigs
+    params.iterate()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 850, in iterate
+    self._raise_no_convergence()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 441, in _raise_no_convergence
+    raise ArpackNoConvergence(f"No convergence ({num_iter} iterations, "
+                              f"{k_ok}/{self.k} eigenvectors converged)",
+                              ev, vec)
+scipy.sparse.linalg._eigen.arpack.arpack.ArpackNoConvergence: ARPACK error -1: No convergence (3061 iterations, 0/1 eigenvectors converged)

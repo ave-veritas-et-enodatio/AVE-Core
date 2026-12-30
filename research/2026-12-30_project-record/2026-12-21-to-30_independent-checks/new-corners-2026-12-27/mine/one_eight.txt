@@ -1,0 +1,2 @@
+eight corners, walls of four, at most 4 ends x 3 t' +0.75: right -8.4025  one wrong -8.1640  one right -7.5347  wrong -7.5142 | one right among wrong -0.0204, one wrong among right +0.2385
+eight corners, walls of four, at most 4 ends x 3 t' -0.75: right -8.5390  one wrong -8.2590  one right -7.4251  wrong -7.3681 | one right among wrong -0.0570, one wrong among right +0.2800

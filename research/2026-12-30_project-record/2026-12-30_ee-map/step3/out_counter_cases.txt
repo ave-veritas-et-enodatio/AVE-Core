@@ -1,0 +1,44 @@
+=== a. "The quarks don't obey the ring"
+   own rates     dsb {'(1, 1, 1)': 0.732, '(-1, 1, 1)': 0.822, '(1, -1, 1)': 1.308, '(1, 1, -1)': 1.531}; inside out 0.6641
+   own rates     uct {'(1, 1, 1)': 0.849, '(-1, 1, 1)': 0.86, '(1, -1, 1)': 1.196, '(1, 1, -1)': 1.215}; inside out 0.9178
+   the Z's rate  dsb {'(1, 1, 1)': 0.743, '(-1, 1, 1)': 0.829, '(1, -1, 1)': 1.288, '(1, 1, -1)': 1.491}; inside out 0.6682
+   the Z's rate  uct {'(1, 1, 1)': 0.887, '(-1, 1, 1)': 0.897, '(1, -1, 1)': 1.131, '(1, 1, -1)': 1.145}; inside out 0.9101
+   down kinds inside out, from the two ratios strange/down 19.98 and bottom/strange 53.94(12): 0.66814 +- 0.00093, so 1.6 uncertainties from 2/3 (Rivero, June 2026; found by a search, after the plan page)
+   more half turns round the ring, down kinds: with the lightest right, the middle one is off by {2: '153 %', 4: '74 %', 6: '29 %'}
+   more half turns round the ring, up kinds: with the lightest right, the middle one is off by {2: '1778 %', 4: '7 %', 6: '1302 %'}
+   dice with two triples and these three circuits come within 7 % in 0.17 of throws
+
+=== b. "Light's load spoils any reason at the grain"
+   a bucking coil that takes out   0.0 % of the load: ratio off 2/3 by +1.3e-03, 259.4 uncertainties of the tau
+   a bucking coil that takes out  50.0 % of the load: ratio off 2/3 by +6.1e-04, 120.5 uncertainties of the tau
+   a bucking coil that takes out  90.0 % of the load: ratio off 2/3 by +1.1e-04, 22.5 uncertainties of the tau
+   a bucking coil that takes out  99.0 % of the load: ratio off 2/3 by +9.3e-06, 1.8 uncertainties of the tau
+   a bucking coil that takes out  99.4 % of the load: ratio off 2/3 by +4.7e-06, 0.9 uncertainties of the tau
+   a bucking coil that takes out 100.0 % of the load: ratio off 2/3 by -2.2e-06, -0.4 uncertainties of the tau
+   a load alike on all three, say 5 %: ratio 0.6666645, untouched
+
+=== c. "Nothing sets the twist"
+   three alike coils: every energy depends on the twist through cos(3 x twist) only. One such term rests at [0, 60] degrees, where two of the three weigh the same
+      twist 0: [0.0143 0.0143 0.9714]
+      twist 60: [0.0286 0.4857 0.4857]
+   a second term, cos(6 x twist), holds any twist: rest at cos(3 x twist) = -c1/(4 c2). Ours is 0.7859, so c1/c2 = -3.144: a dial again
+   the published 2/9 of a radian: told the electron, it gives the muon 105.65941, read 105.6583755(23): 452 uncertainties
+
+=== d. "Candidate 2 can't be tested"
+   sum of the three: ring 0.05907, weightless 0.05871 eV. To tell them apart at two uncertainties a reading must be good to 0.00018 eV; the best planned aim for 0.01 to 0.02
+   a lightest weight exists for any ratio of the two spacings from 0.010 to 0.990 (read: 0.0294), so finding one says nothing
+   CORRECTED 19:10Z (this line used to say that it dies if the third line is the lowest; typed by me, never summed): in that order ring.py and after_check.py find a solution, lightest 0.0029 eV, 0.10 eV in all.
+   So it CAN fail: in the usual order a sum read clearly above 0.06 eV kills it. No reading now planned is fine enough to confirm it
+
+=== e. "Three ports, so three families"
+   two ports, no loss: |there| - |back| at most 4e-16 in 1,000 random boxes. No one-way door
+   three ports, no loss: up to 0.84, and a circulator has 1
+   two ports with a resistor inside do it, too: diag loss makes S = [[0, 0], [1, 0]] allowed, the energy goes to heat
+   1 coils, all tied: meshes (Kirchhoff) 0, one-way turns that can't be undone (Kobayashi, Maskawa) 0
+   2 coils, all tied: meshes (Kirchhoff) 0, one-way turns that can't be undone (Kobayashi, Maskawa) 0
+   3 coils, all tied: meshes (Kirchhoff) 1, one-way turns that can't be undone (Kobayashi, Maskawa) 1
+   4 coils, all tied: meshes (Kirchhoff) 3, one-way turns that can't be undone (Kobayashi, Maskawa) 3
+   5 coils, all tied: meshes (Kirchhoff) 6, one-way turns that can't be undone (Kobayashi, Maskawa) 6
+   6 coils, all tied: meshes (Kirchhoff) 10, one-way turns that can't be undone (Kobayashi, Maskawa) 10
+   ring of three alike coils with   0.0 degrees of one-way twist in all: modes [-1. -1.  2.]
+   ring of three alike coils with  38.2 degrees of one-way twist in all: modes [-1.3572 -0.5937  1.9508]

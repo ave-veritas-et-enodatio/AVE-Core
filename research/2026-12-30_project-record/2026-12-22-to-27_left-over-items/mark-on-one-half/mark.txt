@@ -1,0 +1,8 @@
+balances from the top: [6.4746 6.4746 6.4746 6.4746 4.3388 4.3388]
+(a) what is kept at a voxel, all steps and the price at its balance: (192, 1) (unknowns, dimension); one means nothing but the count of charge
+(b) the trade 'an end here' for 'no opposite end here', against price alone              commutes 2e+00, anticommutes 0e+00
+(b) the trade 'an end here' for 'no opposite end here', against steps in the same wire   commutes 2e+00, anticommutes 0e+00
+(b) the trade 'an end here' for 'no opposite end here', against changes of wire          commutes 2e+00, anticommutes 3e-16
+(b) the trade 'an end here' for 'no opposite end here', against cuts alone               commutes 4e-16, anticommutes 2e+00
+    kept at a voxel with cuts alone: (384, 4)
+(c) one half alone, cuts only: four lowest sizes at 40 waves, smallest and largest [0.5824 0.5824 0.5824 0.5824] [0.9049 0.9049 0.9049 0.9049] ; at rest [0.8045 0.8045 0.8045 0.8045 0.8045 0.8045 0.8045 0.8045]

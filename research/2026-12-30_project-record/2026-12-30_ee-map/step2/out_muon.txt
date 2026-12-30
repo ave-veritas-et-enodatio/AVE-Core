@@ -1,0 +1,39 @@
+A. OUT OF THE DRAWING, sampled in space (2000000 shots)
+   whole leak 3.00798e-16 MeV against the closed law 3.00862e-16 : ratio 0.9998
+  ok    the drawing gives the closed fifth-power law
+   energy out: electron 36.99, muon-neutrino 36.98, electron-antineutrino 31.69 MeV, sum 105.6584 of 105.6584 in
+  ok    energy out equals energy in
+  ok    0.35, 0.35 and 0.30 of the weight
+   without dice: electron 36.984 MeV, the two neutrinos together 68.674
+  ok    dice and closed form agree on the electron's share
+   the electron can leave with 52.830 MeV at most, and the two neutrinos carry 65.0 % of the energy on average
+   its average pace is 0.999816 of light; at the top 0.9999532
+B. THE SPREAD OF THE ELECTRON'S ENERGIES: one number, rho
+   left on both sides: rho = 0.7509. Left near, right far: 0.0018. Measured 0.74979 +- 0.00026
+  ok    left on both sides gives 3/4
+  ok    a far side of the other hand gives 0
+   so a far side of the other hand can have at most 8.49e-04 of the leak (rho alone, 95 %), an amplitude of 2.9 %
+C. WHICH WAY IT GOES AND TURNS (the muon's own turn points up)
+   all electrons: 1 -0.3313 cos. top 3 % of the energy: 1 -0.947 cos. slowest (under 0.4): 1 +0.162 cos
+  ok    over all energies the slope is -1/3
+  ok    at the top it goes almost only downward
+  ok    slow ones lean the other way
+   delta = 0.7517 (3/4 from the drawing). Measured 0.75047 +- 0.00034; xi 1.0009 +0.0016 -0.0007
+  ok    delta is 3/4
+   it turns left-handed round its way, as sharply as its pace: 0.99982. Measured 1.00 +- 0.04
+   at the top 3 % the two neutrinos fly together: cosine between them 0.837; against the electron -1.000
+D. THE CORE
+   filter at the muon's beat: (m/MW)^2 = 1.729e-06, -115.2 dB. strength of the port 1/29.49
+   Q = 384 pi/a^2 (corner/beat)^4 = 3.512e+17 ; from the measured life 3.527e+17
+  ok    Q from the drawing agrees to 1 %
+   beat 2.5548e+22 a second, so it beats 5.61e+16 times before it goes. Life 2.1970 us (told: it set the bias)
+   straight through, near to far, as electron and one count of light: under 1.5e-13 of the leaks, -128 dB
+   straight through, near to far, as three electrons, no neutrinos: under 1.0e-12 of the leaks, -120 dB
+E. OPPOSITES TRIED
+   "One neutrino would do": then the electron would always leave with 52.83 MeV, one sharp line. Seen: a spread from 0.5 to 52.8, so at least two others leave.
+   "A neutrino can be heavy": at 0.1 MeV the muon would live longer by 7.17e-06
+   "A neutrino can be heavy": at 1.0 MeV the muon would live longer by 7.16e-04
+   "A neutrino can be heavy": at 5.0 MeV the muon would live longer by 1.79e-02
+   the two neutrinos' weights (under 0.45 eV) lower the electron's top energy by at most 3.8e-15 MeV: this decay can't weigh them
+ENERGY: in 105.6584 MeV, stored nothing once it has gone, out 36.99 + 36.98 + 31.69. No gap, nobody pays: the muon's own weight does.
+11 of 11 checks hold

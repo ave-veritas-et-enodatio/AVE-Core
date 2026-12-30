@@ -1,0 +1,104 @@
+[
+{
+"case": "plain gravity",
+"big": 0.061,
+"small": 0.032,
+"small_gal_over_gas": 0.48,
+"big_gal_over_gas": 0.82,
+"weight_small": [
+0.21,
+0.43
+],
+"weight_big": [
+1.7,
+2.1
+],
+"small_within_250": 1.9,
+"big_within_250": 3.3
+},
+{
+"case": "rule, all visible matter",
+"big": 0.183,
+"small": 0.114,
+"small_gal_over_gas": 0.6,
+"big_gal_over_gas": 0.83,
+"weight_small": [
+0.73,
+1.22
+],
+"weight_big": [
+5.2,
+6.3
+],
+"small_within_250": 6.7,
+"big_within_250": 10.3
+},
+{
+"case": "rule, July's way",
+"big": 0.229,
+"small": 0.167,
+"small_gal_over_gas": 0.66,
+"big_gal_over_gas": 0.87,
+"weight_small": [
+1.08,
+1.64
+],
+"weight_big": [
+6.4,
+7.4
+],
+"small_within_250": 9.2,
+"big_within_250": 12.4
+},
+{
+"case": "rule, stars only",
+"big": 0.102,
+"small": 0.069,
+"small_gal_over_gas": 0.9,
+"big_gal_over_gas": 1.0,
+"weight_small": [
+0.47,
+0.53
+],
+"weight_big": [
+2.6,
+2.7
+],
+"small_within_250": 3.1,
+"big_within_250": 4.9
+},
+{
+"case": "my fitted lens (0.36, 0.20)",
+"big": 0.359,
+"small": 0.199,
+"small_gal_over_gas": 1.48,
+"big_gal_over_gas": 1.43,
+"weight_small": [
+1.39,
+0.94
+],
+"weight_big": [
+7.5,
+5.2
+],
+"small_within_250": 7.4,
+"big_within_250": 12.3
+},
+{
+"case": "the same kind of lens, fitted to Bradac's table",
+"big": 0.777,
+"small": 0.613,
+"small_gal_over_gas": 2.05,
+"big_gal_over_gas": 1.51,
+"weight_small": [
+4.3,
+2.1
+],
+"weight_big": [
+16.3,
+10.8
+],
+"small_within_250": 20.7,
+"big_within_250": 26.6
+}
+]

@@ -1,0 +1,10 @@
+id	for	rule	acts at	comes from	needs voxels	how we know	framing	used by	why
+u:nodir	any	Nothing in the vacuum favors a direction in space: no corner's rule, no seam's pull and no wall's	Everywhere	Put in	No	Assumed (for light's pace measured, to 2 parts in 10^18)	34, 78, 91	Never sharing, half spin	The check of 08:29 on December 27: it does real work and deserves a name. On Kelvin's neat foam even one and a half units get through if a pull may favor a direction
+u:reach	electron	An electron steps only along a seam, from one corner to the next. No pull reaches farther	Ring	Put in	Yes	Assumed	34	Never sharing, half spin	The half unit follows only for pulls that stay short
+u:portsfree	electron	A corner's ports turn for free, and let an electron across equally well at any turn	Corner	Put in	Yes	Assumed	78, 82	Never sharing	The flip rule is exact only then (checked at 08:14 on December 27)
+u:onseams	quarks	Whole charges sit on the seams, a third on each of the three voxels	Ring	Put in	Yes	Assumed	32	Color and quarks	The thirds come out only then. It goes against one potential all through a voxel, and the quark thread says that both can hold (12:10 on December 25, not checked)
+k:gravity	known	Gravity's own law: near a mass the beat slows and room grows, so light slows by twice the offset	Bulk	Put in	No	Measured	4, 73	Gravity	Known physics. On voxels it takes two prices, on swelling and on an uneven beat
+k:weak	known	The weak force has waves of its own	Bulk	Put in	No	Measured	61	The weak force	Known physics
+k:color	known	Color has eight waves	Bulk	Put in	No	Measured	32, 45	Color and quarks	Known physics. Two of the eight come out at a seam, six are put in
+k:which	known	Which particles there are, and with which charge	Everywhere	Put in	No	Measured	31		Known physics. Line 13 of the spec
+k:three	known	They come three times over	Everywhere	Put in	No	Measured	31		Known physics. Line 13 of the spec. Nothing in the picture asks for it

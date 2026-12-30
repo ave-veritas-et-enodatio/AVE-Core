@@ -1,0 +1,1033 @@
+* material-ours.txt   our voxels, as a foam of equal voxels with 14 walls each (Kelvin). Swap this file in a bench and the bench runs the other material.
+* 7 walls and 12 seams for each voxel. Wall capacitor = eps x wall / distance: 0.4725 of a cube's for the 8 six-sided walls, 0.1575 for the 6 square ones.
+* Seam coil = mu x loop / seam: 1.2599 of a cube's. Lumped, no loss, alike both ways, linear.
+* NOT IN HERE: the foam's motion, and the rule at each corner that gives an electron its minus sign.
+.param atoms_follow=0        ; 1: atoms stretch along with space (sheet M3)
+.param jolt_watts=0        ; watts that one electron gets out of nowhere (sheet M4)
+
+.subckt CELL side1 side2 push
+* one voxel with 7 walls and 12 seams, two phases (c and s) because the wave turns from voxel to voxel
+.param nn={sqrt(nx**2+ny**2+nz**2)} pp={sqrt(px**2+py**2+pz**2)}
+.param ux={nx/nn} uy={ny/nn} uz={nz/nn} ax={px/pp} ay={py/pp} az={pz/pp}
+.param bx={uy*az-uz*ay} by={uz*ax-ux*az} bz={ux*ay-uy*ax} kk={TwoPi/cells}
+Cw0c w0c 0 {0.472470394*Cwall}
+Rw0c w0c 0 {Zpart*1e8}
+Cw0s w0s 0 {0.472470394*Cwall}
+Rw0s w0s 0 {Zpart*1e8}
+Cw1c w1c 0 {0.472470394*Cwall}
+Rw1c w1c 0 {Zpart*1e8}
+Cw1s w1s 0 {0.472470394*Cwall}
+Rw1s w1s 0 {Zpart*1e8}
+Cw2c w2c 0 {0.472470394*Cwall}
+Rw2c w2c 0 {Zpart*1e8}
+Cw2s w2s 0 {0.472470394*Cwall}
+Rw2s w2s 0 {Zpart*1e8}
+Cw3c w3c 0 {0.472470394*Cwall}
+Rw3c w3c 0 {Zpart*1e8}
+Cw3s w3s 0 {0.472470394*Cwall}
+Rw3s w3s 0 {Zpart*1e8}
+Cw4c w4c 0 {0.157490131*Cwall}
+Rw4c w4c 0 {Zpart*1e8}
+Cw4s w4s 0 {0.157490131*Cwall}
+Rw4s w4s 0 {Zpart*1e8}
+Cw5c w5c 0 {0.157490131*Cwall}
+Rw5c w5c 0 {Zpart*1e8}
+Cw5s w5s 0 {0.157490131*Cwall}
+Rw5s w5s 0 {Zpart*1e8}
+Cw6c w6c 0 {0.157490131*Cwall}
+Rw6c w6c 0 {Zpart*1e8}
+Cw6s w6s 0 {0.157490131*Cwall}
+Rw6s w6s 0 {Zpart*1e8}
+.param g0_0={kk*(-0.314980262*ux+(0.104993421)*uy+(0.104993421)*uz)}
+.param g0_1={kk*(0.314980262*ux+(0.104993421)*uy+(0.104993421)*uz)}
+.param g0_2={kk*(0*ux+(-0.209986842)*uy+(-0.209986842)*uz)}
+Vs0c 0 s0c_a 0
+Ls0c s0c_a s0c_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs0c s0c_b s0c_0 {Zpart*1e-8}
+Es0c_0 s0c_0 s0c_1 w0c 0 {(cos(g0_0))}
+Fs0c_0 0 w0c Vs0c {(cos(g0_0))}
+Es0c_1 s0c_1 s0c_2 w0s 0 {(-sin(g0_0))}
+Fs0c_1 0 w0s Vs0c {(-sin(g0_0))}
+Es0c_2 s0c_2 s0c_3 w1c 0 {-(cos(g0_1))}
+Fs0c_2 0 w1c Vs0c {-(cos(g0_1))}
+Es0c_3 s0c_3 s0c_4 w1s 0 {-(-sin(g0_1))}
+Fs0c_3 0 w1s Vs0c {-(-sin(g0_1))}
+Es0c_4 s0c_4 s0c_5 w4c 0 {-(cos(g0_2))}
+Fs0c_4 0 w4c Vs0c {-(cos(g0_2))}
+Es0c_5 s0c_5 0 w4s 0 {-(-sin(g0_2))}
+Fs0c_5 0 w4s Vs0c {-(-sin(g0_2))}
+Vs0s 0 s0s_a 0
+Ls0s s0s_a s0s_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs0s s0s_b s0s_0 {Zpart*1e-8}
+Es0s_0 s0s_0 s0s_1 w0c 0 {(sin(g0_0))}
+Fs0s_0 0 w0c Vs0s {(sin(g0_0))}
+Es0s_1 s0s_1 s0s_2 w0s 0 {(cos(g0_0))}
+Fs0s_1 0 w0s Vs0s {(cos(g0_0))}
+Es0s_2 s0s_2 s0s_3 w1c 0 {-(sin(g0_1))}
+Fs0s_2 0 w1c Vs0s {-(sin(g0_1))}
+Es0s_3 s0s_3 s0s_4 w1s 0 {-(cos(g0_1))}
+Fs0s_3 0 w1s Vs0s {-(cos(g0_1))}
+Es0s_4 s0s_4 s0s_5 w4c 0 {-(sin(g0_2))}
+Fs0s_4 0 w4c Vs0s {-(sin(g0_2))}
+Es0s_5 s0s_5 0 w4s 0 {-(cos(g0_2))}
+Fs0s_5 0 w4s Vs0s {-(cos(g0_2))}
+.param g1_0={kk*(0.104993421*ux+(-0.314980262)*uy+(0.104993421)*uz)}
+.param g1_1={kk*(0.104993421*ux+(0.314980262)*uy+(0.104993421)*uz)}
+.param g1_2={kk*(-0.209986842*ux+(0)*uy+(-0.209986842)*uz)}
+Vs1c 0 s1c_a 0
+Ls1c s1c_a s1c_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs1c s1c_b s1c_0 {Zpart*1e-8}
+Es1c_0 s1c_0 s1c_1 w0c 0 {(cos(g1_0))}
+Fs1c_0 0 w0c Vs1c {(cos(g1_0))}
+Es1c_1 s1c_1 s1c_2 w0s 0 {(-sin(g1_0))}
+Fs1c_1 0 w0s Vs1c {(-sin(g1_0))}
+Es1c_2 s1c_2 s1c_3 w2c 0 {-(cos(g1_1))}
+Fs1c_2 0 w2c Vs1c {-(cos(g1_1))}
+Es1c_3 s1c_3 s1c_4 w2s 0 {-(-sin(g1_1))}
+Fs1c_3 0 w2s Vs1c {-(-sin(g1_1))}
+Es1c_4 s1c_4 s1c_5 w5c 0 {-(cos(g1_2))}
+Fs1c_4 0 w5c Vs1c {-(cos(g1_2))}
+Es1c_5 s1c_5 0 w5s 0 {-(-sin(g1_2))}
+Fs1c_5 0 w5s Vs1c {-(-sin(g1_2))}
+Vs1s 0 s1s_a 0
+Ls1s s1s_a s1s_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs1s s1s_b s1s_0 {Zpart*1e-8}
+Es1s_0 s1s_0 s1s_1 w0c 0 {(sin(g1_0))}
+Fs1s_0 0 w0c Vs1s {(sin(g1_0))}
+Es1s_1 s1s_1 s1s_2 w0s 0 {(cos(g1_0))}
+Fs1s_1 0 w0s Vs1s {(cos(g1_0))}
+Es1s_2 s1s_2 s1s_3 w2c 0 {-(sin(g1_1))}
+Fs1s_2 0 w2c Vs1s {-(sin(g1_1))}
+Es1s_3 s1s_3 s1s_4 w2s 0 {-(cos(g1_1))}
+Fs1s_3 0 w2s Vs1s {-(cos(g1_1))}
+Es1s_4 s1s_4 s1s_5 w5c 0 {-(sin(g1_2))}
+Fs1s_4 0 w5c Vs1s {-(sin(g1_2))}
+Es1s_5 s1s_5 0 w5s 0 {-(cos(g1_2))}
+Fs1s_5 0 w5s Vs1s {-(cos(g1_2))}
+.param g2_0={kk*(0.104993421*ux+(0.104993421)*uy+(-0.314980262)*uz)}
+.param g2_1={kk*(0.104993421*ux+(0.104993421)*uy+(0.314980262)*uz)}
+.param g2_2={kk*(-0.209986842*ux+(-0.209986842)*uy+(0)*uz)}
+Vs2c 0 s2c_a 0
+Ls2c s2c_a s2c_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs2c s2c_b s2c_0 {Zpart*1e-8}
+Es2c_0 s2c_0 s2c_1 w0c 0 {(cos(g2_0))}
+Fs2c_0 0 w0c Vs2c {(cos(g2_0))}
+Es2c_1 s2c_1 s2c_2 w0s 0 {(-sin(g2_0))}
+Fs2c_1 0 w0s Vs2c {(-sin(g2_0))}
+Es2c_2 s2c_2 s2c_3 w3c 0 {-(cos(g2_1))}
+Fs2c_2 0 w3c Vs2c {-(cos(g2_1))}
+Es2c_3 s2c_3 s2c_4 w3s 0 {-(-sin(g2_1))}
+Fs2c_3 0 w3s Vs2c {-(-sin(g2_1))}
+Es2c_4 s2c_4 s2c_5 w6c 0 {-(cos(g2_2))}
+Fs2c_4 0 w6c Vs2c {-(cos(g2_2))}
+Es2c_5 s2c_5 0 w6s 0 {-(-sin(g2_2))}
+Fs2c_5 0 w6s Vs2c {-(-sin(g2_2))}
+Vs2s 0 s2s_a 0
+Ls2s s2s_a s2s_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs2s s2s_b s2s_0 {Zpart*1e-8}
+Es2s_0 s2s_0 s2s_1 w0c 0 {(sin(g2_0))}
+Fs2s_0 0 w0c Vs2s {(sin(g2_0))}
+Es2s_1 s2s_1 s2s_2 w0s 0 {(cos(g2_0))}
+Fs2s_1 0 w0s Vs2s {(cos(g2_0))}
+Es2s_2 s2s_2 s2s_3 w3c 0 {-(sin(g2_1))}
+Fs2s_2 0 w3c Vs2s {-(sin(g2_1))}
+Es2s_3 s2s_3 s2s_4 w3s 0 {-(cos(g2_1))}
+Fs2s_3 0 w3s Vs2s {-(cos(g2_1))}
+Es2s_4 s2s_4 s2s_5 w6c 0 {-(sin(g2_2))}
+Fs2s_4 0 w6c Vs2s {-(sin(g2_2))}
+Es2s_5 s2s_5 0 w6s 0 {-(cos(g2_2))}
+Fs2s_5 0 w6s Vs2s {-(cos(g2_2))}
+.param g3_0={kk*(0.314980262*ux+(-0.104993421)*uy+(-0.104993421)*uz)}
+.param g3_1={kk*(0*ux+(0.209986842)*uy+(0.209986842)*uz)}
+.param g3_2={kk*(-0.314980262*ux+(-0.104993421)*uy+(-0.104993421)*uz)}
+Vs3c 0 s3c_a 0
+Ls3c s3c_a s3c_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs3c s3c_b s3c_0 {Zpart*1e-8}
+Es3c_0 s3c_0 s3c_1 w0c 0 {(cos(g3_0))}
+Fs3c_0 0 w0c Vs3c {(cos(g3_0))}
+Es3c_1 s3c_1 s3c_2 w0s 0 {(-sin(g3_0))}
+Fs3c_1 0 w0s Vs3c {(-sin(g3_0))}
+Es3c_2 s3c_2 s3c_3 w4c 0 {-(cos(g3_1))}
+Fs3c_2 0 w4c Vs3c {-(cos(g3_1))}
+Es3c_3 s3c_3 s3c_4 w4s 0 {-(-sin(g3_1))}
+Fs3c_3 0 w4s Vs3c {-(-sin(g3_1))}
+Es3c_4 s3c_4 s3c_5 w1c 0 {-(cos(g3_2))}
+Fs3c_4 0 w1c Vs3c {-(cos(g3_2))}
+Es3c_5 s3c_5 0 w1s 0 {-(-sin(g3_2))}
+Fs3c_5 0 w1s Vs3c {-(-sin(g3_2))}
+Vs3s 0 s3s_a 0
+Ls3s s3s_a s3s_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs3s s3s_b s3s_0 {Zpart*1e-8}
+Es3s_0 s3s_0 s3s_1 w0c 0 {(sin(g3_0))}
+Fs3s_0 0 w0c Vs3s {(sin(g3_0))}
+Es3s_1 s3s_1 s3s_2 w0s 0 {(cos(g3_0))}
+Fs3s_1 0 w0s Vs3s {(cos(g3_0))}
+Es3s_2 s3s_2 s3s_3 w4c 0 {-(sin(g3_1))}
+Fs3s_2 0 w4c Vs3s {-(sin(g3_1))}
+Es3s_3 s3s_3 s3s_4 w4s 0 {-(cos(g3_1))}
+Fs3s_3 0 w4s Vs3s {-(cos(g3_1))}
+Es3s_4 s3s_4 s3s_5 w1c 0 {-(sin(g3_2))}
+Fs3s_4 0 w1c Vs3s {-(sin(g3_2))}
+Es3s_5 s3s_5 0 w1s 0 {-(cos(g3_2))}
+Fs3s_5 0 w1s Vs3s {-(cos(g3_2))}
+.param g4_0={kk*(-0.104993421*ux+(0.314980262)*uy+(-0.104993421)*uz)}
+.param g4_1={kk*(0.209986842*ux+(0)*uy+(0.209986842)*uz)}
+.param g4_2={kk*(-0.104993421*ux+(-0.314980262)*uy+(-0.104993421)*uz)}
+Vs4c 0 s4c_a 0
+Ls4c s4c_a s4c_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs4c s4c_b s4c_0 {Zpart*1e-8}
+Es4c_0 s4c_0 s4c_1 w0c 0 {(cos(g4_0))}
+Fs4c_0 0 w0c Vs4c {(cos(g4_0))}
+Es4c_1 s4c_1 s4c_2 w0s 0 {(-sin(g4_0))}
+Fs4c_1 0 w0s Vs4c {(-sin(g4_0))}
+Es4c_2 s4c_2 s4c_3 w5c 0 {-(cos(g4_1))}
+Fs4c_2 0 w5c Vs4c {-(cos(g4_1))}
+Es4c_3 s4c_3 s4c_4 w5s 0 {-(-sin(g4_1))}
+Fs4c_3 0 w5s Vs4c {-(-sin(g4_1))}
+Es4c_4 s4c_4 s4c_5 w2c 0 {-(cos(g4_2))}
+Fs4c_4 0 w2c Vs4c {-(cos(g4_2))}
+Es4c_5 s4c_5 0 w2s 0 {-(-sin(g4_2))}
+Fs4c_5 0 w2s Vs4c {-(-sin(g4_2))}
+Vs4s 0 s4s_a 0
+Ls4s s4s_a s4s_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs4s s4s_b s4s_0 {Zpart*1e-8}
+Es4s_0 s4s_0 s4s_1 w0c 0 {(sin(g4_0))}
+Fs4s_0 0 w0c Vs4s {(sin(g4_0))}
+Es4s_1 s4s_1 s4s_2 w0s 0 {(cos(g4_0))}
+Fs4s_1 0 w0s Vs4s {(cos(g4_0))}
+Es4s_2 s4s_2 s4s_3 w5c 0 {-(sin(g4_1))}
+Fs4s_2 0 w5c Vs4s {-(sin(g4_1))}
+Es4s_3 s4s_3 s4s_4 w5s 0 {-(cos(g4_1))}
+Fs4s_3 0 w5s Vs4s {-(cos(g4_1))}
+Es4s_4 s4s_4 s4s_5 w2c 0 {-(sin(g4_2))}
+Fs4s_4 0 w2c Vs4s {-(sin(g4_2))}
+Es4s_5 s4s_5 0 w2s 0 {-(cos(g4_2))}
+Fs4s_5 0 w2s Vs4s {-(cos(g4_2))}
+.param g5_0={kk*(-0.104993421*ux+(-0.104993421)*uy+(0.314980262)*uz)}
+.param g5_1={kk*(0.209986842*ux+(0.209986842)*uy+(0)*uz)}
+.param g5_2={kk*(-0.104993421*ux+(-0.104993421)*uy+(-0.314980262)*uz)}
+Vs5c 0 s5c_a 0
+Ls5c s5c_a s5c_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs5c s5c_b s5c_0 {Zpart*1e-8}
+Es5c_0 s5c_0 s5c_1 w0c 0 {(cos(g5_0))}
+Fs5c_0 0 w0c Vs5c {(cos(g5_0))}
+Es5c_1 s5c_1 s5c_2 w0s 0 {(-sin(g5_0))}
+Fs5c_1 0 w0s Vs5c {(-sin(g5_0))}
+Es5c_2 s5c_2 s5c_3 w6c 0 {-(cos(g5_1))}
+Fs5c_2 0 w6c Vs5c {-(cos(g5_1))}
+Es5c_3 s5c_3 s5c_4 w6s 0 {-(-sin(g5_1))}
+Fs5c_3 0 w6s Vs5c {-(-sin(g5_1))}
+Es5c_4 s5c_4 s5c_5 w3c 0 {-(cos(g5_2))}
+Fs5c_4 0 w3c Vs5c {-(cos(g5_2))}
+Es5c_5 s5c_5 0 w3s 0 {-(-sin(g5_2))}
+Fs5c_5 0 w3s Vs5c {-(-sin(g5_2))}
+Vs5s 0 s5s_a 0
+Ls5s s5s_a s5s_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs5s s5s_b s5s_0 {Zpart*1e-8}
+Es5s_0 s5s_0 s5s_1 w0c 0 {(sin(g5_0))}
+Fs5s_0 0 w0c Vs5s {(sin(g5_0))}
+Es5s_1 s5s_1 s5s_2 w0s 0 {(cos(g5_0))}
+Fs5s_1 0 w0s Vs5s {(cos(g5_0))}
+Es5s_2 s5s_2 s5s_3 w6c 0 {-(sin(g5_1))}
+Fs5s_2 0 w6c Vs5s {-(sin(g5_1))}
+Es5s_3 s5s_3 s5s_4 w6s 0 {-(cos(g5_1))}
+Fs5s_3 0 w6s Vs5s {-(cos(g5_1))}
+Es5s_4 s5s_4 s5s_5 w3c 0 {-(sin(g5_2))}
+Fs5s_4 0 w3c Vs5s {-(sin(g5_2))}
+Es5s_5 s5s_5 0 w3s 0 {-(cos(g5_2))}
+Fs5s_5 0 w3s Vs5s {-(cos(g5_2))}
+.param g6_0={kk*(-0.104993421*ux+(0.104993421)*uy+(-0.314980262)*uz)}
+.param g6_1={kk*(-0.104993421*ux+(0.104993421)*uy+(0.314980262)*uz)}
+.param g6_2={kk*(0.209986842*ux+(-0.209986842)*uy+(0)*uz)}
+Vs6c 0 s6c_a 0
+Ls6c s6c_a s6c_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs6c s6c_b s6c_0 {Zpart*1e-8}
+Es6c_0 s6c_0 s6c_1 w1c 0 {(cos(g6_0))}
+Fs6c_0 0 w1c Vs6c {(cos(g6_0))}
+Es6c_1 s6c_1 s6c_2 w1s 0 {(-sin(g6_0))}
+Fs6c_1 0 w1s Vs6c {(-sin(g6_0))}
+Es6c_2 s6c_2 s6c_3 w2c 0 {(cos(g6_1))}
+Fs6c_2 0 w2c Vs6c {(cos(g6_1))}
+Es6c_3 s6c_3 s6c_4 w2s 0 {(-sin(g6_1))}
+Fs6c_3 0 w2s Vs6c {(-sin(g6_1))}
+Es6c_4 s6c_4 s6c_5 w6c 0 {-(cos(g6_2))}
+Fs6c_4 0 w6c Vs6c {-(cos(g6_2))}
+Es6c_5 s6c_5 0 w6s 0 {-(-sin(g6_2))}
+Fs6c_5 0 w6s Vs6c {-(-sin(g6_2))}
+Vs6s 0 s6s_a 0
+Ls6s s6s_a s6s_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs6s s6s_b s6s_0 {Zpart*1e-8}
+Es6s_0 s6s_0 s6s_1 w1c 0 {(sin(g6_0))}
+Fs6s_0 0 w1c Vs6s {(sin(g6_0))}
+Es6s_1 s6s_1 s6s_2 w1s 0 {(cos(g6_0))}
+Fs6s_1 0 w1s Vs6s {(cos(g6_0))}
+Es6s_2 s6s_2 s6s_3 w2c 0 {(sin(g6_1))}
+Fs6s_2 0 w2c Vs6s {(sin(g6_1))}
+Es6s_3 s6s_3 s6s_4 w2s 0 {(cos(g6_1))}
+Fs6s_3 0 w2s Vs6s {(cos(g6_1))}
+Es6s_4 s6s_4 s6s_5 w6c 0 {-(sin(g6_2))}
+Fs6s_4 0 w6c Vs6s {-(sin(g6_2))}
+Es6s_5 s6s_5 0 w6s 0 {-(cos(g6_2))}
+Fs6s_5 0 w6s Vs6s {-(cos(g6_2))}
+.param g7_0={kk*(-0.104993421*ux+(-0.314980262)*uy+(0.104993421)*uz)}
+.param g7_1={kk*(-0.104993421*ux+(0.314980262)*uy+(0.104993421)*uz)}
+.param g7_2={kk*(0.209986842*ux+(0)*uy+(-0.209986842)*uz)}
+Vs7c 0 s7c_a 0
+Ls7c s7c_a s7c_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs7c s7c_b s7c_0 {Zpart*1e-8}
+Es7c_0 s7c_0 s7c_1 w1c 0 {(cos(g7_0))}
+Fs7c_0 0 w1c Vs7c {(cos(g7_0))}
+Es7c_1 s7c_1 s7c_2 w1s 0 {(-sin(g7_0))}
+Fs7c_1 0 w1s Vs7c {(-sin(g7_0))}
+Es7c_2 s7c_2 s7c_3 w3c 0 {(cos(g7_1))}
+Fs7c_2 0 w3c Vs7c {(cos(g7_1))}
+Es7c_3 s7c_3 s7c_4 w3s 0 {(-sin(g7_1))}
+Fs7c_3 0 w3s Vs7c {(-sin(g7_1))}
+Es7c_4 s7c_4 s7c_5 w5c 0 {-(cos(g7_2))}
+Fs7c_4 0 w5c Vs7c {-(cos(g7_2))}
+Es7c_5 s7c_5 0 w5s 0 {-(-sin(g7_2))}
+Fs7c_5 0 w5s Vs7c {-(-sin(g7_2))}
+Vs7s 0 s7s_a 0
+Ls7s s7s_a s7s_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs7s s7s_b s7s_0 {Zpart*1e-8}
+Es7s_0 s7s_0 s7s_1 w1c 0 {(sin(g7_0))}
+Fs7s_0 0 w1c Vs7s {(sin(g7_0))}
+Es7s_1 s7s_1 s7s_2 w1s 0 {(cos(g7_0))}
+Fs7s_1 0 w1s Vs7s {(cos(g7_0))}
+Es7s_2 s7s_2 s7s_3 w3c 0 {(sin(g7_1))}
+Fs7s_2 0 w3c Vs7s {(sin(g7_1))}
+Es7s_3 s7s_3 s7s_4 w3s 0 {(cos(g7_1))}
+Fs7s_3 0 w3s Vs7s {(cos(g7_1))}
+Es7s_4 s7s_4 s7s_5 w5c 0 {-(sin(g7_2))}
+Fs7s_4 0 w5c Vs7s {-(sin(g7_2))}
+Es7s_5 s7s_5 0 w5s 0 {-(cos(g7_2))}
+Fs7s_5 0 w5s Vs7s {-(cos(g7_2))}
+.param g8_0={kk*(0.104993421*ux+(0.314980262)*uy+(-0.104993421)*uz)}
+.param g8_1={kk*(-0.209986842*ux+(0)*uy+(0.209986842)*uz)}
+.param g8_2={kk*(0.104993421*ux+(-0.314980262)*uy+(-0.104993421)*uz)}
+Vs8c 0 s8c_a 0
+Ls8c s8c_a s8c_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs8c s8c_b s8c_0 {Zpart*1e-8}
+Es8c_0 s8c_0 s8c_1 w1c 0 {(cos(g8_0))}
+Fs8c_0 0 w1c Vs8c {(cos(g8_0))}
+Es8c_1 s8c_1 s8c_2 w1s 0 {(-sin(g8_0))}
+Fs8c_1 0 w1s Vs8c {(-sin(g8_0))}
+Es8c_2 s8c_2 s8c_3 w5c 0 {-(cos(g8_1))}
+Fs8c_2 0 w5c Vs8c {-(cos(g8_1))}
+Es8c_3 s8c_3 s8c_4 w5s 0 {-(-sin(g8_1))}
+Fs8c_3 0 w5s Vs8c {-(-sin(g8_1))}
+Es8c_4 s8c_4 s8c_5 w3c 0 {(cos(g8_2))}
+Fs8c_4 0 w3c Vs8c {(cos(g8_2))}
+Es8c_5 s8c_5 0 w3s 0 {(-sin(g8_2))}
+Fs8c_5 0 w3s Vs8c {(-sin(g8_2))}
+Vs8s 0 s8s_a 0
+Ls8s s8s_a s8s_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs8s s8s_b s8s_0 {Zpart*1e-8}
+Es8s_0 s8s_0 s8s_1 w1c 0 {(sin(g8_0))}
+Fs8s_0 0 w1c Vs8s {(sin(g8_0))}
+Es8s_1 s8s_1 s8s_2 w1s 0 {(cos(g8_0))}
+Fs8s_1 0 w1s Vs8s {(cos(g8_0))}
+Es8s_2 s8s_2 s8s_3 w5c 0 {-(sin(g8_1))}
+Fs8s_2 0 w5c Vs8s {-(sin(g8_1))}
+Es8s_3 s8s_3 s8s_4 w5s 0 {-(cos(g8_1))}
+Fs8s_3 0 w5s Vs8s {-(cos(g8_1))}
+Es8s_4 s8s_4 s8s_5 w3c 0 {(sin(g8_2))}
+Fs8s_4 0 w3c Vs8s {(sin(g8_2))}
+Es8s_5 s8s_5 0 w3s 0 {(cos(g8_2))}
+Fs8s_5 0 w3s Vs8s {(cos(g8_2))}
+.param g9_0={kk*(0.104993421*ux+(-0.104993421)*uy+(0.314980262)*uz)}
+.param g9_1={kk*(-0.209986842*ux+(0.209986842)*uy+(0)*uz)}
+.param g9_2={kk*(0.104993421*ux+(-0.104993421)*uy+(-0.314980262)*uz)}
+Vs9c 0 s9c_a 0
+Ls9c s9c_a s9c_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs9c s9c_b s9c_0 {Zpart*1e-8}
+Es9c_0 s9c_0 s9c_1 w1c 0 {(cos(g9_0))}
+Fs9c_0 0 w1c Vs9c {(cos(g9_0))}
+Es9c_1 s9c_1 s9c_2 w1s 0 {(-sin(g9_0))}
+Fs9c_1 0 w1s Vs9c {(-sin(g9_0))}
+Es9c_2 s9c_2 s9c_3 w6c 0 {-(cos(g9_1))}
+Fs9c_2 0 w6c Vs9c {-(cos(g9_1))}
+Es9c_3 s9c_3 s9c_4 w6s 0 {-(-sin(g9_1))}
+Fs9c_3 0 w6s Vs9c {-(-sin(g9_1))}
+Es9c_4 s9c_4 s9c_5 w2c 0 {(cos(g9_2))}
+Fs9c_4 0 w2c Vs9c {(cos(g9_2))}
+Es9c_5 s9c_5 0 w2s 0 {(-sin(g9_2))}
+Fs9c_5 0 w2s Vs9c {(-sin(g9_2))}
+Vs9s 0 s9s_a 0
+Ls9s s9s_a s9s_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs9s s9s_b s9s_0 {Zpart*1e-8}
+Es9s_0 s9s_0 s9s_1 w1c 0 {(sin(g9_0))}
+Fs9s_0 0 w1c Vs9s {(sin(g9_0))}
+Es9s_1 s9s_1 s9s_2 w1s 0 {(cos(g9_0))}
+Fs9s_1 0 w1s Vs9s {(cos(g9_0))}
+Es9s_2 s9s_2 s9s_3 w6c 0 {-(sin(g9_1))}
+Fs9s_2 0 w6c Vs9s {-(sin(g9_1))}
+Es9s_3 s9s_3 s9s_4 w6s 0 {-(cos(g9_1))}
+Fs9s_3 0 w6s Vs9s {-(cos(g9_1))}
+Es9s_4 s9s_4 s9s_5 w2c 0 {(sin(g9_2))}
+Fs9s_4 0 w2c Vs9s {(sin(g9_2))}
+Es9s_5 s9s_5 0 w2s 0 {(cos(g9_2))}
+Fs9s_5 0 w2s Vs9s {(cos(g9_2))}
+.param g10_0={kk*(-0.314980262*ux+(-0.104993421)*uy+(0.104993421)*uz)}
+.param g10_1={kk*(0.314980262*ux+(-0.104993421)*uy+(0.104993421)*uz)}
+.param g10_2={kk*(0*ux+(0.209986842)*uy+(-0.209986842)*uz)}
+Vs10c 0 s10c_a 0
+Ls10c s10c_a s10c_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs10c s10c_b s10c_0 {Zpart*1e-8}
+Es10c_0 s10c_0 s10c_1 w2c 0 {(cos(g10_0))}
+Fs10c_0 0 w2c Vs10c {(cos(g10_0))}
+Es10c_1 s10c_1 s10c_2 w2s 0 {(-sin(g10_0))}
+Fs10c_1 0 w2s Vs10c {(-sin(g10_0))}
+Es10c_2 s10c_2 s10c_3 w3c 0 {(cos(g10_1))}
+Fs10c_2 0 w3c Vs10c {(cos(g10_1))}
+Es10c_3 s10c_3 s10c_4 w3s 0 {(-sin(g10_1))}
+Fs10c_3 0 w3s Vs10c {(-sin(g10_1))}
+Es10c_4 s10c_4 s10c_5 w4c 0 {-(cos(g10_2))}
+Fs10c_4 0 w4c Vs10c {-(cos(g10_2))}
+Es10c_5 s10c_5 0 w4s 0 {-(-sin(g10_2))}
+Fs10c_5 0 w4s Vs10c {-(-sin(g10_2))}
+Vs10s 0 s10s_a 0
+Ls10s s10s_a s10s_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs10s s10s_b s10s_0 {Zpart*1e-8}
+Es10s_0 s10s_0 s10s_1 w2c 0 {(sin(g10_0))}
+Fs10s_0 0 w2c Vs10s {(sin(g10_0))}
+Es10s_1 s10s_1 s10s_2 w2s 0 {(cos(g10_0))}
+Fs10s_1 0 w2s Vs10s {(cos(g10_0))}
+Es10s_2 s10s_2 s10s_3 w3c 0 {(sin(g10_1))}
+Fs10s_2 0 w3c Vs10s {(sin(g10_1))}
+Es10s_3 s10s_3 s10s_4 w3s 0 {(cos(g10_1))}
+Fs10s_3 0 w3s Vs10s {(cos(g10_1))}
+Es10s_4 s10s_4 s10s_5 w4c 0 {-(sin(g10_2))}
+Fs10s_4 0 w4c Vs10s {-(sin(g10_2))}
+Es10s_5 s10s_5 0 w4s 0 {-(cos(g10_2))}
+Fs10s_5 0 w4s Vs10s {-(cos(g10_2))}
+.param g11_0={kk*(0.314980262*ux+(0.104993421)*uy+(-0.104993421)*uz)}
+.param g11_1={kk*(0*ux+(-0.209986842)*uy+(0.209986842)*uz)}
+.param g11_2={kk*(-0.314980262*ux+(0.104993421)*uy+(-0.104993421)*uz)}
+Vs11c 0 s11c_a 0
+Ls11c s11c_a s11c_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs11c s11c_b s11c_0 {Zpart*1e-8}
+Es11c_0 s11c_0 s11c_1 w2c 0 {(cos(g11_0))}
+Fs11c_0 0 w2c Vs11c {(cos(g11_0))}
+Es11c_1 s11c_1 s11c_2 w2s 0 {(-sin(g11_0))}
+Fs11c_1 0 w2s Vs11c {(-sin(g11_0))}
+Es11c_2 s11c_2 s11c_3 w4c 0 {-(cos(g11_1))}
+Fs11c_2 0 w4c Vs11c {-(cos(g11_1))}
+Es11c_3 s11c_3 s11c_4 w4s 0 {-(-sin(g11_1))}
+Fs11c_3 0 w4s Vs11c {-(-sin(g11_1))}
+Es11c_4 s11c_4 s11c_5 w3c 0 {(cos(g11_2))}
+Fs11c_4 0 w3c Vs11c {(cos(g11_2))}
+Es11c_5 s11c_5 0 w3s 0 {(-sin(g11_2))}
+Fs11c_5 0 w3s Vs11c {(-sin(g11_2))}
+Vs11s 0 s11s_a 0
+Ls11s s11s_a s11s_b {1.25992105*Lseam} Rser=1u Rpar=1e15
+Rs11s s11s_b s11s_0 {Zpart*1e-8}
+Es11s_0 s11s_0 s11s_1 w2c 0 {(sin(g11_0))}
+Fs11s_0 0 w2c Vs11s {(sin(g11_0))}
+Es11s_1 s11s_1 s11s_2 w2s 0 {(cos(g11_0))}
+Fs11s_1 0 w2s Vs11s {(cos(g11_0))}
+Es11s_2 s11s_2 s11s_3 w4c 0 {-(sin(g11_1))}
+Fs11s_2 0 w4c Vs11s {-(sin(g11_1))}
+Es11s_3 s11s_3 s11s_4 w4s 0 {-(cos(g11_1))}
+Fs11s_3 0 w4s Vs11s {-(cos(g11_1))}
+Es11s_4 s11s_4 s11s_5 w3c 0 {(sin(g11_2))}
+Fs11s_4 0 w3c Vs11s {(sin(g11_2))}
+Es11s_5 s11s_5 0 w3s 0 {(cos(g11_2))}
+Fs11s_5 0 w3s Vs11s {(cos(g11_2))}
+Vside1 side1 side1_0 0
+Eside1_0 side1_0 side1_1 w0c 0 {0.472470394*(0.629960525*ax+(0.629960525)*ay+(0.629960525)*az)}
+Fside1_0 0 w0c Vside1 {0.472470394*(0.629960525*ax+(0.629960525)*ay+(0.629960525)*az)}
+Eside1_1 side1_1 side1_2 w1c 0 {0.472470394*(-0.629960525*ax+(0.629960525)*ay+(0.629960525)*az)}
+Fside1_1 0 w1c Vside1 {0.472470394*(-0.629960525*ax+(0.629960525)*ay+(0.629960525)*az)}
+Eside1_2 side1_2 side1_3 w2c 0 {0.472470394*(0.629960525*ax+(-0.629960525)*ay+(0.629960525)*az)}
+Fside1_2 0 w2c Vside1 {0.472470394*(0.629960525*ax+(-0.629960525)*ay+(0.629960525)*az)}
+Eside1_3 side1_3 side1_4 w3c 0 {0.472470394*(0.629960525*ax+(0.629960525)*ay+(-0.629960525)*az)}
+Fside1_3 0 w3c Vside1 {0.472470394*(0.629960525*ax+(0.629960525)*ay+(-0.629960525)*az)}
+Eside1_4 side1_4 side1_5 w4c 0 {0.157490131*(1.25992105*ax+(0)*ay+(0)*az)}
+Fside1_4 0 w4c Vside1 {0.157490131*(1.25992105*ax+(0)*ay+(0)*az)}
+Eside1_5 side1_5 side1_6 w5c 0 {0.157490131*(0*ax+(1.25992105)*ay+(0)*az)}
+Fside1_5 0 w5c Vside1 {0.157490131*(0*ax+(1.25992105)*ay+(0)*az)}
+Eside1_6 side1_6 0 w6c 0 {0.157490131*(0*ax+(0)*ay+(1.25992105)*az)}
+Fside1_6 0 w6c Vside1 {0.157490131*(0*ax+(0)*ay+(1.25992105)*az)}
+Vside2 side2 side2_0 0
+Eside2_0 side2_0 side2_1 w0c 0 {0.472470394*(0.629960525*bx+(0.629960525)*by+(0.629960525)*bz)}
+Fside2_0 0 w0c Vside2 {0.472470394*(0.629960525*bx+(0.629960525)*by+(0.629960525)*bz)}
+Eside2_1 side2_1 side2_2 w1c 0 {0.472470394*(-0.629960525*bx+(0.629960525)*by+(0.629960525)*bz)}
+Fside2_1 0 w1c Vside2 {0.472470394*(-0.629960525*bx+(0.629960525)*by+(0.629960525)*bz)}
+Eside2_2 side2_2 side2_3 w2c 0 {0.472470394*(0.629960525*bx+(-0.629960525)*by+(0.629960525)*bz)}
+Fside2_2 0 w2c Vside2 {0.472470394*(0.629960525*bx+(-0.629960525)*by+(0.629960525)*bz)}
+Eside2_3 side2_3 side2_4 w3c 0 {0.472470394*(0.629960525*bx+(0.629960525)*by+(-0.629960525)*bz)}
+Fside2_3 0 w3c Vside2 {0.472470394*(0.629960525*bx+(0.629960525)*by+(-0.629960525)*bz)}
+Eside2_4 side2_4 side2_5 w4c 0 {0.157490131*(1.25992105*bx+(0)*by+(0)*bz)}
+Fside2_4 0 w4c Vside2 {0.157490131*(1.25992105*bx+(0)*by+(0)*bz)}
+Eside2_5 side2_5 side2_6 w5c 0 {0.157490131*(0*bx+(1.25992105)*by+(0)*bz)}
+Fside2_5 0 w5c Vside2 {0.157490131*(0*bx+(1.25992105)*by+(0)*bz)}
+Eside2_6 side2_6 0 w6c 0 {0.157490131*(0*bx+(0)*by+(1.25992105)*bz)}
+Fside2_6 0 w6c Vside2 {0.157490131*(0*bx+(0)*by+(1.25992105)*bz)}
+Vpush push push_0 0
+Epush_0 push_0 push_1 w0c 0 {0.472470394*(0.629960525*ux+(0.629960525)*uy+(0.629960525)*uz)}
+Fpush_0 0 w0c Vpush {0.472470394*(0.629960525*ux+(0.629960525)*uy+(0.629960525)*uz)}
+Epush_1 push_1 push_2 w1c 0 {0.472470394*(-0.629960525*ux+(0.629960525)*uy+(0.629960525)*uz)}
+Fpush_1 0 w1c Vpush {0.472470394*(-0.629960525*ux+(0.629960525)*uy+(0.629960525)*uz)}
+Epush_2 push_2 push_3 w2c 0 {0.472470394*(0.629960525*ux+(-0.629960525)*uy+(0.629960525)*uz)}
+Fpush_2 0 w2c Vpush {0.472470394*(0.629960525*ux+(-0.629960525)*uy+(0.629960525)*uz)}
+Epush_3 push_3 push_4 w3c 0 {0.472470394*(0.629960525*ux+(0.629960525)*uy+(-0.629960525)*uz)}
+Fpush_3 0 w3c Vpush {0.472470394*(0.629960525*ux+(0.629960525)*uy+(-0.629960525)*uz)}
+Epush_4 push_4 push_5 w4c 0 {0.157490131*(1.25992105*ux+(0)*uy+(0)*uz)}
+Fpush_4 0 w4c Vpush {0.157490131*(1.25992105*ux+(0)*uy+(0)*uz)}
+Epush_5 push_5 push_6 w5c 0 {0.157490131*(0*ux+(1.25992105)*uy+(0)*uz)}
+Fpush_5 0 w5c Vpush {0.157490131*(0*ux+(1.25992105)*uy+(0)*uz)}
+Epush_6 push_6 0 w6c 0 {0.157490131*(0*ux+(0)*uy+(1.25992105)*uz)}
+Fpush_6 0 w6c Vpush {0.157490131*(0*ux+(0)*uy+(1.25992105)*uz)}
+.ends CELL
+
+.subckt LAYER a b
+* one layer of our foam, straight along a square wall: a bridged T. Two coils with a capacitor in the middle, a third coil across both
+.param A0=1.25992105          ; distance between two layers of the same kind, in widths
+Ca a 0 {3/8*A0*Cwall/2}
+L1 a m {A0/2*Lseam} Rser=1u Rpar=1e15
+Cm m 0 {A0/8*Cwall}
+L2 m b {A0/2*Lseam} Rser=1u Rpar=1e15
+Cb b 0 {3/8*A0*Cwall/2}
+L3 a t {A0*Lseam} Rser=1u Rpar=1e15
+R3 t b {Zpart*1e-8}
+.ends LAYER
+
+.subckt ROW10 x1 y1 x2 y2 params: from=0
+* 16 layers = 10.079 widths, so light needs 0.8 percent longer than for 10
+Xx0 x1 xm1 LAYER
+Xx1 xm1 xm2 LAYER
+Xx2 xm2 xm3 LAYER
+Xx3 xm3 xm4 LAYER
+Xx4 xm4 xm5 LAYER
+Xx5 xm5 xm6 LAYER
+Xx6 xm6 xm7 LAYER
+Xx7 xm7 xm8 LAYER
+Xx8 xm8 xm9 LAYER
+Xx9 xm9 xm10 LAYER
+Xx10 xm10 xm11 LAYER
+Xx11 xm11 xm12 LAYER
+Xx12 xm12 xm13 LAYER
+Xx13 xm13 xm14 LAYER
+Xx14 xm14 xm15 LAYER
+Xx15 xm15 x2 LAYER
+Xy0 y1 ym1 LAYER
+Xy1 ym1 ym2 LAYER
+Xy2 ym2 ym3 LAYER
+Xy3 ym3 ym4 LAYER
+Xy4 ym4 ym5 LAYER
+Xy5 ym5 ym6 LAYER
+Xy6 ym6 ym7 LAYER
+Xy7 ym7 ym8 LAYER
+Xy8 ym8 ym9 LAYER
+Xy9 ym9 ym10 LAYER
+Xy10 ym10 ym11 LAYER
+Xy11 ym11 ym12 LAYER
+Xy12 ym12 ym13 LAYER
+Xy13 ym13 ym14 LAYER
+Xy14 ym14 ym15 LAYER
+Xy15 ym15 y2 LAYER
+.ends ROW10
+
+.subckt CHARGED J params: place=1
+* one whole charge on one voxel of a box of 54 that closes on itself, taken out evenly everywhere. |V(J)| in .ac = joules that its field holds. Eight places to try
+I0 0 v0 AC {Wtest*(-1/54+max(0,1-abs(place-1)))}
+Rg0 v0 0 {Zpart*1e12}
+I1 0 v1 AC {Wtest*(-1/54)}
+Rg1 v1 0 {Zpart*1e12}
+I2 0 v2 AC {Wtest*(-1/54)}
+Rg2 v2 0 {Zpart*1e12}
+I3 0 v3 AC {Wtest*(-1/54)}
+Rg3 v3 0 {Zpart*1e12}
+I4 0 v4 AC {Wtest*(-1/54)}
+Rg4 v4 0 {Zpart*1e12}
+I5 0 v5 AC {Wtest*(-1/54)}
+Rg5 v5 0 {Zpart*1e12}
+I6 0 v6 AC {Wtest*(-1/54)}
+Rg6 v6 0 {Zpart*1e12}
+I7 0 v7 AC {Wtest*(-1/54)}
+Rg7 v7 0 {Zpart*1e12}
+I8 0 v8 AC {Wtest*(-1/54+max(0,1-abs(place-2)))}
+Rg8 v8 0 {Zpart*1e12}
+I9 0 v9 AC {Wtest*(-1/54)}
+Rg9 v9 0 {Zpart*1e12}
+I10 0 v10 AC {Wtest*(-1/54)}
+Rg10 v10 0 {Zpart*1e12}
+I11 0 v11 AC {Wtest*(-1/54)}
+Rg11 v11 0 {Zpart*1e12}
+I12 0 v12 AC {Wtest*(-1/54)}
+Rg12 v12 0 {Zpart*1e12}
+I13 0 v13 AC {Wtest*(-1/54)}
+Rg13 v13 0 {Zpart*1e12}
+I14 0 v14 AC {Wtest*(-1/54)}
+Rg14 v14 0 {Zpart*1e12}
+I15 0 v15 AC {Wtest*(-1/54+max(0,1-abs(place-3)))}
+Rg15 v15 0 {Zpart*1e12}
+I16 0 v16 AC {Wtest*(-1/54)}
+Rg16 v16 0 {Zpart*1e12}
+I17 0 v17 AC {Wtest*(-1/54)}
+Rg17 v17 0 {Zpart*1e12}
+I18 0 v18 AC {Wtest*(-1/54)}
+Rg18 v18 0 {Zpart*1e12}
+I19 0 v19 AC {Wtest*(-1/54)}
+Rg19 v19 0 {Zpart*1e12}
+I20 0 v20 AC {Wtest*(-1/54)}
+Rg20 v20 0 {Zpart*1e12}
+I21 0 v21 AC {Wtest*(-1/54)}
+Rg21 v21 0 {Zpart*1e12}
+I22 0 v22 AC {Wtest*(-1/54)}
+Rg22 v22 0 {Zpart*1e12}
+I23 0 v23 AC {Wtest*(-1/54+max(0,1-abs(place-4)))}
+Rg23 v23 0 {Zpart*1e12}
+I24 0 v24 AC {Wtest*(-1/54)}
+Rg24 v24 0 {Zpart*1e12}
+I25 0 v25 AC {Wtest*(-1/54)}
+Rg25 v25 0 {Zpart*1e12}
+I26 0 v26 AC {Wtest*(-1/54)}
+Rg26 v26 0 {Zpart*1e12}
+I27 0 v27 AC {Wtest*(-1/54)}
+Rg27 v27 0 {Zpart*1e12}
+I28 0 v28 AC {Wtest*(-1/54)}
+Rg28 v28 0 {Zpart*1e12}
+I29 0 v29 AC {Wtest*(-1/54)}
+Rg29 v29 0 {Zpart*1e12}
+I30 0 v30 AC {Wtest*(-1/54+max(0,1-abs(place-5)))}
+Rg30 v30 0 {Zpart*1e12}
+I31 0 v31 AC {Wtest*(-1/54)}
+Rg31 v31 0 {Zpart*1e12}
+I32 0 v32 AC {Wtest*(-1/54)}
+Rg32 v32 0 {Zpart*1e12}
+I33 0 v33 AC {Wtest*(-1/54)}
+Rg33 v33 0 {Zpart*1e12}
+I34 0 v34 AC {Wtest*(-1/54)}
+Rg34 v34 0 {Zpart*1e12}
+I35 0 v35 AC {Wtest*(-1/54)}
+Rg35 v35 0 {Zpart*1e12}
+I36 0 v36 AC {Wtest*(-1/54)}
+Rg36 v36 0 {Zpart*1e12}
+I37 0 v37 AC {Wtest*(-1/54)}
+Rg37 v37 0 {Zpart*1e12}
+I38 0 v38 AC {Wtest*(-1/54+max(0,1-abs(place-6)))}
+Rg38 v38 0 {Zpart*1e12}
+I39 0 v39 AC {Wtest*(-1/54)}
+Rg39 v39 0 {Zpart*1e12}
+I40 0 v40 AC {Wtest*(-1/54)}
+Rg40 v40 0 {Zpart*1e12}
+I41 0 v41 AC {Wtest*(-1/54)}
+Rg41 v41 0 {Zpart*1e12}
+I42 0 v42 AC {Wtest*(-1/54)}
+Rg42 v42 0 {Zpart*1e12}
+I43 0 v43 AC {Wtest*(-1/54)}
+Rg43 v43 0 {Zpart*1e12}
+I44 0 v44 AC {Wtest*(-1/54)}
+Rg44 v44 0 {Zpart*1e12}
+I45 0 v45 AC {Wtest*(-1/54+max(0,1-abs(place-7)))}
+Rg45 v45 0 {Zpart*1e12}
+I46 0 v46 AC {Wtest*(-1/54)}
+Rg46 v46 0 {Zpart*1e12}
+I47 0 v47 AC {Wtest*(-1/54)}
+Rg47 v47 0 {Zpart*1e12}
+I48 0 v48 AC {Wtest*(-1/54)}
+Rg48 v48 0 {Zpart*1e12}
+I49 0 v49 AC {Wtest*(-1/54)}
+Rg49 v49 0 {Zpart*1e12}
+I50 0 v50 AC {Wtest*(-1/54)}
+Rg50 v50 0 {Zpart*1e12}
+I51 0 v51 AC {Wtest*(-1/54)}
+Rg51 v51 0 {Zpart*1e12}
+I52 0 v52 AC {Wtest*(-1/54)}
+Rg52 v52 0 {Zpart*1e12}
+I53 0 v53 AC {Wtest*(-1/54+max(0,1-abs(place-8)))}
+Rg53 v53 0 {Zpart*1e12}
+Cw0 v0 v5 {0.472470394*Cwall}
+Cw1 v0 v11 {0.472470394*Cwall}
+Cw2 v0 v28 {0.472470394*Cwall}
+Cw3 v0 v33 {0.472470394*Cwall}
+Cw4 v0 v1 {0.157490131*Cwall}
+Cw5 v0 v3 {0.157490131*Cwall}
+Cw6 v0 v4 {0.157490131*Cwall}
+Cw7 v1 v8 {0.472470394*Cwall}
+Cw8 v1 v5 {0.472470394*Cwall}
+Cw9 v1 v32 {0.472470394*Cwall}
+Cw10 v1 v38 {0.472470394*Cwall}
+Cw11 v1 v2 {0.157490131*Cwall}
+Cw12 v1 v6 {0.157490131*Cwall}
+Cw13 v1 v7 {0.157490131*Cwall}
+Cw14 v2 v11 {0.472470394*Cwall}
+Cw15 v2 v8 {0.472470394*Cwall}
+Cw16 v2 v37 {0.472470394*Cwall}
+Cw17 v2 v41 {0.472470394*Cwall}
+Cw18 v2 v0 {0.157490131*Cwall}
+Cw19 v2 v9 {0.157490131*Cwall}
+Cw20 v2 v10 {0.157490131*Cwall}
+Cw21 v3 v14 {0.472470394*Cwall}
+Cw22 v3 v24 {0.472470394*Cwall}
+Cw23 v3 v5 {0.472470394*Cwall}
+Cw24 v3 v44 {0.472470394*Cwall}
+Cw25 v3 v6 {0.157490131*Cwall}
+Cw26 v3 v12 {0.157490131*Cwall}
+Cw27 v3 v13 {0.157490131*Cwall}
+Cw28 v4 v17 {0.472470394*Cwall}
+Cw29 v4 v26 {0.472470394*Cwall}
+Cw30 v4 v43 {0.472470394*Cwall}
+Cw31 v4 v5 {0.472470394*Cwall}
+Cw32 v4 v7 {0.157490131*Cwall}
+Cw33 v4 v13 {0.157490131*Cwall}
+Cw34 v4 v16 {0.157490131*Cwall}
+Cw35 v5 v18 {0.472470394*Cwall}
+Cw36 v5 v13 {0.472470394*Cwall}
+Cw37 v5 v7 {0.472470394*Cwall}
+Cw38 v5 v6 {0.472470394*Cwall}
+Cw39 v5 v8 {0.157490131*Cwall}
+Cw40 v5 v14 {0.157490131*Cwall}
+Cw41 v5 v17 {0.157490131*Cwall}
+Cw42 v6 v19 {0.472470394*Cwall}
+Cw43 v6 v14 {0.472470394*Cwall}
+Cw44 v6 v8 {0.472470394*Cwall}
+Cw45 v6 v47 {0.472470394*Cwall}
+Cw46 v6 v9 {0.157490131*Cwall}
+Cw47 v6 v15 {0.157490131*Cwall}
+Cw48 v6 v18 {0.157490131*Cwall}
+Cw49 v7 v22 {0.472470394*Cwall}
+Cw50 v7 v17 {0.472470394*Cwall}
+Cw51 v7 v46 {0.472470394*Cwall}
+Cw52 v7 v8 {0.472470394*Cwall}
+Cw53 v7 v10 {0.157490131*Cwall}
+Cw54 v7 v18 {0.157490131*Cwall}
+Cw55 v7 v21 {0.157490131*Cwall}
+Cw56 v8 v23 {0.472470394*Cwall}
+Cw57 v8 v18 {0.472470394*Cwall}
+Cw58 v8 v10 {0.472470394*Cwall}
+Cw59 v8 v9 {0.472470394*Cwall}
+Cw60 v8 v11 {0.157490131*Cwall}
+Cw61 v8 v19 {0.157490131*Cwall}
+Cw62 v8 v22 {0.157490131*Cwall}
+Cw63 v9 v24 {0.472470394*Cwall}
+Cw64 v9 v19 {0.472470394*Cwall}
+Cw65 v9 v11 {0.472470394*Cwall}
+Cw66 v9 v50 {0.472470394*Cwall}
+Cw67 v9 v3 {0.157490131*Cwall}
+Cw68 v9 v20 {0.157490131*Cwall}
+Cw69 v9 v23 {0.157490131*Cwall}
+Cw70 v10 v26 {0.472470394*Cwall}
+Cw71 v10 v22 {0.472470394*Cwall}
+Cw72 v10 v49 {0.472470394*Cwall}
+Cw73 v10 v11 {0.472470394*Cwall}
+Cw74 v10 v4 {0.157490131*Cwall}
+Cw75 v10 v23 {0.157490131*Cwall}
+Cw76 v10 v25 {0.157490131*Cwall}
+Cw77 v11 v13 {0.472470394*Cwall}
+Cw78 v11 v23 {0.472470394*Cwall}
+Cw79 v11 v4 {0.472470394*Cwall}
+Cw80 v11 v3 {0.472470394*Cwall}
+Cw81 v11 v5 {0.157490131*Cwall}
+Cw82 v11 v24 {0.157490131*Cwall}
+Cw83 v11 v26 {0.157490131*Cwall}
+Cw84 v12 v28 {0.472470394*Cwall}
+Cw85 v12 v37 {0.472470394*Cwall}
+Cw86 v12 v14 {0.472470394*Cwall}
+Cw87 v12 v51 {0.472470394*Cwall}
+Cw88 v12 v15 {0.157490131*Cwall}
+Cw89 v12 v0 {0.157490131*Cwall}
+Cw90 v12 v27 {0.157490131*Cwall}
+Cw91 v13 v30 {0.472470394*Cwall}
+Cw92 v13 v40 {0.472470394*Cwall}
+Cw93 v13 v17 {0.472470394*Cwall}
+Cw94 v13 v14 {0.472470394*Cwall}
+Cw95 v13 v18 {0.157490131*Cwall}
+Cw96 v13 v27 {0.157490131*Cwall}
+Cw97 v13 v29 {0.157490131*Cwall}
+Cw98 v14 v31 {0.472470394*Cwall}
+Cw99 v14 v27 {0.472470394*Cwall}
+Cw100 v14 v18 {0.472470394*Cwall}
+Cw101 v14 v15 {0.472470394*Cwall}
+Cw102 v14 v19 {0.157490131*Cwall}
+Cw103 v14 v28 {0.157490131*Cwall}
+Cw104 v14 v30 {0.157490131*Cwall}
+Cw105 v15 v32 {0.472470394*Cwall}
+Cw106 v15 v28 {0.472470394*Cwall}
+Cw107 v15 v19 {0.472470394*Cwall}
+Cw108 v15 v52 {0.472470394*Cwall}
+Cw109 v15 v20 {0.157490131*Cwall}
+Cw110 v15 v1 {0.157490131*Cwall}
+Cw111 v15 v31 {0.157490131*Cwall}
+Cw112 v16 v33 {0.472470394*Cwall}
+Cw113 v16 v41 {0.472470394*Cwall}
+Cw114 v16 v51 {0.472470394*Cwall}
+Cw115 v16 v17 {0.472470394*Cwall}
+Cw116 v16 v21 {0.157490131*Cwall}
+Cw117 v16 v29 {0.157490131*Cwall}
+Cw118 v16 v0 {0.157490131*Cwall}
+Cw119 v17 v34 {0.472470394*Cwall}
+Cw120 v17 v29 {0.472470394*Cwall}
+Cw121 v17 v21 {0.472470394*Cwall}
+Cw122 v17 v18 {0.472470394*Cwall}
+Cw123 v17 v22 {0.157490131*Cwall}
+Cw124 v17 v30 {0.157490131*Cwall}
+Cw125 v17 v33 {0.157490131*Cwall}
+Cw126 v18 v35 {0.472470394*Cwall}
+Cw127 v18 v30 {0.472470394*Cwall}
+Cw128 v18 v22 {0.472470394*Cwall}
+Cw129 v18 v19 {0.472470394*Cwall}
+Cw130 v18 v23 {0.157490131*Cwall}
+Cw131 v18 v31 {0.157490131*Cwall}
+Cw132 v18 v34 {0.157490131*Cwall}
+Cw133 v19 v36 {0.472470394*Cwall}
+Cw134 v19 v31 {0.472470394*Cwall}
+Cw135 v19 v23 {0.472470394*Cwall}
+Cw136 v19 v20 {0.472470394*Cwall}
+Cw137 v19 v24 {0.157490131*Cwall}
+Cw138 v19 v32 {0.157490131*Cwall}
+Cw139 v19 v35 {0.157490131*Cwall}
+Cw140 v20 v37 {0.472470394*Cwall}
+Cw141 v20 v32 {0.472470394*Cwall}
+Cw142 v20 v24 {0.472470394*Cwall}
+Cw143 v20 v53 {0.472470394*Cwall}
+Cw144 v20 v12 {0.157490131*Cwall}
+Cw145 v20 v2 {0.157490131*Cwall}
+Cw146 v20 v36 {0.157490131*Cwall}
+Cw147 v21 v38 {0.472470394*Cwall}
+Cw148 v21 v33 {0.472470394*Cwall}
+Cw149 v21 v52 {0.472470394*Cwall}
+Cw150 v21 v22 {0.472470394*Cwall}
+Cw151 v21 v25 {0.157490131*Cwall}
+Cw152 v21 v34 {0.157490131*Cwall}
+Cw153 v21 v1 {0.157490131*Cwall}
+Cw154 v22 v39 {0.472470394*Cwall}
+Cw155 v22 v34 {0.472470394*Cwall}
+Cw156 v22 v25 {0.472470394*Cwall}
+Cw157 v22 v23 {0.472470394*Cwall}
+Cw158 v22 v26 {0.157490131*Cwall}
+Cw159 v22 v35 {0.157490131*Cwall}
+Cw160 v22 v38 {0.157490131*Cwall}
+Cw161 v23 v40 {0.472470394*Cwall}
+Cw162 v23 v35 {0.472470394*Cwall}
+Cw163 v23 v26 {0.472470394*Cwall}
+Cw164 v23 v24 {0.472470394*Cwall}
+Cw165 v23 v13 {0.157490131*Cwall}
+Cw166 v23 v36 {0.157490131*Cwall}
+Cw167 v23 v39 {0.157490131*Cwall}
+Cw168 v24 v27 {0.472470394*Cwall}
+Cw169 v24 v36 {0.472470394*Cwall}
+Cw170 v24 v13 {0.472470394*Cwall}
+Cw171 v24 v12 {0.472470394*Cwall}
+Cw172 v24 v14 {0.157490131*Cwall}
+Cw173 v24 v37 {0.157490131*Cwall}
+Cw174 v24 v40 {0.157490131*Cwall}
+Cw175 v25 v41 {0.472470394*Cwall}
+Cw176 v25 v38 {0.472470394*Cwall}
+Cw177 v25 v53 {0.472470394*Cwall}
+Cw178 v25 v26 {0.472470394*Cwall}
+Cw179 v25 v16 {0.157490131*Cwall}
+Cw180 v25 v39 {0.157490131*Cwall}
+Cw181 v25 v2 {0.157490131*Cwall}
+Cw182 v26 v29 {0.472470394*Cwall}
+Cw183 v26 v39 {0.472470394*Cwall}
+Cw184 v26 v16 {0.472470394*Cwall}
+Cw185 v26 v13 {0.472470394*Cwall}
+Cw186 v26 v17 {0.157490131*Cwall}
+Cw187 v26 v40 {0.157490131*Cwall}
+Cw188 v26 v41 {0.157490131*Cwall}
+Cw189 v27 v43 {0.472470394*Cwall}
+Cw190 v27 v49 {0.472470394*Cwall}
+Cw191 v27 v30 {0.472470394*Cwall}
+Cw192 v27 v28 {0.472470394*Cwall}
+Cw193 v27 v31 {0.157490131*Cwall}
+Cw194 v27 v4 {0.157490131*Cwall}
+Cw195 v27 v42 {0.157490131*Cwall}
+Cw196 v28 v7 {0.472470394*Cwall}
+Cw197 v28 v4 {0.472470394*Cwall}
+Cw198 v28 v31 {0.472470394*Cwall}
+Cw199 v28 v1 {0.472470394*Cwall}
+Cw200 v28 v32 {0.157490131*Cwall}
+Cw201 v28 v5 {0.157490131*Cwall}
+Cw202 v28 v43 {0.157490131*Cwall}
+Cw203 v29 v44 {0.472470394*Cwall}
+Cw204 v29 v50 {0.472470394*Cwall}
+Cw205 v29 v33 {0.472470394*Cwall}
+Cw206 v29 v30 {0.472470394*Cwall}
+Cw207 v29 v34 {0.157490131*Cwall}
+Cw208 v29 v42 {0.157490131*Cwall}
+Cw209 v29 v3 {0.157490131*Cwall}
+Cw210 v30 v45 {0.472470394*Cwall}
+Cw211 v30 v42 {0.472470394*Cwall}
+Cw212 v30 v34 {0.472470394*Cwall}
+Cw213 v30 v31 {0.472470394*Cwall}
+Cw214 v30 v35 {0.157490131*Cwall}
+Cw215 v30 v43 {0.157490131*Cwall}
+Cw216 v30 v44 {0.157490131*Cwall}
+Cw217 v31 v46 {0.472470394*Cwall}
+Cw218 v31 v43 {0.472470394*Cwall}
+Cw219 v31 v35 {0.472470394*Cwall}
+Cw220 v31 v32 {0.472470394*Cwall}
+Cw221 v31 v36 {0.157490131*Cwall}
+Cw222 v31 v7 {0.157490131*Cwall}
+Cw223 v31 v45 {0.157490131*Cwall}
+Cw224 v32 v10 {0.472470394*Cwall}
+Cw225 v32 v7 {0.472470394*Cwall}
+Cw226 v32 v36 {0.472470394*Cwall}
+Cw227 v32 v2 {0.472470394*Cwall}
+Cw228 v32 v37 {0.157490131*Cwall}
+Cw229 v32 v8 {0.157490131*Cwall}
+Cw230 v32 v46 {0.157490131*Cwall}
+Cw231 v33 v6 {0.472470394*Cwall}
+Cw232 v33 v3 {0.472470394*Cwall}
+Cw233 v33 v1 {0.472470394*Cwall}
+Cw234 v33 v34 {0.472470394*Cwall}
+Cw235 v33 v38 {0.157490131*Cwall}
+Cw236 v33 v44 {0.157490131*Cwall}
+Cw237 v33 v5 {0.157490131*Cwall}
+Cw238 v34 v47 {0.472470394*Cwall}
+Cw239 v34 v44 {0.472470394*Cwall}
+Cw240 v34 v38 {0.472470394*Cwall}
+Cw241 v34 v35 {0.472470394*Cwall}
+Cw242 v34 v39 {0.157490131*Cwall}
+Cw243 v34 v45 {0.157490131*Cwall}
+Cw244 v34 v6 {0.157490131*Cwall}
+Cw245 v35 v48 {0.472470394*Cwall}
+Cw246 v35 v45 {0.472470394*Cwall}
+Cw247 v35 v39 {0.472470394*Cwall}
+Cw248 v35 v36 {0.472470394*Cwall}
+Cw249 v35 v40 {0.157490131*Cwall}
+Cw250 v35 v46 {0.157490131*Cwall}
+Cw251 v35 v47 {0.157490131*Cwall}
+Cw252 v36 v49 {0.472470394*Cwall}
+Cw253 v36 v46 {0.472470394*Cwall}
+Cw254 v36 v40 {0.472470394*Cwall}
+Cw255 v36 v37 {0.472470394*Cwall}
+Cw256 v36 v27 {0.157490131*Cwall}
+Cw257 v36 v10 {0.157490131*Cwall}
+Cw258 v36 v48 {0.157490131*Cwall}
+Cw259 v37 v4 {0.472470394*Cwall}
+Cw260 v37 v10 {0.472470394*Cwall}
+Cw261 v37 v27 {0.472470394*Cwall}
+Cw262 v37 v0 {0.472470394*Cwall}
+Cw263 v37 v28 {0.157490131*Cwall}
+Cw264 v37 v11 {0.157490131*Cwall}
+Cw265 v37 v49 {0.157490131*Cwall}
+Cw266 v38 v9 {0.472470394*Cwall}
+Cw267 v38 v6 {0.472470394*Cwall}
+Cw268 v38 v2 {0.472470394*Cwall}
+Cw269 v38 v39 {0.472470394*Cwall}
+Cw270 v38 v41 {0.157490131*Cwall}
+Cw271 v38 v47 {0.157490131*Cwall}
+Cw272 v38 v8 {0.157490131*Cwall}
+Cw273 v39 v50 {0.472470394*Cwall}
+Cw274 v39 v47 {0.472470394*Cwall}
+Cw275 v39 v41 {0.472470394*Cwall}
+Cw276 v39 v40 {0.472470394*Cwall}
+Cw277 v39 v29 {0.157490131*Cwall}
+Cw278 v39 v48 {0.157490131*Cwall}
+Cw279 v39 v9 {0.157490131*Cwall}
+Cw280 v40 v42 {0.472470394*Cwall}
+Cw281 v40 v48 {0.472470394*Cwall}
+Cw282 v40 v29 {0.472470394*Cwall}
+Cw283 v40 v27 {0.472470394*Cwall}
+Cw284 v40 v30 {0.157490131*Cwall}
+Cw285 v40 v49 {0.157490131*Cwall}
+Cw286 v40 v50 {0.157490131*Cwall}
+Cw287 v41 v3 {0.472470394*Cwall}
+Cw288 v41 v9 {0.472470394*Cwall}
+Cw289 v41 v0 {0.472470394*Cwall}
+Cw290 v41 v29 {0.472470394*Cwall}
+Cw291 v41 v33 {0.157490131*Cwall}
+Cw292 v41 v50 {0.157490131*Cwall}
+Cw293 v41 v11 {0.157490131*Cwall}
+Cw294 v42 v51 {0.472470394*Cwall}
+Cw295 v42 v53 {0.472470394*Cwall}
+Cw296 v42 v44 {0.472470394*Cwall}
+Cw297 v42 v43 {0.472470394*Cwall}
+Cw298 v42 v45 {0.157490131*Cwall}
+Cw299 v42 v16 {0.157490131*Cwall}
+Cw300 v42 v12 {0.157490131*Cwall}
+Cw301 v43 v21 {0.472470394*Cwall}
+Cw302 v43 v16 {0.472470394*Cwall}
+Cw303 v43 v45 {0.472470394*Cwall}
+Cw304 v43 v7 {0.472470394*Cwall}
+Cw305 v43 v46 {0.157490131*Cwall}
+Cw306 v43 v17 {0.157490131*Cwall}
+Cw307 v43 v51 {0.157490131*Cwall}
+Cw308 v44 v15 {0.472470394*Cwall}
+Cw309 v44 v12 {0.472470394*Cwall}
+Cw310 v44 v6 {0.472470394*Cwall}
+Cw311 v44 v45 {0.472470394*Cwall}
+Cw312 v44 v47 {0.157490131*Cwall}
+Cw313 v44 v51 {0.157490131*Cwall}
+Cw314 v44 v14 {0.157490131*Cwall}
+Cw315 v45 v52 {0.472470394*Cwall}
+Cw316 v45 v51 {0.472470394*Cwall}
+Cw317 v45 v47 {0.472470394*Cwall}
+Cw318 v45 v46 {0.472470394*Cwall}
+Cw319 v45 v48 {0.157490131*Cwall}
+Cw320 v45 v21 {0.157490131*Cwall}
+Cw321 v45 v15 {0.157490131*Cwall}
+Cw322 v46 v25 {0.472470394*Cwall}
+Cw323 v46 v21 {0.472470394*Cwall}
+Cw324 v46 v48 {0.472470394*Cwall}
+Cw325 v46 v10 {0.472470394*Cwall}
+Cw326 v46 v49 {0.157490131*Cwall}
+Cw327 v46 v22 {0.157490131*Cwall}
+Cw328 v46 v52 {0.157490131*Cwall}
+Cw329 v47 v20 {0.472470394*Cwall}
+Cw330 v47 v15 {0.472470394*Cwall}
+Cw331 v47 v9 {0.472470394*Cwall}
+Cw332 v47 v48 {0.472470394*Cwall}
+Cw333 v47 v50 {0.157490131*Cwall}
+Cw334 v47 v52 {0.157490131*Cwall}
+Cw335 v47 v19 {0.157490131*Cwall}
+Cw336 v48 v53 {0.472470394*Cwall}
+Cw337 v48 v52 {0.472470394*Cwall}
+Cw338 v48 v50 {0.472470394*Cwall}
+Cw339 v48 v49 {0.472470394*Cwall}
+Cw340 v48 v42 {0.157490131*Cwall}
+Cw341 v48 v25 {0.157490131*Cwall}
+Cw342 v48 v20 {0.157490131*Cwall}
+Cw343 v49 v16 {0.472470394*Cwall}
+Cw344 v49 v25 {0.472470394*Cwall}
+Cw345 v49 v42 {0.472470394*Cwall}
+Cw346 v49 v4 {0.472470394*Cwall}
+Cw347 v49 v43 {0.157490131*Cwall}
+Cw348 v49 v26 {0.157490131*Cwall}
+Cw349 v49 v53 {0.157490131*Cwall}
+Cw350 v50 v12 {0.472470394*Cwall}
+Cw351 v50 v20 {0.472470394*Cwall}
+Cw352 v50 v3 {0.472470394*Cwall}
+Cw353 v50 v42 {0.472470394*Cwall}
+Cw354 v50 v44 {0.157490131*Cwall}
+Cw355 v50 v53 {0.157490131*Cwall}
+Cw356 v50 v24 {0.157490131*Cwall}
+Cw357 v51 v1 {0.472470394*Cwall}
+Cw358 v51 v0 {0.472470394*Cwall}
+Cw359 v51 v15 {0.472470394*Cwall}
+Cw360 v51 v21 {0.472470394*Cwall}
+Cw361 v51 v52 {0.157490131*Cwall}
+Cw362 v51 v33 {0.157490131*Cwall}
+Cw363 v51 v28 {0.157490131*Cwall}
+Cw364 v52 v2 {0.472470394*Cwall}
+Cw365 v52 v1 {0.472470394*Cwall}
+Cw366 v52 v20 {0.472470394*Cwall}
+Cw367 v52 v25 {0.472470394*Cwall}
+Cw368 v52 v53 {0.157490131*Cwall}
+Cw369 v52 v38 {0.157490131*Cwall}
+Cw370 v52 v32 {0.157490131*Cwall}
+Cw371 v53 v0 {0.472470394*Cwall}
+Cw372 v53 v2 {0.472470394*Cwall}
+Cw373 v53 v12 {0.472470394*Cwall}
+Cw374 v53 v16 {0.472470394*Cwall}
+Cw375 v53 v51 {0.157490131*Cwall}
+Cw376 v53 v41 {0.157490131*Cwall}
+Cw377 v53 v37 {0.157490131*Cwall}
+* all that lies outside the box: one capacitor in series
+If 0 far AC {Wtest}
+Cfar far 0 {16.7405414*Cwall}
+Rgf far 0 {Zpart*1e12}
+E1_0 J j1 v0 0 {0.5*Qe**2*SLOW*max(0,1-abs(place-1))}
+E2_1 j1 j2 v8 0 {0.5*Qe**2*SLOW*max(0,1-abs(place-2))}
+E3_2 j2 j3 v15 0 {0.5*Qe**2*SLOW*max(0,1-abs(place-3))}
+E4_3 j3 j4 v23 0 {0.5*Qe**2*SLOW*max(0,1-abs(place-4))}
+E5_4 j4 j5 v30 0 {0.5*Qe**2*SLOW*max(0,1-abs(place-5))}
+E6_5 j5 j6 v38 0 {0.5*Qe**2*SLOW*max(0,1-abs(place-6))}
+E7_6 j6 j7 v45 0 {0.5*Qe**2*SLOW*max(0,1-abs(place-7))}
+E8_7 j7 j8 v53 0 {0.5*Qe**2*SLOW*max(0,1-abs(place-8))}
+Ef j8 0 far 0 {0.5*Qe**2*SLOW}
+.ends CHARGED

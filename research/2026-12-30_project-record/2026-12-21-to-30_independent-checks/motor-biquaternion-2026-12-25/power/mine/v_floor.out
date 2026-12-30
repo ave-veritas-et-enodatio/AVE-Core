@@ -1,0 +1,9 @@
+unitary 4.440892098500626e-16
+delta/pi 0.5 kd 0.1 in/out over kd^2 0.027876 (1/36=0.027778) speed lack/kd^2 0.05557 (1/18=0.05556)
+delta/pi 0.5 kd 0.03 in/out over kd^2 0.027787 (1/36=0.027778) speed lack/kd^2 0.05556 (1/18=0.05556)
+delta/pi 0.5 kd 0.01 in/out over kd^2 0.027779 (1/36=0.027778) speed lack/kd^2 0.05556 (1/18=0.05556)
+unitary 4.440892098500626e-16
+delta/pi 0.25 kd 0.1 in/out over kd^2 0.052082 (1/36=0.027778) speed lack/kd^2 -3.21771 (1/18=0.05556)
+delta/pi 0.25 kd 0.03 in/out over kd^2 0.054465 (1/36=0.027778) speed lack/kd^2 -10.99856 (1/18=0.05556)
+delta/pi 0.25 kd 0.01 in/out over kd^2 0.055187 (1/36=0.027778) speed lack/kd^2 -33.22173 (1/18=0.05556)
+Crab: dB at 3.5e-29 143.4, 7e-32 197.3 ; needs d=5.72e-32 6+6 dB -> 0.8823529411764705

@@ -1,0 +1,91 @@
+['line', 'kind', 'mark', 'reason', 'source']
+['smooth', 'ours', 'rows', 'flashes', 'readings', 'links', 'strings'] Counter({'in': 37, 'open': 22, 'hand': 15, 'itself': 9, 'notlooked': 6, 'fails': 2})
+line |      smooth      |       ours       |       rows       |     flashes      |     readings     |      links       |     strings        (map/a/b)
+   1 |   in/SELF/SELF   | hand/open/open   | hand/SELF/SELF   | hand/hand/hand   |    -/open/open   |   in/SELF/SELF   |   in/SELF/SELF  
+   2 |   in/  in/  in   |   in/open/hand   |   in/  in/hand   | open/open/open   | open/open/hand   |   in/  in/  in   |   in/  in/  in  
+   3 |   in/  in/  in   | hand/hand/hand   | hand/hand/hand   | SELF/SELF/SELF   | open/hand/open   | SELF/  in/  in   |   in/  in/  in  
+   4 |   in/  in/  in   |   in/  in/SELF   |   in/SELF/SELF   | open/open/open   | SELF/  in/  in   | SELF/SELF/SELF   |   in/hand/  in  
+   5 |   in/  in/  in   |   in/hand/  in   |   in/  in/  in   | open/open/open   |   in/  in/  in   |   in/  in/  in   |   in/SELF/SELF  
+   6 | hand/hand/hand   | hand/hand/hand   | open/open/open   | hand/hand/  in   | hand/hand/hand   | FAIL/open/FAIL   | open/hand/hand  
+   7 |   in/  in/  in   | hand/hand/hand   | hand/  in/  in   | open/hand/hand   |    -/open/hand   |   in/  in/  in   | open/hand/hand  
+   8 | SELF/  in/  in   | hand/open/open   | SELF/  in/  in   | open/open/open   |    -/open/open   |    -/open/hand   |    -/hand/hand  
+   9 |   in/  in/  in   | hand/open/open   | open/open/hand   | open/open/hand   | hand/hand/hand   | SELF/SELF/  in   | SELF/SELF/  in  
+  10 |   in/  in/SELF   |   in/  in/SELF   |   in/  in/SELF   | open/hand/open   |   in/  in/SELF   | SELF/SELF/SELF   |   in/  in/SELF  
+  11 |   in/  in/  in   | FAIL/open/open   | open/hand/hand   | open/open/open   | open/open/open   | open/open/open   |   in/hand/  in  
+  12 |   in/  in/  in   | hand/hand/hand   |   in/  in/  in   | open/open/open   | open/open/hand   | open/open/hand   |   in/  in/  in  
+  13 |   in/  in/  in   | open/open/open   |   in/  in/  in   | open/open/open   |    -/  in/  in   |   in/open/open   |   in/hand/  in  
+map {'smooth': 12, 'ours': 4, 'rows': 7, 'flashes': 1, 'readings': 3, 'links': 9, 'strings': 10} Counter({'in': 37, 'open': 22, 'hand': 15, 'itself': 9, 'notlooked': 6, 'fails': 2})
+a {'smooth': 12, 'ours': 2, 'rows': 9, 'flashes': 1, 'readings': 4, 'links': 8, 'strings': 7} Counter({'in': 32, 'open': 27, 'hand': 21, 'itself': 11})
+b {'smooth': 12, 'ours': 3, 'rows': 8, 'flashes': 2, 'readings': 4, 'links': 8, 'strings': 10} Counter({'in': 32, 'hand': 23, 'open': 20, 'itself': 15, 'fails': 1})
+same mark, same runs/doesnt: map-a (57, 82) map-b (49, 84) a-b (66, 85)
+map line: bits of the full mark, pairs of kinds told apart; same for runs / not; same for four marks with notlooked=open
+   (3, 1.95, 18, 0.99, 12, 4)
+   (9, 1.95, 18, 0.99, 12, 3)
+   (7, 1.56, 16, 0.86, 10, 2)
+   (1, 1.45, 15, 0.99, 12, 3)
+   (12, 1.45, 15, 0.99, 12, 3)
+   (4, 1.38, 14, 0.59, 6, 6)
+   (6, 1.38, 14, -0.0, 0, 0)
+   (8, 1.38, 14, 0.86, 10, 2)
+   (11, 1.38, 14, 0.86, 10, 2)
+   (13, 0.99, 12, 0.99, 12, 4)
+   (10, 1.15, 11, 0.59, 6, 6)
+   (2, 0.86, 10, 0.86, 10, 5)
+   (5, 0.59, 6, 0.59, 6, 6)
+a line: bits of the full mark, pairs of kinds told apart; same for runs / not; same for four marks with notlooked=open
+   (4, 1.84, 17, 0.86, 10, 5)
+   (9, 1.84, 17, 0.99, 12, 3)
+   (3, 1.45, 15, 0.99, 12, 4)
+   (5, 1.66, 15, 0.86, 10, 5)
+   (7, 1.45, 15, 0.99, 12, 3)
+   (12, 1.45, 15, 0.99, 12, 3)
+   (13, 1.45, 15, 0.99, 12, 3)
+   (1, 1.38, 14, 0.99, 12, 4)
+   (8, 1.38, 14, 0.86, 10, 2)
+   (11, 1.38, 14, 0.59, 6, 1)
+   (2, 0.99, 12, 0.99, 12, 4)
+   (10, 1.15, 11, 0.59, 6, 6)
+   (6, 0.86, 10, -0.0, 0, 0)
+b line: bits of the full mark, pairs of kinds told apart; same for runs / not; same for four marks with notlooked=open
+   (3, 1.84, 17, 0.99, 12, 4)
+   (8, 1.56, 16, 0.86, 10, 2)
+   (2, 1.45, 15, 0.99, 12, 3)
+   (4, 1.45, 15, 0.59, 6, 6)
+   (6, 1.66, 15, 0.59, 6, 1)
+   (9, 1.45, 15, 0.99, 12, 3)
+   (12, 1.45, 15, 0.99, 12, 3)
+   (1, 1.38, 14, 0.99, 12, 4)
+   (11, 1.38, 14, 0.86, 10, 2)
+   (7, 0.99, 12, 0.99, 12, 3)
+   (13, 0.99, 12, 0.99, 12, 4)
+   (5, 1.15, 11, 0.59, 6, 6)
+   (10, 0.59, 6, 0.59, 6, 6)
+does a line split parts (ours rows flashes readings links) from no parts (smooth strings)?
+   map line 11 splits exactly by parts
+   b line 11 splits exactly by parts
+boxes where both blind readers agree with each other and not with the map (runs/not, or same mark):
+  mark 1 smooth map in both itself
+  mark 1 ours map hand both open
+  RUNS 1 rows map hand a itself b itself
+  mark 1 readings map notlooked both open
+  mark 1 links map in both itself
+  mark 1 strings map in both itself
+  RUNS 2 ours map in a open b hand
+  mark 3 links map itself both in
+  mark 4 rows map in both itself
+  mark 4 readings map itself both in
+  mark 5 strings map in both itself
+  mark 6 strings map open both hand
+  RUNS 7 rows map hand a in b in
+  mark 7 flashes map open both hand
+  mark 7 strings map open both hand
+  mark 8 smooth map itself both in
+  mark 8 ours map hand both open
+  mark 8 rows map itself both in
+  mark 8 readings map notlooked both open
+  mark 8 strings map notlooked both hand
+  mark 9 ours map hand both open
+  mark 11 ours map fails both open
+  mark 11 rows map open both hand
+  RUNS 13 readings map notlooked a in b in
+  RUNS 13 links map in a open b open

@@ -1,0 +1,192 @@
+bench	particle	what	wanted	circuit	within	agrees	measured	against the measured value	where the wanted value comes from
+1 rest beat and pace	light	rest beat / (weight x e / h)	0	0	1e-06	yes			told
+1 rest beat and pace	light	pace / light	1	1	1e-06	yes			told
+1 rest beat and pace	light	off the straight line	0	0	1e-09	yes			f^2 - f0^2, exact on lumps
+2 push	light	share that gets through	1	1.00004	0.001	yes			no charge, no push
+2 push	light	pace behind the step	0.98799	0.987684	0.005	yes			light on lumps of a quarter width: cos(asin(k dx/2))
+3 breakdown	light	passed at half a weight	1	1	0.01	yes			blocked from 1/4 to 9/4
+3 breakdown	light	passed at two weights	1	1	0.01	yes			same
+3 breakdown	light	passed at 2.5 weights	1	1	0.01	yes			4 q/(1+q)^2, q = 9
+3 breakdown	light	passed at 3 weights	1	1	0.015	yes			same with q = 5.745
+4 whole charge	light	first charge that rings	1	1	0.001	yes			told: one lap = h/e
+4 whole charge	light	answer at a third / at a whole	0.0117	0.0116624	0.001	yes			|1/(1 - g e^(i 2 pi/3))| over 1/(1-g)
+5 half turn	light	sign after one turn	1	0.999995	0.001	yes			told: half units
+5 half turn	light	sign after two turns	1	0.999447	0.001	yes			follows
+6 magnet	light	answer to the field	0	0	1e-06	yes	0	passes	no charge
+7 two alike	light	lowest level of the pair, f^2/fs^2	0.535898	0.535898	0.0001	yes			2 - 2 cos(n pi/6), once for each of the two
+7 two alike	light	both leave by the same side	1	1	1e-09	yes			told: sign on a swap
+8 linked pairs	light	laid out in space	2	2	1e-06	yes	2.0747	FAILS: stays below	at most 2 for any such circuit
+8 linked pairs	light	laid out as four lines	2.82843	2.82843	1e-06	yes	2.0747	passes: reaches it	2 sqrt 2, the most the rule allows
+9 energy books	light	given - through - back - on the line, over given	0	-4.4182e-05	0.001	yes			nothing lost, nothing made
+0 at rest	electron	beat of the particle at 0.2 weights of voltage	0.8	0.799989	0.001	yes			f0 (1 + charge x volts / weight)
+0 at rest	electron	beat of its opposite there	1.2	1.19996	0.001	yes			f0 (1 - charge x volts / weight)
+1 rest beat and pace	electron	rest beat / (weight x e / h)	1	1	1e-06	yes			told
+1 rest beat and pace	electron	pace / light	1	1	1e-06	yes			told
+1 rest beat and pace	electron	off the straight line	0	0	1e-09	yes			f^2 - f0^2, exact on lumps
+2 push	electron	share that gets through	0.96	0.953105	0.005	NO			4 r r'/(r+r')^2 with r = 1/3 and 1/2
+2 push	electron	same, with the lumps and the spread of the burst counted. Written after the line above missed	0.95523	0.953105	0.005	yes			why096.py: one tone at a time through the same step
+2 push	electron	pace before	0.6	0.59268	0.01	yes			sqrt(1 - 1/1.25^2)
+2 push	electron	pace behind the step	0.8	0.787246	0.015	yes			sqrt(1 - 1/1.6667^2)
+3 breakdown	electron	passed at half a weight	0	0.00444618	0.01	yes			blocked from 1/4 to 9/4
+3 breakdown	electron	passed at two weights	0	0.00111341	0.01	yes			same
+3 breakdown	electron	passed at 2.5 weights	0.36	0.356836	0.01	yes			4 q/(1+q)^2, q = 9
+3 breakdown	electron	passed at 3 weights	0.50514	0.495211	0.015	yes			same with q = 5.745
+4 whole charge	electron	first charge that rings	1	1	0.001	yes			told: one lap = h/e
+4 whole charge	electron	answer at a third / at a whole	0.0117	0.0116624	0.001	yes			|1/(1 - g e^(i 2 pi/3))| over 1/(1-g)
+5 half turn	electron	sign after one turn	-1	-0.999995	0.001	yes			told: half units
+5 half turn	electron	sign after two turns	1	0.999447	0.001	yes			follows
+6 magnet	electron	g/2	1	1	0.002	yes	1.0011596	passes, 0.0012 off	Dirac 1928
+7 two alike	electron	lowest level of the pair, f^2/fs^2	1.26795	1.26795	0.0001	yes			2 - 2 cos(n pi/6), once for each of the two
+7 two alike	electron	both leave by the same side	0	0	1e-09	yes			told: sign on a swap
+8 linked pairs	electron	laid out in space	2	2	1e-06	yes	2.0747	FAILS: stays below	at most 2 for any such circuit
+8 linked pairs	electron	laid out as four lines	2.82843	2.82843	1e-06	yes	2.0747	passes: reaches it	2 sqrt 2, the most the rule allows
+9 energy books	electron	given - through - back - on the line, over given	0	-0.000436925	0.001	yes			nothing lost, nothing made
+0 at rest	proton	beat of the particle at 0.2 weights of voltage	1.2	1.19996	0.001	yes			f0 (1 + charge x volts / weight)
+0 at rest	proton	beat of its opposite there	0.8	0.799989	0.001	yes			f0 (1 - charge x volts / weight)
+1 rest beat and pace	proton	rest beat / (weight x e / h)	1	1	1e-06	yes			told
+1 rest beat and pace	proton	pace / light	1	1	1e-06	yes			told
+1 rest beat and pace	proton	off the straight line	0	0	1e-09	yes			f^2 - f0^2, exact on lumps
+2 push	proton	share that gets through	0	0.000136997	0.001	yes			the step is 5/12 of its weight, its motion only holds 1/4
+3 breakdown	proton	passed at half a weight	0	0.00444618	0.01	yes			blocked from 1/4 to 9/4
+3 breakdown	proton	passed at two weights	0	0.00111341	0.01	yes			same
+3 breakdown	proton	passed at 2.5 weights	0.36	0.356836	0.01	yes			4 q/(1+q)^2, q = 9
+3 breakdown	proton	passed at 3 weights	0.50514	0.495211	0.015	yes			same with q = 5.745
+4 whole charge	proton	first charge that rings	1	1	0.001	yes			told: one lap = h/e
+4 whole charge	proton	answer at a third / at a whole	0.0117	0.0116624	0.001	yes			|1/(1 - g e^(i 2 pi/3))| over 1/(1-g)
+5 half turn	proton	sign after one turn	-1	-0.999995	0.001	yes			told: half units
+5 half turn	proton	sign after two turns	1	0.999447	0.001	yes			follows
+6 magnet	proton	g/2	1	1	0.002	yes	2.7928473	FAILS	Dirac 1928
+7 two alike	proton	lowest level of the pair, f^2/fs^2	1.26795	1.26795	0.0001	yes			2 - 2 cos(n pi/6), once for each of the two
+7 two alike	proton	both leave by the same side	0	0	1e-09	yes			told: sign on a swap
+8 linked pairs	proton	laid out in space	2	2	1e-06	yes	2.0747	FAILS: stays below	at most 2 for any such circuit
+8 linked pairs	proton	laid out as four lines	2.82843	2.82843	1e-06	yes	2.0747	passes: reaches it	2 sqrt 2, the most the rule allows
+9 energy books	proton	given - through - back - on the line, over given	0	-0.000625121	0.001	yes			nothing lost, nothing made
+0 at rest	neutrino	beat of the particle at 0.2 weights of voltage	1	0.999979	0.001	yes			f0 (1 + charge x volts / weight)
+0 at rest	neutrino	beat of its opposite there	1	0.999979	0.001	yes			f0 (1 - charge x volts / weight)
+1 rest beat and pace	neutrino	rest beat / (weight x e / h)	1	1	1e-06	yes			told
+1 rest beat and pace	neutrino	pace / light	1	1	1e-06	yes			told
+1 rest beat and pace	neutrino	off the straight line	0	0	1e-09	yes			f^2 - f0^2, exact on lumps
+2 push	neutrino	share that gets through	1	0.99725	0.005	yes			no charge, no push
+2 push	neutrino	pace behind the step	0.6	0.589022	0.015	yes			unchanged
+3 breakdown	neutrino	passed at half a weight	1	1	0.01	yes			blocked from 1/4 to 9/4
+3 breakdown	neutrino	passed at two weights	1	1	0.01	yes			same
+3 breakdown	neutrino	passed at 2.5 weights	1	1	0.01	yes			4 q/(1+q)^2, q = 9
+3 breakdown	neutrino	passed at 3 weights	1	1	0.015	yes			same with q = 5.745
+4 whole charge	neutrino	first charge that rings	1	1	0.001	yes			told: one lap = h/e
+4 whole charge	neutrino	answer at a third / at a whole	0.0117	0.0116624	0.001	yes			|1/(1 - g e^(i 2 pi/3))| over 1/(1-g)
+5 half turn	neutrino	sign after one turn	-1	-0.999995	0.001	yes			told: half units
+5 half turn	neutrino	sign after two turns	1	0.999447	0.001	yes			follows
+6 magnet	neutrino	answer to the field	0	0	1e-06	yes	0	passes	no charge
+7 two alike	neutrino	lowest level of the pair, f^2/fs^2	1.26795	1.26795	0.0001	yes			2 - 2 cos(n pi/6), once for each of the two
+7 two alike	neutrino	both leave by the same side	0	0	1e-09	yes			told: sign on a swap
+8 linked pairs	neutrino	laid out in space	2	2	1e-06	yes	2.0747	FAILS: stays below	at most 2 for any such circuit
+8 linked pairs	neutrino	laid out as four lines	2.82843	2.82843	1e-06	yes	2.0747	passes: reaches it	2 sqrt 2, the most the rule allows
+9 energy books	neutrino	given - through - back - on the line, over given	0	3.58998e-05	0.001	yes			nothing lost, nothing made
+13 echo of one width	light	share sent back at next to nought, its own two windings	0	6.24979e-12	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	light	share sent back at next to nought, a plain coil to ground	0	0	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	light	share sent back at next to nought, one winding turned round	0	6.24979e-12	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	light	share sent back at the rest beat, its own two windings	0	0.000442686	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	light	share sent back at the rest beat, a plain coil to ground	0	6.92003e-08	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	light	share sent back at the rest beat, one winding turned round	0	0.000442686	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	light	share sent back at twice the rest beat, its own two windings	0	0.00206637	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	light	share sent back at twice the rest beat, a plain coil to ground	0	1.29416e-06	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	light	share sent back at twice the rest beat, one winding turned round	0	0.00206637	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	electron	share sent back at next to nought, its own two windings	0.580018	0.579951	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	electron	share sent back at next to nought, a plain coil to ground	0.99971	0.999711	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	electron	share sent back at next to nought, one winding turned round	0	0.000442818	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	electron	share sent back at the rest beat, its own two windings	0.5	0.5	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	electron	share sent back at the rest beat, a plain coil to ground	0.2	0.2	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	electron	share sent back at the rest beat, one winding turned round	0	0.00103319	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	electron	share sent back at twice the rest beat, its own two windings	0.245135	0.24649	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	electron	share sent back at twice the rest beat, a plain coil to ground	0.0198925	0.020146	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	electron	share sent back at twice the rest beat, one winding turned round	0	0.000275458	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	proton	share sent back at next to nought, its own two windings	0.580018	0.579951	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	proton	share sent back at next to nought, a plain coil to ground	0.99971	0.999711	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	proton	share sent back at next to nought, one winding turned round	0	0.000442818	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	proton	share sent back at the rest beat, its own two windings	0.5	0.5	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	proton	share sent back at the rest beat, a plain coil to ground	0.2	0.2	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	proton	share sent back at the rest beat, one winding turned round	0	0.00103319	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	proton	share sent back at twice the rest beat, its own two windings	0.245135	0.24649	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	proton	share sent back at twice the rest beat, a plain coil to ground	0.0198925	0.020146	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	proton	share sent back at twice the rest beat, one winding turned round	0	0.000275458	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	neutrino	share sent back at next to nought, its own two windings	0.580018	0.579951	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	neutrino	share sent back at next to nought, a plain coil to ground	0.99971	0.999711	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	neutrino	share sent back at next to nought, one winding turned round	0	0.000442818	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	neutrino	share sent back at the rest beat, its own two windings	0.5	0.5	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	neutrino	share sent back at the rest beat, a plain coil to ground	0.2	0.2	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	neutrino	share sent back at the rest beat, one winding turned round	0	0.00103319	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	neutrino	share sent back at twice the rest beat, its own two windings	0.245135	0.24649	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	neutrino	share sent back at twice the rest beat, a plain coil to ground	0.0198925	0.020146	3e-03	yes			closed formulas for a step in and out of the line
+13 echo of one width	neutrino	share sent back at twice the rest beat, one winding turned round	0	0.000275458	3e-03	yes			closed formulas for a step in and out of the line
+14 light on two lines	light	rest beat of the coil and line W alone, GeV	80.3625	80.3625	0.02	yes	80.3625	passes	told
+14 light on two lines	light	rest beat of the opposite mode, GeV	91.1879	91.1879	0.02	yes	91.1879	passes	told
+14 light on two lines	light	volts on line W over volts on line B, far down, at 45 GeV	1	0.999803	0.001	yes			the coil shorts any difference
+14 light on two lines	light	what a neutrino feels there over what an electron feels	0	0.000102552	0.001	yes	0	passes	half the difference over half the sum
+14 light on two lines	light	share of the watts on line B, far down, at 45 GeV	0.776663	0.776681	0.002	yes	0.7685	0.011 off	ohms of W over ohms of both
+14 light on two lines	light	light's ohms	390.965	390.824	1	yes	376.7303	0.037 off	the two lines side by side
+14 light on two lines	light	sent in on line B alone at 45 GeV: share that goes on as light	0.776663	0.776456	0.005	yes			the part of line B that light is
+14 light on two lines	light	the same at 114 GeV, over the rest beat of the Z	0.986054	0.991191	0.006	yes			light, and most of the Z
+14 light on two lines	light	what goes on and what comes back, over what went in, at 45 GeV	1	1	0.001	yes			no loss
+14 light on two lines	light	with a second coil, to ground and as strong: rest beat of light, GeV	36.8939	36.8939	0.02	yes	0	FAILS, as it should	two coils, two weights
+14 light on two lines	light	with that coil: share that goes on at 5 GeV	0	2.68986e-05	0.001	yes			below its rest beat
+15 weight on one wire	light	one wire: rest beat over the told one	0	0	1e-06	yes			told: 0.26 % step-up a femtometer for the electron
+15 weight on one wire	light	one wire: pace over light	1	1	1e-06	yes			told
+15 weight on one wire	light	one wire: off the straight line in f squared	0	0	1e-09	yes			f^2 = f0^2 + (pace / wavelength)^2, exact on lumps
+15 weight on one wire	electron	one wire: rest beat over the told one	1	1	1e-06	yes			told: 0.26 % step-up a femtometer for the electron
+15 weight on one wire	electron	one wire: pace over light	1	1	1e-06	yes			told
+15 weight on one wire	electron	one wire: off the straight line in f squared	0	0	1e-09	yes			f^2 = f0^2 + (pace / wavelength)^2, exact on lumps
+15 weight on one wire	electron	two wires at 0.2 weights of voltage, the second a quarter turn behind	0.8	0.8	0.001	yes			f0 (1 + charge x volts / weight)
+15 weight on one wire	electron	the same, the second a quarter turn ahead	1.2	1.2	0.001	yes			its opposite
+15 weight on one wire	electron	two wires without voltage	1	1	0.001	yes			the gyrators do nothing
+15 weight on one wire	proton	one wire: rest beat over the told one	1	1	1e-06	yes			told: 0.26 % step-up a femtometer for the electron
+15 weight on one wire	proton	one wire: pace over light	1	1	1e-06	yes			told
+15 weight on one wire	proton	one wire: off the straight line in f squared	0	0	1e-09	yes			f^2 = f0^2 + (pace / wavelength)^2, exact on lumps
+15 weight on one wire	proton	two wires at 0.2 weights of voltage, the second a quarter turn behind	1.2	1.2	0.001	yes			f0 (1 + charge x volts / weight)
+15 weight on one wire	proton	the same, the second a quarter turn ahead	0.8	0.8	0.001	yes			its opposite
+15 weight on one wire	proton	two wires without voltage	1	1	0.001	yes			the gyrators do nothing
+15 weight on one wire	neutrino	one wire: rest beat over the told one	1	1	1e-06	yes			told: 0.26 % step-up a femtometer for the electron
+15 weight on one wire	neutrino	one wire: pace over light	1	1	1e-06	yes			told
+15 weight on one wire	neutrino	one wire: off the straight line in f squared	0	0	1e-09	yes			f^2 = f0^2 + (pace / wavelength)^2, exact on lumps
+15 weight on one wire	neutrino	two wires at 0.2 weights of voltage, the second a quarter turn behind	1	1	0.001	yes			f0 (1 + charge x volts / weight)
+15 weight on one wire	neutrino	the same, the second a quarter turn ahead	1	1	0.001	yes			its opposite
+15 weight on one wire	neutrino	two wires without voltage	1	1	0.001	yes			the gyrators do nothing
+16 color, two ends	color	two ends 1.2 fm apart: joules (MeV) to make them	1080	1079.13	10.8	yes			six steps at the price
+16 color, two ends	color	pull between them, MeV for each fm (from 0.4, 0.8 and 1.2 fm)	900	899.115	9	yes	900	passes	told: the price
+16 color, two ends	color	share of the flux on the straight row, halfway	0.99	0.989669	0.01	yes			the same net solved without a circuit
+16 color, two ends	color	pull along a diagonal over the pull along a row	1	0.999084	0.01	yes	1	passes	space is alike in all directions
+16 color, two ends	color	the same when every wall asks for itself	1.41421	1.4101	0.015	yes	1	0.41 off	space is alike in all directions
+16 color, two ends	color	ordinary walls: share of the flux on the straight row	0.221573	0.221536	0.002	yes			the same net solved as a matrix
+16 color, two ends	color	ordinary walls: energy at 1.2 fm over energy at 0.4 fm	2.05598	2.05598	0.005	yes			the same (with the price it is 3)
+16 color, two ends	color	let go: what comes back over what was put in	1	0.999555	0.002	yes			the walls keep it, nothing is lost
+16b color, three ends	color	three ends 0.6 fm from the middle: joules (MeV)	1620	1610.33	24.3	yes			a star of three arms, three steps each. No net can do it for less (proof in star.py)
+16b color, three ends	color	pull on each arm over the pull between two ends	1	0.994832	0.015	yes	0.99512195	passes	three-quark potential calculated on a lattice, Koma and Koma 2017
+16b color, three ends	color	the same with a rebate where colors cross (plain root)	0.8604	0.874414	0.015	yes	0.99512195	0.12 off	the same source. This small net solved without a circuit gives 0.8604; smooth space lies between 0.927 and 0.943 (smooth.py, smooth2.py)
+16b color, three ends	color	one end alone, no way out: flux that gets in, up to 5,000 volts	0	0	0.001	yes	0	passes	no neutral: no color has been seen alone
+16b color, three ends	color	one end alone, neutral wire at the star point 0.6 fm away: joules (MeV) for one unit	540	535.323	8.1	yes			three steps. It grows with the distance
+16c color, slip parts, two ends	color	two ends 1 step apart: joules (MeV) put in	247.005	247.004	0.494011	yes			the same net at rest, solved without a circuit
+16c color, slip parts, two ends	color	two ends 2 steps apart: joules (MeV) put in	443.348	443.356	0.886696	yes			the same net at rest, solved without a circuit
+16c color, slip parts, two ends	color	two ends 3 steps apart: joules (MeV) put in	627.712	627.726	1.25542	yes			the same net at rest, solved without a circuit
+16c color, slip parts, two ends	color	two ends 4 steps apart: joules (MeV) put in	808.929	808.951	1.61786	yes			the same net at rest, solved without a circuit
+16c color, slip parts, two ends	color	two ends 5 steps apart: joules (MeV) put in	989.271	989.293	1.97854	yes			the same net at rest, solved without a circuit
+16c color, slip parts, two ends	color	two ends 6 steps apart: joules (MeV) put in	1169.37	1169.4	2.33873	yes			the same net at rest, solved without a circuit
+16c color, slip parts, two ends	color	pull over the last step, MeV for each fm	900.479	900.525	5	yes	900	passes	told: Vc and Cw. An endless string pulls 899.6
+16c color, slip parts, two ends	color	flux in the five middle rows, halfway, ends 6 steps apart	0.945576	0.945574	0.002	yes			the same net solved without a circuit
+16c color, slip parts, two ends	color	slip parts out (Vc=0): the same flux	0.684837	0.684838	0.002	yes			the same
+16c color, slip parts, two ends	color	slip parts out: pull over the last step, MeV for each fm	246.919	247.038	5	yes	900	0.73 off	the same. It fades
+16c color, slip parts, two ends	color	joules in the walls and slip parts over joules put in	1	0.999965	0.001	yes			nothing else can keep any
+16c color, slip parts, two ends	color	let go: what comes back over what was put in	1	0.999896	0.002	yes			nothing is burnt but in the drag
+16c color, slip parts, two ends	color	the new part alone: volts after a quarter of a unit	176	176.017	0.1	yes			Vc sin(pi/2)
+16c color, slip parts, two ends	color	the same: joules after half a unit	56.0225	56.0181	0.1	yes			Vc / pi
+16c color, slip parts, two ends	color	the same: joules after a whole unit	0	1.61389e-05	0.02	yes			nought
+16c color, slip parts, two ends	color	one corner drawn with wire: share that goes the long way round	0.195315	0.195327	0.001	yes			4 q + Vc Cw sin(2 pi q) = 1
+16c color, slip parts, two ends	color	the same without the slip part	0.25	0.250012	0.001	yes			three walls in a row against one
+16d color, slip parts, three ends	color	three ends 2 steps from the middle: joules (MeV)	1180.11	1179.82	3.54034	yes			the same net at rest, solved without a circuit
+16d color, slip parts, three ends	color	three ends 3 steps from the middle: joules (MeV)	1709.85	1709.92	5.12955	yes			the same net at rest, solved without a circuit
+16d color, slip parts, three ends	color	three ends 4 steps from the middle: joules (MeV)	2248.74	2248.21	6.74622	yes			the same net at rest, solved without a circuit
+16d color, slip parts, three ends	color	two ends 4 steps apart on the same net: joules (MeV)	848.509	848.284	2.54553	yes			the same
+16d color, slip parts, three ends	color	two ends 6 steps apart on the same net: joules (MeV)	1209.2	1209.24	3.62759	yes			the same
+16d color, slip parts, three ends	color	two ends 8 steps apart on the same net: joules (MeV)	1570.86	1570.47	4.71258	yes			the same
+16d color, slip parts, three ends	color	pull on an arm over pull between two ends, third step	0.979131	0.979077	0.008	yes	0.99512195	0.016 off	the same. No rule asks for it. Lattices: long arms, Koma and Koma 2017
+16d color, slip parts, three ends	color	the same, fourth step	0.993346	0.993431	0.008	yes	0.99512195	passes	the same
+16d color, slip parts, three ends	color	joules in the walls and slip parts over joules put in	1	0.99996	0.001	yes			nothing else can keep any
+16d color, slip parts, three ends	color	let go: what comes back over what was put in	1	0.999888	0.002	yes			nothing is burnt but in the drag

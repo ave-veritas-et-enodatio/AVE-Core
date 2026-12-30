@@ -1,0 +1,27 @@
+## Two zeros of one scale (R1)
+174.1 GeV down to 0.511 MeV            110.65 dB
+one beat at 3.5e-29 m = 5.638e+21 eV: down to 0.511 MeV   320.9 dB, down to 174.1 GeV   210.2 dB
+one beat at 4.0e-29 m = 4.933e+21 eV: down to 0.511 MeV   319.7 dB, down to 174.1 GeV   209.0 dB
+one beat at 2.0e-32 m = 9.866e+24 eV: down to 0.511 MeV   385.7 dB, down to 174.1 GeV   275.1 dB
+125 dB under one beat at 4.0e-29 m    2.77e+15 eV = 5.4e+09 electron weights
+139 dB under one beat at 4.0e-29 m    5.54e+14 eV = 1.1e+09 electron weights
+28 stages for 110.6 dB: 3.95 dB a stage; at 3.89 dB a stage 28.4 stages
+
+## Caps from gravity and what they become at another size (W6)
+g = 50                        3e-29 m:    4.3e+04  1e-31 m:        123  2e-32 m:       24.6
+g = 1                         3e-29 m:   3.05e+05  1e-31 m:        871  2e-32 m:        174
+swaps cost only their hop     3e-29 m:    1.9e+11  1e-31 m:   1.55e+06  2e-32 m:    6.2e+04
+
+## How well bending and sliding would have to match (W5), at 100 beats and 3.5e-29 m
+  quoted from the check, not worked here: 1 part in 1e5 (swaps cost only their hop), 2e7 (g = 1), 1e9 (g = 50)
+  worked here on 25 December for the first: 100 beats would slow gravity's waves some 90,000 times too much
+
+## Earth's turning: how rarely a voxel would have to change neighbors
+  one swap a voxel in 8.5e+49 beats = 9.92e+12 s = 3.14e+05 years
+
+## Spin on a corner: two ways of counting (W8)
+  37,000 whole turns' worth -> by the hold's own definition 37,000 / 2 pi = 5889 beats
+
+## Hold needed (R4)
+  one bubble moved alone, neighbors clamped: 8 to 15 times light's hold
+  all bubbles free:                          15 to 30 times

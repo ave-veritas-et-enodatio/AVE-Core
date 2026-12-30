@@ -1,0 +1,44 @@
+ 15 + 15  own tie  0.0e+00 beats: electron     0.5156 MeV, next      145.1 GeV
+ 13 + 15  own tie  0.0e+00 beats: electron      1.263 MeV, next      145.1 GeV
+ 13 + 13  own tie  0.0e+00 beats: electron      3.096 MeV, next      145.1 GeV
+ 14 + 14  own tie  0.0e+00 beats: electron  5.604e+12 MeV, next  5.604e+09 GeV
+ 15 + 17  own tie  0.0e+00 beats: electron     0.2104 MeV, next      145.1 GeV
+
+ 15 + 15  own tie  1.0e-12 beats: electron      0.481 MeV, next      145.1 GeV
+ 15 + 15  own tie  3.0e-12 beats: electron     0.2042 MeV, next      145.1 GeV
+ 15 + 15  own tie  4.0e-12 beats: electron    0.03807 MeV, next      145.1 GeV
+ 15 + 15  own tie  1.0e-11 beats: electron      2.945 MeV, next      145.1 GeV
+ 15 + 15  own tie  1.0e-06 beats: electron  7.079e+07 MeV, next  7.093e+04 GeV
+ 15 + 15  own tie  4.0e-02 beats: electron  2.546e+12 MeV, next  2.546e+09 GeV
+
+ 60 + 60  own tie  0.0e+00 beats: electron      268.8 MeV, next      145.4 GeV
+ 60 + 60  own tie  1.0e-02 beats: electron      142.8 MeV, next      145.2 GeV
+ 60 + 60  own tie  4.0e-02 beats: electron      264.9 MeV, next      145.1 GeV
+ 64 + 64  own tie  0.0e+00 beats: electron      7.469 MeV, next      145.1 GeV
+ 64 + 64  own tie  1.0e-02 beats: electron      3.595 MeV, next      145.1 GeV
+ 64 + 64  own tie  4.0e-02 beats: electron      7.429 MeV, next      144.8 GeV
+ 66 + 66  own tie  0.0e+00 beats: electron      1.244 MeV, next      145.1 GeV
+ 66 + 66  own tie  1.0e-02 beats: electron      0.568 MeV, next      145.1 GeV
+ 66 + 66  own tie  4.0e-02 beats: electron      1.207 MeV, next      144.8 GeV
+ 68 + 68  own tie  0.0e+00 beats: electron     0.2072 MeV, next      145.1 GeV
+ 68 + 68  own tie  1.0e-02 beats: electron    0.08949 MeV, next      145.1 GeV
+ 68 + 68  own tie  4.0e-02 beats: electron     0.1921 MeV, next      144.8 GeV
+
+steps twice as far apart (B = 0.1291), so that a wave isolates by 6.9 dB and not by 3.9:
+  9 + 9   own tie  0.0e+00 beats: electron     0.5014 MeV, next      166.9 GeV
+  9 + 9   own tie  4.0e-02 beats: electron  1.725e+12 MeV, next  1.725e+09 GeV
+ 30 + 30  own tie  0.0e+00 beats: electron  8.933e+04 MeV, next      256.2 GeV
+ 30 + 30  own tie  4.0e-02 beats: electron  3.605e+04 MeV, next      202.4 GeV
+ 34 + 34  own tie  0.0e+00 beats: electron      237.4 MeV, next      167.1 GeV
+ 34 + 34  own tie  4.0e-02 beats: electron      141.5 MeV, next      166.5 GeV
+ 37 + 37  own tie  0.0e+00 beats: electron  2.358e-20 MeV, next      166.9 GeV
+ 37 + 37  own tie  4.0e-02 beats: electron      0.432 MeV, next      166.4 GeV
+ 38 + 38  own tie  0.0e+00 beats: electron     0.4121 MeV, next      166.9 GeV
+ 38 + 38  own tie  4.0e-02 beats: electron     0.3473 MeV, next      166.4 GeV
+
+the two partners taken out, electron in MeV at own ties of 0, 0.01, 0.04, 0.1 beats:
+ 13 + 13       3.096       3.017       1.982    0.005349
+ 13 + 15       1.263       1.226       0.745     0.01502
+ 14 + 14   5.638e-30     0.03752      0.5159       1.232
+ 15 + 15      0.5156       0.498        0.28     0.04215
+ 16 + 16   5.638e-30    0.008137      0.1066      0.1769

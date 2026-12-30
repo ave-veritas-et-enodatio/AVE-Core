@@ -1,0 +1,10 @@
+corners round a wall that fill flat space with equal blocks: 5.1043, neighbors 13.397, corners a voxel 5.699
+Omega_K at most 0.0034: radius of curvature at least 2.34e+27 m
+side 1.0e-31 m: (side/radius)^2 = 1.8e-117, the average may be off by at most 4.4e-118 = 118 digits
+side 3.5e-29 m: (side/radius)^2 = 2.2e-112, the average may be off by at most 5.4e-113 = 113 digits
+dark energy's level in the same units (level x side^2): 1.1e-114
+all walls five-sided closes after 120 voxels, volume of the round space in voxels
+voxels 3.6e+173, beats since the beginning 1.3e+57, product 4.7e+230
+radius under 4.7e-20 m
+unit of the dice's noise: 501861 J at 1e-31 m
+flat (Kelvin) 3.5632131

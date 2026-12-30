@@ -1,0 +1,7 @@
+# Challenge of the wave-toy findings
+Code: own_line.py (own real-space split step, literal -F n psi term, long line), alg.py (own 8x8 matrix; saved Packet class copied, start moved). Outputs p4.out, p1.out, alg.out.
+- D1/C3 upheld. My long-line run: 1.5557 whole line, 1.5368 packet alone, stray 3.74e-5 at -7962 grains from the start (start at N/8 = 8192, so it straddles the ring seam). Script class: 1.6111 at start N/8, 1.5557 at N/4 and N/2. P3 speed off by up to +0.0155 (1.9 %) at t = 4800, back to normal by 5200. T9 passes either way.
+- D2 partly. Code facts right. But the script header states the drift openly; the drift is an exact change of variable of the frozen equation; the push parts are time-stepped with both branches and show the tremble that the relation alone lacks (L=80, w=16L: 0.98784 vs 1.00097 from the relation). Only M1 is pure relation. "Same to five figures" fails at L=80, w=L/2 (1.29599 vs 1.32105, ring wrap) and at gamma 10.
+- C1 partly. Group spreads 0.0973 % and 8.79 % confirmed. 0.0278 / 2.80 % are right for the speed the script prints by name; T2 did not say which speed. The fault is the missing definition in the report.
+- C2 upheld. 1.0009 = follow-up 1.00088; frozen L=80 row 0.98784; formula at w=L is 1.25. The report does separately disclose the L=80 miss.
+- C4 partly. Six T4 rows are outside, but the report's own T4 bullet says "all L = 80 rows" and "all six". Only the heading is wrong. On a long line w=L/2 gives 1.29568 (-0.88 %), inside the limit, so five rows miss for the stated reason alone.

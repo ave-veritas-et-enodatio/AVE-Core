@@ -1,0 +1,153 @@
+== kept
+kept, big core 278, bullet core 30 inside, lost 0.0e+00    k 0.229 0.159 peaks {'small': [197, 4, 0.94], 'big': [12, 198, 1.15]} --L galaxies/gas 1.06 1.08 250 kpc 7.3
+kept, big core 278, bullet core 30 inside, lost 1.7e+13    k 0.238 0.179 peaks {'small': [197, 4, 0.94], 'big': [12, 198, 1.14]} --L galaxies/gas 1.07 1.06 250 kpc 8.4
+kept, big core 278, bullet core 30 inside, lost 3.0e+13    k 0.243 0.191 peaks {'small': [197, 4, 0.95], 'big': [12, 198, 1.13]} -SL galaxies/gas 1.07 1.05 250 kpc 9.1
+kept, big core 278, bullet core 60 inside, lost 0.0e+00    k 0.229 0.162 peaks {'small': [3, 194, 1.18], 'big': [12, 198, 1.15]} P-L galaxies/gas 1.07 1.08 250 kpc 7.4
+kept, big core 278, bullet core 60 inside, lost 1.7e+13    k 0.238 0.181 peaks {'small': [3, 194, 1.17], 'big': [12, 198, 1.14]} P-L galaxies/gas 1.08 1.06 250 kpc 8.5
+kept, big core 278, bullet core 60 inside, lost 3.0e+13    k 0.242 0.192 peaks {'small': [3, 194, 1.17], 'big': [12, 198, 1.13]} PSL galaxies/gas 1.08 1.05 250 kpc 9.1
+kept, big core 278, bullet core 100 inside, lost 0.0e+00   k 0.229 0.166 peaks {'small': [3, 194, 1.23], 'big': [12, 198, 1.15]} P-L galaxies/gas 1.08 1.08 250 kpc 7.7
+kept, big core 278, bullet core 100 inside, lost 1.7e+13   k 0.237 0.185 peaks {'small': [3, 194, 1.22], 'big': [12, 198, 1.14]} P-L galaxies/gas 1.08 1.06 250 kpc 8.7
+kept, big core 278, bullet core 100 inside, lost 3.0e+13   k 0.242 0.195 peaks {'small': [3, 194, 1.22], 'big': [12, 198, 1.13]} PSL galaxies/gas 1.09 1.05 250 kpc 9.3
+kept, big core 278, one lump of core 60, 2.7e+12           k 0.229 0.162 peaks {'small': [3, 194, 1.18], 'big': [12, 198, 1.15]} P-L galaxies/gas 1.07 1.08 250 kpc 7.4
+kept, big core 278, one lump of core 60, 2.0e+13           k 0.236 0.167 peaks {'small': [159, 35, 0.73], 'big': [12, 198, 1.14]} --L galaxies/gas 0.79 1.06 250 kpc 10.0
+kept, big core 278, one lump of core 60, 3.3e+13           k 0.240 0.161 peaks {'small': [196, 6, 0.64], 'big': [12, 198, 1.13]} --L galaxies/gas 0.69 1.05 250 kpc 10.9
+kept, big core 278, one lump of core 120, 2.7e+12          k 0.229 0.151 peaks {'small': [3, 194, 1.05], 'big': [12, 198, 1.15]} P-L galaxies/gas 0.98 1.08 250 kpc 7.3
+kept, big core 278, one lump of core 120, 2.0e+13          k 0.236 0.211 peaks {'small': [3, 194, 1.19], 'big': [12, 198, 1.14]} P-L galaxies/gas 1.12 1.06 250 kpc 9.8
+kept, big core 278, one lump of core 120, 3.3e+13          k 0.240 0.180 peaks {'small': [166, 28, 0.82], 'big': [12, 198, 1.13]} --L galaxies/gas 0.81 1.05 250 kpc 10.8
+kept, big core 150, bullet core 30 inside, lost 0.0e+00    k 0.241 0.162 peaks {'small': [197, 4, 0.94], 'big': [12, 198, 1.21]} -SL galaxies/gas 1.07 1.10 250 kpc 7.4
+kept, big core 150, bullet core 30 inside, lost 1.7e+13    k 0.250 0.182 peaks {'small': [197, 4, 0.95], 'big': [12, 198, 1.19]} -SL galaxies/gas 1.07 1.08 250 kpc 8.6
+kept, big core 150, bullet core 30 inside, lost 3.0e+13    k 0.255 0.194 peaks {'small': [197, 4, 0.95], 'big': [12, 198, 1.19]} -SL galaxies/gas 1.07 1.07 250 kpc 9.2
+kept, big core 150, bullet core 60 inside, lost 0.0e+00    k 0.241 0.165 peaks {'small': [3, 194, 1.18], 'big': [12, 198, 1.21]} PSL galaxies/gas 1.07 1.10 250 kpc 7.6
+kept, big core 150, bullet core 60 inside, lost 1.7e+13    k 0.250 0.184 peaks {'small': [3, 194, 1.17], 'big': [12, 198, 1.19]} PSL galaxies/gas 1.08 1.08 250 kpc 8.7
+kept, big core 150, bullet core 60 inside, lost 3.0e+13    k 0.254 0.195 peaks {'small': [3, 194, 1.17], 'big': [12, 198, 1.19]} PSL galaxies/gas 1.08 1.07 250 kpc 9.3
+kept, big core 150, bullet core 100 inside, lost 0.0e+00   k 0.241 0.169 peaks {'small': [3, 194, 1.23], 'big': [12, 198, 1.21]} PSL galaxies/gas 1.08 1.10 250 kpc 7.9
+kept, big core 150, bullet core 100 inside, lost 1.7e+13   k 0.249 0.187 peaks {'small': [3, 194, 1.22], 'big': [12, 198, 1.2]} PSL galaxies/gas 1.09 1.08 250 kpc 8.9
+kept, big core 150, bullet core 100 inside, lost 3.0e+13   k 0.254 0.198 peaks {'small': [3, 194, 1.22], 'big': [12, 198, 1.19]} PSL galaxies/gas 1.09 1.07 250 kpc 9.5
+kept, big core 150, one lump of core 60, 2.7e+12           k 0.241 0.165 peaks {'small': [3, 194, 1.18], 'big': [12, 198, 1.21]} PSL galaxies/gas 1.07 1.10 250 kpc 7.6
+kept, big core 150, one lump of core 60, 2.0e+13           k 0.248 0.170 peaks {'small': [159, 35, 0.74], 'big': [12, 198, 1.19]} -SL galaxies/gas 0.79 1.08 250 kpc 10.1
+kept, big core 150, one lump of core 60, 3.3e+13           k 0.252 0.164 peaks {'small': [196, 6, 0.64], 'big': [12, 198, 1.19]} -SL galaxies/gas 0.70 1.07 250 kpc 11.1
+kept, big core 150, one lump of core 120, 2.7e+12          k 0.241 0.154 peaks {'small': [3, 194, 1.05], 'big': [12, 198, 1.21]} PSL galaxies/gas 0.98 1.10 250 kpc 7.5
+kept, big core 150, one lump of core 120, 2.0e+13          k 0.248 0.214 peaks {'small': [3, 194, 1.19], 'big': [12, 198, 1.19]} PSL galaxies/gas 1.13 1.08 250 kpc 9.9
+kept, big core 150, one lump of core 120, 3.3e+13          k 0.252 0.183 peaks {'small': [166, 28, 0.82], 'big': [12, 198, 1.19]} -SL galaxies/gas 0.81 1.07 250 kpc 10.9
+30 settings: 11 hold all three lines, 18 the place; galaxies over gas 0.69 to 1.13 ; hump ratio 0.64 to 1.23
+
+== edge
+ceiling out to where 3e+12 suns reach it, then 1/r         k 0.240 0.167 peaks {'small': [3, 194, 1.23], 'big': [12, 198, 1.21]} P-L galaxies/gas 1.14 1.10 250 kpc 7.3
+ceiling out to where 7e+12 suns reach it, then 1/r         k 0.242 0.192 peaks {'small': [3, 194, 1.27], 'big': [12, 198, 1.21]} PSL galaxies/gas 1.19 1.09 250 kpc 8.3
+ceiling out to where 1e+13 suns reach it, then 1/r         k 0.244 0.201 peaks {'small': [3, 194, 1.26], 'big': [12, 198, 1.2]} PSL galaxies/gas 1.18 1.09 250 kpc 8.9
+ceiling out to where 2e+13 suns reach it, then 1/r         k 0.248 0.218 peaks {'small': [3, 194, 1.19], 'big': [12, 198, 1.2]} PSL galaxies/gas 1.13 1.08 250 kpc 10.3
+ceiling out to where 3e+13 suns reach it, then 1/r         k 0.250 0.228 peaks {'small': [3, 194, 1.17], 'big': [12, 198, 1.19]} PSL galaxies/gas 1.11 1.07 250 kpc 11.0
+ceiling, and an edge at 80 kpc                             k 0.235 0.122 peaks {'small': [3, 194, 1.14], 'big': [12, 198, 1.23]} P-L galaxies/gas 1.00 1.12 250 kpc 5.8
+ceiling, and an edge at 120 kpc                            k 0.235 0.153 peaks {'small': [3, 194, 1.28], 'big': [12, 198, 1.23]} P-L galaxies/gas 1.19 1.12 250 kpc 6.2
+ceiling, and an edge at 140 kpc                            k 0.235 0.162 peaks {'small': [3, 194, 1.33], 'big': [12, 198, 1.23]} P-L galaxies/gas 1.23 1.12 250 kpc 6.4
+ceiling, and an edge at 160 kpc                            k 0.235 0.169 peaks {'small': [3, 194, 1.36], 'big': [12, 198, 1.23]} P-L galaxies/gas 1.26 1.12 250 kpc 6.7
+ceiling, and an edge at 180 kpc                            k 0.235 0.176 peaks {'small': [3, 194, 1.36], 'big': [12, 198, 1.23]} P-L galaxies/gas 1.26 1.12 250 kpc 7.0
+ceiling, and an edge at 200 kpc                            k 0.235 0.181 peaks {'small': [3, 194, 1.31], 'big': [12, 198, 1.23]} P-L galaxies/gas 1.25 1.12 250 kpc 7.4
+ceiling, and an edge at 250 kpc                            k 0.235 0.193 peaks {'small': [3, 194, 1.23], 'big': [12, 198, 1.23]} P-L galaxies/gas 1.19 1.12 250 kpc 8.5
+ceiling, and an edge at 300 kpc                            k 0.235 0.202 peaks {'small': [3, 194, 1.2], 'big': [12, 198, 1.23]} P-L galaxies/gas 1.14 1.12 250 kpc 9.3
+
+== stars
+all visible matter, stars x8                               k 0.261 0.189 peaks {'small': [3, 194, 1.1], 'big': [69, 141, 1.08]} PSL galaxies/gas 0.99 1.01 250 kpc 8.5
+all visible matter, stars x20                              k 0.308 0.249 peaks {'small': [3, 194, 1.67], 'big': [42, 167, 1.26]} PSL galaxies/gas 1.26 1.09 250 kpc 10.7
+all visible matter, stars x25                              k 0.319 0.270 peaks {'small': [3, 194, 1.95], 'big': [35, 174, 1.26]} PSL galaxies/gas 1.37 1.09 250 kpc 11.3
+all visible matter, stars x30                              k 0.340 0.294 peaks {'small': [3, 194, 2.25], 'big': [29, 181, 1.41]} PSL galaxies/gas 1.51 1.14 250 kpc 11.6
+all visible matter, stars x35                              k 0.365 0.319 peaks {'small': [3, 194, 2.58], 'big': [26, 184, 1.52]} P-L galaxies/gas 1.70 1.22 250 kpc 11.8
+all visible matter, stars x40                              k 0.391 0.347 peaks {'small': [3, 194, 2.98], 'big': [19, 191, 1.52]} P-L galaxies/gas 1.89 1.30 250 kpc 12.1
+
+== dim
+{'count': 'listed', 'p': 2, 'N_c': 8, 'big': 0.262, 'small': 0.172, 'small_gal_over_gas': 1.14, 'big_gal_over_gas': 1.27, 'small_within_250': 8.4, 'ratios_match': False}
+{'count': 'listed', 'p': 4, 'N_c': 6, 'big': 0.242, 'small': 0.181, 'small_gal_over_gas': 1.4, 'big_gal_over_gas': 1.47, 'small_within_250': 8.6, 'ratios_match': False}
+{'count': 'listed', 'p': 4, 'N_c': 8, 'big': 0.302, 'small': 0.185, 'small_gal_over_gas': 1.14, 'big_gal_over_gas': 1.32, 'small_within_250': 9.0, 'ratios_match': False}
+{'count': 'listed', 'p': 8, 'N_c': 6, 'big': 0.268, 'small': 0.186, 'small_gal_over_gas': 1.45, 'big_gal_over_gas': 1.74, 'small_within_250': 8.8, 'ratios_match': False}
+{'count': 'listed', 'p': 8, 'N_c': 8, 'big': 0.335, 'small': 0.187, 'small_gal_over_gas': 1.08, 'big_gal_over_gas': 1.29, 'small_within_250': 9.1, 'ratios_match': False}
+listed: 5 of 28 settings pass place and strength, 0 match both ratios of the map
+{'count': 'listed and the faint tail', 'p': 1, 'N_c': 4, 'big': 0.266, 'small': 0.17, 'small_gal_over_gas': 1.09, 'big_gal_over_gas': 1.25, 'small_within_250': 8.9, 'ratios_match': False}
+{'count': 'listed and the faint tail', 'p': 1, 'N_c': 5, 'big': 0.292, 'small': 0.181, 'small_gal_over_gas': 1.07, 'big_gal_over_gas': 1.25, 'small_within_250': 9.5, 'ratios_match': False}
+{'count': 'listed and the faint tail', 'p': 1, 'N_c': 6, 'big': 0.313, 'small': 0.19, 'small_gal_over_gas': 1.06, 'big_gal_over_gas': 1.25, 'small_within_250': 9.9, 'ratios_match': False}
+{'count': 'listed and the faint tail', 'p': 1, 'N_c': 8, 'big': 0.346, 'small': 0.203, 'small_gal_over_gas': 1.04, 'big_gal_over_gas': 1.25, 'small_within_250': 10.6, 'ratios_match': False}
+{'count': 'listed and the faint tail', 'p': 2, 'N_c': 5, 'big': 0.287, 'small': 0.211, 'small_gal_over_gas': 1.35, 'big_gal_over_gas': 1.39, 'small_within_250': 10.7, 'ratios_match': False}
+{'count': 'listed and the faint tail', 'p': 2, 'N_c': 6, 'big': 0.329, 'small': 0.222, 'small_gal_over_gas': 1.26, 'big_gal_over_gas': 1.37, 'small_within_250': 11.4, 'ratios_match': False}
+{'count': 'listed and the faint tail', 'p': 2, 'N_c': 8, 'big': 0.391, 'small': 0.236, 'small_gal_over_gas': 1.14, 'big_gal_over_gas': 1.32, 'small_within_250': 12.2, 'ratios_match': False}
+{'count': 'listed and the faint tail', 'p': 4, 'N_c': 5, 'big': 0.278, 'small': 0.241, 'small_gal_over_gas': 1.75, 'big_gal_over_gas': 1.71, 'small_within_250': 11.9, 'ratios_match': True}
+{'count': 'listed and the faint tail', 'p': 4, 'N_c': 6, 'big': 0.358, 'small': 0.249, 'small_gal_over_gas': 1.45, 'big_gal_over_gas': 1.59, 'small_within_250': 12.5, 'ratios_match': False}
+{'count': 'listed and the faint tail', 'p': 4, 'N_c': 8, 'big': 0.456, 'small': 0.254, 'small_gal_over_gas': 1.12, 'big_gal_over_gas': 1.37, 'small_within_250': 13.1, 'ratios_match': False}
+{'count': 'listed and the faint tail', 'p': 8, 'N_c': 5, 'big': 0.265, 'small': 0.255, 'small_gal_over_gas': 2.12, 'big_gal_over_gas': 2.38, 'small_within_250': 12.4, 'ratios_match': False}
+{'count': 'listed and the faint tail', 'p': 8, 'N_c': 6, 'big': 0.399, 'small': 0.256, 'small_gal_over_gas': 1.5, 'big_gal_over_gas': 1.91, 'small_within_250': 12.9, 'ratios_match': False}
+listed and the faint tail: 12 of 28 settings pass place and strength, 1 match both ratios of the map
+
+== cores
+fitted to Clowe's strengths, cores 40 and 40 kpc           k 0.360 0.200 peaks {'small': [3, 194, 1.65], 'big': [3, 208, 2.25]} PSL galaxies/gas 1.48 1.43 250 kpc 7.4
+fitted to Clowe's strengths, cores 40 and 20 kpc           k 0.360 0.200 peaks {'small': [3, 194, 2.02], 'big': [3, 208, 2.27]} PSL galaxies/gas 1.62 1.45 250 kpc 7.0
+fitted to Clowe's strengths, cores 40 and 10 kpc           k 0.360 0.200 peaks {'small': [3, 194, 2.33], 'big': [3, 208, 2.28]} PSL galaxies/gas 1.70 1.45 250 kpc 6.8
+fitted to Clowe's strengths, cores 40 and 5 kpc            k 0.360 0.200 peaks {'small': [3, 194, 2.54], 'big': [3, 208, 2.28]} PSL galaxies/gas 1.74 1.46 250 kpc 6.7
+fitted to Clowe's strengths, cores 20 and 20 kpc           k 0.360 0.200 peaks {'small': [3, 194, 2.1], 'big': [3, 208, 2.97]} PSL galaxies/gas 1.68 1.49 250 kpc 6.8
+fitted to Clowe's strengths, cores 80 and 80 kpc           k 0.360 0.200 peaks {'small': [8, 186, 1.22], 'big': [3, 208, 1.61]} PSL galaxies/gas 1.21 1.32 250 kpc 8.5
+
+== pull
+star core 10, bullet core 30: all visible matter (1.48, '6 kpc from sub_gal'), gas alone (1.48, '22 kpc from sub_gas')
+star core 10, bullet core 40: all visible matter (1.48, '6 kpc from sub_gal'), gas alone (1.02, '30 kpc from sub_gas')
+star core 10, bullet core 60: all visible matter (1.49, '6 kpc from sub_gal'), gas alone (0.69, '42 kpc from sub_gas')
+star core 10, bullet core 100: all visible matter (1.5, '5 kpc from sub_gal'), gas alone (0.51, '70 kpc from sub_gas')
+star core 20, bullet core 30: all visible matter (1.46, '22 kpc from sub_gas'), gas alone (1.48, '22 kpc from sub_gas')
+star core 20, bullet core 40: all visible matter (1.0, '26 kpc from sub_gas'), gas alone (1.02, '30 kpc from sub_gas')
+star core 20, bullet core 60: all visible matter (0.68, '13 kpc from sub_gal'), gas alone (0.69, '42 kpc from sub_gas')
+star core 20, bullet core 100: all visible matter (0.69, '13 kpc from sub_gal'), gas alone (0.51, '70 kpc from sub_gas')
+star core 30, bullet core 30: all visible matter (1.46, '22 kpc from sub_gas'), gas alone (1.48, '22 kpc from sub_gas')
+star core 30, bullet core 40: all visible matter (1.0, '26 kpc from sub_gas'), gas alone (1.02, '30 kpc from sub_gas')
+star core 30, bullet core 60: all visible matter (0.67, '43 kpc from sub_gas'), gas alone (0.69, '42 kpc from sub_gas')
+star core 30, bullet core 100: all visible matter (0.53, '21 kpc from sub_gal'), gas alone (0.51, '70 kpc from sub_gas')
+
+== energy
+usual edges 2140 and 989 kpc
+{'shape': 'iso 100 60', 'freed': np.float64(2.11), 'climb': np.float64(0.41)}
+{'shape': 'iso 40 40', 'freed': np.float64(2.25), 'climb': np.float64(0.51)}
+{'shape': 'nfw 2 4', 'freed': np.float64(2.09), 'climb': np.float64(0.39)}
+{'shape': 'nfw 3 6', 'freed': np.float64(2.3), 'climb': np.float64(0.53)}
+{'shape': 'nfw 4 5', 'freed': np.float64(2.4), 'climb': np.float64(0.59)}
+{'shape': 'nfw 6 8', 'freed': np.float64(2.72), 'climb': np.float64(0.82)}
+
+== strain
+James Webb, 8.7e13 suns within 250 kpc: Newton's formula 3.0e+55 J within 250 kpc, 1.9e+56 within 800; AVE-Core's as written 2.6e+57 and 1.6e+58, 88 times; with the 4 pi of its source law taken out 7.0 times, 2.1e+56 and 1.3e+57
+   gas and stars now: 4.2e+12 suns falling in from 800 kpc set free at most 1.6e+55 J
+   with 1.7e13 suns of lost gas: 1.5e+13 suns falling in from 800 kpc set free at most 3.0e+55 J
+   with 3e13: 2.2e+13 suns falling in from 800 kpc set free at most 4.1e+55 J
+Bradac, 23e13: Newton's formula 2.1e+56 J within 250 kpc, 1.3e+57 within 800; AVE-Core's as written 1.8e+58 and 1.1e+59, 88 times; with the 4 pi of its source law taken out 7.0 times, 1.4e+57 and 9.1e+57
+   gas and stars now: 4.2e+12 suns falling in from 800 kpc set free at most 4.1e+55 J
+   with 1.7e13 suns of lost gas: 1.5e+13 suns falling in from 800 kpc set free at most 8.0e+55 J
+   with 3e13: 2.2e+13 suns falling in from 800 kpc set free at most 1.1e+56 J
+
+== loop
+kept: the gas's ordinary pull only, big core 278, lost 0.0e+00 k 0.133 0.068 peaks {'small': [197, 4, 0.93], 'big': [79, 131, 1.02]} --L galaxies/gas 0.82 1.02 250 kpc 3.1
+kept: the gas's ordinary pull only, big core 278, lost 1.7e+13 k 0.134 0.077 peaks {'small': [197, 4, 0.97], 'big': [86, 124, 1.02]} --L galaxies/gas 0.87 1.01 250 kpc 3.5
+kept: the gas's ordinary pull only, big core 278, lost 3.0e+13 k 0.135 0.083 peaks {'small': [3, 194, 1.0], 'big': [86, 124, 1.02]} P-L galaxies/gas 0.91 1.01 250 kpc 3.8
+kept: the gas's ordinary pull only, big core 150, lost 0.0e+00 k 0.149 0.070 peaks {'small': [197, 4, 0.94], 'big': [35, 174, 1.1]} --L galaxies/gas 0.83 1.08 250 kpc 3.2
+kept: the gas's ordinary pull only, big core 150, lost 1.7e+13 k 0.150 0.078 peaks {'small': [197, 4, 0.98], 'big': [35, 174, 1.1]} --L galaxies/gas 0.88 1.07 250 kpc 3.6
+kept: the gas's ordinary pull only, big core 150, lost 3.0e+13 k 0.151 0.085 peaks {'small': [3, 194, 1.01], 'big': [35, 174, 1.09]} P-L galaxies/gas 0.91 1.07 250 kpc 3.9
+
+== hotgas
+a0 x 1.0
+3 plasma
+  main_gal: 7.0e-03 electrons per cm3, a plasma shuts a field out within 63 km; gas within 100 kpc on the sky 5.5e12 suns
+  main_gas: 1.2e-02 electrons per cm3, a plasma shuts a field out within 48 km; gas within 100 kpc on the sky 6.6e12 suns
+  sub_gal: 2.2e-03 electrons per cm3, a plasma shuts a field out within 114 km; gas within 100 kpc on the sky 2.7e12 suns
+  sub_gas: 1.1e-01 electrons per cm3, a plasma shuts a field out within 16 km; gas within 100 kpc on the sky 5.8e12 suns
+every galaxy, all, cut by plasma, n_c 1e-04    big 0.175 small 0.124  small cluster: galaxies/gas 0.74  big 0.93  - -
+every galaxy, all, cut by plasma, n_c 3e-04    big 0.221 small 0.161  small cluster: galaxies/gas 0.81  big 0.98  - -
+every galaxy, all, cut by plasma, n_c 1e-03    big 0.291 small 0.209  small cluster: galaxies/gas 0.89  big 1.06  - S
+every galaxy, all, cut by plasma, n_c 2e-03    big 0.340 small 0.231  small cluster: galaxies/gas 0.91  big 1.11  - S
+every galaxy, all, cut by plasma, n_c 3e-03    big 0.370 small 0.240  small cluster: galaxies/gas 0.91  big 1.14  - S
+every galaxy, all, cut by plasma, n_c 5e-03    big 0.406 small 0.248  small cluster: galaxies/gas 0.91  big 1.17  - S
+every galaxy, all, cut by plasma, n_c 1e-02    big 0.451 small 0.254  small cluster: galaxies/gas 0.90  big 1.20  - S
+every galaxy, all, cut by plasma, n_c 3e-02    big 0.498 small 0.256  small cluster: galaxies/gas 0.89  big 1.21  - -
+listed and the faint tail: 5 of 8 settings have the strength, 0 the place; hump ratio at the small cluster 0.74 to 0.91
+
+== bigsize
+newton                                               [0.82, 0.81]
+all                                                  [0.83, 0.81]
+all_4                                                [0.87, 0.86]
+stars                                                [1.0, 1.02]
+every galaxy (listed), none for the gas              [1.16, 1.14]
+every galaxy (with the faint tail), none for the gas [1.18, 1.17]
+every galaxy (listed) and gas cloud                  [1.03, 1.01]
+every galaxy (with the faint tail) and gas cloud     [1.08, 1.06]
+

@@ -1,0 +1,45 @@
+# Check of 9PJ, scope "light": when does one light electron with a positron come out, and what has exclusion to do with it
+
+Order kept: QUESTION.md, own work, own_verdict.md (07:54), then test note, scripts, outputs, then result note, then living document 9CU and 9PJ.
+Own scripts (all in this folder): nets a1 a2 a3 (count, four cases, whole zone), b1 b2 (step against pair, row), c1 c2 (no exclusion), h1 (zone of foams), d1 (magnet), e1 e2 (vacuum), f1 (handed left-over, joules), f2 (unlike steps), g1 (left-right patterns). From theirs only te_common/fn_common (foam) was imported.
+I did not rerun their scripts; I compared my numbers with their saved ones.
+
+## 1. Main answer
+With plain steps and half-turned pairs the table is h = (E - T) b + p a.S. That is the Wilson form of lattice fermions (known since the 1970s): a "mass" that depends on the wave, tuned to nought at the longest wave by the price. With exclusion the two parts add as squares, so exactly one thing is light. Without exclusion they subtract, the vacuum breaks up first.
+It is right, and it could hardly have failed: price = largest eigenvalue of the step table.
+
+## 2. What I ran and got
+(a) Kelvin, whole zone: 18 places where the pairs vanish. Walls alike: 1 at price 14, 7 at -2, 8 at -2.196, 2 at -6. By area: 1 at 14, 6 at -1.05, 8 at -2.84, 2 at -3.14, 1 at -7.73. So one at 14, and no second at any price above 0.
+ Ten foams without order: two electron and two positron states, prices 14.76-15.64 (alike), 14.65-15.57 (area), next level at rest 11.7-13.6 steps; over the box's zone (its 7 corners and 80 waves away from rest, h1.py) the first level is 6.2 or more at the corners and at least 2.4 elsewhere (that is the light one itself, moving), the second doublet at least 7.1: so one, and no second at another wave. At NEGATIVE prices there are others: foam 4, walls alike, has four levels at 0.023 at price -2.04, as Kelvin has at -2, -2.2 and -6. Theirs to all digits.
+ The other cases: plain/plain never; half/plain never at rest; half/half: at price NOUGHT. Kelvin: all 18 at once. Foams by area: one doublet exactly at rest (areas times normals close), but others 0.014-0.76 steps beside it and more light things elsewhere in the zone. Their scan ran from price 1 to 30 and so did not see it.
+ On foams without order the price does NOT bring the level at rest to nought. Reason: in a foam that is not its own mirror image the top eigenvalue of T + p s.S is complex; the price moves the real part only. Left over: 2.0e-4 to 9.7e-3 steps (alike), 4.3e-6 to 3.6e-4 (area) = 0.0009 to 1.7 J = 1e10 to 2e13 electron weights. The lowest level sits then not at rest but at wave number (left-over / speed), where it is 1e-13: checked on six cases. It is a term with a hand, odd in a mirror. It falls with the box (rms alike 5.8e-3 at 16 voxels, 2.7e-3 at 216; area 2.0e-4 to 1.0e-4) and averages to nought only if the foam has no hand on the whole.
+(b) Light's speed gives p = 3/14 beat = 193.6 J. It says nothing of the steps. Price = 14 t. 2,710 J is t = p. Their own saved runs with p = t/2 and p = 2t have the same 14.00 steps: 5,420 J and 1,355 J.
+ How low: on Kelvin the next level is 16 t, so with 100 GeV as floor the price could be 88 GeV (1.4e-8 J). On foams by area the count of one held down to t = p/100 (31 J). With walls alike it is lost between t = p/20 and p/50.
+ From the row, one move for both, lowest state kept: pair keeps 1/3 -> p = 1/sqrt6 = .408 of the move; step keeps .296 (1->2 voxels) to .278 (9->10) -> t = .544-.527. t/p = 1.33-1.29 (exactly solved row 1.414). Price 3,500-3,610 J (3,830).
+(c) No exclusion, plain steps, half-turned pairs: Kelvin whole from 16.071 (area 16.079), level at rest there 2.07 steps; four foams 2.16-2.54. At rest it is at least about v^2/4a, falls as p/t, never nought.
+ Proof, any net: without exclusion the table h must have no level under nought, at q and at -q. A first-order (Dirac) equation has h odd in q beyond the rest term, so its odd part must vanish. So "the electron's own first-order equation" is impossible without exclusion on every net, foam or not.
+ But LIGHT is possible, vacuum whole, two states exactly alike, partner alike, w^2 = m^2 + c^2 k^2:
+  - plain steps, plain pairs (arrow follows the charge): Kelvin at price 28, seven foam cases 29.3-31.6; magnet 0.
+  - moves over up to two walls, pairs level^2 = X^2 + Y^2 with X = E - T, Y = p s.S: same levels as the electron's table on Kelvin, light at 14, vacuum whole at every price, and in a field (c2.py) the levels 0, 2, 2, 4, 4 of a magnet of 2 (0.017 1.96 2.09 3.92 4.18). It differs from an electron in an electric field (no spin-orbit term of the right size).
+ Alike neutral ends without exclusion: i s.n s2 and i s2 both change sign when voxels and states are traded, so the pair term cancels, unless the wall has an arrow. With exclusion both survive.
+(d) Magnet, second order at rest. Kelvin, exclusion: against its rest weight exactly 2 at every price tried; against its own circling 2 - 0.43 m, m in steps (= 2 - 2.0 m in beats; 2e-16 for the electron). Foams: same first power, axes differ by a few hundredths of it, as long as m is well above the handed left-over. Below that the moment at rest collapses (seed 4, alike, 1e-4 above: 0.012 against 25.6).
+ Patterns without exclusion, own enumeration of the 8,192 patterns: 11.464 (0.93 2.94 2.94; 0.54 0 0), 10.000 (1.03 2.91 2.91; 0.84), 12.6745 (1.59 2.09 2.09; 0.75), 11.019 (1.60 2.10 2.26; 1.93), 7.947 (0.56 0.59 0.75; 1.41 0.64 0.61). All five as saved.
+ Their brute-force sheet: 1.785 and 2.239 where 2 is asked. That is 11 % off; it is the first-power term (2 +- 2a sqrt(2B)/v = 2 +- 0.235), not an error, but the text says only "the 2 comes out".
+(e) Vacuum, Kelvin, price 14, both kinds: exclusion -1.3126, best of 150 left-right patterns -1.1281: lower by 0.184 (area 0.174 on cell patterns; theirs 0.134, found by climbing). The compared vacuum is whole there (it breaks up at 12.3-12.8). But against the vacuum of (c), plain steps without exclusion, exclusion lies HIGHER at every price where that one is whole: by 0.215 at 16.07, 0.095 at 18, 0.056 at 20 (identity: s^2/(A+sqrt(A^2-s^2)) > s^2/(A+sqrt(A^2+s^2))).
+(f) Positron. One step and one price for both are put in ("the same for every end", section 3 of the result says so). What is a result is the sign round a seam. And more than they claim: with steps 1.1 and 0.9 and unlike prices the moving weights still differ by only 0.043 m (m in steps), some 2e-17: near a light point the partner is matched by the equation.
+
+## 3. Faults
+L1 medium. Energy ledger: 2,710 J "its price", "one step 194 J" at light's speed. True only if a step is as strong as a pair. Not said in the ledger nor in the list "What has to be put in". The row itself gives steps 1.3 times stronger.
+L2 medium. "Light = can be brought to nought by the price alone" (test note, section 2) is not met on any of the 20 foam cases without order. The line's tolerance of 0.05 steps (10 J) hides it. The result gives 0.0097 without comment.
+L3 medium. Result section 6 "And it can not be left out (standard). Half a unit and a vacuum that holds ask for exclusion"; living 9CU "So the magnet asks for exclusion too". Both false without more conditions: see (c). It also goes against the note's own "this is no proof that it must be so".
+L4 medium. Section 5 "Does the vacuum lie lower with it? On whole foams yes": only against the left-right family (and most of the heads family).
+L5 low. Section 3 "(If the last voxel hands on its own turning instead, no light electron is left)", living 9PJ "Only one leaves a light electron at rest": at price nought that case has light ones, too many and not none. The scan began at 1.
+L6 low. "2,840 to 3,030 J without order" uses the pair strength of Kelvin's foam. With light's speed set on each foam: 2,671-2,755 J (alike), 3,052-3,199 J (area).
+L7 low. Q2082 and Q2084 are listed under "Could have gone otherwise". Both follow from the known form, and the test note itself says they were found before (9UB; 04:41Z). They are not two passed tests.
+L8 low. "With exclusion it is 2 along every axis, by hand and on any foam": to first power of the weight, and on a box with a hand only for weights above the left-over.
+L9 low. "at least 2.4 steps ... on all 800": the least saved is 2.3806; 9CU has 2.27 from more climbs.
+L10 low. re_light.py looks at foams without order only with the box in step (one wave). A second light one at another wave would not have been seen. I looked: there is none at the light price.
+
+## 4. Verified directly / inferred
+Directly: everything in section 2 with a number (the zone of foams without order by sampling only). Inferred: that the handed left-over averages out in an endless mirror-balanced foam (trend over 16 to 216 voxels and symmetry); joules of 88 GeV (Kelvin formula); that the electron's 2e-16 follows the first power down there.
+Not checked: rows and their half unit, seams and six orders, Q2079-81, 85-93, 96, 97; sources on the web; reruns.

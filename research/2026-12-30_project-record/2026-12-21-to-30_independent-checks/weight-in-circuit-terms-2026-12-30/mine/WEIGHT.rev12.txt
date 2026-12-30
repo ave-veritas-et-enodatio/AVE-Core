@@ -1,0 +1,58 @@
+
+## Weight, in circuit terms
+ · for 
+Weight is a mismatch that loses nothing. Light’s line is matched at every point, so nothing turns round. On the electron’s line the two arms are off in opposite directions, so a little of the wave turns round at every point: 386 femtometers of it send back half. A wave that keeps turning round at light’s pace gets nowhere. It beats 1.24 × 10²⁰ times a second, and that beat is its weight.
+The part is a reactance that never changes with frequency. A coil’s ohms climb with frequency and a capacitor’s fall. This one’s stay put, like a resistor’s, but with a j in front. A single wire can’t carry it. Two phases a quarter turn apart can, with a gyrator between them. Such networks were patented in 1971 [https://uspto.report/patent/grant/3618133].
+[figure: The electron at first order · one cell, two phases]
+Per meter of line, with ω₀ for the electron’s beat:
+The same sign in both arms would only shift every beat alike, and that’s a voltage. Opposite signs are weight.
+## Your four guesses
+Your words | What the tests say | 
+“what component or reactance type” | A constant reactance in each arm, the two with opposite signs. A coil to ground gets the speeds right and hydrogen wrong. | 
+“A polyphase mismatch?” | Yes, in both senses. The part needs two phases. And weight is the mismatch between the two arms: offset alike, another choice of Park’s angle makes it vanish; offset opposite ways, no single angle does. | 
+“a complex phase space with more than one vector” | Yes. Eight numbers at every point: two halves, two phases, two ways to spin. That’s one quaternion with complex parts, a biquaternion. Light fills six of the eight places. | 
+“With a non linear component” | Yes, a mixer fed by the 174 GeV bias. Then 1 % more bias gives 1 % more weight, and the collider’s rates say 0.95 ± 0.12 for the tau and 0.97 ± 0.12 for the bottom quark (the size; the sign isn’t measured). A core that just saturates would give 2 %. | 
+## Nine parts, tried on the electron
+Part on the line | Speeds | What the electron says | 
+Coil to ground | right | Hydrogen’s second shell comes out 29.2 GHz wide, measured 10.97 [https://pmc.ncbi.nlm.nih.gov/articles/PMC7162817]. It fits the W, the Z and light inside a superconductor. | 
+Capacitor in line | right | The coil’s mirror image, wrong the same way | 
+Coil to ground, plus a part that turns the spin with the field | right | Fits. It’s the electron’s own equation squared, with one part more. | 
+Same offset in both arms | no weight | It’s a voltage | 
+Opposite offsets in both arms | right | Fits. 10.94 GHz, and 10.97 with light’s small load on the magnet | 
+Unequal resistors, Heaviside’s mismatch | wrong sign | It eats the wave | 
+Impedance that climbs steadily along the line | right | One wire is enough, but it works in one direction only | 
+Unequal neighbors along a row | right in a narrow band | One wire is enough, if a far faster carrier runs under the electron’s beat. Not excluded. | 
+Row of stages, your isolation transformer | right | Fits. From outside it can’t be told from the opposite offsets. | 
+The row of stages and the constant reactance don’t compete. The reactance says what weight is. The row says how it gets as small as the electron’s, 110.6 dB under the bias, some 22 links of 5 dB or 28 of 4 dB. Three things would break the fit:
+The bias. Only one link may hang on it. With two, 1 % more bias would give 2 % more weight, and the tau says no by 9 uncertainties.
+The weak charge. With 5 dB links a third of each half lives in the stages. So every stage has to carry the same weak charge as the half it hangs on.
+An uneven push. If the stages aren’t pushed alike, the weight moves by factors. So something has to keep them alike to a small part of a link.
+## The scalar part
+You’re right that it was set aside, and Maxwell did it himself. He preferred a vector potential without it [https://arxiv.org/abs/hep-ph/0012061] in 1865 and again in 1873, because it drops out of the equations. Gibbs and Heaviside later split Hamilton’s product [https://arxiv.org/abs/1509.00501] into a dot and a cross product. For the fields, the dot part stayed: it’s Gauss’s law and “no magnetic poles”.
+Why light doesn’t miss it. Zero-sequence current needs a neutral wire, and in empty space light has none. The only thing that would feed that scalar is charge that appears or vanishes [https://arxiv.org/abs/1609.00238], and nobody has seen that.
+Where it’s alive. Give light a neutral wire and the lengthwise wave comes back, and a weight with it: in a plasma, in a superconductor, and for the W and the Z. Their neutral is the 174 GeV bias. Of the W’s from top quarks, 69.3 ± 1.4 % [https://arxiv.org/abs/2005.03799] arrive in the lengthwise wave.
+The bias itself is four numbers, one quaternion. The scalar part is the 174 GeV level. The three vector parts are the lengthwise waves of W⁺, W⁻ and Z. So the accepted road to weight does run through a scalar part. Nobody calls it that.
+One count to get right: three phases give one common part and two that turn. A quaternion has one and three, so its picture is four wires, not three.
+## One scalar can’t be both the bias and gravity
+I tried it three ways, each in its best case first.
+Gravity as | What it gets right | Where it fails | 
+A sag of the 174 GeV bias near matter | The shape. Everything fed by the bias is pulled, and its clocks run slow. | The sag heals within 1.6 × 10⁻¹⁸ m, because the bias’s own ripple weighs 125 GeV. And it pulls on all of an electron’s weight, on 31 % of a proton’s [https://arxiv.org/abs/1708.02245] and not on light. | 
+A soft scalar that scales every weight | Everything falls alike | Light isn’t bent, and Mercury’s orbit turns the wrong way | 
+A scalar that slows the medium itself | Light’s bending and Mercury | Moving matter drags nothing along. And its waves would swell and shrink the same all round; the ones heard stretch one way and squeeze the other, by 10²³ to 1 [https://arxiv.org/abs/1811.00364]. | 
+What holds: gravity’s pull at rest is a common-mode scalar. It can’t be the only part, because matter that moves has to drag, the way a current makes a magnetic field. That takes more than one number at each point.
+## Where your mismatch could give a number
+Take the roots of the electron’s, the muon’s and the tau’s weights as the amplitudes of three phases. Then the common part and the turning part carry equal power: 50.0002 ± 0.0004 % is common. That’s Koide’s rule [https://arxiv.org/abs/hep-ph/0505220] in polyphase words, and it’s the first candidate of step 3. If there’s a reason for it, one weight in three no longer has to be told.
+Three things speak against it. The quarks miss it, with 45.6 and 39.3 % common. And it holds for the weights at rest only: read all three at one common rate and it’s 0.19 % off, so a reason has to say why light’s load drops out. As for luck, of a thousand such formulas with their number fixed beforehand, one would fit this well about one time in a hundred.
+Everything else on this page is consistency: known physics in circuit words. No number came out by itself.
+## Energy ledger
+Case | In | Stored | Out | 
+Electron at rest | 511.0 keV, paid by whatever made it | 511.0 keV, all of it in the capacitors. The gyrators hand it from one phase to the other and back. A positron at rest keeps it in the coils. | Nothing while it lasts | 
+The constant reactances themselves | What one phase hands over | Nothing | The same, to the other phase | 
+A wave at the rest beat meets 386 fm of the line | 1 | Nothing in the steady state | Half goes on, half comes back | 
+One join is put in by hand. The circuit’s joules count electrons, and the beat says how much energy each one has. One h for every beat ties the two together.
+## What this rests on
+Taken for granted: a small signal, no loss, the quantum rules as they are, and a wave along one line. All directions at once is a job for the SPICE bench.
+Borrowed: the electron’s equation from 1928. In quaternions with complex parts it’s Lanczos’s pair of 1929 [https://arxiv.org/abs/hep-ph/0112317], and his form carries two electrons at once.
+The opposite, tried: “One wire can’t carry it” gave way twice, and “A coil can’t be the electron’s weight” gave way with a spin part added. “One scalar can’t do both jobs” held in all three readings. It held the other way round too: the bias could make at most [https://arxiv.org/abs/1211.0281] 3 parts in 10¹⁷ of gravity’s stiffness.
+The question left: what in a material could be the second phase, a quarter turn behind the first, at every point?
+The sums are in the project files, ee-map/step1/weight_as_a_part.py and one_scalar_two_jobs.py. The audit thread is checking them now.

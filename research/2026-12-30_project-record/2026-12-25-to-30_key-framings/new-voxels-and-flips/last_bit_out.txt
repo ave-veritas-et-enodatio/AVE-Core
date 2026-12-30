@@ -1,0 +1,10 @@
+5651 corners, a seam's length in the middle 0.396 voxel distances; shorter than a tenth of that: 5.1 seams in 100, a hundredth: 0.58
+wire nowhere: corners with two ports that would rather stay in step 0.00 in 100 (1 kind), 0.00 (2), 0.00 (24); positron the other way 2.81, sharing by (+--) 0.27
+wire from 1 of the middle length down: corners with two ports that would rather stay in step 18.95 in 100 (1 kind), 12.79 (2), 3.47 (24); positron the other way 33.75, sharing by (+--) 31.30
+wire from 0.5 of the middle length down: corners with two ports that would rather stay in step 10.21 in 100 (1 kind), 6.28 (2), 1.70 (24); positron the other way 21.18, sharing by (+--) 16.55
+wire from 0.3 of the middle length down: corners with two ports that would rather stay in step 6.16 in 100 (1 kind), 4.00 (2), 1.11 (24); positron the other way 14.42, sharing by (+--) 10.18
+wire from 0.1 of the middle length down: corners with two ports that would rather stay in step 2.05 in 100 (1 kind), 1.40 (2), 0.51 (24); positron the other way 6.80, sharing by (+--) 3.49
+wire from 0.03 of the middle length down: corners with two ports that would rather stay in step 0.80 in 100 (1 kind), 0.62 (2), 0.09 (24); positron the other way 4.23, sharing by (+--) 1.36
+wire from 0.01 of the middle length down: corners with two ports that would rather stay in step 0.23 in 100 (1 kind), 0.11 (2), 0.00 (24); positron the other way 3.22, sharing by (+--) 0.53
+wire from 0.001 of the middle length down: corners with two ports that would rather stay in step 0.00 in 100 (1 kind), 0.00 (2), 0.00 (24); positron the other way 2.81, sharing by (+--) 0.27
+[2 s]

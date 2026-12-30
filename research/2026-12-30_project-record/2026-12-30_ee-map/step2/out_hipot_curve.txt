@@ -1,0 +1,32 @@
+C10                               1.397 MV   2.949e-23 A  off  -0.30 +-  0.15 %  nucleus
+O14                              2.3202 MV   3.735e-22 A  off  -0.08 +-  0.11 %  nucleus
+Mg22                             3.6135 MV   3.415e-21 A  off  -0.30 +-  0.24 %  nucleus
+Ar34                             4.9533 MV   1.659e-20 A  off  +0.10 +-  0.28 %  nucleus
+Ca38                             6.1011 MV   4.688e-20 A  off  -0.25 +-  0.24 %  nucleus
+Al26m                            3.7217 MV   3.964e-21 A  off  -0.13 +-  0.04 %  nucleus
+Cl34                             4.9807 MV   1.703e-20 A  off  -0.06 +-  0.07 %  nucleus
+K38m                             5.5332 MV   2.881e-20 A  off  -0.09 +-  0.07 %  nucleus
+Sc42                             5.9153 MV   4.021e-20 A  off  -0.12 +-  0.08 %  nucleus
+V46                              6.5415 MV   6.647e-20 A  off  -0.17 +-  0.07 %  nucleus
+Mn50                             7.1235 MV   1.019e-19 A  off  -0.08 +-  0.07 %  nucleus
+Co54                             7.7334 MV   1.537e-19 A  off  -0.03 +-  0.09 %  nucleus
+Ga62                             8.6701 MV   2.721e-19 A  off  -0.09 +-  0.22 %  nucleus
+Rb74                             9.9058 MV   5.289e-19 A  off  -0.23 +-  0.36 %  nucleus
+neutron                          1.2933 MV   2.013e-23 A  off  +0.05 +-  0.18 %  sharp
+pion to pion0                    4.5936 MV   1.134e-20 A  off  -0.27 +-  0.58 %  sharp
+kaon to pion                      358.7 MV   3.242e-11 A  off  -1.78 +-  0.62 %  miss
+muon                             105.15 MV   7.145e-14 A  off  +0.00 +-  0.00 %  sets
+tau to electron                  1776.4 MV   9.873e-08 A  off  +0.38 +-  0.28 %  sharp
+tau to muon                      1671.3 MV   7.281e-08 A  off  +0.43 +-  0.29 %  sharp
+top                           1.726e+05 MV   4.151e+04 A  off  +7.69 +- 12.91 %  rough
+Lambda to proton, electron       177.41 MV   1.056e-12 A  off  +8.08 +-  5.71 %  rough
+Sigma- to neutron, electron      257.88 MV   7.055e-12 A  off +11.28 +-  6.72 %  rough
+Xi- to Lambda, electron          206.03 MV   2.418e-12 A  off +17.20 +-  8.73 %  rough
+D0 (charm) to an electron          1500 MV   2.770e-08 A  off -34.39 +- 22.96 %  rough
+D+ (charm) to an electron          1500 MV   2.720e-08 A  off -35.57 +- 22.56 %  rough
+B0 (bottom) to an electron         4650 MV   1.079e-05 A  off -10.92 +-  9.24 %  rough
+B+ (bottom) to an electron         4650 MV   1.060e-05 A  off -12.49 +-  9.04 %  rough
+SLOPE: 1 to 10 MV 5.0000 ; 100 MV to 1 GV 5.0000 ; 1 to 10 GV 5.004 ; 20 to 40 GV 5.18 ; 60 to 100 GV 11.6 ; 200 to 300 GV 3.15
+SPAN: 27.3 decades of current over 5.1 decades of voltage
+checks: slope 5 at the low end True, near 3 well above the corner True, every sharp one inside 1 % True, the kaons outside True
+4 of 4 checks hold

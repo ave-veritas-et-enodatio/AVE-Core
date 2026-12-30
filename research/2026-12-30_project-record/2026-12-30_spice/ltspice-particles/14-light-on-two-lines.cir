@@ -1,0 +1,44 @@
+* 14-light-on-two-lines.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* 14-light-on-two-lines.asc
+V1 N001 0 AC {2*sqrt(Zb)}
+Rb N001 sb {Zb}
+Rw 0 sw {Zw}
+X1 sw sb N002 N003 TWIN40
+X2 N002 N003 fw fb TWIN40
+VW fw N004 0
+VB fb N005 0
+X3 N004 N005 TWINLOAD
+VG1 N006 0 AC {2*sqrt(Zb)}
+RGb N006 tb {Zb}
+RGw 0 tw {Zw}
+XG1 tw tb N007 N008 EARTHED40 stray=1
+XG2 N007 N008 gw gb EARTHED40 stray=1
+VGW gw N009 0
+VGB gb N010 0
+XG3 N009 N010 EARTHLOAD stray=1
+I1 ww 0 AC 1
+C1 ww 0 {Ts/Zw}
+L1 ww 0 {Lmid} Rser=1u Rpar=1e15
+I2 zw 0 AC 1
+C2 zw 0 {Ts/Zw}
+L2 zw zb {Lmid} Rser=1u Rpar=1e15
+C3 zb 0 {Ts/Zb}
+R2 zb 0 1e12
+I3 ew 0 AC 1
+C4 ew 0 {Ts/Zw}
+L3 ew eb {Lmid} Rser=1u Rpar=1e15
+C5 eb 0 {Ts/Zb}
+L4 eb 0 {Lmid} Rser=1u Rpar=1e15
+.include vacuum.lib
+.include particle-light.txt
+.param weightW=80.3625 weightZ=91.1879 bias=174.1036   ; GeV, the three measured numbers of this sheet. One hertz here is one GeV
+.param Zw={2*Zown*(weightW/bias)**2} Zb={2*Zown*((weightZ/bias)**2-(weightW/bias)**2)}   ; ohms of line w and line b: 1751 and 503
+.param Ts={1/(8*TwoPi*weightZ)}                        ; time over one stretch, an eighth of the Z's width: 2.7e-19 m
+.param Lmid={2*Zown/(TwoPi*TwoPi*bias*bias*Ts)}   ; the coil in the middle. Only the bias is in it
+.ac lin 1991 1 200
+.options meascplxfmt=cartesian
+.meas ac goes_on_45 FIND re(V(fw)*conj(I(VW))+V(fb)*conj(I(VB))) AT=45
+.meas ac goes_on_114 FIND re(V(fw)*conj(I(VW))+V(fb)*conj(I(VB))) AT=114
+.meas ac same_volts_45 FIND mag(V(fw)/V(fb)) AT=45
+.meas ac earthed_5 FIND re(V(gw)*conj(I(VGW))+V(gb)*conj(I(VGB))) AT=5
+.end

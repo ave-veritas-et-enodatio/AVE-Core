@@ -1,0 +1,6 @@
+14 1.5 1 fastest 0.1505 at 0.65 growing 5 found 40 reach 2.14 n=7064 1s mirrors small frame
+14 1.5 2 fastest 0.2145 at 0.56 growing 5 found 40 reach 2.18 n=7064 1s mirrors small frame
+17 1.5 1 fastest 0.2405 at 0.45 growing 6 found 40 reach 1.68 n=12671 3s mirrors small frame
+17 1.5 2 fastest 0.2484 at 0.44 growing 7 found 40 reach 1.69 n=12671 4s mirrors small frame
+20 1.5 1 fastest 0.2283 at 0.27 growing 8 found 40 reach 1.30 n=20621 8s mirrors small frame
+20 1.5 2 fastest 0.2295 at 0.26 growing 8 found 40 reach 1.29 n=20621 8s mirrors small frame

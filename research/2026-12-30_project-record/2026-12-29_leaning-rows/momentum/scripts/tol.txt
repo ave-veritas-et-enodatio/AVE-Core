@@ -1,0 +1,25 @@
+tilt left inside 0.02: inertia -0.0002 +- 0.0000, that is -0.01 times the tilt; single push 0.008
+tilt left inside 0.05: inertia -0.0015 +- 0.0002, that is -0.03 times the tilt; single push 0.021
+tilt left inside 0.10: inertia -0.0058 +- 0.0006, that is -0.06 times the tilt; single push 0.043
+tilt left inside 0.20: inertia -0.0225 +- 0.0022, that is -0.11 times the tilt; single push 0.087
+tilt left inside 0.50: inertia -0.1411 +- 0.0109, that is -0.28 times the tilt; single push 0.220
+tilt left inside 1.00: inertia -0.5541 +- 0.0444, that is -0.55 times the tilt; single push 0.445
+nearest neighbors, tilt left inside 0.20: inertia +0.175 +- 0.007, single push 0.180
+nearest neighbors, tilt left inside 0.30: inertia +0.105 +- 0.005, single push 0.162
+nearest neighbors, tilt left inside 0.40: inertia +0.028 +- 0.003, single push 0.145
+nearest neighbors, tilt left inside 0.50: inertia -0.055 +- 0.003, single push 0.128
+nearest neighbors, tilt left inside 0.60: inertia -0.144 +- 0.004, single push 0.113
+links miss 0.05 of the shortest lost waves: inertia +0.0023, that is +0.92 times the square; single push 0.024
+links miss 0.10 of the shortest lost waves: inertia +0.0066, that is +0.66 times the square; single push 0.040
+links miss 0.20 of the shortest lost waves: inertia +0.0154, that is +0.39 times the square; single push 0.057
+hbar/(c s) = 3.52e-12 kg = 2.1e+15 protons; hbar c/s = 3.16e+05 J
+|m| = 0.16: from rest to 370 km/s a lost wave shifts by 1.2e-07 c/s, 2.6e+08 times the proton's own beat of 4.75e-16; 2e19 years become 305 years
+|m| = 0.30: from rest to 370 km/s a lost wave shifts by 2.3e-07 c/s, 4.8e+08 times the proton's own beat of 4.75e-16; 2e19 years become 86.6 years
+|m| = 0.70: from rest to 370 km/s a lost wave shifts by 5.3e-07 c/s, 1.1e+09 times the proton's own beat of 4.75e-16; 2e19 years become 15.9 years
+|m| = 0.99: from rest to 370 km/s a lost wave shifts by 7.5e-07 c/s, 1.6e+09 times the proton's own beat of 4.75e-16; 2e19 years become 7.95 years
+lost waves up to 1.5 per part, error 1e-09: links reach about 11 parts
+lost waves up to 1.5 per part, error 1e-10: links reach about 13 parts
+lost waves up to 2.0 per part, error 1e-09: links reach about 16 parts
+lost waves up to 2.0 per part, error 1e-10: links reach about 18 parts
+lost waves up to 2.5 per part, error 1e-09: links reach about 29 parts
+lost waves up to 2.5 per part, error 1e-10: links reach about 33 parts

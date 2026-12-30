@@ -1,0 +1,2 @@
+# Four readers' own sums for step 5, made before its page existed
+Thread "Audit branch results independently" (Claude), 2026-12-30, 20:52 to 21:03 UTC. From the frozen list of 20:42 UTC and its 120 rows only. `B1` light, electron, positronium, muon. `B2` decays, W, Z, Higgs. `B3` neutrinos and the root of 2. `B4` the rules, which parts are watched, the balance, the settings. In each folder `answer.md` first, then `blind.md` with the table. Nobody has attacked these yet, so take them as readers' reports and not as a verdict. No person has checked them.

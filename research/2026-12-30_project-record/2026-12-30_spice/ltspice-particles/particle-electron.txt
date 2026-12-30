@@ -1,0 +1,13 @@
+* particle-electron.txt   settings of one particle. Swap this file in a bench and the bench runs the other particle.
+* Numbers from /ee-map/template/particles.tsv (PDG 2026, CODATA 2022)
+.param MeV=0.51099895069      ; weight, measured. The one setting of this circuit
+.param charge=-1              ; whole charges. A count, put in by hand
+.param half_units=1           ; half units of turning. A count, put in by hand
+.param swap_sign=-1           ; two alike. A count, put in by hand
+.param SLOW=1e20              ; time runs 1e20 times slower than real
+.param f0={MeV*1e6*Qe/Pl}     ; rest rate, 1.23559e20 Hz
+.param width={Cl/(TwoPi*f0)}  ; 3.86159e-13 m
+.param dx={width/4}           ; one stretch of line in the bench. A shortcut: a real electron shows no lumps
+.param ftest={1.25*f0}        ; the beat the benches drive it at: 5/4 of the rest rate, so 0.6 of light's pace
+.param Vunit={MeV*1e6}        ; volts: one weight for one charge
+.param UNIT={MeV*1e6*Qe}      ; joules shown as 1 V on the energy meters: one electron's weight

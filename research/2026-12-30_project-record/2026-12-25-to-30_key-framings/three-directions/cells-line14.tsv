@@ -1,0 +1,9 @@
+line	kind	mark	reason	source
+14	smooth	in	Its law is written for three directions and time. Nothing in it picks three	textbook; gr-qc/9702052 gives a reason why observers find three (orbits and atoms), no mechanism
+14	ours	hand	Four voxels at each corner make it three-dimensional at each corner, and that isn't enough. Left to swap neighbors for free it crumples into a ball. It stays laid out for a while if each voxel wants some 14 neighbors, and longer if crooked walls cost something, too (own dice, up to 8,192 voxels, checked at 13:13 UTC on December 28). That any setting holds it for good isn't shown, so "open" would be just as fair. A rule in time that nothing splits off does it in print for equal blocks, as a whole history	result.md and scripts/nets_out.txt; hep-lat/9712011; hep-th/0505154; 1307.5469
+14	rows	in	The rows are laid out in three directions from the start, and they keep their neighbors	by construction
+14	flashes	in	In the versions on the map the flashes are scattered over a space that's given. Left to themselves most of them lie in three layers and are no space at all, and what's in print to weigh that down takes the number of directions as an input	arXiv 2405.14059, 2209.00327
+14	readings	hand	Six links to a point give three directions nearly, on 100 to 280 points. Another model falls apart into cubes. One reads the number of directions off a state that has it already	arXiv 1901.09870, 1506.07588, 2512.17676, 1606.08444
+14	links	hand	One direction comes out of the links, the depth. The others are there from the start, on the edge	as for line 3 of links on the map; 1606.08444
+14	strings	hand	Nine directions go in, and six are rolled up by choice. In one matrix model three of nine begin to grow, with two extra terms (April 2026)	arXiv 2604.19836
+14	liquid	in	Its vessel, or the room it flows in, has them	by construction

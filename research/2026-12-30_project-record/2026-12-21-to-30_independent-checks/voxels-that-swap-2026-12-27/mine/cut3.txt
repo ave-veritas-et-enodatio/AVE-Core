@@ -1,0 +1,25 @@
+new_voxel corners - one corner - second sort alike | sort 2 alone 60 of 60 alike | two at once: 163 of 163 where they never share a new corner, 137 of 137 where they do
+new_voxel corners - one corner - second sort other way | sort 2 alone 24 of 60 alike | two at once: 101 of 163 where they never share a new corner, 64 of 137 where they do
+new_voxel corners - one corner + second sort alike | sort 2 alone 60 of 60 alike | two at once: 122 of 163 where they never share a new corner, 91 of 137 where they do
+new_voxel corners - one corner + second sort other way | sort 2 alone 24 of 60 alike | two at once: 86 of 163 where they never share a new corner, 70 of 137 where they do
+new_voxel corners + one corner - second sort alike | None
+new_voxel corners + one corner - second sort other way | None
+new_voxel corners + one corner + second sort alike | None
+new_voxel corners + one corner + second sort other way | None
+swap corners - one corner - second sort alike | sort 2 alone 54 of 54 alike | two at once: 166 of 166 where they never share a new corner, 134 of 134 where they do
+swap corners - one corner - second sort other way | sort 2 alone 24 of 54 alike | two at once: 84 of 166 where they never share a new corner, 60 of 134 where they do
+swap corners - one corner + second sort alike | sort 2 alone 54 of 54 alike | two at once: 149 of 166 where they never share a new corner, 84 of 134 where they do
+swap corners - one corner + second sort other way | sort 2 alone 24 of 54 alike | two at once: 85 of 166 where they never share a new corner, 48 of 134 where they do
+swap corners + one corner - second sort alike | None
+swap corners + one corner - second sort other way | None
+swap corners + one corner + second sort alike | None
+swap corners + one corner + second sort other way | None
+old and new corner may differ in c (a = -):
+   new_voxel old c - new c - sort 2 alone 60 of 60 alike | two at once: 163 of 163 where they never share a new corner, 137 of 137 where they do
+   new_voxel old c - new c + sort 2 alone 60 of 60 alike | two at once: 163 of 163 where they never share a new corner, 91 of 137 where they do
+   new_voxel old c + new c - sort 2 alone 60 of 60 alike | two at once: 122 of 163 where they never share a new corner, 67 of 137 where they do
+   new_voxel old c + new c + sort 2 alone 60 of 60 alike | two at once: 122 of 163 where they never share a new corner, 91 of 137 where they do
+   swap old c - new c - sort 2 alone 54 of 54 alike | two at once: 166 of 166 where they never share a new corner, 134 of 134 where they do
+   swap old c - new c + sort 2 alone 54 of 54 alike | two at once: 166 of 166 where they never share a new corner, 80 of 134 where they do
+   swap old c + new c - sort 2 alone 54 of 54 alike | two at once: 149 of 166 where they never share a new corner, 92 of 134 where they do
+   swap old c + new c + sort 2 alone 54 of 54 alike | two at once: 149 of 166 where they never share a new corner, 84 of 134 where they do

@@ -1,0 +1,14 @@
+chances across one mirror, 300 waves of all lengths: lowest number over the largest one (nought but for rounding = sound)
+   a fold every 1 layers, mirror in a fold:            lowest -7.4e-16, not its own mirror by 3e-16
+   a fold every 2 layers, mirror in a fold:            lowest -7.1e-16, not its own mirror by 7e-16
+   a fold every 3 layers, mirror in a fold:            lowest -6.2e-16, not its own mirror by 7e-16
+   a fold every 5 layers, mirror in a fold:            lowest -6.7e-16, not its own mirror by 5e-16
+   a fold every 8 layers, mirror in a fold:            lowest -8.9e-16, not its own mirror by 8e-16
+   24 links alike, 24 layers, mirror between two layers: lowest -1.0e+00; waves with a number under nought: 300 of 300; not its own mirror by 6e-16
+   the same for long waves (126 layers a wave): lowest -0.02 to -0.02
+pace less 1, times L, over (wave number x link)^2: along an edge, a face, the body. By hand for plain waves: -0.0417 -0.0469 -0.0486
+   L =  1: plain -0.0416 -0.0469 -0.0486   electron -0.1556 -0.1763 -0.1833
+   L =  2: plain -0.0416 -0.0468 -0.0486   electron -0.2140 -0.2347 -0.2416
+   L =  3: plain -0.0416 -0.0468 -0.0486   electron -0.2289 -0.2496 -0.2565
+   L =  6: plain -0.0416 -0.0468 -0.0485   electron -0.2348 -0.2554 -0.2623
+   L = 12: plain -0.0416 -0.0468 -0.0485   electron -0.2360 -0.2563 -0.2632

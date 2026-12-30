@@ -1,0 +1,15 @@
+shells R=8: 0.364 0.443 0.534, middle 0.441
+shells R=10: 0.609 0.614 0.589, middle 0.603
+shells R=12: 0.256 0.302 0.426, middle 0.321
+shells R=14: 0.476 0.461 0.426, middle 0.454
+shells R=17: 0.454 0.459 0.443, middle 0.452
+shells R=20: 0.369 0.401 0.390, middle 0.387
+shells R=24: 0.383 0.370 0.308, middle 0.352
+shells R=28: 0.316 0.227 0.254, middle 0.263
+shells R=34: 0.316 0.296 0.215, middle 0.272
+shells R=42: 0.242 0.245 0.332, middle 0.270
+shells R=50: 0.265 0.320 0.217, middle 0.264
+shells R=60: 0.219 0.286 0.187, middle 0.227
+shells R=70: 0.223 0.296 0.190, middle 0.232
+shells R=100: 0.142 0.236 0.277, middle 0.210
+shells R=200: 0.241 0.163 0.226, middle 0.207

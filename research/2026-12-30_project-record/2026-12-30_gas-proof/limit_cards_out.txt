@@ -1,0 +1,12 @@
+18 boxes sit in the bulk: {'FOR SOME': 2, 'PROVED': 2, 'ARGUED': 2, 'FIRST STEP': 4, 'UNSEEN': 3, 'FAILS': 1, 'COMPUTED': 2, 'TOLD': 2}
+by kind: {'ours': {'FOR SOME': 2, 'UNSEEN': 3, 'TOLD': 1}, 'rows': {'PROVED': 2, 'FIRST STEP': 1, 'ARGUED': 1, 'COMPUTED': 2, 'TOLD': 1}, 'links': {'ARGUED': 1, 'FAILS': 1, 'FIRST STEP': 1}, 'links_on': {'FIRST STEP': 1}, 'readings': {'FIRST STEP': 1}}
+14 boxes claim that something grows (the map says "comes out" or "half"), 3 of them were never opened here, so 11 were judged
+  PROVED     2 [(2, 'rows'), (7, 'rows')]
+  FOR SOME   2 [(2, 'ours'), (3, 'ours')]
+  FIRST STEP 3 [(3, 'rows'), (9, 'links_on'), (9, 'links')]
+  COMPUTED   2 [(8, 'rows'), (12, 'rows')]
+  ARGUED     2 [(2, 'links'), (5, 'rows')]
+  PROVED means growth for light on rows only. The free electron is algebra on a law that is told.
+  never opened here [(6, 'ours'), (7, 'ours'), (12, 'ours')]
+the other 4 are told or fail, says the map: [(6, 'links', 'fails'), (9, 'ours', 'put in'), (9, 'readings', 'put in'), (14, 'rows', 'put in')]
+THE COUNT MEASURES HOW FAR MATHEMATICS IS, NOT HOW GOOD A KIND IS. Water would score nought for its flow, too.

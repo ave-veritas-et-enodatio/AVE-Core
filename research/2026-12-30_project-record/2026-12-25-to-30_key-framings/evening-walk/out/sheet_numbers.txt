@@ -1,0 +1,75 @@
+== voxel
+beat at the widest voxel                                                       903.3 J
+same in volts for one charge                                               5.638e+21 V
+cutoff 2c/s as energy of a light quantum                                   1.128e+22 eV
+cutoff over 2.5 PeV light                                                   4.51e+06 
+Z0                                                                             376.7 ohm
+h/e^2 over Z0                                                                  68.52 
+== one charge held on one voxel
+field energy outside one voxel width                                           3.296 J
+in electron weights                                                        4.026e+13 
+at 8.9e-31 m, one beat                                                     3.552e+04 J
+541 J in beats there                                                         0.01523 
+0.013 beats at the widest voxel                                                11.74 J
+3.7e6 J over 541 J, against 96 squared                                        0.7421 
+3.7e6 J over 541 J, against 122 squared                                       0.4595 
+== crossing
+voxels in light, 13.8 billion light-years                                   3.73e+54 
+voxels in light, radius 46.5 billion ly                                    1.257e+55 
+voxels in electron wave                                                    1.103e+16 
+loss per voxel if under one half is lost over 13.8 Gly                     1.858e-55 
+Crab 2.3 PeV: gamma                                                        4.501e+09 
+  life in its own light (112 uG)                                               158.6 days
+  path                                                                     4.109e+15 m
+  voxels crossed                                                           1.174e+44 
+  gyroradius                                                                6.85e+14 m
+  squeezed wave                                                            8.579e-23 m
+2 PeV squeezed wave                                                        9.866e-23 m
+cosmic electron 1 TeV: life                                                3.531e+05 yr
+  voxels crossed                                                           9.546e+49 
+== top speed, LEP
+gamma                                                                      2.045e+05 
+short of light, 1/(2 gamma^2)                                              1.196e-11 
+squeezed wave                                                              1.888e-18 m
+in widest voxels                                                           5.395e+10 
+loss per lap (bend radius 3026 m)                                              3.486 GeV
+gamma where the wave is one widest voxel                                   1.103e+16 
+  energy                                                                   5.638e+21 eV
+weight in beats at widest voxel (pace error with tie: half of it)          9.064e-17 
+  half of it                                                               4.532e-17 
+== shaking an electron
+Larmor power at 1e20 m/s2                                                  5.708e-14 W
+== handoff
+even reflection per voxel = weight in beats                                9.064e-17 
+voxels to turn a slow wave round                                           1.103e+16 
+== offset
+Earth: GM/rc2                                                              6.961e-10 
+Sun: GM/rc2                                                                2.123e-06 
+white dwarf 0.6 Msun 8800 km: GM/rc2                                       0.0001007 
+Crab pulsar 1.4 Msun 12 km: GM/rc2                                            0.1723 
+  clock rate                                                                  0.8096 
+Crab nebula 6 Msun, 1.7 pc: GM/rc2                                         1.689e-13 
+light slowed at the Sun's edge, 2u                                         4.245e-06 
+== fields against the pair level
+pair level, electric                                                       1.323e+18 V/m
+same for a magnet                                                          4.414e+09 T
+books' yield field sqrt(alpha) E_S                                          1.13e+17 V/m
+  as a magnet                                                              3.771e+08 T
+Crab surface, equator 3.8e8 T share                                          0.08609 
+Crab nebula 1.1e-8 T share                                                 2.492e-18 
+magnetar 4U 0142+61 1.3e10 T share                                             2.945 
+Crab surface as a field                                                    1.139e+17 V/m
+light slowed there, 7/90 and 4/90 alpha/pi b^2                             1.339e-06 
+                                                                           7.651e-07 
+field at the pulsar's light cylinder                                           162.2 T
+laser 7.7e21 W/cm2 field                                                   2.409e+14 V/m
+  share                                                                     0.000182 
+laser 1e23 W/cm2 field                                                      8.68e+14 V/m
+  share                                                                     0.000656 
+hydrogen atom, share                                                       3.886e-07 
+uranium: Z/137                                                                0.6714 
+uranium against 173                                                           0.5318 
+push as wide as a voxel: hbar c/(e s^2)                                    1.611e+50 V/m
+== Crab energy
+I Omega Omegadot                                                            4.45e+31 W
+light 1.3e31 W share of 4.5e31                                                0.2889 

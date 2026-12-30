@@ -1,0 +1,7 @@
+(1) a mark that changes as the wave H  : levels at k and k+Q differ by 0.80 steps at least, of three waves: none
+(1) a mark that changes as the wave N  : levels at k and k+Q differ by 0.59 steps at least, of three waves: none
+(1) a mark that changes as the wave N' : levels at k and k+Q differ by 0.76 steps at least, of three waves: none
+(1) a mark that changes as the wave P  : levels at k and k+Q differ by 0.74 steps at least, of three waves: none
+(1) a mark that changes as the wave any: levels at k and k+Q differ by 0.62 steps at least, of three waves: none
+(2) at the balance: the spread mark and the table commute to 3e-16 ; at rest it is the hand: True ; its values run from -0.977 to 0.977
+    off the balance by 0.1 of a step they miss by 0.191

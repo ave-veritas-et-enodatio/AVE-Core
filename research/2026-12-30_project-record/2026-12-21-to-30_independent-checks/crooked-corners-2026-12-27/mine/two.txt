@@ -1,0 +1,5 @@
+fell 16 1 seam 145 step 92.3 corners 7 2 both turned cost, by size [0.1929 0.183 ] 18 s
+fell 16 1 seam 97 step 52.6 corners 98 96 both turned cost, by size [0.746 0.325] 36 s
+fell 16 1 seam 186 step 34.1 corners 47 48 both turned cost, by size [0.6035 0.2501] 51 s
+fell 16 1 seam 88 step 32.7 corners 98 94 both turned cost, by size [0.708  0.3396] 71 s
+fell 16 1 seam 101 step 29.8 corners 96 94 both turned cost, by size [0.7007 0.3503] 90 s

@@ -1,0 +1,16 @@
+{'voxels': 15, 'corners': 6.0, 'seams_ok': True, 'euler': 0, 'balls': True, 'neighbors': [14], 'steps': [1, 2, 3, 4, 5, 6, 7], 'sides': {4: 0.4286, 6: 0.5714}, 'way': 0.933, 'far': 1, 'price_g1': 0.0, 'price_b1': 6.867549}
+{'voxels': 16, 'corners': 6.0, 'seams_ok': True, 'euler': 0, 'balls': True, 'neighbors': [14], 'steps': [1, 2, 3, 4, 5, 6, 7], 'sides': {4: 0.4286, 6: 0.5714}, 'way': 1.0, 'far': 2, 'price_g1': 0.0, 'price_b1': 6.867549}
+{'voxels': 20, 'corners': 6.0, 'seams_ok': True, 'euler': 0, 'balls': True, 'neighbors': [14], 'steps': [1, 2, 3, 4, 5, 6, 7], 'sides': {4: 0.4286, 6: 0.5714}, 'way': 1.2, 'far': 2, 'price_g1': 0.0, 'price_b1': 6.867549}
+{'voxels': 54, 'corners': 6.0, 'seams_ok': True, 'euler': 0, 'balls': True, 'neighbors': [14], 'steps': [1, 2, 3, 4, 5, 6, 7], 'sides': {4: 0.4286, 6: 0.5714}, 'way': 2.37, 'far': 4, 'price_g1': 0.0, 'price_b1': 6.867549}
+{'voxels': 128, 'corners': 6.0, 'seams_ok': True, 'euler': 0, 'balls': True, 'neighbors': [14], 'steps': [1, 2, 3, 4, 5, 6, 7], 'sides': {4: 0.4286, 6: 0.5714}, 'way': 5.0, 'far': 10, 'price_g1': 0.0, 'price_b1': 6.867549}
+{'voxels': 250, 'corners': 6.0, 'seams_ok': True, 'euler': 0, 'balls': True, 'neighbors': [14], 'steps': [1, 2, 3, 4, 5, 6, 7], 'sides': {4: 0.4286, 6: 0.5714}, 'way': 9.36, 'far': 18, 'price_g1': 0.0, 'price_b1': 6.867549}
+{'voxels': 432, 'corners': 6.0, 'seams_ok': True, 'euler': 0, 'balls': True, 'neighbors': [14], 'steps': [1, 2, 3, 4, 5, 6, 7], 'sides': {4: 0.4286, 6: 0.5714}, 'way': 15.859, 'far': 31, 'price_g1': 0.0, 'price_b1': 6.867549}
+{'voxels': 1024, 'corners': 6.0, 'seams_ok': True, 'euler': 0, 'balls': True, 'neighbors': [14], 'steps': [1, 2, 3, 4, 5, 6, 7], 'sides': {4: 0.4286, 6: 0.5714}, 'way': 37.0, 'far': 74, 'price_g1': 0.0, 'price_b1': 6.867549}
+{'voxels': 2000, 'corners': 6.0, 'seams_ok': True, 'euler': 0, 'balls': True, 'neighbors': [14], 'steps': [1, 2, 3, 4, 5, 6, 7], 'sides': {4: 0.4286, 6: 0.5714}, 'way': 71.858, 'far': 143, 'price_g1': 0.0, 'price_b1': 6.867549}
+12 neighbors [11] seams ok False balls False steps [1, 2, 3, 4, 5, 6]
+13 neighbors [12] seams ok False balls False steps [1, 2, 3, 4, 5, 6]
+14 neighbors [13] seams ok True balls False steps [1, 2, 3, 4, 5, 6, 7]
+Kelvin L=4 {'voxels': 128, 'corners': 6.0, 'seams_ok': True, 'euler': 0, 'balls': True, 'neighbors': [14], 'steps': [1, 2, 6, 7, 8, 9, 23, 24, 25, 31, 32, 33, 39, 41], 'sides': {4: 0.4286, 6: 0.5714}, 'way': 2.469, 'far': 4, 'price_g1': 0.0, 'price_b1': 6.867549}
+Kelvin L=6 {'voxels': 432, 'corners': 6.0, 'seams_ok': True, 'euler': 0, 'balls': True, 'neighbors': [14], 'steps': [1, 2, 10, 11, 12, 13, 59, 60, 61, 71, 72, 73, 83, 85], 'sides': {4: 0.4286, 6: 0.5714}, 'way': 3.729, 'far': 6, 'price_g1': 0.0, 'price_b1': 6.867549}
+Kelvin L=8 {'voxels': 1024, 'corners': 6.0, 'seams_ok': True, 'euler': 0, 'balls': True, 'neighbors': [14], 'steps': [1, 2, 14, 15, 16, 17, 111, 112, 113, 127, 128, 129, 143, 145], 'sides': {4: 0.4286, 6: 0.5714}, 'way': 4.984, 'far': 8, 'price_g1': 0.0, 'price_b1': 6.867549}
+shortest ways round that never use the length of the ring: [(3, (-2, -1, 1)), (3, (-2, 1, 0)), (3, (0, -2, 1)), (3, (0, 2, -1)), (3, (2, -1, 0)), (3, (2, 1, -1)), (5, (-4, 0, 1)), (5, (-2, -3, 2))]

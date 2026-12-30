@@ -1,0 +1,41 @@
+A. LIGHT'S LINE IN SMOOTH SPACE: the weight function B with B = 1 at rest, followed up to the rate where nothing is left to put in by hand
+   strength 0.5000: never starts; at a top rate 1e18 times the weight, 1.05e-05 of the weight still has to be put in by hand
+   strength 1.0000: never starts; at a top rate 1e18 times the weight, 1.15e-14 of the weight still has to be put in by hand
+   strength 1.0472: never starts; at a top rate 1e18 times the weight, 2.25e-17 of the weight still has to be put in by hand
+   strength 1.0600: starts by itself, top rate / weight = 3.94e+11   (rule of thumb exp(pi/sqrt(a/ac - 1))/4 = 5.46e+11)
+   strength 1.0800: starts by itself, top rate / weight = 9.28e+06   (rule of thumb exp(pi/sqrt(a/ac - 1))/4 = 1.28e+07)
+   strength 1.1000: starts by itself, top rate / weight = 2.17e+05   (rule of thumb exp(pi/sqrt(a/ac - 1))/4 = 2.98e+05)
+   strength 1.2000: starts by itself, top rate / weight = 697   (rule of thumb exp(pi/sqrt(a/ac - 1))/4 = 933)
+   strength 1.5000: starts by itself, top rate / weight = 23.5   (rule of thumb exp(pi/sqrt(a/ac - 1))/4 = 29.7)
+   strength 2.0000: starts by itself, top rate / weight = 5.68   (rule of thumb exp(pi/sqrt(a/ac - 1))/4 = 6.73)
+   threshold pi/3 = 1.0472
+B. LIGHT'S LOOP GAIN = strength / threshold: electron's rate 0.70 %, the Z's 0.75 %, a voxel's (1e-31 m) 0.87 %. It climbs the wrong way, up with the rate
+   what light's load does do: from a voxel's rate down it adds 14 % of the finished weight (strength held at 1/137)
+   on a net with whole charges the threshold is 1/(4 pi 1.011) = 0.0787 = 1/12.7; at a voxel's rate light is 8.7 times below it
+   to get there takes 16 more kinds of charged particle as heavy as 1 TeV, and then the weight would be a voxel's own unless the strength sits right on the edge
+   on the edge: for top rate / weight = 3.9e+18 the strength has to sit within 0.51 % above the threshold
+C. COLOR'S LINE: loop gain (4/3 x strength / (pi/3)) from 0.1180 at the Z, four loops, down
+   at 1.27 GeV: strength 0.386, loop gain 0.49
+   at 1.00 GeV: strength 0.473, loop gain 0.60
+   at 0.90 GeV: strength 0.529, loop gain 0.67
+   at 0.80 GeV: strength 0.617, loop gain 0.79
+   at 0.70 GeV: strength 0.788, loop gain 1.00
+   at 0.65 GeV: strength 0.975, loop gain 1.24
+   at 0.60 GeV: strength 1.638, loop gain 2.09
+   gain one at 0.60 GeV with 2 loops
+   gain one at 0.66 GeV with 3 loops
+   gain one at 0.70 GeV with 4 loops
+   the proton weighs 0.938 GeV. Nobody types in a small number: 0.118 at 91 GeV turns into 0.7 GeV by itself
+D. WHERE NO THRESHOLD IS NEEDED: a sea with a surface (a superconductor). gap = 2 x top x exp(-1/strength)
+   from the bias, 174 GeV     the electron's weight takes a strength of 0.0744 only
+   from a voxel's own rate    the electron's weight takes a strength of 0.0230 only
+   price: the surface sits at a wave number of its own, so the lowest state would never be at rest, and the sea picks a state of rest
+   a strong magnet does it too: weight = about sqrt(eB) x exp(-(pi/2) sqrt(pi/(2 strength))) = sqrt(eB) x 9.8e-11, and it picks a direction
+E. WHAT ELSE WOULD RING: the electron's own "pion" (a wave of the tie's phase) and a ripple at twice the weight, 1.022 MeV
+   loads up to 1 GeV    its size f = 0.31 MeV, pull on electrons g = 1.67, moves the electron's magnet by 1.8e-02, 2e+10 times what the readings leave (1e-12)
+   loads up to 1 TeV    its size f = 0.43 MeV, pull on electrons g = 1.19, moves the electron's magnet by 8.9e-03, 9e+09 times what the readings leave (1e-12)
+   loads up to a voxel  its size f = 0.75 MeV, pull on electrons g = 0.68, moves the electron's magnet by 3.0e-03, 3e+09 times what the readings leave (1e-12)
+   the largest pull the magnet leaves for a weightless one: g = 1.3e-05
+   color's line DOES have such a wave: the pion, 135 MeV, f = 92 MeV
+F. COLOR IN THE BIAS'S PLACE: W of some 30 MeV (0901.3958) against 80,360: 2679 times too light
+   color's line scaled up to do the bias's job would ripple at 1.1 to 1.5 TeV (0.4 to 0.55 GeV x 246 GeV / 92 MeV); the ripple is at 0.125

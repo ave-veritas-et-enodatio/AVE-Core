@@ -1,0 +1,2 @@
+zero moved by 0.09 beat (all known noise): 1 beats 3.3e-02, 10 beats 1.6e-02, 30 beats 4.4e-05, 60 beats 2.1e-07, 100 beats 1.9e-08, 200 beats 1.5e-10
+zero moved by 0.8 beat (all it bears): 1 beats 8.6e-01, 10 beats 6.3e-01, 30 beats 1.8e-01, 60 beats 7.3e-03, 100 beats 4.0e-05, 200 beats 4.6e-08

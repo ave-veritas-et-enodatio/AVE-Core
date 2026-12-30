@@ -1,0 +1,59 @@
+a0 x 1.0
+1 near
+every galaxy, listed, gas x0.9, core 30        big 0.343 small 0.184  small cluster: galaxies/gas 0.87  big 1.21  - S
+every galaxy, 20, gas x0.9, core 30            big 0.504 small 0.300  small cluster: galaxies/gas 0.87  big 1.19  - -
+every galaxy, all, gas x0.9, core 30           big 0.796 small 0.425  small cluster: galaxies/gas 0.86  big 1.18  - -
+every galaxy, listed, gas x1.0, core 30        big 0.349 small 0.186  small cluster: galaxies/gas 0.84  big 1.20  - S
+every galaxy, 20, gas x1.0, core 30            big 0.509 small 0.303  small cluster: galaxies/gas 0.85  big 1.18  - -
+every galaxy, all, gas x1.0, core 30           big 0.802 small 0.428  small cluster: galaxies/gas 0.84  big 1.18  - -
+every galaxy, listed, gas x0.9, core 60        big 0.343 small 0.184  small cluster: galaxies/gas 0.97  big 1.21  - S
+every galaxy, 20, gas x0.9, core 60            big 0.503 small 0.301  small cluster: galaxies/gas 0.93  big 1.19  - -
+every galaxy, all, gas x0.9, core 60           big 0.796 small 0.426  small cluster: galaxies/gas 0.90  big 1.18  - -
+every galaxy, listed, gas x1.0, core 60        big 0.348 small 0.187  small cluster: galaxies/gas 0.95  big 1.20  - S
+every galaxy, 20, gas x1.0, core 60            big 0.509 small 0.303  small cluster: galaxies/gas 0.92  big 1.18  - -
+every galaxy, all, gas x1.0, core 60           big 0.801 small 0.428  small cluster: galaxies/gas 0.89  big 1.18  - -
+every galaxy, listed, gas x0.9, core 100       big 0.342 small 0.185  small cluster: galaxies/gas 1.01  big 1.21  - S
+every galaxy, 20, gas x0.9, core 100           big 0.502 small 0.302  small cluster: galaxies/gas 0.96  big 1.19  - -
+every galaxy, all, gas x0.9, core 100          big 0.795 small 0.427  small cluster: galaxies/gas 0.92  big 1.18  - -
+every galaxy, listed, gas x1.0, core 100       big 0.347 small 0.188  small cluster: galaxies/gas 1.00  big 1.20  - S
+every galaxy, 20, gas x1.0, core 100           big 0.508 small 0.305  small cluster: galaxies/gas 0.95  big 1.18  - -
+every galaxy, all, gas x1.0, core 100          big 0.800 small 0.430  small cluster: galaxies/gas 0.91  big 1.18  - -
+3 plasma
+  main_gal: 7.0e-03 electrons per cm3, a plasma shuts a field out within 63 km; gas within 100 kpc on the sky 5.5e12 suns
+  main_gas: 1.2e-02 electrons per cm3, a plasma shuts a field out within 48 km; gas within 100 kpc on the sky 6.6e12 suns
+  sub_gal: 2.2e-03 electrons per cm3, a plasma shuts a field out within 114 km; gas within 100 kpc on the sky 2.7e12 suns
+  sub_gas: 1.1e-01 electrons per cm3, a plasma shuts a field out within 16 km; gas within 100 kpc on the sky 5.8e12 suns
+every galaxy, listed, cut by plasma, n_c 1e-04 big 0.123 small 0.085  small cluster: galaxies/gas 0.67  big 0.94  - -
+every galaxy, listed, cut by plasma, n_c 3e-04 big 0.151 small 0.109  small cluster: galaxies/gas 0.75  big 0.99  - -
+every galaxy, listed, cut by plasma, n_c 1e-03 big 0.194 small 0.142  small cluster: galaxies/gas 0.86  big 1.07  - -
+every galaxy, listed, cut by plasma, n_c 2e-03 big 0.225 small 0.159  small cluster: galaxies/gas 0.90  big 1.12  - -
+every galaxy, listed, cut by plasma, n_c 3e-03 big 0.244 small 0.167  small cluster: galaxies/gas 0.92  big 1.15  - S
+every galaxy, listed, cut by plasma, n_c 5e-03 big 0.267 small 0.175  small cluster: galaxies/gas 0.93  big 1.18  - S
+every galaxy, listed, cut by plasma, n_c 1e-02 big 0.295 small 0.181  small cluster: galaxies/gas 0.94  big 1.20  - S
+every galaxy, listed, cut by plasma, n_c 3e-02 big 0.326 small 0.185  small cluster: galaxies/gas 0.94  big 1.21  - S
+every galaxy, 20, cut by plasma, n_c 1e-04     big 0.167 small 0.128  small cluster: galaxies/gas 0.70  big 0.90  - -
+every galaxy, 20, cut by plasma, n_c 3e-04     big 0.213 small 0.172  small cluster: galaxies/gas 0.79  big 0.95  - -
+every galaxy, 20, cut by plasma, n_c 1e-03     big 0.282 small 0.230  small cluster: galaxies/gas 0.88  big 1.03  - S
+every galaxy, 20, cut by plasma, n_c 2e-03     big 0.329 small 0.259  small cluster: galaxies/gas 0.92  big 1.08  - S
+every galaxy, 20, cut by plasma, n_c 3e-03     big 0.357 small 0.272  small cluster: galaxies/gas 0.93  big 1.11  - S
+every galaxy, 20, cut by plasma, n_c 5e-03     big 0.392 small 0.284  small cluster: galaxies/gas 0.93  big 1.14  - S
+every galaxy, 20, cut by plasma, n_c 1e-02     big 0.433 small 0.294  small cluster: galaxies/gas 0.92  big 1.17  - S
+every galaxy, 20, cut by plasma, n_c 3e-02     big 0.477 small 0.301  small cluster: galaxies/gas 0.92  big 1.18  - -
+every galaxy, all, cut by plasma, n_c 1e-04    big 0.226 small 0.199  small cluster: galaxies/gas 0.78  big 0.91  - -
+every galaxy, all, cut by plasma, n_c 3e-04    big 0.301 small 0.266  small cluster: galaxies/gas 0.85  big 0.97  - S
+every galaxy, all, cut by plasma, n_c 1e-03    big 0.416 small 0.350  small cluster: galaxies/gas 0.91  big 1.06  - -
+every galaxy, all, cut by plasma, n_c 2e-03    big 0.495 small 0.388  small cluster: galaxies/gas 0.93  big 1.11  - -
+every galaxy, all, cut by plasma, n_c 3e-03    big 0.543 small 0.404  small cluster: galaxies/gas 0.93  big 1.14  - -
+every galaxy, all, cut by plasma, n_c 5e-03    big 0.602 small 0.417  small cluster: galaxies/gas 0.93  big 1.16  - -
+every galaxy, all, cut by plasma, n_c 1e-02    big 0.672 small 0.425  small cluster: galaxies/gas 0.91  big 1.18  - -
+every galaxy, all, cut by plasma, n_c 3e-02    big 0.747 small 0.428  small cluster: galaxies/gas 0.90  big 1.19  - -
+4 braking
+  gas left 194 kpc behind in 100 million years: braked 11.2 a0 harder than the galaxies
+  gas left 194 kpc behind in 200 million years: braked 2.8 a0 harder than the galaxies
+a0 x 1.163
+  one halo per cluster, all: 0.197 0.124
+  one halo per cluster, stars: 0.106 0.072
+2 a0
+every galaxy, listed, gas x1.0, core 60        big 0.370 small 0.200  small cluster: galaxies/gas 0.98  big 1.21  - S
+every galaxy, 20, gas x1.0, core 60            big 0.543 small 0.326  small cluster: galaxies/gas 0.94  big 1.18  - -
+every galaxy, all, gas x1.0, core 60           big 0.858 small 0.461  small cluster: galaxies/gas 0.90  big 1.18  - -

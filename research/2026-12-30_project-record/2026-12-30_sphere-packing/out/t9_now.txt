@@ -1,0 +1,6 @@
+Kelvin's foam as it is                                         pace 1.000000 spread 6.1e-08 idle 2e-16 voltage at home -0.001 percent | old questions: pass | the two new ones: pass
+all 64 six-sided walls at 2 to 1                               pace 1.000000 spread 3.7e-10 idle 2e-16 voltage at home +1.190 percent | old questions: pass | the two new ones: fail
+  picking walls by the median of rounded values, as the sweep's own break did at 17:20 UTC, takes 57 of the 64, because every value is shaken by 1e-7
+only those at 2 to 1                                           pace 1.000067 spread 1.5e-02 idle 2e-16 voltage at home +3.712 percent | old questions: fail | the two new ones: fail
+link 0 wired one voxel further                                 pace 0.999742 spread 6.6e-04 idle 1e+00 voltage at home +0.188 percent | old questions: pass | the two new ones: fail
+every link wired wrong, one at a time, two ways each: 224 faults, the old questions let 78 pass; 'nothing drives itself' reads 1.0 at least on every one, so none passes now; the voltage at home alone would miss 6 of the 78

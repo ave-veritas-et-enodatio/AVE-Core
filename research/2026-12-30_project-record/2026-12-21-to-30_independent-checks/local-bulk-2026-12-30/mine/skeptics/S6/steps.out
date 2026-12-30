@@ -1,0 +1,6 @@
+real beats, equal grips, 1 directions: worst wave grows by a factor 1.0 a beat; steps a beat allowed 1.0
+real beats, equal grips, 2 directions: worst wave grows by a factor 5.83 a beat; steps a beat allowed 0.707
+real beats, equal grips, 3 directions: worst wave grows by a factor 9.9 a beat; steps a beat allowed 0.577
+fourth row: light pace 0.9991677063782435  heavy wave (E^2-m0^2)/k^2 0.9983194862254623
+fourth row: light pace 0.9999916667708313  heavy wave (E^2-m0^2)/k^2 0.9999666677499603
+fourth row: light pace 0.9999999166666769  heavy wave (E^2-m0^2)/k^2 0.9999831670047673

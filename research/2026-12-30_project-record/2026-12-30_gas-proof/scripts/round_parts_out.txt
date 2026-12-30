@@ -1,0 +1,13 @@
+patterns   stickiness/sqrt(m kT)*(pi d^2)   heat/(k sqrt(kT/m))*(pi d^2)   share against 1 pattern     Prandtl
+    1      0.553892                        2.077094                      1.000000  1.000000       0.66667
+    2      0.562118                        2.124301                      1.014851  1.022727       0.66153
+    3      0.562687                        2.128645                      1.015879  1.024819       0.66085
+    4      0.562757                        2.129301                      1.016006  1.025134       0.66073
+    5      0.562769                        2.129431                      1.016028  1.025197       0.66070
+    6      0.562772                        2.129463                      1.016032  1.025212       0.66070
+known for one pattern: (5/16) sqrt(pi) = 0.553892 and (75/64) sqrt(pi) = 2.077094
+heat capacity ratio: a ball that can't take up spin holds energy in 3 directions: (3+2)/3 = 1.666667. If it could: (6+2)/6 = 1.3333
+real gases, thinned out to nothing, 300 K (Kestin and others 1984, https://srd.nist.gov/jpcrdreprint/1.555703.pdf):
+  helium  size read from its stickiness 2.166e-10 m; heat conduction then 0.15752, measured 0.15666 W/(m K), off +0.55 %; Prandtl measured 0.6643, round parts 0.6607
+  argon   size read from its stickiness 3.606e-10 m; heat conduction then 0.01798, measured 0.01783 W/(m K), off +0.84 %; Prandtl measured 0.6662, round parts 0.6607
+real	0m1.208s

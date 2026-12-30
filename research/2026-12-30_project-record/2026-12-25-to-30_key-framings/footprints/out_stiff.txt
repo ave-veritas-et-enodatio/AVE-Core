@@ -1,0 +1,8 @@
+m   rim       lead(halves cancel) lead(half-turned)   kinds(cancel) kinds(half-turned)
+0 easiest       1.42    -0.15    21.90    24.25
+1 easiest       2.75     1.71    19.23    20.85
+1 stiffest      2.24     0.97    20.38    22.30
+2 easiest       3.43     2.74    17.20    18.30
+2 stiffest      2.76     1.82    18.94    20.45
+3 easiest       3.86     3.40    15.53    16.27
+3 stiffest      2.79     2.18    18.02    19.12

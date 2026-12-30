@@ -1,0 +1,318 @@
+[
+ {
+  "id": "rows",
+  "counts": {
+   "calibrate": 15,
+   "calculate": 0,
+   "follows": 0,
+   "not shown": 11,
+   "no place": 0
+  },
+  "tests": {
+   "T1": [
+    "pass",
+    "every field filled in"
+   ],
+   "T2": [
+    "pass",
+    "meter, second, kilogram and coulomb changed: largest slip 1.2e-11"
+   ],
+   "T3": [
+    "pass",
+    "size, capacitors and coils turned by a tenth: neighbors and loops as before (cubes)"
+   ],
+   "T4": [
+    "pass",
+    "every calibrated one has a setting that moves it, no calculated one has, and none misses"
+   ],
+   "T5": [
+    "pass",
+    "brute force over 67,108,864 sets: in 0 of them others follow; rank says 26 independent of 26; 1004 sets checked both ways"
+   ],
+   "T6": [
+    "pass",
+    "26 of the 26 come back to 2e-08, 17 derived numbers inside their readings"
+   ],
+   "T7": [
+    "pass",
+    "new numbers turned by a third, the others following: nothing measured moves by more than 3e-09. What a pair costs was turned on a stack of 12 stages, worked out directly: no light wave's weight moves, and the copies at the corners stay at least 0.95 of a step heavy"
+   ],
+   "T8": [
+    "pass",
+    "nothing is calibrated on a line that is open or fails"
+   ],
+   "T9": [
+    "pass",
+    "cubes: 2 waves, pace 0.999997, alike in all directions to 2e-06, a push that falls as one over distance to the power 2.0006"
+   ],
+   "T10": [
+    "pass",
+    "in: nothing while the rows stand. Pays: Nobody pays for new rows as space grows. That bill is open."
+   ],
+   "T11": [
+    "pass",
+    "all 13 lines have both marks"
+   ],
+   "T12": [
+    "pass",
+    "none of the 26 is called calculated"
+   ],
+   "T13": [
+    "pass",
+    "built from the sources and the criterion with this fingerprint"
+   ]
+  },
+  "exact": {
+   "x_light": [
+    "calculate",
+    null
+   ],
+   "x_pace": [
+    "calibrate",
+    19
+   ],
+   "x_way": [
+    "calculate",
+    null
+   ],
+   "x_hands": [
+    "calculate",
+    null
+   ],
+   "x_charge": [
+    "calculate",
+    null
+   ],
+   "x_gravity": [
+    "not shown",
+    null
+   ],
+   "x_fall": [
+    "not shown",
+    null
+   ],
+   "x_strong": [
+    "calibrate",
+    null
+   ]
+  },
+  "runs": [
+   4,
+   5,
+   7,
+   8,
+   10,
+   12
+  ]
+ },
+ {
+  "id": "shaped",
+  "counts": {
+   "calibrate": 12,
+   "calculate": 0,
+   "follows": 0,
+   "not shown": 14,
+   "no place": 0
+  },
+  "tests": {
+   "T1": [
+    "pass",
+    "every field filled in"
+   ],
+   "T2": [
+    "pass",
+    "meter, second, kilogram and coulomb changed: largest slip 1.2e-11"
+   ],
+   "T3": [
+    "pass",
+    "size, capacitors and coils turned by a tenth: neighbors and loops as before (one-shape order, links alike)"
+   ],
+   "T4": [
+    "pass",
+    "every calibrated one has a setting that moves it, no calculated one has, and none misses"
+   ],
+   "T5": [
+    "pass",
+    "brute force over 67,108,864 sets: in 0 of them others follow; rank says 26 independent of 26; 1004 sets checked both ways"
+   ],
+   "T6": [
+    "pass",
+    "26 of the 26 come back to 2e-08, 17 derived numbers inside their readings"
+   ],
+   "T7": [
+    "pass",
+    "new numbers turned by a third, the others following: nothing measured moves by more than 3e-09. What a pair costs was turned on a stack of 12 stages, worked out directly: no light wave's weight moves, and the copies at the corners stay at least 0.95 of a step heavy"
+   ],
+   "T8": [
+    "pass",
+    "nothing is calibrated on a line that is open or fails"
+   ],
+   "T9": [
+    "pass",
+    "one-shape order, links alike: 2 waves, pace 1.000000, alike in all directions to 1e-07, a push that falls as one over distance to the power 2.0003"
+   ],
+   "T10": [
+    "pass",
+    "in: nothing while the order stands. Pays: Nobody pays for new parts as space grows, and in this order they have no place to go. That bill is open."
+   ],
+   "T11": [
+    "pass",
+    "all 13 lines have both marks"
+   ],
+   "T12": [
+    "pass",
+    "none of the 26 is called calculated"
+   ],
+   "T13": [
+    "pass",
+    "built from the sources and the criterion with this fingerprint"
+   ]
+  },
+  "exact": {
+   "x_light": [
+    "calculate",
+    null
+   ],
+   "x_pace": [
+    "calibrate",
+    19
+   ],
+   "x_way": [
+    "calculate",
+    null
+   ],
+   "x_hands": [
+    "calibrate",
+    18
+   ],
+   "x_charge": [
+    "calculate",
+    null
+   ],
+   "x_gravity": [
+    "not shown",
+    null
+   ],
+   "x_fall": [
+    "not shown",
+    null
+   ],
+   "x_strong": [
+    "not shown",
+    null
+   ]
+  },
+  "runs": [
+   2,
+   4,
+   5,
+   10,
+   13
+  ]
+ },
+ {
+  "id": "ico",
+  "counts": {
+   "calibrate": 12,
+   "calculate": 0,
+   "follows": 0,
+   "not shown": 14,
+   "no place": 0
+  },
+  "tests": {
+   "T1": [
+    "pass",
+    "every field filled in"
+   ],
+   "T2": [
+    "pass",
+    "meter, second, kilogram and coulomb changed: largest slip 1.2e-11"
+   ],
+   "T3": [
+    "pass",
+    "size, capacitors and coils turned by a tenth: neighbors and loops as before (icosahedral order, box 2/1)"
+   ],
+   "T4": [
+    "pass",
+    "every calibrated one has a setting that moves it, no calculated one has, and none misses"
+   ],
+   "T5": [
+    "pass",
+    "brute force over 67,108,864 sets: in 0 of them others follow; rank says 26 independent of 26; 1004 sets checked both ways"
+   ],
+   "T6": [
+    "pass",
+    "26 of the 26 come back to 2e-08, 17 derived numbers inside their readings"
+   ],
+   "T7": [
+    "pass",
+    "new numbers turned by a third, the others following: nothing measured moves by more than 3e-09. What a pair costs was turned on a stack of 12 stages, worked out directly: no light wave's weight moves, and the copies at the corners stay at least 0.95 of a step heavy"
+   ],
+   "T8": [
+    "pass",
+    "nothing is calibrated on a line that is open or fails"
+   ],
+   "T9": [
+    "pass",
+    "icosahedral order, box 2/1: 2 waves, pace 1.000000, alike in all directions to 3e-09, a push that falls as one over distance to the power 1.9998"
+   ],
+   "T10": [
+    "pass",
+    "in: nothing while the order stands. Pays: Nobody pays for new parts as space grows. That bill is open."
+   ],
+   "T11": [
+    "pass",
+    "all 13 lines have both marks"
+   ],
+   "T12": [
+    "pass",
+    "none of the 26 is called calculated"
+   ],
+   "T13": [
+    "pass",
+    "built from the sources and the criterion with this fingerprint"
+   ]
+  },
+  "exact": {
+   "x_light": [
+    "calculate",
+    null
+   ],
+   "x_pace": [
+    "calibrate",
+    19
+   ],
+   "x_way": [
+    "calibrate",
+    32
+   ],
+   "x_hands": [
+    "calculate",
+    null
+   ],
+   "x_charge": [
+    "calculate",
+    null
+   ],
+   "x_gravity": [
+    "not shown",
+    null
+   ],
+   "x_fall": [
+    "not shown",
+    null
+   ],
+   "x_strong": [
+    "not shown",
+    null
+   ]
+  },
+  "runs": [
+   2,
+   4,
+   5,
+   10,
+   13
+  ]
+ }
+]

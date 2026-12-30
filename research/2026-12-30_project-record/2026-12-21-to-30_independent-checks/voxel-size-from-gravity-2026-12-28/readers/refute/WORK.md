@@ -1,0 +1,15 @@
+# Refuter. Start 02:09 UTC 28 Dec 2026. Read QUESTION.md, run/hand, run/foams, run/print only.
+Own road for the film: mean number of walls met by a straight way (Crofton): cell wall a = 4 V / mean chord, exact in flat AND closed space.
+In the closed space the walls met by one great circle = corners of the hull of the voxel middles projected on that circle's plane.
+02:17 film by crossings: thrown .8: flat 5.595, falls 0.083(1) per R s2 straight fit = 1.48 % (with a curve in the fit 1.37(7) %); evened ten times 5.446, 0.080(1) = 1.47 % (1.35(8)). Chance 0.0983 of 5.8209 (exact integral over corners of a hull in a disc). Same as the foams reader (0.084, 0.081) and the print reader (0.0985).
+whole lines, my own soft state on the hand reader's nets: Kelvin 11.647, A15 10.680, 120: 8.763, 48: 15.088, 10: 5.903. Plain 11.817, 10.824, 8.873, 15.449, 5.997. So the sheet's 11.65 is whole lines (1-cos at the seams), hand's 11.82 is plain springs: no unexplained gap.
+02:25 light, my own whole-line routine + my own foams (18 each at 216 flat, 200; 36 at 120; 54 at 60), nets by the hand reader's program. See light.jsonl, fitl.py. Straight fit thrown: plain -2.03(9), whole -1.54(4); with a curve -2.60(27), -1.84(10). Evened 10: plain -1.80(8), whole -1.36(2); curve -1.81(24), -1.41(7). Neighbours 15.11 -> -0.95..-1.07 per R s2.
+Cube net (hand sum): noise 2.388 beats, wall 6. So cubes beat Kelvin on noise by 9.3 beats and lose 1.52 f on film: least total for f < 6.1. 8 cubes in closed space 2.94-2.97 (foams reader) at R s2 10.95 => kappa about -0.05.
+02:33 a settled film (settle.py: straight-walled cells, free weights, equal rooms to 0.3-0.4 %, L-BFGS 400 steps; formula slope checked by steps): cell wall 5.343(3), 5.298(4), 5.243(4), 5.158(4) at N 480, 240, 120, 60: falls 0.086(2) per R s2 straight (1.6 % of 5.31), 0.112(12) with a curve; flat reached by the fit 5.40-5.42, above the printed 5.33 for fully settled foams, so larger N are not fully settled.
+A2 own sum: room settled or not: 1.7549 / 1.7553 against 1.7545 at R s2 = 0.01; same at f = 7. A price 1 % off does not spoil it either (it moves the flat room and leaves a dark energy).
+Cubes: exact cubes 2.39 beats by hand, but shaken by 0.0001..0.1 s the same circuit gives 125..21 beats (whole) : noise jumps where four walls meet. 8 cubes in closed space 2.94, steady.
+02:35 settling longer changes little (N 60: 5.1554 -> 5.1540, N 480: 5.3363 -> 5.3336); 120 foam 5.13185 by settle.py, 5.1308(33) by crossings.
+Light's lag on Kelvin checked again: (ks)^2/97.5. At X = 10 the ray's lag 4.0e-16 is 5e7 times a proton's own weight term (7.6e-24) and 1.7e4 times iron's (2.4e-20): the hand reader's "about a billion" is wrong (true only near X = 40, proton).
+Signs in smooth closed space by hand: light's bend part is minus the integral of the damped level, plain wave's plus a quarter of it: ratio -4 in every cut, the sign itself turns with the cut.
+Higgs tie: hand -2 million, print -60 million for the same X: factor 30 = two different cuts (0.0160 beats a plain wave by count; 1/(12 pi) by proper time).
+End 02:37 UTC, all my programs ended.

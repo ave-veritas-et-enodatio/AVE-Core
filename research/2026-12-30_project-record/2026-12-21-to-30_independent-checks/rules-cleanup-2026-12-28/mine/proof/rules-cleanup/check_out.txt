@@ -1,0 +1,76 @@
+1. THE COUNT
+  the 45: 31 put in, 3 form out, number in, 1 comes out, 2 said twice, 7 not in use yet, 1 to the text
+  yes  each of the 45 is sorted once
+  put in 45 -> 35 (31 old and 4 new), form out and number in 6 -> 9, come out 100 -> 101, not in use yet 7. In all 151 -> 152 lines
+  what the 35 are for: {'any': 12, 'light': 5, 'electron': 10, 'hold': 7, 'quarks': 1} | any circuit: 12 | only for voxels: 23
+  with 5 lines for known physics that no line says: 40 put in, 157 lines
+
+2. DOES EVERY ROW STAND WITHOUT THE LINES THAT AREN'T IN USE YET?
+  yes  all 13 rows and the ledger
+  yes  and none of them names such a line anywhere in its chain
+
+3. DOES A ROW STILL REST ON SOMETHING THAT HAS NO LINE?
+  yes  r09: An electron has one unit of its own, and its opposite has the same. That comes with an electron's charge and its turning are one thing
+  yes  r10: An electron has one unit of its own, and its opposite has the same. That comes with an electron's charge and its turning are one thing
+  apart from that nothing
+
+4. IS EACH LINE THAT STAYS NEEDED?
+  Only the difference across a wall counts                                       r11 r12
+  A full turn of the phase is no turn                                            r12
+  Light, the electron and everything else share one top speed                    r04 r07 r09 r10 r11 r13
+  Nothing turns into heat                                                        s01
+  Planck's constant ties energy to rate, and charge to phase                     r11 r12
+  The vacuum holds a steady bias of 174 GeV                                      r01
+  Only the same count on all three phases can be alone                           r08
+  The weak force grips only an electron's left half                              r01
+  One pace runs every part of a voxel, near a mass as well                       r07
+  Gravity reads only changes from the resting level                              r02
+  No voxel has a state of its own, only the whole has one                        r03 r13
+  A voxel is at one potential all through                                        r06
+  Three voxels at a seam, four at a corner                                       r06 r08 r09 r10
+  The wall is the capacitor, area over gap                                       r06
+  Every wall stands square, as thick as one fixed share of the way               r06
+  The coil sits around a seam                                                    r06
+  Grant's flip rule at each corner, with half a unit of turning that sits there  r09 r10 r13
+  Half units fit at a corner only in twos                                        r09 r10
+  An electron's charge and its half unit are one thing                           r09 r10
+  A step along a seam and the making of a pair leave the same state              r09 r10
+  Nothing outruns light, however short its wave                                  r10
+  An electron's two halves are kept apart at every voxel                         r11 r13
+  A port hands an electron and a positron on straight and alike                  r09
+  Each seam pulls as strongly as its triangle                                    r13
+  Every voxel has one favorite size                                              r02 r07
+  Space grows by new voxels, not by bigger ones                                  r02
+  As many voxels go out of a place as come in, and one shared now                r07
+  Voxels flow like a quiet liquid, without friction                              r07 r13
+  When a voxel moves, the light on it is handed on                               r06
+  A voxel's walls carry light and very little else                               r07
+  A seam that shrinks to nothing acts like a very short wire                     r07 r13
+  Nothing in the vacuum favors a direction in space: no corner's rule, no seam's r09 r10
+  An electron steps only along a seam, from one corner to the next. No pull reac r09 r10
+  A corner's ports turn for free, and let an electron across equally well at any r09
+  Whole charges sit on the seams, a third on each of the three voxels            r08
+  yes  each of them makes a row or the ledger fall
+
+5. CAN ONE OF THEM BE HAD FROM THE OTHERS?
+  Grant's flip rule at each corner, with half a unit of turnin | by The vacuum picks Grant's flip rule, because it costs the least; Four plain switches a corner turn into the fli: no, that needs this line or one that isn't in use
+  Grant's flip rule at each corner, with half a unit of turnin | by A new corner takes both halves of the flip rule on from its neighbors: no, that needs this line or one that isn't in use
+  Grant's flip rule at each corner, with half a unit of turnin | by New voxels and swaps ask for the flip rule: no, that needs this line or one that isn't in use
+  Light, the electron and everything else share one top speed | by Light and electrons share one top speed, if a voxel holds its last beat like a neighbor: no, that takes A voxel holds on to its own last beat as firmly as to a neighbor
+  Gravity reads only changes from the resting level | by A foam settles by itself at no pressure: no, that takes The number of voxels is given
+  An electron's two halves are kept apart at every voxel | by A row of waves at a port settles into strong and weak steps by itself: no, that needs this line or one that isn't in use
+  An electron's two halves are kept apart at every voxel | by Plus and minus voxels that mirror each other hold one weightless electron: no, that needs this line or one that isn't in use
+  Every voxel has one favorite size | by Film and vapor hold a voxel only if the vapor is sealed in: no, that takes If a wall is a film with vapor sealed in
+  As many voxels go out of a place as come in, and one shared  | by No voxel has a state of its own, only the whole has one: only half of it
+
+6. WHAT THE LINES THAT AREN'T IN USE YET CARRY
+  Neighbors prefer to be opposite, plus next to minus: Plus and minus voxels that mirror each other hold one weightless electron; The electron's own noise tips plus and minus out of balance; The sheet between plus and minus never ends and never forks
+  Every voxel has the same number of waves at a port: A row of waves at a port settles into strong and weak steps by itself
+  If a gap is a thing of its own, a stiff push holds it open: nothing
+  A voxel carries a full set of electron-like waves, however tiny: Known particles' flicker makes a voxel shrink
+  Every wall turns an electron's wave by half a turn, the same way round: Mirror-wound voxels run left and right waves at two speeds; Plus and minus voxels wind up as mirror images, for free; In a foam every voxel winds up by itself, all the same way round
+  All ports of a voxel are alike: Mirror-wound voxels run left and right waves at two speeds; Plus and minus voxels wind up as mirror images, for free; In a foam every voxel winds up by itself, all the same way round
+  Every piece of matter ends a second line, counted odd or even: The second line costs an electron nothing for its length
+  without any of them 9 of 110 results fall
+
+ALL TESTS PASS

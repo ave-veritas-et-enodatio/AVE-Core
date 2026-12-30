@@ -1,0 +1,30 @@
+  electron   magnet, light's load in                              1.001159652    1.001159652     2.3 uncertainties  load borrowed (published sum)
+  electron   half turn, degrees to come back                      720            704             0.4 uncertainties  seen on neutrons
+  electron   uranium: light's load on the innermost electron, eV  463.26         460.2           0.7 uncertainties  load borrowed
+  light      two waves in a 2.5 T magnet, 1e-23                   2.5            12              0.6 uncertainties  
+  light      two alike at a coupler                               1              0.989           2.8 uncertainties  lamp and coupler not perfect
+  light      linked pairs, joint lines (told)                     2.828427125    2.8276          1.7 uncertainties  source not perfect
+  light      ways to sway                                         2              1.99975         0.9 uncertainties  
+  light      light off light, nb                                  79             120             1.9 uncertainties  
+  neutrinos  sun pp                                               0.546          0.57            0.3 uncertainties  
+  neutrinos  sun Be-7                                             0.526          0.53            0.1 uncertainties  
+  neutrinos  sun pep                                              0.511          0.43            0.7 uncertainties  
+  neutrinos  sun B-8                                              0.318          0.317           0.1 uncertainties  
+  neutrinos  how many lines                                       3              2.9963          0.5 uncertainties  
+  proton     weight from color's law, MeV                         936            938.272         0.1 uncertainties  published sum
+  proton     a push at 4 TeV, GeV                                 4000           3990            0.6 uncertainties  
+  proton     a push at 6.5 TeV, GeV                               6500           6551            1.1 uncertainties  
+  proton     magnet from color's law                              2.739          2.79285         0.8 uncertainties  published sum
+  proton     its neutral twin's magnet                            -1.893         -1.91304        0.3 uncertainties  published sum
+  proton     ratio of the two magnets                             -1.446909667   -1.45989797     0.2 uncertainties  the wiring alone gives -1.5, 2.7 % off
+  proton     linked pairs, joint lines (told)                     2.828427125    2.83            0.0 uncertainties  
+WORST: electron 2.3 (magnet, light's load in) ; light 2.8 (two alike at a coupler) ; neutrinos 0.7 (sun pep) ; proton 1.1 (a push at 6.5 TeV, GeV)
+TOLD, of the 26 numbers: light 3 (two strengths, the bias), neutrinos 7 (three weights, three angles, a twist), electron 1, proton 4 (color's strength, up, down, strange): 15
+STORED AT REST, J: neutrino of 0.05 eV 8.01e-21, electron 8.187e-14, proton 1.5033e-10 ; a count of green light (500 nm) 3.97e-19
+20 readings, none over 5 uncertainties: True
+LAID OUT IN SPACE, linked pairs stop at 2:
+  electron   two spins 1.3 km apart (arXiv 1508.05949)                          2        2.42     over by 2.1 uncertainties
+  electron   two superconducting circuits 30 m apart (Nature 617, 265, 2023)    2        2.0747   over by 22.6 uncertainties
+  light      one source, two ends                                               2        2.8276   over by 1655.2 uncertainties
+  proton     two protons, low energy                                            2        2.83     over by 3.3 uncertainties
+So the line above holds with joint lines for the pair, which are not places. Laid out in space every circuit fails this bench.

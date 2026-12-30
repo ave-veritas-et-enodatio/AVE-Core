@@ -1,0 +1,62 @@
+[
+{
+"case": "fitted to Clowe's strengths",
+"cluster": "big",
+"pull_in_a0_by_kpc": {
+"40": 1.95,
+"80": 2.02,
+"150": 1.57,
+"250": 1.12
+}
+},
+{
+"case": "fitted to Clowe's strengths",
+"cluster": "small",
+"pull_in_a0_by_kpc": {
+"40": 1.0,
+"80": 1.04,
+"150": 0.81,
+"250": 0.58
+}
+},
+{
+"case": "fitted to Bradac's table",
+"cluster": "big",
+"pull_in_a0_by_kpc": {
+"40": 3.45,
+"80": 4.21,
+"150": 3.67,
+"250": 2.78
+}
+},
+{
+"case": "fitted to Bradac's table",
+"cluster": "small",
+"pull_in_a0_by_kpc": {
+"40": 3.41,
+"80": 3.62,
+"150": 2.86,
+"250": 2.06
+}
+},
+{
+"case": "kept halo, AVE's rule",
+"cluster": "big",
+"pull_in_a0_by_kpc": {
+"40": 0.3,
+"80": 0.41,
+"150": 0.5,
+"250": 0.55
+}
+},
+{
+"case": "kept halo, AVE's rule",
+"cluster": "small",
+"pull_in_a0_by_kpc": {
+"40": 0.62,
+"80": 0.55,
+"150": 0.39,
+"250": 0.27
+}
+}
+]

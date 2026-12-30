@@ -1,0 +1,15 @@
+1. ONE LINE. Two alike with a -1 where they meet
+  with the -1 mirror    [ 5.   10.   13.   16.99 19.99]
+  two under exclusion   [5, 10, 13, 17, 20]
+  ok      largest difference, share: 0.00062524 (wanted 0)
+  two that may share    [2, 5, 8, 10, 13]
+2. THREE DIRECTIONS. A ball of diameter a round each, mirror -1 on it
+  the pair's own wave in a round box of radius R: exclusion takes the first odd wave, k R = 4.4934 ; the ball leaves the round one, k R = pi/(1 - a/R)
+  ok      so the ball would have to be this share of the box: 0.30084 (wanted 0.3008)
+  whatever the box. A ball that fits one box is wrong in the next: exclusion has no size of its own
+  ball of 0.001 R: 0.2 % more energy, where exclusion asks for 105 %
+  ball of 0.010 R: 2.0 % more energy, where exclusion asks for 105 %
+  ball of 0.100 R: 23.5 % more energy, where exclusion asks for 105 %
+3. WHERE IT CAN GROW IN THREE DIRECTIONS: ends of strings in a net, with a sign rule (Levin and Wen, cond-mat/0302460): always in pairs, always with a field between them
+
+2 of 2 checks pass

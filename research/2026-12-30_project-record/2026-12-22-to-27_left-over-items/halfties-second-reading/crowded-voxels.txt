@@ -1,0 +1,39 @@
+   4 make B, 0 more lines, states 192 | 0.0: 1 state(s) -1.7483, next -1.6859 | 0.3: 1 state(s) -1.9402, next -1.7023 | 1.0: 1 state(s) -2.4301, next -1.7595 | 3.0: 1 state(s) -3.9394, next -2.5458
+   4 make B, 0 more lines, states 192 | 0.0: 1 state(s) -1.5458, next -1.4759 | 0.3: 1 state(s) -1.7763, next -1.5004 | 1.0: 1 state(s) -2.3646, next -1.5959 | 3.0: 1 state(s) -4.1674, next -2.9752
+   4 make B, 0 more lines, states 192 | 0.0: 1 state(s) -1.7842, next -1.6655 | 0.3: 1 state(s) -2.0527, next -1.6976 | 1.0: 1 state(s) -2.7194, next -1.8503 | 3.0: 1 state(s) -4.7253, next -3.6075
+4 make B, 0 more lines at every voxel, 20 draws; how many states lie lowest, by ring moves over steps: {0.0: {1: 20}, 0.3: {1: 20}, 1.0: {1: 20}, 3.0: {1: 20}} 2 s
+   4 make B, 1 more lines, states 240 | 0.0: 3 state(s) -1.2683, next -1.2371 | 0.3: 3 state(s) -1.3284, next -1.2295 | 1.0: 3 state(s) -1.5002, next -1.3634 | 3.0: 3 state(s) -2.1326, next -1.9520
+   4 make B, 1 more lines, states 276 | 0.0: 3 state(s) -1.2026, next -1.1987 | 0.3: 1 state(s) -1.2784, next -1.2500 | 1.0: 1 state(s) -1.5184, next -1.4226 | 3.0: 1 state(s) -2.4303, next -2.1131
+   4 make B, 1 more lines, states 312 | 0.0: 3 state(s) -1.1285, next -1.1276 | 0.3: 3 state(s) -1.1384, next -1.1331 | 1.0: 3 state(s) -1.1964, next -1.1815 | 3.0: 3 state(s) -1.5205, next -1.4964
+4 make B, 1 more lines at every voxel, 20 draws; how many states lie lowest, by ring moves over steps: {0.0: {3: 14, 1: 6}, 0.3: {3: 15, 1: 5}, 1.0: {3: 12, 1: 8}, 3.0: {3: 6, 1: 14}} 2 s
+   4 make B, 2 more lines, states 192 | 0.0: 3 state(s) -1.1390, next -1.1139 | 0.3: 1 state(s) -1.1551, next -1.1532 | 1.0: 1 state(s) -1.2918, next -1.2357 | 3.0: 1 state(s) -1.7742, next -1.7388
+   4 make B, 2 more lines, states 192 | 0.0: 3 state(s) -0.9257, next -0.9085 | 0.3: 3 state(s) -0.9594, next -0.9381 | 1.0: 1 state(s) -1.0789, next -1.0624 | 3.0: 1 state(s) -1.6551, next -1.4679
+   4 make B, 2 more lines, states 216 | 0.0: 1 state(s) -0.8802, next -0.8801 | 0.3: 1 state(s) -0.9012, next -0.8895 | 1.0: 1 state(s) -0.9871, next -0.9375 | 3.0: 1 state(s) -1.2857, next -1.1420
+4 make B, 2 more lines at every voxel, 20 draws; how many states lie lowest, by ring moves over steps: {0.0: {3: 12, 1: 8}, 0.3: {1: 9, 3: 11}, 1.0: {1: 11, 3: 9}, 3.0: {1: 12, 3: 8}} 4 s
+   5 make B, 1 more lines, states 1440 | 0.0: 3 state(s) -1.2688, next -1.2544 | 0.3: 3 state(s) -1.3106, next -1.2835 | 1.0: 3 state(s) -1.4511, next -1.3986 | 3.0: 3 state(s) -2.0658, next -2.0273
+   5 make B, 1 more lines, states 1344 | 0.0: 3 state(s) -1.6598, next -1.6500 | 0.3: 1 state(s) -1.7098, next -1.7058 | 1.0: 1 state(s) -1.9484, next -1.8762 | 3.0: 1 state(s) -2.9127, next -2.5929
+   5 make B, 1 more lines, states 1280 | 0.0: 3 state(s) -1.8065, next -1.7863 | 0.3: 3 state(s) -1.9168, next -1.8934 | 1.0: 1 state(s) -2.2559, next -2.2455 | 3.0: 1 state(s) -3.5689, next -3.3738
+5 make B, 1 more lines at every voxel, 12 draws; how many states lie lowest, by ring moves over steps: {0.0: {3: 7, 1: 5}, 0.3: {3: 5, 1: 7}, 1.0: {3: 3, 1: 9}, 3.0: {3: 1, 1: 11}} 23 s
+   5 make B, 2 more lines, states 1280 | 0.0: 3 state(s) -1.4053, next -1.3851 | 0.3: 3 state(s) -1.5073, next -1.4834 | 1.0: 3 state(s) -1.8264, next -1.8136 | 3.0: 1 state(s) -3.1116, next -2.9662
+   5 make B, 2 more lines, states 1280 | 0.0: 3 state(s) -1.1862, next -1.1663 | 0.3: 3 state(s) -1.2416, next -1.2063 | 1.0: 3 state(s) -1.4242, next -1.3695 | 3.0: 3 state(s) -2.1214, next -2.0739
+   5 make B, 2 more lines, states 1408 | 0.0: 3 state(s) -0.9133, next -0.9037 | 0.3: 3 state(s) -0.9409, next -0.9174 | 1.0: 3 state(s) -1.0444, next -0.9943 | 3.0: 3 state(s) -1.5015, next -1.4678
+5 make B, 2 more lines at every voxel, 12 draws; how many states lie lowest, by ring moves over steps: {0.0: {3: 10, 1: 2}, 0.3: {3: 9, 1: 3}, 1.0: {3: 7, 1: 5}, 3.0: {1: 8, 3: 4}} 25 s
+   5 make B, 0 more lines, states 1280 | 0.0: 1 state(s) -2.1028, next -1.9663 | 0.3: 1 state(s) -2.3906, next -2.0579 | 1.0: 1 state(s) -3.1552, next -2.3705 | 3.0: 1 state(s) -5.5700, next -4.6386
+   5 make B, 0 more lines, states 1280 | 0.0: 1 state(s) -2.4521, next -2.2516 | 0.3: 1 state(s) -2.7467, next -2.3268 | 1.0: 1 state(s) -3.4963, next -2.6263 | 3.0: 1 state(s) -5.8195, next -4.5847
+   5 make B, 0 more lines, states 1280 | 0.0: 1 state(s) -2.4708, next -2.2735 | 0.3: 1 state(s) -2.7398, next -2.3426 | 1.0: 1 state(s) -3.4288, next -2.6095 | 3.0: 1 state(s) -5.5546, next -4.2245
+5 make B, 0 more lines at every voxel, 6 draws; how many states lie lowest, by ring moves over steps: {0.0: {1: 6}, 0.3: {1: 6}, 1.0: {1: 6}, 3.0: {1: 6}} 11 s
+   4 make A, 0 more lines, states 312 | 0.0: 1 state(s) -1.7728, next -1.7037 | 0.3: 1 state(s) -2.0071, next -1.7483 | 1.0: 1 state(s) -2.6007, next -1.9555 | 3.0: 1 state(s) -4.3943, next -2.9081
+   4 make A, 0 more lines, states 312 | 0.0: 1 state(s) -1.5683, next -1.4955 | 0.3: 1 state(s) -1.8458, next -1.5646 | 1.0: 1 state(s) -2.5468, next -1.8368 | 3.0: 1 state(s) -4.6791, next -3.4490
+   4 make A, 0 more lines, states 312 | 0.0: 1 state(s) -1.8107, next -1.7046 | 0.3: 1 state(s) -2.1295, next -1.8008 | 1.0: 1 state(s) -2.9219, next -2.0918 | 3.0: 1 state(s) -5.2843, next -4.1204
+4 make A, 0 more lines at every voxel, 10 draws; how many states lie lowest, by ring moves over steps: {0.0: {1: 10}, 0.3: {1: 10}, 1.0: {1: 10}, 3.0: {1: 10}} 2 s
+   4 make A, 1 more lines, states 5568 | 0.0: 1 state(s) -1.9393, next -1.8236 | 0.3: 1 state(s) -2.2328, next -1.9342 | 1.0: 1 state(s) -2.9608, next -2.2811 | 3.0: 1 state(s) -5.1351, next -3.7482
+   4 make A, 1 more lines, states 5568 | 0.0: 1 state(s) -1.7680, next -1.6542 | 0.3: 1 state(s) -2.0593, next -1.7558 | 1.0: 1 state(s) -2.7782, next -2.1093 | 3.0: 1 state(s) -4.9111, next -3.4435
+   4 make A, 1 more lines, states 5568 | 0.0: 1 state(s) -1.4628, next -1.3888 | 0.3: 1 state(s) -1.7560, next -1.4967 | 1.0: 1 state(s) -2.4889, next -1.8430 | 3.0: 1 state(s) -4.6611, next -3.6608
+4 make A, 1 more lines at every voxel, 10 draws; how many states lie lowest, by ring moves over steps: {0.0: {1: 10}, 0.3: {1: 10}, 1.0: {1: 10}, 3.0: {1: 10}} 26 s
+make A, 0 more lines, 50 choices: spins opposite +1.000, alike -1.000 (excluding: +1 and -1); choices that pull the excluding way 50, the sharing way 0, neither 0; size of a trade against an empty voxel's 1.000
+make A, 1 more lines, 200 choices: spins opposite -0.000, alike +0.000 (excluding: +1 and -1); choices that pull the excluding way 0, the sharing way 0, neither 200; size of a trade against an empty voxel's 1.414
+make A, 2 more lines, 200 choices: spins opposite -0.200, alike +0.200 (excluding: +1 and -1); choices that pull the excluding way 0, the sharing way 200, neither 0; size of a trade against an empty voxel's 2.236
+make A, 3 more lines, 12 choices: spins opposite -0.286, alike +0.286 (excluding: +1 and -1); choices that pull the excluding way 0, the sharing way 12, neither 0; size of a trade against an empty voxel's 3.742
+make B, 0 more lines, 50 choices: spins opposite +1.000, alike -1.000 (excluding: +1 and -1); choices that pull the excluding way 50, the sharing way 0, neither 0; size of a trade against an empty voxel's 1.000
+make B, 1 more lines, 1500 choices: spins opposite +0.111, alike -0.111 (excluding: +1 and -1); choices that pull the excluding way 648, the sharing way 571, neither 281; size of a trade against an empty voxel's 0.769
+make B, 2 more lines, 600 choices: spins opposite -0.127, alike +0.127 (excluding: +1 and -1); choices that pull the excluding way 217, the sharing way 317, neither 66; size of a trade against an empty voxel's 0.632

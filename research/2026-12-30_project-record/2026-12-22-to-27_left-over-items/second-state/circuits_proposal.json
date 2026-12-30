@@ -1,0 +1,173 @@
+{
+ "kinds": [
+  {
+   "name": "Balanced bridge: the link seated on one copy, the other linked only through light's zero-point spread",
+   "sort": "a second copy with its own link",
+   "mechanism": "Two copies of the two-hand pair share one link pattern with two parts: a level alternating between the two colours of sphere, and a hop across each square between same-colour spheres with a quarter turn. On one copy the parts add; on the other they cancel, like the arms of a bridge. If the pattern is one object, a level seated on a pair of spheres across a square, the arms are equal by construction and the second copy is unlinked in the bare medium. Light's zero-point spread on the two contacts the hop spans weakens that arm alone, by a fraction of order alpha, and unbalances the bridge. The heavy copy rests at the full link, the light copy at the imbalance. The electron is the light copy; its measured link calibrates the pattern.",
+   "what_the_medium_must_have": "Two copies at one level (found on simple cubic, diamond, face-centred). A link element seated on a pair of same-colour spheres with a quarter turn between them: a sense of circulation at each seat, staggered so there is no net sense. A reason the link is that one seat and not its two parts with free weights. A third copy for the tau. Neutral light two-part waves to carry the copy label away when the muon decays.",
+   "has_the_medium_got_it": "In part. COMPUTED by me on simple cubic with half a turn through every square (fixed 8x8 matrices; scripts sc_links.py, sc_reciprocity.py, sc_shift_reversal.py, sc_kept_shift.py, corner_sum.py in /tmp/claude-0/-home-user/624d6bd3-4688-5f98-aa66-cdc3e4ff1368/scratchpad/second-state/circuits/; un-audited). At the meeting point there are eight clean links, spanning 0, 1, 2, 3 contacts (1, 3, 3, 1 of them). The four that read the same run backwards (0 and 1 contacts) give both copies the same rate in every mix (spread 3e-15 over 2000 random mixes). The copies differ only when a reversal-even link is mixed with a reversal-odd one (2 or 3 contacts). A level seated on face-diagonal pairs with a quarter turn is clean and gives rates exactly 0 and 1: one copy linked, the other not. That seat is odd under plain reversal, even under reversal with a shift across a face, and keeps the shift across its own face, whose two values (+i, -i) label the two copies. What the medium lacks: any circulating element (it is reciprocal as it stands), and any reason the link is that seat. Also computed (continuum cone, sharp cut-off): at fixed total strength the filled sea's energy is lower with equal rates than with one copy unlinked, so least energy does not choose the balance. Not checked on diamond or face-centred.",
+   "new_continuous_numbers_needed": 0,
+   "ratio_form": "Geometric number over alpha: heavy/light = 2/(alpha (f0 - f2)), where f0 - f2 is the difference of the one-loop finite dressings of the 0-contact and 2-contact parts, a pure number of the net (the logarithms cancel in the difference; own reasoning). In the crudest form it is 1/(2 pi alpha (W/3 + C)) with W and C static sums over the zone.",
+   "value_for_muon": "Not fixed. Missing: the full one-loop difference on the chosen net. Crude static sums on simple cubic only, computed: 144 (the two contacts taken independent; W = 0.4553) and 123 (with the corner correlation C = 0.0262) for the ratio of links at the grain, where about 210.7 is needed (206.77 after dressing). Not a prediction; the remaining one-loop terms are of the same order and unknown.",
+   "value_for_tau": "None. Every net found holds two copies; a third copy is missing.",
+   "what_keeps_the_muon_from_decaying_by_light": "The copy label is the value of a kept shift across a face (computed for the seat). Long-wave light cannot change it; only light at the grain's own rate could, so muon to electron plus light is suppressed by about the fourth power of muon rate over grain rate (own reasoning). The same label makes the muon stable unless neutral waves carry it off.",
+   "measurements_that_count_against": [
+    "Three charged leptons are seen; this gives two.",
+    "The crude sums give 123 to 144 where 210.7 is needed (computed); the full integral could move it either way.",
+    "The link pattern is odd under plain reversal. No reversal-odd effect is seen in the electron (electric dipole moment below about 4e-30 e cm, from memory). The seat is even under reversal with a shift, which may hide it; not shown.",
+    "Muon and electron couple to light alike to about 1e-7 (moment, from memory); the two copies must dress alike at long wavelength. Expected, not shown.",
+    "Least energy of the filled sea favours equal rates, not the balance (computed)."
+   ],
+   "cheap_decisive_check": "Two steps, structure and net fixed beforehand. (a) Static sums on each passing net: the zero-point spread of one contact's angle and the correlation of the two contacts of one path, with the table of which contact-counts split the copies; this gives the crude ratio per net (simple cubic done: 123 to 144). (b) One ordinary integral over the zone, frequency done by hand: the difference of the one-loop dressings of the two parts. Pass only if 2/(alpha (f0 - f2)), dressed, is within 0.23 per cent of 206.77. Outcome not known to me.",
+   "knowledge_status": "my own reasoning",
+   "my_estimate": "1 to 2 per cent that the muon line comes out; well under 1 per cent for the whole charter (no tau, no decay channel, needs a circulating seat the medium lacks). Worth working because it is the one kind here in which number-over-alpha follows from structure and the number is a computable sum. The textbook relatives are radiatively induced mass ratios and the different dressing of staggered link patterns (from memory)."
+  },
+  {
+   "name": "One pattern, two copies of different shape: a pure number of the net",
+   "sort": "a second copy with its own link",
+   "mechanism": "In coupled-mode terms a link's rate is the overlap of the two hands' mode shapes with the pattern. The two copies have different shapes inside the doubled cell, so one pattern can give them two links whose ratio is a pure number of the cell, with no alpha and no grain in it. To first order in the pattern that ratio is exact, since the next order is smaller by link over hop, about 1e-15. So one bare pattern gives a pure number, or, where the first order vanishes, a ratio near 1e15; nothing between. The other lane's dial becomes a fixed number once the pattern is one object seated on a named piece of the net: a pair, a ring, a cell, one of two sub-nets.",
+   "what_the_medium_must_have": "A net whose two copies are not held equal by reversal for the pattern used, and a single seated pattern in place of a free mix of two.",
+   "has_the_medium_got_it": "In part. COMPUTED on simple cubic (sc_links.py, sc_reciprocity.py, extras.py in /tmp/claude-0/-home-user/624d6bd3-4688-5f98-aa66-cdc3e4ff1368/scratchpad/second-state/circuits/): any pattern confined to one contact-count gives equal rates; every reversal-even clean link gives equal rates; seats on face-diagonal pairs with a quarter turn give one copy unlinked (one plane), (1+sqrt2)^2 = 5.83 (two planes) and 2+sqrt3 = 3.73 (three planes). Nothing near 207 or 211. Diamond, face-centred, and our net with its net of cells: not done.",
+   "new_continuous_numbers_needed": 0,
+   "ratio_form": "A pure algebraic number: a ratio of eigenvalues of a fixed small matrix. It is a ratio of links at the grain, so it is to be set against about 210.7 (leading log, computed), not 206.77.",
+   "value_for_muon": "None found: 1, 3.73, 5.83 or one copy unlinked on simple cubic (computed). A hit would need a near-cancellation built from whole numbers and roots; I do not expect one.",
+   "value_for_tau": "None; two copies.",
+   "what_keeps_the_muon_from_decaying_by_light": "The kept shift that labels the copies, as in the bridge kind.",
+   "measurements_that_count_against": [
+    "The ratio is measured to 2e-8; a pure number has in the end to match it after dressing.",
+    "Copies related by the net's symmetry have equal speeds but, under reversal, equal links; copies not so related could have unequal links, but then nothing makes their speeds equal, and the muon's top speed is the electron's (standard)."
+   ],
+   "cheap_decisive_check": "On diamond and on face-centred, at the meeting point, with fixed matrices of 8 to 16 rows: (i) list the clean links by contact count and by whether they read the same run backwards; (ii) test whether every reversal-even mix gives the two copies equal rates, as on simple cubic; (iii) for each single seated pattern (pair, ring, cell, one sub-net) the ratio of the two rates. The outcome of (ii) on those nets is not known to me, and it decides whether any second-copy kind can work without a circulating element.",
+   "knowledge_status": "my own reasoning",
+   "my_estimate": "Under 0.5 per cent that a pure number meets the charter. But this check should be run first of all: it is the cheapest, and step (ii) closes or opens every second-copy kind on each net. The two-dimensional textbook relative is Haldane's honeycomb model, where a reversal-odd second-neighbour hop is what makes the two valleys' gaps differ (standard)."
+  },
+  {
+   "name": "Three-phase: three copies round a three-fold axis, sequence states through a far stage (Koide's form)",
+   "sort": "a second copy with its own link",
+   "mechanism": "Three equal copies are permuted by a three-fold axis, like three phases. Each is tied to a far, heavy stage by a coupling matrix that the symmetry makes cyclic. Its eigenvectors are the zero, positive and negative sequence sets, with amplitudes a + 2b cos(theta + 2 pi k/3). Seen through the far stage, each copy's link is its amplitude squared over the far level, so the far level drops out of the ratios. With a reciprocal coupling theta is zero or a sixth of a turn and two of the three stay equal, just as a static three-phase network has equal positive and negative sequence impedances and only a rotating machine parts them. Three different rest rates need a gyrating phase. Equal weight in the common part and the two rotating parts (a^2 = 2b^2) is Koide's relation.",
+   "what_the_medium_must_have": "Three copies at one level related by a three-fold axis (for instance levels meeting at the three face-centre points of a cubic zone). A far stage at one level for all three. A non-reciprocal phase of 12.733 degrees a step (38.2 degrees round the three). A reason for a^2 = 2b^2.",
+   "has_the_medium_got_it": "No. Every net found holds two copies. There is no gyrating element: a hand is not one, since a handed net still reads the same run backwards, and then the two rotating sets stay level (standard). The three contacts of a sphere give the three-phase split of light and count, not three copies.",
+   "new_continuous_numbers_needed": 1,
+   "ratio_form": "Closed form with no alpha: rest rate k goes as (1 + sqrt2 cos(theta + 2 pi k/3))^2, one phase theta, if a^2 = 2b^2 is taken as structure; two numbers if it is not.",
+   "value_for_muon": "Not fixed. Needs theta = 0.22222 rad, and to within 4e-5 rad for 0.23 per cent (computed: the ratio's log changes by 56 per radian). From the three measured rest rates theta = 0.22223 rad and b/a = 0.70710 (computed).",
+   "value_for_tau": "3477.44 once theta is set by the muon (computed), against 3477.23 +/- 0.24 measured. One number in, one out.",
+   "what_keeps_the_muon_from_decaying_by_light": "The sequence label (the value of the three-fold turn), which long-wave light does not change.",
+   "measurements_that_count_against": [
+    "Koide's sum is 2/3 to 1e-5 for the measured rest rates but off by 0.18 per cent for links at a common level (leading log, computed). A law set at the grain should hold for the bare links, and there it fails.",
+    "theta is no simple part of a turn (a turn over 28.27).",
+    "The one exact non-reciprocal step available, a quarter turn, gives amplitudes a, a +/- sqrt3 b and ratios 19.8 and 98 (computed), not the leptons.",
+    "In favour: exactly three states, so no fourth below 100.8 GeV."
+   ],
+   "cheap_decisive_check": "Small matrices: on each net of the branch's list, count the meeting points that a three-fold axis permutes; is there any net with three? Outcome not known to me. Then one fixed 3x3: a phase taken from a named fixed turn of the net's geometry divided by three, declared before computing, passing only within 4e-5 rad of 0.22222. With reciprocal phases the answer is already known: two of three equal (computed: amplitudes 2.414, 0.293, 0.293).",
+   "knowledge_status": "published but not accepted",
+   "my_estimate": "Under 1 per cent. It is the only kind here that gives exactly three and ties the tau to the muon, but it needs three copies and a gyrating phase the medium lacks, and the sum rule fails for links at a common level. Koide 1982 and later cyclic-matrix readings are cited from memory."
+  },
+  {
+   "name": "Regenerative link: the sea's logarithm with a geometric weight for each copy",
+   "sort": "a second copy with its own link",
+   "mechanism": "A link changes the filled sea; the sea's change, through an attraction between the moving units, feeds the link back. Where the sea's top is a surface of levels the feedback carries a logarithm, gain = lambda ln(grain rate / link), and the link settles where the gain is one: link = grain rate times exp(-1/lambda). A modest lambda, 0.02 to 0.03, gives the thirty-odd powers of e between grain and electron. Two copies fed with weights in a fixed geometric ratio w settle at links whose ratio is (electron length over grain) to the power 1 - w. The sea is the one element of the medium that is nonlinear at the electron's own level, because its response is not smooth at zero link.",
+   "what_the_medium_must_have": "A logarithm in the sea's response at the link's pattern (a surface of levels with nesting or pairing, not points). An attraction with a fixed geometric weight for each copy. The grain's value, not a bound, known to about 2 per cent.",
+   "has_the_medium_got_it": "No. With levels meeting at points, the working form, the sea's response has no logarithm at this order and the link needs a coupling tuned to about thirty places (standard). Our net's plain hop leaves a surface, but then there are no two-hand waves. No attraction between units is in the medium except through light, which at 1/137 is too weak to link points.",
+   "new_continuous_numbers_needed": 0,
+   "ratio_form": "(electron length over grain) to a pure geometric power p. The grain enters, so the ratio is fixed only if the grain is.",
+   "value_for_muon": "Not fixed. p = 0.1555 at the grain's bound, 0.1035 if the grain is the Planck length (computed). Missing: the weights and the grain.",
+   "value_for_tau": "p for the tau over p for the muon must be 1.5294 whatever the grain (computed): a grain-free test of any proposed weights.",
+   "what_keeps_the_muon_from_decaying_by_light": "The copy label, as in the bridge kind.",
+   "measurements_that_count_against": [
+    "0.23 per cent on the ratio needs the grain to a factor 1.015 to 1.022 and the power to five figures (computed); only a bound on the grain exists.",
+    "A link made by feedback has a swing of its own: a neutral spinless partner near twice the electron's weight, coupled to the electron at full strength. None is seen (from memory).",
+    "Whole-number steps in the exponent fail the tau (ratio of logs 1.5294)."
+   ],
+   "cheap_decisive_check": "A static sum on the candidate net: does the sea's response to the link pattern grow as the logarithm of the level cut-off, or converge? For points it converges (standard), which closes the kind for the working form. For a surface (our net, plain hop) the outcome is not known to me.",
+   "knowledge_status": "standard textbook",
+   "my_estimate": "Under 0.5 per cent. It answers the size of the link (the lead 'exponential smallness' is from the project's memory note of 23:10Z) better than it answers the ratio, and it cannot reach the tolerance without the grain's value. The forms are those of pairing and of Peierls; the use here is my own."
+  },
+  {
+   "name": "Two impedance levels through a gyrator: z over 2 alpha",
+   "sort": "other",
+   "mechanism": "Two stores of one kind joined by a gyrator of resistance R resonate at 1/(RC): the rate goes inversely as R, where a coil and a capacitor give only a square root. So a fixed ratio of two resistances is a fixed ratio of two rates. The medium has two resistances, light's on a contact, 376.73 ohms, and the count's, h/e^2 = 25,812.8 ohms; twice their ratio is 1/alpha exactly. If the electron's link is the resonance at the count's level and the second state's is at light's level through the z contacts of a sphere in parallel, the ratio is z/(2 alpha). A transformer gives instead a whole-number turns ratio times a square root.",
+   "what_the_medium_must_have": "A gyrator, that is a non-reciprocal two-port, between two like stores; and a reason one state sees h/e^2 and the other sees light's impedance over z.",
+   "has_the_medium_got_it": "No. The medium is reciprocal. The nearest thing is the count-and-angle pair on a contact with the constant hbar/e, which makes the resistance h/e^2 but is not a two-port between two stores. Until the two stores are named this is the near-miss 3/(2 alpha) given a circuit, not a derivation.",
+   "new_continuous_numbers_needed": 0,
+   "ratio_form": "Whole number over 2 alpha, the whole number being the contacts to a sphere.",
+   "value_for_muon": "z = 3: 205.554, low by 0.587 per cent (computed); in the charter's open band, not met. z = 4: 274.07. z = 6: 411.11.",
+   "value_for_tau": "None.",
+   "what_keeps_the_muon_from_decaying_by_light": "Nothing named.",
+   "measurements_that_count_against": [
+    "Low by 0.587 per cent; it would need a next-order term of +2.54 alpha/pi (computed), which nothing supplies.",
+    "The nets on which both hands exist have 6, 4 or 12 contacts to a sphere, not 3.",
+    "The tau has no place.",
+    "Whole-number forms have reach: 25 sqrt(1/(2 alpha)) = 206.94, off by 0.08 per cent, by chance (computed)."
+   ],
+   "cheap_decisive_check": "Write the network of one sphere and its z contacts with the count as the common-mode store, and ask whether any two-port in it is non-reciprocal: is the fixed admittance matrix symmetric? If it is symmetric on every net, as reciprocity says it must be, the kind is closed. Expected outcome: closed.",
+   "knowledge_status": "my own reasoning",
+   "my_estimate": "About 0.5 per cent. It is listed because it is the one circuit form in which a rate goes as the first power of an impedance ratio, which is what any number-over-alpha law needs."
+  },
+  {
+   "name": "Whole turn against small wave: a kink of the two hands' relative angle",
+   "sort": "an inner state of the same pattern",
+   "mechanism": "The link between the two hands acts on their relative angle like a pendulum or a Josephson element, with energy -m cos(phi). Small swings of phi are the small-signal wave. A whole turn of phi along a line is a kink, a large-signal state kept by its turn count. For a line this is solved exactly: kink over lightest small quantum = 1/(2 sin(pi xi/2)), about 8/beta^2, where beta^2 is the line's impedance over the resistance quantum and so goes as alpha. It is the cleanest case of a ratio of rates set by a ratio of impedances and nothing else: a geometric number over alpha.",
+   "what_the_medium_must_have": "A line or tube along which the relative angle can vary, with a stiffness, and two clean links that anticommute so that the angle is free.",
+   "has_the_medium_got_it": "In part. Simple cubic has four reversal-even clean links that all anticommute (computed), so the angle exists. But the medium is three-dimensional, where a whole turn of one angle is a wall or a string and not a point, and nothing holds a line open.",
+   "new_continuous_numbers_needed": 1,
+   "ratio_form": "1/(2 sin(pi xi/2)) with xi = beta^2/(8 pi - beta^2); about 8/beta^2, a geometric number over alpha.",
+   "value_for_muon": "Not fixed. 206.77 would need beta^2/(8 pi) = 0.2106 alpha (computed). Missing: the line and its impedance.",
+   "value_for_tau": "None.",
+   "what_keeps_the_muon_from_decaying_by_light": "The kink's turn count; but see what counts against.",
+   "measurements_that_count_against": [
+    "The state that carries the count is the heavy one; the light quantum is neutral. The electron would have no charge.",
+    "At that coupling the exact formula gives 649 further neutral states spaced by about one electron weight (computed). None is seen; excited electrons are excluded.",
+    "In three dimensions a point texture of three anticommuting links carries half units of charge (standard), not the electron's."
+   ],
+   "cheap_decisive_check": "The closed form, done here: the outcome is known and the kind fails as put, on the charge and on the ladder. Nothing cheap remains open.",
+   "knowledge_status": "standard textbook",
+   "my_estimate": "About 0.1 per cent. Kept on the list because it shows the general rule: in one field, a large-signal state with the same count as the small wave is either the same state seen another way or sheds into it; a second state needs a second kept number."
+  },
+  {
+   "name": "The electron plus a kept half turn of flux through its own pattern",
+   "sort": "the electron plus a kept part",
+   "mechanism": "A ring-shaped pattern can keep no flux or half a turn of it (h/2e) through its hole. Half a turn is its own reverse, so there are exactly two states and no ladder. Kept flux stores energy, flux squared over twice the inductance. If the pattern's size is the electron's own length, the inductance is mu0 times that length times a shape number s, and the stored energy is (pi/8 alpha)/s electron weights: a geometric number over alpha. The second state rests at the electron's rate plus the rate of the kept energy. This stands for every kind in which the muon is an electron carrying something.",
+   "what_the_medium_must_have": "A pattern with a hole of the electron's length and a fixed shape, and flux kept in units of h/2e.",
+   "has_the_medium_got_it": "No. The working electron holds nothing open and has no hole. The ring step on the branch already found flux rings too wide and too magnetic.",
+   "new_continuous_numbers_needed": 1,
+   "ratio_form": "1 + (pi/8 alpha)/s, with s the inductance over mu0 times the electron's length.",
+   "value_for_muon": "Not fixed. Needs s = 0.2615 (computed); the shape is a new number.",
+   "value_for_tau": "None; two states only.",
+   "what_keeps_the_muon_from_decaying_by_light": "The kept flux: half a turn cannot be shed as light.",
+   "measurements_that_count_against": [
+    "The kept current's moment is about 800 Bohr magnetons (computed, order only); the muon's is 1/206.77 of one, known to about 1e-7.",
+    "The muon scatters as a point to below about 1e-18 m (from memory).",
+    "Any electron-plus-kept-part kind keeps the electron's own moment, 207 times the muon's, and fails the same way: the 206.77 has to be in the link itself."
+   ],
+   "cheap_decisive_check": "The moment, in closed form. Done here: it fails by about five places.",
+   "knowledge_status": "my own reasoning",
+   "my_estimate": "About 0.1 per cent. Its use is to close the whole sort 'electron plus a kept part' on one measured number."
+  },
+  {
+   "name": "Locked oscillators: a whole-number ratio with a small pull",
+   "sort": "other",
+   "mechanism": "Two oscillators joined through a nonlinear element lock with their rates in a whole-number or simple-fraction ratio, and a pumped nonlinear store divides a rate by a whole number. The lock fixes the ratio with no continuous number; loading pulls it slightly. Here the relative angle of the two hands would run through whole turns instead of swinging, locked to a harmonic of the swing, giving a whole number N with a pull of order alpha/pi. The whole number 207 is 0.112 per cent above the measured ratio, inside the charter's tolerance, which is why this kind has to be named and judged.",
+   "what_the_medium_must_have": "A source of power and a loss, since a lock is an attractor; a nonlinear element at the electron's level; a rule that picks N.",
+   "has_the_medium_got_it": "No. The medium is lossless and unpumped. In such a medium the nearest thing is a resonance island, which attracts nothing. Nothing picks 207 (9 times 23).",
+   "new_continuous_numbers_needed": 0,
+   "ratio_form": "Whole number times (1 + c alpha/pi).",
+   "value_for_muon": "207 if N were given: +0.112 per cent (computed), inside the tolerance but 5e4 standard errors from the measured value; the pull would have to be -0.48 alpha/pi.",
+   "value_for_tau": "3477 would sit within 0.01 per cent; no rule gives it.",
+   "what_keeps_the_muon_from_decaying_by_light": "Nothing.",
+   "measurements_that_count_against": [
+    "The ratio is not a whole number, to 2e-8.",
+    "No pump and no loss in the vacuum: the muon rings 3.5e17 radians before it decays (computed)."
+   ],
+   "cheap_decisive_check": "None that decides; the missing elements are named. One closed form bears on it: with a 0.23 per cent window a bare whole number is hit by chance 95 times in 100 (computed), so a hit would mean nothing.",
+   "knowledge_status": "standard textbook",
+   "my_estimate": "About 0.1 per cent."
+  }
+ ],
+ "best_three": [
+  "Balanced bridge: the link seated on one copy, the other linked only through light's zero-point spread",
+  "One pattern, two copies of different shape: a pure number of the net",
+  "Three-phase: three copies round a three-fold axis, sequence states through a far stage (Koide's form)"
+ ],
+ "what_is_being_overlooked": "1. Reciprocity. On simple cubic every clean link that reads the same run backwards gives both copies one rest rate (computed, 8x8). The copies differ only with a circulating seat: a quarter turn across a square, staggered. For three copies likewise: two stay level. A hand is not a gyrator. The dial the other lane expects is a reversal-odd pattern.\n2. The target. 206.77 is a ratio of dressed rest rates. A law at the grain gives bare links, whose ratio is larger by (3 alpha/2 pi) ln 206.77 = 1.86 per cent: about 210.7, tau about 3579 (leading log, computed).\n3. The muon is a point particle of the electron's kind at its own weight (moment known to about 1e-7). The 206.77 must sit in the link itself; electron-plus-kept-part kinds fail on the moment.\n4. Equal speed, unequal link. Symmetry-related copies get both equal; unrelated copies get neither.\n5. The filled sea is the one element nonlinear at the electron's level, and at fixed strength it prefers equal rates (computed).\n6. Decay. Q = 3.5e17 and a fifth-power rate law: the kept label must leave on neutral light waves. The medium has none.",
+ "errors_or_doubts_in_the_brief": "1. Grain-level formulas are scored against 206.77. In a medium that is lattice electrodynamics the ratio of links at the grain differs from the ratio of measured rest rates by 1.86 per cent (leading log, computed), eight times the tolerance. The charter should say which is predicted before anything is computed. Attempt 1 (211.53) against about 210.7 is 0.4 per cent off, not 2.3; its tau still fails, and this is not support.\n2. A 0.23 per cent window holds the whole number 207 and 25 sqrt(1/(2 alpha)) = 206.94. Reach is cheap; count alternatives.\n3. Two copies cannot give three leptons; nothing says where the third sits.\n4. 'Not make it stable' has no element in the medium: no neutral light wave, no weak link.\n5. '5.9e-29 times too fast' reads backwards: the limit is 5.9e-29 of that rate.\n6. All computed figures here are mine, un-audited."
+}

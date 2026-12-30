@@ -1,0 +1,16 @@
+NOISE
+   light's noise, half a beat per way of ringing, summed from nought: it equals dark energy's level (5.25e-10 J a cubic meter) at 1.61 THz. Everything above that is an open bill
+   the electron   beats at 1.24e+20 a second
+   the W          beats at 1.94e+25 a second
+   the top quark  beats at 4.17e+25 a second
+   the Higgs has no charge, so its double flash runs through the noise of the W and the top only: read at 2e+25 to 4e+25 beats a second, at 1.10 +- 0.06 of what is expected
+   the proton without noise: color has no length of its own, so what is left are its quarks, 9.0 of 938.3 MeV: 99 % of ordinary weight is there because the line is noisy
+   the bias gave off 1.2e+08 GeV^4 = 2.5e+45 J a cubic meter when it switched on: mh^2 v^2/8 with 125.2 and 246.22 GeV = 1.19e+08 GeV^4. Against dark energy's level: 55 digits
+COUNT: every way a thing can ring carries the same share of heat
+   a black body (Quinn and Martin 1985, as given in arXiv 1612.03199): 0.999876 of the sum with two sways, so light has 1.9998 +- 0.0003 sways that touch walls
+   early universe, in kinds of neutrino: one more sway that stays with light 2.20; one that parted with the neutrinos 0.57; one that parted before the top quark did 0.027. Read: 2.990 +- 0.070 against 3.044, so at most 0.107 more (95 %, 2603.13226)
+   how weakly must a third wave grip electrons to stay cold? Under about 3e-20 (light: 7.3e-03), so 4e-18 of light's strength (by hand, good to a factor of ten)
+   the Z counts 2.9963 +- 0.0074 kinds of neutrino (1912.02067)
+   the pion, its two flashes: 7.802 +- 0.117 eV; with three colors and thirds 7.78 before small corrections (one color: 0.86)
+   what a family counts: 15 halves, and 16 with a far half for the neutrino
+   one plain half-unit particle on plain rows: 8 copies with a running clock, 16 with time in steps (corners of the net, up to the usual pairing)

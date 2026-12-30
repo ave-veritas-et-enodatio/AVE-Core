@@ -1,0 +1,3 @@
+price 6.0: least level over waves longer than 0.8: 0.65 (2490 waves), over all, divided by the wave's length: 0.23; at corners [1.65 1.18 1.18 1.14 1.14 1.18]; the row's own gap at least 0.31
+price 5.4: least level over waves longer than 0.8: 0.38 (2490 waves), over all, divided by the wave's length: 0.17; at corners [1.33 0.87 0.87 0.84 0.84 0.87]; the row's own gap at least 0.43
+price 4.8: least level over waves longer than 0.8: 0.28 (2490 waves), over all, divided by the wave's length: 0.13; at corners [0.95 0.66 0.66 0.63 0.63 0.66]; the row's own gap at least 0.30

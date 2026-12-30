@@ -1,0 +1,4 @@
+gap 2x0.25 hop: kd=0.10 loads' share ring side 6.69e-04 contact side 1.36e-02; handed part ring +1.605e-04 contact +7.735e-03; (right-left)/rate/(kd) = -7.575e-03; over the burst limit 3.2e-20 at 1e-31 m by 2e+17
+gap 2x0.25 hop: kd=0.05 loads' share ring side 6.67e-04 contact side 1.37e-02; handed part ring +1.573e-04 contact +7.876e-03; (right-left)/rate/(kd) = -7.719e-03; over the burst limit 3.2e-20 at 1e-31 m by 2e+17
+gap 2x0.25 hop: kd=0.10 loads' share ring side 6.69e-04 contact side 1.36e-02; handed part ring +1.605e-04 contact +7.722e-03; (right-left)/rate/(kd) = -7.561e-03; over the burst limit 3.2e-20 at 1e-31 m by 2e+17
+gap 2x0.25 hop: kd=0.05 loads' share ring side 6.67e-04 contact side 1.37e-02; handed part ring +1.573e-04 contact +7.873e-03; (right-left)/rate/(kd) = -7.716e-03; over the burst limit 3.2e-20 at 1e-31 m by 2e+17

@@ -1,0 +1,11 @@
+round 160 0.0968
+round 226 0.0880
+round 320 0.0804
+round 452 0.0735
+lopsided 20 0.0804
+lopsided 28 0.1376
+lopsided 40 0.0838
+lopsided 56 0.0915
+lopsided 80 0.0809
+lopsided 113 0.0709
+lopsided 160 0.0637

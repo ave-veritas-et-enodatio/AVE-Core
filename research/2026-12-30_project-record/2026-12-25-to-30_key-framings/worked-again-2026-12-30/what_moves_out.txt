@@ -1,0 +1,7 @@
+energy in a field of 1 T: 3.98e+05 J in each cubic meter
+Lodge's reading by hand: stream under 1.77 m/s per tesla if one half of the light runs along, 0.88 if the halves run opposite ways
+his own number, 1/9 mm/s for each gauss: 1.11 m/s per tesla
+a stream that slow carries the field's energy if the medium has at least 6.4e+05 kg per cubic meter
+weight of light's own noise at 1e-31 m: 4.2e+82 kg per cubic meter, stream for 1 T: 4.4e-39 m/s
+electrons in a copper wire at 1 A per mm^2: 0.074 mm/s
+space running in at the ground: 11.2 km/s, 0.26 percent of itself lost every second at constant density

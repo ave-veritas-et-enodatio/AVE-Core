@@ -1,0 +1,17 @@
+even step 0.4042, lean of the steps put in 0.4481
+filled levels gain 0.2078 x^2 a gap when all gaps lean alike, 0.1902 x^2 when the lean turns over from gap to gap
+they lose 3.583 for each unit of ln(own ties)
+traffic of one step 0.1449; the strongest tie in the net is 2.109
+bell-shaped ties: with that as the tie of two coils face to face the hold is 2.69 times the push; it needs 35 beats, or 30 if only the arrow counts against the hold
+push balances the levels: the even row gives way under beta 3.546, the steps put in are a rest at 3.008, a second light electron from 2.448 down (reach 1.406, 10.0 to one)
+  beta 3.2: lean 0.314, steps 0.553 and 0.2952, 1.87 to one
+  beta 2.0: lean 2.537, steps 5.109 and 0.0320, 160 to one
+  beta 1.8: lean 3.257, steps 10.496 and 0.0156, 674 to one
+electron on 15 a side 0.516 MeV; one percent on a hard stop's place: x 0.885 and 1.130
+  one percent on the push's rate: x 1.83 and 0.53
+  one percent on the push's strength: x 1.50 and 0.67
+  one percent on the even step: x 0.46 and 2.29
+a core takes a side from an inertia of 963 hbar^2 over a beat on
+as a weight, if a step falls to 1/e over one voxel: 963 beats, 8.7e+05 J, 9.7e-12 kg; if 28 places lie along one side: 3.02e+06 beats, 3e-08 kg
+a core gives off 0.0444 beats, 40 J; a slide costs own ties 96 J and pays 34 J
+a flip's energy, 4.4 J, is 0.0049 beats; the coat's preference 3.5e-24 beats is 3.2e-21 J, heat of 229 K

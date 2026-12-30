@@ -1,0 +1,32 @@
+* 15-weight-on-one-wire.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* 15-weight-on-one-wire.asc
+V1 N001 0 AC 1
+R1 N001 N002 {Zown}
+X1 N002 p HORN5
+X2 p m HORN1
+X3 m n HORN1
+X4 n N003 HORN5
+R2 N003 0 {Zown}
+I1 one 0 AC 1
+C1 one 0 {Cx}
+L1 one N004 {Lx} Rser=1u Rpar=1e15
+XT1 N005 0 one 0 WIND n={up}
+I2 two 0 AC 1 {-90*way}
+C2 two 0 {Cx}
+L2 two N006 {Lx} Rser=1u Rpar=1e15
+XT2 N007 0 two 0 WIND n={up}
+XG1 one 0 two 0 GYR g={turn*Cx}
+XG2 N004 N005 N006 N007 GYRZ r={turn*Lx}
+.include vacuum.lib
+.include particle-electron.txt
+.param volts={0.2*Vunit}        ; light's voltage at the lower drawing, real volts
+.param way=1                    ; 1: wire two runs a quarter turn behind wire one. -1: a quarter turn ahead
+.step param way list 1 -1
+.param tie={TwoPi*f0*dx/Cl} root={tie/2+sqrt(tie*tie/4+1)} up={root*root}      ; up = what one stretch does to the volts
+.param Lx={dx*Zown/Cl*SLOW/root} Cx={dx/(Zown*Cl)*SLOW/root}
+.param turn={TwoPi*Qe*charge*volts/(Pl*SLOW)}   ; how fast the voltage turns one wire into the other, radians a second
+.param fref={ftest/1.25}
+.ac lin 1201 {0.02*fref/SLOW} {3*fref/SLOW}
+.options meascplxfmt=cartesian
+.meas ac restbeat WHEN re(2-(V(p)+V(n))/V(m))=0
+.end

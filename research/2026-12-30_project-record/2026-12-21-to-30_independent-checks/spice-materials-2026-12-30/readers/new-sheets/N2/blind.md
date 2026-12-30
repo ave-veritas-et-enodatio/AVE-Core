@@ -1,0 +1,19 @@
+# N2 blind (written 18:5x UTC before any sheet, README, library or check of either package was opened)
+## Light on two lines
+Two ladders, node capacitors C1=1/g^2 and C2=1/g'^2 per cell, the same series coil pace on each. One coil L per cell from line 1 to line 2. K=[[1,-1],[-1,1]]/L always has the null vector (1,1): with equal volts on both lines the coil has no volts, so no current, so no lowest beat. That works for any C1, C2 as long as the two lines have the same pace; C_light=C1+C2, so 1/e^2=1/g^2+1/g'^2.
+Difference: w_Z^2=(1/C1+1/C2)/L. A charged line has only C1 and the coil's other end sits on ground: w_W^2=1/(L C1). Ratio W/Z = sqrt(C2/(C1+C2)) = cos. TOLD: C1, C2, L, that the coil is the same for charged and neutral (custodial, rho=1), that the W pair has no second line. OUT: light free, Z above W, the ratio as a function of C1/C2. With W and Z both given: C2/C1=3.480, sin^2=0.2231. Angle from a different reading (0.2312) gives W=79.95 at tree level, so 80.4 comes out only if the angle was taken from the W/Z ratio itself, or loops are added.
+f_W=1.9433e25 Hz, f_Z=2.2049e25 Hz.
+What breaks light's freedom: a coil from either line to ground, or a second coil tying in another proportion. That is the "photon is free" mechanism: ONE coil, one combination.
+## Weight on one wire
+Shunt coil per cell: w^2=w0^2+c^2k^2, rest beat f=mc^2/h, electron 1.23559e20 Hz (w=7.7634e20). Told, not out.
+One real wire: charge flow phi1*dphi2-phi2*dphi1 needs two quantities, on one wire it's zero. Two EQUAL wires, not tied at all, already conserve it: going round left or right have one beat. Gyrators are not needed to HOLD a charge. They are what a voltage does: with a gyrator the two turns split, w=+-sqrt(w0^2+..)+qV. So "needs a second wire" stands, "needs gyrators" stands only for feeling a voltage. Also this is a spin-zero charged field; an electron needs spin and the exclusion rule.
+## Ball, four neighbors, stiff bars, flywheel (blind.py)
+Count: 2 balls x3 =6 motions per cell, 4 stiff bars: 2 left, at every k I tried: two waves and no third, with NO flywheel. But both have zero beat: bars alone are a liquid that can't be squeezed. Flywheels only give these two a spring.
+Flywheel J, spin H: Ix=J s Vx+H Vy, Iy=J s Vy-H Vx (velocity as volts). High beats: a mass each way. Low beats: a gyrator, nothing stored, no spring. Spring only if the other axis is free to tip: Ix=(J s+H^2/(J s))Vx, spring H^2/J, parallel to the mass; changeover w=H/J (H/sqrt(Jo Ji)).
+If the other axis is not free, one flywheel per ball makes light turn left/right with different pace (like a ferrite); needs two opposite flywheels, or gimbals.
+Lasting twist X: the inner axis tips steadily, rate H X/J, till it lines up after t=(pi/2)J/(H X). Then no push. So the spring lapses. Light tells only the product H^2/J against rho. BUT not entirely free: light without spreading up to beat w_max needs H/J > w_max, so t < (pi/2)/(w_max X). Light gives a ceiling on the time.
+One pace all round: ball turned by the mean turn of its bars (curl u): 0.500 in all four directions at k=0.01. Flywheel on each bar, resisting that bar's turning: 1.155 / 0.816,1.155 / 0.943: NOT one pace. So where the flywheel sits decides; depends on being told.
+At k=1 the ball version spreads 0.387 to 0.473: only for long waves.
+## Mended files: what I expect to break
+A .meas that takes the first rise through a level is fooled by a forerunner or by ringing; needs FALL=1 of the front in space, or a peak time, or a cross-correlation. A shapes check that compares .asc with .cir notices a changed value in ONE file; it can't notice the same wrong value in both, a wrong library value, a wrong symbol pin order used by both, a wrong caption or a .meas that reads the wrong node.
+LTspice: .step param, .meas only after run, {} around expressions, u/Meg, names starting with digit, "1F" = 1 femto, B-source ddt/idt, laplace.

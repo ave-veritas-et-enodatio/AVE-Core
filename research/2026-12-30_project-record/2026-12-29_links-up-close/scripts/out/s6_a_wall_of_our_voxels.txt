@@ -1,0 +1,10 @@
+grid 50: spread of lines through one wall 2.9460, shared count 2.44012 nats a wall
+grid 200: spread of lines through one wall 2.9460, shared count 2.44000 nats a wall
+grid 800: spread of lines through one wall 2.9460, shared count 2.44000 nats a wall
+whole numbers, one wall alone: 2.49939 nats; smooth formula 2.49939
+whole numbers, one wall once the others before it are known: spread 2.7761, 2.44000 nats (chain rule, should equal the shared count)
+check: 3 walls x g^2/2 x spread^2 = 1.19380, half of light's noise a voxel = 1.19380 hbar c/s
+
+with light's own links (0.049 nats): 2.489 nats a wall. If that were all a horizon counts (area/4), a cube would be 3.16 Planck lengths wide
+what gravity's strength asks for on our foams (test 18, 16 pi kappa = 53): 13.3 nats for each square of a voxel's width
+what gravity's strength asks for on our foams (test 18, 16 pi kappa = 149): 37.2 nats for each square of a voxel's width

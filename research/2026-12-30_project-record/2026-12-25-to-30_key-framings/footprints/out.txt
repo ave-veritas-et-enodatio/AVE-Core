@@ -1,0 +1,32 @@
+fp_quick.py
+half unit on a voxel 1.750, lit wall 3.500, every second wall lit 12.25 steps a voxel
+one kind, price 14, open walls: -1.3111 (author 1.320 on 16 voxels)
+one kind, price 13.55: -1.3733 times 24: -32.96 (author 33.01)
+dark vacuum, one kind, second order at 13.55: -0.9204 times 24: -22.09 (author -22.81 with the rest)
+    1 kinds, price 13.50: lit 0.020, rings 0.40, dark -0.92, rings lie lower by -1.33
+    8 kinds, price 13.50: lit 0.249, rings -1.72, dark -7.39, rings lie lower by -5.67
+   14 kinds, price 13.49: lit 0.366, rings -8.71, dark -12.94, rings lie lower by -4.22
+   18 kinds, price 13.69: lit 0.395, rings -13.40, dark -16.42, rings lie lower by -3.02
+ 22.5 kinds, price 13.80: lit 0.415, rings -18.90, dark -20.38, rings lie lower by -1.47
+   24 kinds, price 13.82: lit 0.420, rings -20.77, dark -21.70, rings lie lower by -0.93
+   30 kinds, price 13.88: lit 0.436, rings -28.33, dark -27.01, rings lie lower by +1.32
+   40 kinds, price 13.93: lit 0.452, rings -41.13, dark -35.90, rings lie lower by +5.23
+
+fp_voxel.py
+14 kinds: price 13.49, pull on a wall 6.31, lit 0.366 = 0.366, halves give back 2.23 a voxel (author 1.79 at 24) -> rings lower than dark by -2.00
+18 kinds: price 13.69, pull on a wall 8.12, lit 0.395 = 0.395, halves give back 2.15 a voxel (author 1.79 at 24) -> rings lower than dark by -0.87
+22.5 kinds: price 13.80, pull on a wall 10.15, lit 0.415 = 0.415, halves give back 2.02 a voxel (author 1.79 at 24) -> rings lower than dark by +0.54
+24 kinds: price 13.82, pull on a wall 10.82, lit 0.420 = 0.420, halves give back 1.97 a voxel (author 1.79 at 24) -> rings lower than dark by +1.04
+30 kinds: price 13.88, pull on a wall 13.53, lit 0.436 = 0.436, halves give back 1.80 a voxel (author 1.79 at 24) -> rings lower than dark by +3.11
+
+fp_price.py
+2 walls, every state counted: [-9.039232 -9.481489]  table: -9.039232 -9.481489
+3 walls, every state counted: [-13.61162  -14.195293]  table: -13.61162 -14.195293
+4 walls, every state counted: [-18.212508 -18.908372]  table: -18.212508 -18.908372
+   14 kinds: pull 1.23, light at 14.56, rings lower than dark by -2.87 (without what the ends' halves add)
+   16 kinds: pull 1.19, light at 14.67, rings lower than dark by -2.45 (without what the ends' halves add)
+   18 kinds: pull 1.16, light at 14.75, rings lower than dark by -1.99 (without what the ends' halves add)
+   20 kinds: pull 1.12, light at 14.79, rings lower than dark by -1.49 (without what the ends' halves add)
+ 22.5 kinds: pull 1.08, light at 14.82, rings lower than dark by -0.83 (without what the ends' halves add)
+   24 kinds: pull 1.06, light at 14.83, rings lower than dark by -0.41 (without what the ends' halves add)
+   30 kinds: pull 0.97, light at 14.83, rings lower than dark by +1.38 (without what the ends' halves add)

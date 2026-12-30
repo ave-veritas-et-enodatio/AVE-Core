@@ -1,0 +1,10 @@
+charge step 0.75 states {0: 127905, 1: 107100}
+k (0.1, 0.1, -0.1) price 2.6 level -0.98800 rest 0.2308 1.8292 next vacuum up 0.330 ends a corner 0.244 0.352
+k (0.1, 0.1, -0.1) price 2.55 level -1.00076 rest 0.2013 1.7146 next vacuum up 0.256 ends a corner 0.268 0.355
+k (0.1, 0.1, -0.1) price 2.5 level -1.01498 rest 0.1795 1.6080 next vacuum up 0.191 ends a corner 0.303 0.359
+k (0.1, 0.1, -0.1) price 2.45 level -1.03134 rest 0.1695 1.5135 next vacuum up 0.137 ends a corner 0.353 0.362
+k (0.1, 0.1, -0.1) price 2.4 level -1.05032 rest 0.1742 1.4340 next vacuum up 0.097 ends a corner 0.406 0.366
+k (0.1, 0.1, -0.1) price 2.35 level -1.07173 rest 0.1921 1.3683 next vacuum up 0.072 ends a corner 0.448 0.370
+k (0.1, 0.1, -0.1) price 2.3 level -1.09487 rest 0.2193 1.3123 next vacuum up 0.055 ends a corner 0.476 0.374
+k (0.1, 0.1, -0.1) price 2.25 level -1.11914 rest 0.2520 1.2622 next vacuum up 0.045 ends a corner 0.494 0.379
+k (0.1, 0.1, -0.1) price 2.2 level -1.14416 rest 0.2879 1.2158 next vacuum up 0.038 ends a corner 0.506 0.383

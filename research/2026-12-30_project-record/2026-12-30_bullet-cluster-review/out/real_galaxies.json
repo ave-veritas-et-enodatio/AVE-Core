@@ -1,0 +1,526 @@
+{
+ "members with photometry": 72,
+ "weights": {
+  "I<17.2": 1.0,
+  "17.2-19": 1.64,
+  "19-20": 4.77
+ },
+ "faint tail of the big cluster": {
+  "sum sqrt": 0.88,
+  "light": 0.15
+ },
+ "stars in Clowe's circles, 1e12 suns": {
+  "theirs": {
+   "main_gal": 0.54,
+   "main_gas": 0.23,
+   "sub_gal": 0.58,
+   "sub_gas": 0.12
+  },
+  "listed": {
+   "main_gal": 1.23,
+   "main_gas": 0.98,
+   "sub_gal": 0.92,
+   "sub_gas": 0.06
+  },
+  "completed": {
+   "main_gal": 1.63,
+   "main_gas": 1.17,
+   "sub_gal": 1.16,
+   "sub_gas": 0.27
+  }
+ },
+ "rows": [
+  {
+   "count": "listed",
+   "ml": 1.0,
+   "gas_halo": false,
+   "big": 0.265,
+   "small": 0.142,
+   "at_gas": [
+    0.237,
+    0.165
+   ],
+   "peak_small": [
+    189,
+    5
+   ],
+   "peak_big": [
+    14,
+    218
+   ],
+   "small_height_at_galaxies_and_gas": [
+    0.175,
+    0.192
+   ],
+   "big_height_at_galaxies_and_gas": [
+    0.32,
+    0.263
+   ],
+   "M250": [
+    1.36,
+    0.71
+   ],
+   "m_eff": [
+    98000000000.0,
+    100000000000.0
+   ],
+   "star_total": [
+    5290000000000.0,
+    579000000000.0
+   ],
+   "P": false,
+   "S": true
+  },
+  {
+   "count": "listed",
+   "ml": 1.0,
+   "gas_halo": true,
+   "big": 0.388,
+   "small": 0.234,
+   "at_gas": [
+    0.406,
+    0.323
+   ],
+   "peak_small": [
+    199,
+    5
+   ],
+   "peak_big": [
+    138,
+    81
+   ],
+   "small_height_at_galaxies_and_gas": [
+    0.269,
+    0.389
+   ],
+   "big_height_at_galaxies_and_gas": [
+    0.441,
+    0.434
+   ],
+   "M250": [
+    2.08,
+    1.29
+   ],
+   "m_eff": [
+    98000000000.0,
+    100000000000.0
+   ],
+   "star_total": [
+    5290000000000.0,
+    579000000000.0
+   ],
+   "P": false,
+   "S": true
+  },
+  {
+   "count": "listed",
+   "ml": 2.0,
+   "gas_halo": false,
+   "big": 0.348,
+   "small": 0.187,
+   "at_gas": [
+    0.302,
+    0.209
+   ],
+   "peak_small": [
+    179,
+    15
+   ],
+   "peak_big": [
+    19,
+    227
+   ],
+   "small_height_at_galaxies_and_gas": [
+    0.224,
+    0.236
+   ],
+   "big_height_at_galaxies_and_gas": [
+    0.407,
+    0.34
+   ],
+   "M250": [
+    1.78,
+    0.93
+   ],
+   "m_eff": [
+    200000000000.0,
+    200000000000.0
+   ],
+   "star_total": [
+    10600000000000.0,
+    1160000000000.0
+   ],
+   "P": false,
+   "S": true
+  },
+  {
+   "count": "listed",
+   "ml": 2.0,
+   "gas_halo": true,
+   "big": 0.471,
+   "small": 0.279,
+   "at_gas": [
+    0.471,
+    0.367
+   ],
+   "peak_small": [
+    189,
+    5
+   ],
+   "peak_big": [
+    130,
+    91
+   ],
+   "small_height_at_galaxies_and_gas": [
+    0.319,
+    0.433
+   ],
+   "big_height_at_galaxies_and_gas": [
+    0.527,
+    0.51
+   ],
+   "M250": [
+    2.51,
+    1.51
+   ],
+   "m_eff": [
+    200000000000.0,
+    200000000000.0
+   ],
+   "star_total": [
+    10600000000000.0,
+    1160000000000.0
+   ],
+   "P": false,
+   "S": true
+  },
+  {
+   "count": "20",
+   "ml": 2.0,
+   "gas_halo": false,
+   "big": 0.509,
+   "small": 0.303,
+   "at_gas": [
+    0.439,
+    0.344
+   ],
+   "peak_small": [
+    179,
+    15
+   ],
+   "peak_big": [
+    19,
+    227
+   ],
+   "small_height_at_galaxies_and_gas": [
+    0.343,
+    0.374
+   ],
+   "big_height_at_galaxies_and_gas": [
+    0.57,
+    0.483
+   ],
+   "M250": [
+    2.68,
+    1.6
+   ],
+   "m_eff": [
+    140000000000.0,
+    120000000000.0
+   ],
+   "star_total": [
+    16200000000000.0,
+    2060000000000.0
+   ],
+   "P": false,
+   "S": false
+  },
+  {
+   "count": "20",
+   "ml": 2.0,
+   "gas_halo": true,
+   "big": 0.631,
+   "small": 0.396,
+   "at_gas": [
+    0.608,
+    0.502
+   ],
+   "peak_small": [
+    189,
+    5
+   ],
+   "peak_big": [
+    19,
+    227
+   ],
+   "small_height_at_galaxies_and_gas": [
+    0.448,
+    0.57
+   ],
+   "big_height_at_galaxies_and_gas": [
+    0.689,
+    0.654
+   ],
+   "M250": [
+    3.41,
+    2.18
+   ],
+   "m_eff": [
+    140000000000.0,
+    120000000000.0
+   ],
+   "star_total": [
+    16200000000000.0,
+    2060000000000.0
+   ],
+   "P": false,
+   "S": false
+  },
+  {
+   "count": "all",
+   "ml": 1.0,
+   "gas_halo": false,
+   "big": 0.586,
+   "small": 0.313,
+   "at_gas": [
+    0.502,
+    0.374
+   ],
+   "peak_small": [
+    199,
+    5
+   ],
+   "peak_big": [
+    19,
+    227
+   ],
+   "small_height_at_galaxies_and_gas": [
+    0.348,
+    0.402
+   ],
+   "big_height_at_galaxies_and_gas": [
+    0.645,
+    0.545
+   ],
+   "M250": [
+    3.15,
+    1.74
+   ],
+   "m_eff": [
+    27000000000.0,
+    60000000000.0
+   ],
+   "star_total": [
+    9340000000000.0,
+    1030000000000.0
+   ],
+   "P": false,
+   "S": false
+  },
+  {
+   "count": "all",
+   "ml": 1.0,
+   "gas_halo": true,
+   "big": 0.708,
+   "small": 0.405,
+   "at_gas": [
+    0.671,
+    0.532
+   ],
+   "peak_small": [
+    199,
+    5
+   ],
+   "peak_big": [
+    5,
+    213
+   ],
+   "small_height_at_galaxies_and_gas": [
+    0.454,
+    0.6
+   ],
+   "big_height_at_galaxies_and_gas": [
+    0.765,
+    0.716
+   ],
+   "M250": [
+    3.87,
+    2.32
+   ],
+   "m_eff": [
+    27000000000.0,
+    60000000000.0
+   ],
+   "star_total": [
+    9340000000000.0,
+    1030000000000.0
+   ],
+   "P": false,
+   "S": false
+  },
+  {
+   "count": "all",
+   "ml": 2.0,
+   "gas_halo": false,
+   "big": 0.801,
+   "small": 0.428,
+   "at_gas": [
+    0.677,
+    0.504
+   ],
+   "peak_small": [
+    189,
+    5
+   ],
+   "peak_big": [
+    19,
+    227
+   ],
+   "small_height_at_galaxies_and_gas": [
+    0.475,
+    0.532
+   ],
+   "big_height_at_galaxies_and_gas": [
+    0.869,
+    0.738
+   ],
+   "M250": [
+    4.31,
+    2.38
+   ],
+   "m_eff": [
+    53000000000.0,
+    120000000000.0
+   ],
+   "star_total": [
+    18700000000000.0,
+    2060000000000.0
+   ],
+   "P": false,
+   "S": false
+  },
+  {
+   "count": "all",
+   "ml": 2.0,
+   "gas_halo": true,
+   "big": 0.924,
+   "small": 0.521,
+   "at_gas": [
+    0.846,
+    0.663
+   ],
+   "peak_small": [
+    199,
+    5
+   ],
+   "peak_big": [
+    19,
+    227
+   ],
+   "small_height_at_galaxies_and_gas": [
+    0.581,
+    0.73
+   ],
+   "big_height_at_galaxies_and_gas": [
+    0.988,
+    0.909
+   ],
+   "M250": [
+    5.04,
+    2.96
+   ],
+   "m_eff": [
+    53000000000.0,
+    120000000000.0
+   ],
+   "star_total": [
+    18700000000000.0,
+    2060000000000.0
+   ],
+   "P": false,
+   "S": false
+  },
+  {
+   "count": "all",
+   "ml": 3.0,
+   "gas_halo": false,
+   "big": 0.968,
+   "small": 0.52,
+   "at_gas": [
+    0.811,
+    0.605
+   ],
+   "peak_small": [
+    179,
+    15
+   ],
+   "peak_big": [
+    26,
+    236
+   ],
+   "small_height_at_galaxies_and_gas": [
+    0.575,
+    0.635
+   ],
+   "big_height_at_galaxies_and_gas": [
+    1.042,
+    0.889
+   ],
+   "M250": [
+    5.2,
+    2.88
+   ],
+   "m_eff": [
+    80000000000.0,
+    180000000000.0
+   ],
+   "star_total": [
+    28000000000000.0,
+    3100000000000.0
+   ],
+   "P": false,
+   "S": false
+  },
+  {
+   "count": "all",
+   "ml": 3.0,
+   "gas_halo": true,
+   "big": 1.091,
+   "small": 0.612,
+   "at_gas": [
+    0.98,
+    0.763
+   ],
+   "peak_small": [
+    199,
+    5
+   ],
+   "peak_big": [
+    19,
+    227
+   ],
+   "small_height_at_galaxies_and_gas": [
+    0.681,
+    0.831
+   ],
+   "big_height_at_galaxies_and_gas": [
+    1.159,
+    1.06
+   ],
+   "M250": [
+    5.93,
+    3.46
+   ],
+   "m_eff": [
+    80000000000.0,
+    180000000000.0
+   ],
+   "star_total": [
+    28000000000000.0,
+    3100000000000.0
+   ],
+   "P": false,
+   "S": false
+  }
+ ]
+}

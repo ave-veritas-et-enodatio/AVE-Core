@@ -1,0 +1,22 @@
+* holds.lib   for sheet M9b: two of the things that could stand behind one wall. Units of the sheet's own: 1 V for 1 s = h/e, one whole turn
+* TIPS   flywheels in gimbals, as on sheet M7, but with 1 F and with units in which a quarter turn takes 1.57 x room seconds at 1 V. A gyrator whose grip falls off as
+*        the cosine of the gimbals' angle, with a coil of 1 H (the gimbals' inertia) behind it
+.subckt TIPS p angle params: room=1
+BT p x V=cos(V(angle))*I(VG)
+VT x 0 0
+BG g1 0 V=cos(V(angle))*I(VT)
+VG g1 g2 0
+L1 g2 0 1 Rser=1u Rpar=1e15
+BA 0 angle I=I(VG)/{room}
+CA angle 0 1
+RA angle 0 1e12
+.ends TIPS
+
+* GRIP   voxels that grip what streams through the wall. steps = how far it has come, in whole steps (volts summed over time). The grip pulls back as the sine of
+*        that, so it lets go and catches again after each step. It stores and gives back, it burns nothing. The same as a Josephson junction across the wall
+.subckt GRIP p steps params: pull=0.8
+BS 0 steps I=V(p)
+CS steps 0 1
+RS steps 0 1e12
+BP p 0 I={pull}*sin(6.283185307179586*V(steps))
+.ends GRIP

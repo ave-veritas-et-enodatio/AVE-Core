@@ -1,0 +1,8 @@
+pieces [2.0, 6.0, 22.0] classes 39 0.3
+wp step 0.75 kinds 1 price 30.0 loose 0.0 rule D | level -0.1333 -0.1332 -0.1332 | lone 27.0666 27.0036 27.0006 | overlap 1.00 slip 0 0s
+wp step 0.75 kinds 1 price 30.0 loose 0.0 rule -1 | level -0.1332 -0.1325 -0.1325 | lone 27.2664 27.2086 27.2061 | overlap 1.00 slip 0 0s
+pieces [2.0, 6.0, 22.0, 91.0, 403.82608695652175] classes 543 18.5
+wp step 1.0 kinds 1 price 1.5 loose 0.9 rule -1 | level -0.9038 -1.2516 -1.3016 -1.2931 -1.3250 | lone -0.6925 -0.0950 0.0542 0.0612 0.1545 | overlap 0.85 slip 0 117s
+wp step 1.0 kinds 1 price 1.0 loose 1.0 rule -1 | level -0.9443 -1.3795 -1.4577 -1.4430 -1.4806 | lone -1.1115 -0.3492 -0.1230 -0.0931 0.0101 | overlap 0.83 slip 0 135s
+pieces [2.0, 6.0, 22.0, 91.0, 403.82608695652175] classes 543 20.4
+wp step 1.25 kinds 1 price 3.0 loose 0.6 rule -1 | level -0.8000 -0.9848 -1.0013 -0.9984 -1.0264 | lone -0.4000 0.0044 0.0883 0.0748 0.1552 | overlap 0.89 slip 0 168s

@@ -1,0 +1,25 @@
+1. What the shape alone gives (should be 0, 0, 1, 1)
+  Kelvin's cells              16 cells, 112 walls, 192 seams | walls of a cell add up to 0e+00, seams of a wall to 0e+00 | sum of wall x link is the volume: off by 0e+00, seam x triangle: 0e+00 | walls square to links: 0e+00 | smallest value: 6.2e-02, 2.0e+00
+  A15 (Weaire and Phelan)      8 cells,  54 walls,  92 seams | walls of a cell add up to 6e-17, seams of a wall to 6e-17 | sum of wall x link is the volume: off by 3e-16, seam x triangle: 1e-15 | walls square to links: 1e-17 | smallest value: 1.2e-01, 8.9e-01
+  24 middles at random        24 cells, 185 walls, 322 seams | walls of a cell add up to 6e-17, seams of a wall to 2e-16 | sum of wall x link is the volume: off by 7e-16, seam x triangle: 2e-15 | walls square to links: 5e-17 | smallest value: 2.8e-06, 1.2e-02
+  60 middles at random        60 cells, 461 walls, 802 seams | walls of a cell add up to 4e-17, seams of a wall to 2e-16 | sum of wall x link is the volume: off by 4e-16, seam x triangle: 9e-16 | walls square to links: 6e-17 | smallest value: 4.6e-07, 4.7e-03
+  200 middles at random      200 cells, 1574 walls, 2748 seams | walls of a cell add up to 2e-17, seams of a wall to 2e-16 | sum of wall x link is the volume: off by 1e-15, seam x triangle: 1e-15 | walls square to links: 6e-17 | smallest value: 3.3e-11, 1.3e-04
+2. Count: patterns of voltage on the links that put none round any coil, less those that are only potentials of the cells
+  Kelvin's cells             standing still: 3   with a wave: 0   one of the three is a slope of potentials once a wave is there, so light-like waves: 2
+  A15 (Weaire and Phelan)    standing still: 3   with a wave: 0   one of the three is a slope of potentials once a wave is there, so light-like waves: 2
+  24 middles at random       standing still: 3   with a wave: 0   one of the three is a slope of potentials once a wave is there, so light-like waves: 2
+  60 middles at random       standing still: 3   with a wave: 0   one of the three is a slope of potentials once a wave is there, so light-like waves: 2
+  200 middles at random      standing still: 3   with a wave: 0   one of the three is a slope of potentials once a wave is there, so light-like waves: 2
+3. Pace of the two waves against light's, worst of 6 directions; k a = 2 pi x (cell over wave)
+  Kelvin's cells             off by 9.2e-03 2.3e-03 5.7e-04 1.4e-04  at k a = 0.8 0.4 0.2 0.1 | next wave up starts at pitch x cell = 2.27
+  A15 (Weaire and Phelan)    off by 8.3e-03 2.1e-03 5.1e-04 1.3e-04  at k a = 0.8 0.4 0.2 0.1 | next wave up starts at pitch x cell = 2.45
+  24 middles at random       off by 2.1e-02 5.0e-03 1.2e-03 3.1e-04  at k a = 0.8 0.4 0.2 0.1 | next wave up starts at pitch x cell = 1.67
+  60 middles at random       off by 2.4e-02 5.1e-03 1.3e-03 3.1e-04  at k a = 0.8 0.4 0.2 0.1 | next wave up starts at pitch x cell = 1.35
+  200 middles at random      off by (wave shorter than two boxes) 5.2e-03 1.3e-03 3.2e-04  at k a = 0.8 0.4 0.2 0.1 | next wave up starts at pitch x cell = 0.95
+4. Counter-cases on 24 middles at random, k a = 0.02
+  values by shape: pace 0.99999 to 0.99999
+  each value off by 10 percent at random: 0.99238 to 1.00775. Still two waves, but no longer alike
+  middles moved by a tenth of a cell, walls left where they are (no longer square), area over the new gap: 1.00299 to 1.01221
+5. The same count on plain cubes: waves that start from nought = coils that a slow wave drives, less those that a standing pattern drives
+  coils on xy+yz+zx   squares: 2 - 0 = 2, patterns that stay still beyond the charges: 0
+  coils on xy         squares: 1 - 0 = 1, patterns that stay still beyond the charges: 1

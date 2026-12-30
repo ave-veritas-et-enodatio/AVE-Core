@@ -1,0 +1,16 @@
+check, thin gas: losses (4/3 shear : squeezing : heat) = 1.335 : 0.0001 : 1.014, pace^2 = 1.6936 (5/3 = 1.6667)
+
+friction only (the old number): least at 36 percent filling
+  green light, 5.0e-7 m  ball of 1e-31 m: fades to 1/2.7 within 3.45e+17 m = 3.65e+01 light years. Largest ball that brings it over 1.3e+26 m: 2.7e-40 m
+  12.2 TeV ray           ball of 1e-31 m: fades to 1/2.7 within 1.43e-08 m = 1.51e-24 light years. Largest ball that brings it over 1.8e+25 m: 7.9e-65 m
+  radio, 0.21 m          ball of 1e-31 m: fades to 1/2.7 within 6.09e+28 m = 6.43e+12 light years. Largest ball that brings it over 1.0e+25 m: 6.1e-28 m
+
+all three losses: least at 27 percent filling
+  green light, 5.0e-7 m  ball of 1e-31 m: fades to 1/2.7 within 1.26e+17 m = 1.33e+01 light years. Largest ball that brings it over 1.3e+26 m: 9.8e-41 m
+  12.2 TeV ray           ball of 1e-31 m: fades to 1/2.7 within 5.18e-09 m = 5.48e-25 light years. Largest ball that brings it over 1.8e+25 m: 2.9e-65 m
+  radio, 0.21 m          ball of 1e-31 m: fades to 1/2.7 within 2.21e+28 m = 2.34e+12 light years. Largest ball that brings it over 1.0e+25 m: 2.2e-28 m
+
+shares of the loss at the best filling: friction 38, squeezing 22, heat 40 percent
+in a thin gas the balls' usual pace (root mean square) over the pace of sound: 1.342
+a ball smears wider than itself (h over m c wider than d = 1e-31 m) if lighter than 2.2e-11 kg
+at the best filling: the same ratio 0.444, and a ball smears wider than itself if lighter than 4.98e-11 kg

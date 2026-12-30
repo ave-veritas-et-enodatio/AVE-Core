@@ -1,0 +1,6 @@
+a -1 c -1 pairs ST C 0.1 O 0.1 x 3 eta +1: D5 -1.16407 ends a corner 0.3155 open pairs 0.00009 closed 0.00957 | 372 s
+a -1 c -1 pairs ST C 0.1 O 10 x 3 eta +1: D5 -1.16371 ends a corner 0.3151 open pairs 0.00003 closed 0.00955 | 427 s
+a +1 c +1 pairs ST C 0.1 O 0.1 x 3 eta +1: D5 -1.46007 ends a corner 0.5227 open pairs 0.04923 closed 0.00005 | 484 s
+a +1 c -1 pairs ST C 0.1 O 0.1 x 3 eta +1: D5 -1.14432 ends a corner 0.2901 open pairs 0.02215 closed 0.00001 | 503 s
+a -1 c -1 pairs ST C 0.1 O 0.1 x 6 eta +1: D5 -0.63868 ends a corner 0.1013 open pairs 0.00000 closed 0.00096 | 543 s
+a +1 c -1 pairs ST C 0.1 O 0.1 x 6 eta +1: D5 -0.63719 ends a corner 0.1000 open pairs 0.00272 closed 0.00000 | 442 s

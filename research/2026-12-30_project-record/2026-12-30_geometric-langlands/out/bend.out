@@ -1,0 +1,5 @@
+first-order swap condition D.H - E.B = -2*(a - b)*(B1*E1 + B2*E2 + B3*E3)*(B1**2 + B2**2 + B3**2 - E1**2 - E2**2 - E3**2)
+electron-like load      a:b = 4/7   (4 to 7)
+spin-less charged load  a:b = 7   (7 to 1)
+one electron plus two spin-less partners a:b = 1
+square-root (Born-Infeld) line, bend terms: u*x**2/2 + u*y**2/2

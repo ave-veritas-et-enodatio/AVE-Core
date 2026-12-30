@@ -1,0 +1,32 @@
+--- A. star and delta inside the electron magnet (one loop)
+  delta power 0.124035954081  star power 0.124035954081
+  delta power 0.022095724493  star power 0.022095724493
+  delta power 0.062999858478  star power 0.062999858478
+  magnet excess from the network integral: alpha/pi * 0.500000 = 0.0011614097 ; alpha/2pi = 0.0011614097 ; measured 0.00115965218059
+--- B. Kramers-Kronig: loss steps of the three charged leptons give the drift of light line ohms
+  e    loss step 0.00243 (alpha/3), from Kramers-Kronig 0.017435, textbook 0.017435
+  mu   loss step 0.00243 (alpha/3), from Kramers-Kronig 0.009178, textbook 0.009178
+  tau  loss step 0.00243 (alpha/3), from Kramers-Kronig 0.004806, textbook 0.004808
+  sum of leptons 0.03142; all measured 1-137.036^-1.../(1/127.95) total 0.06630
+  light line: 377 ohm at rest -> 403.5 ohm at 91 GeV
+--- C. leak: one filter
+  g^2/4pi = 1/29.5 against light 1/128.0 ; ratio 0.230
+  amplitude let through at the muon weight (m/MW)^2 = 1.728e-06 = -115.2 dB ; corner 1.9433e+25 Hz
+  1/Q muon = aw^2/(384 pi) (m/MW)^4 = 2.8480e-18 -> Q 3.5112e+17
+--- D. muon decay ledger (Michel spectrum, electron weight left out)
+  in 105.658 MeV ; out: electron 36.98, muon neutrino 36.98, electron antineutrino 31.70, sum 105.66 ; neutrinos carry 65 %
+  most the electron can carry 52.830 MeV
+--- E. loads in parallel
+  one W load 227.1 MeV; nine loads with color correction 2096 MeV ; Q 38.3 ; one share 10.83 %
+  Z: neutrino 165.9, charged lepton 83.4, up 296.1, down 381.7, total 2485 MeV with three neutrinos, Q 36.7
+--- F. balanced modes: neutral kaons
+  life ratio 571 = 27.6 dB ; leak of the balanced mode into the common-mode load, amplitude 2.228e-3 = -53.0 dB
+--- G. damping of four pairs of coupled resonators: beat angle per lifetime x = dm/Gamma
+  K0 0.946 ; B0 0.769 ; Bs 27.0 ; D0 0.004
+--- H. withstand: field that makes pairs
+  electron pairs 1.3233e+18 V/m ; muon pairs 5.657e+22 ; leak exponent pi*Ec/E
+  color string pull 0.91 GeV/fm = 1.46e+05 N
+--- I. same ohms, other rate: hydrogen and muonium
+  ratio of the 1S-2S beats predicted by weight alone 0.99572894 ; measured 0.99572903
+  magnet ratio electron/muon: weights 206.768283, measured 206.7669881, gap 6.26 ppm; known loads 6.26 ppm
+--- J. heavy partners share of light line bend: (me/mmu)^4 = 5.47e-10

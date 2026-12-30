@@ -1,0 +1,9 @@
+10 1.5 1 fastest 0.3485 at 0.58 growing 10 found 70 reach 1.48 n=20583 13s no symmetry
+10 1.5 2 fastest 0.3739 at 0.58 growing 10 found 70 reach 1.51 n=20576 13s no symmetry
+10 1.5 3 fastest 0.3811 at 0.58 growing 10 found 70 reach 1.52 n=20580 14s no symmetry
+12 1.5 1 fastest 0.3315 at 0.00 growing 14 found 90 reach 1.37 n=35576 41s no symmetry
+14 1.5 1 fastest 0.2204 at 0.55 growing 13 found 60 reach 0.74 n=56458 92s no symmetry
+14 1.5 2 fastest 0.2676 at 0.55 growing 11 found 60 reach 0.73 n=56494 87s no symmetry
+8 1.5 1 fastest 0.4188 at 0.00 | next 0.038 0.038 0.035 | growing 6 found 60 reach 1.86 n=10550 24s no symmetry
+8 1.5 2 fastest 0.4260 at 0.00 | next 0.046 0.036 0.035 | growing 7 found 60 reach 1.86 n=10567 26s no symmetry
+12 1.5 2 fastest 0.3552 at 0.00 | next 0.046 0.032 0.029 | growing 13 found 80 reach 1.17 n=35568 53s no symmetry

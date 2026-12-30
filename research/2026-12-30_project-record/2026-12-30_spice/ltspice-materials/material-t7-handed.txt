@@ -1,0 +1,414 @@
+* material-t7-handed.txt   t7, handed rows. Swap this file in a bench and the bench runs the other material.
+* Neat rows plus one trick: one ideal turn of the axes after every ten voxels, a pair of windings between the two sideways lines, the same at every beat. Sugar water is different, it turns light by the square of the beat.
+* hand = 0.01 of a radian a voxel here so that it shows. Over all of space 0.277 +- 0.057 degrees are measured, which is 3.7e-60 radian for each voxel if all turn alike. That is a reading and not a limit.
+.param atoms_follow=0        ; 1: atoms stretch along with space (sheet M3)
+.param jolt_watts=0        ; watts that one electron gets out of nowhere (sheet M4)
+
+.param hand=0.01
+
+.subckt CELL side1 side2 push
+* one cube of an endless net, seen by one wave that is "cells" cubes long. Three walls, three seams. Each seam's coil is fed by two walls.
+* The windings' ratios are 2 sin(half the wave's turn from cube to cube), so this is exact and not a shortcut.
+.param nn={sqrt(nx**2+ny**2+nz**2)} pp={sqrt(px**2+py**2+pz**2)}
+.param ux={nx/nn} uy={ny/nn} uz={nz/nn} ax={px/pp} ay={py/pp} az={pz/pp}
+.param bx={uy*az-uz*ay} by={uz*ax-ux*az} bz={ux*ay-uy*ax} kk={TwoPi/cells}
+.param sx={2*sin(kk*ux/2)} sy={2*sin(kk*uy/2)} sz={2*sin(kk*uz/2)}
+Cx wx 0 {Cwall}
+Cy wy 0 {Cwall}
+Cz wz 0 {Cwall}
+Rx wx 0 {Zpart*1e8}
+Ry wy 0 {Zpart*1e8}
+Rz wz 0 {Zpart*1e8}
+* (nothing more at the walls)
+* seam along x: fed by the walls y and z, and so on round
+Lx lx 0 {Lseam} Rser=1u Rpar=1e15
+Xx1 wz 0 lx mx WIND n={sy}
+Xx2 wy 0 mx ox WIND n={-sz}
+Rox ox 0 {Zpart*1e-8}
+Ly ly 0 {Lseam} Rser=1u Rpar=1e15
+Xy1 wx 0 ly my WIND n={sz}
+Xy2 wz 0 my oy WIND n={-sx}
+Roy oy 0 {Zpart*1e-8}
+Lz lz 0 {Lseam} Rser=1u Rpar=1e15
+Xz1 wy 0 lz mz WIND n={sx}
+Xz2 wx 0 mz oz WIND n={-sy}
+Roz oz 0 {Zpart*1e-8}
+* the three handles: ideal windings that push the walls with an even field
+X11 wx 0 side1 h11 WIND n={ax}
+X12 wy 0 h11 h12 WIND n={ay}
+X13 wz 0 h12 0 WIND n={az}
+X21 wx 0 side2 h21 WIND n={bx}
+X22 wy 0 h21 h22 WIND n={by}
+X23 wz 0 h22 0 WIND n={bz}
+X31 wx 0 push h31 WIND n={ux}
+X32 wy 0 h31 h32 WIND n={uy}
+X33 wz 0 h32 0 WIND n={uz}
+.ends CELL
+
+.subckt ROW10 x1 y1 x2 y2 params: from=0
+* ten cubes, then one turn for all ten: ideal windings between the two lines
+Xx0 x1 xm1 STEP
+Xx1 xm1 xm2 STEP
+Xxt xm2 xm3 STEP
+Xx3 xm3 xm4 STEP
+Xx4 xm4 xm5 STEP
+Xx5 xm5 xm6 STEP
+Xx6 xm6 xm7 STEP
+Xx7 xm7 xm8 STEP
+Xx8 xm8 xm9 STEP
+Xx9 xm9 xt STEP
+Xy0 y1 ym1 STEP
+Xy1 ym1 ym2 STEP
+Xyt ym2 ym3 STEP
+Xy3 ym3 ym4 STEP
+Xy4 ym4 ym5 STEP
+Xy5 ym5 ym6 STEP
+Xy6 ym6 ym7 STEP
+Xy7 ym7 ym8 STEP
+Xy8 ym8 ym9 STEP
+Xy9 ym9 yt STEP
+.param cc={cos(10*hand)} ss={sin(10*hand)}
+Xc1 xt 0 x2 xh WIND n={cc}
+Xc2 yt 0 xh 0 WIND n={-ss}
+Xc3 xt 0 y2 yh WIND n={ss}
+Xc4 yt 0 yh 0 WIND n={cc}
+.ends ROW10
+
+* CELL is that of plain rows: this trick is not in it and shows on sheet M2 only
+
+.subckt CHARGED J params: place=1
+* one whole charge on one voxel of a box of 64 that closes on itself, taken out evenly everywhere. |V(J)| in .ac = joules that its field holds. Eight places to try
+I0 0 v0 AC {Wtest*(-1/64+max(0,1-abs(place-1)))}
+Rg0 v0 0 {Zpart*1e12}
+I1 0 v1 AC {Wtest*(-1/64)}
+Rg1 v1 0 {Zpart*1e12}
+I2 0 v2 AC {Wtest*(-1/64)}
+Rg2 v2 0 {Zpart*1e12}
+I3 0 v3 AC {Wtest*(-1/64)}
+Rg3 v3 0 {Zpart*1e12}
+I4 0 v4 AC {Wtest*(-1/64)}
+Rg4 v4 0 {Zpart*1e12}
+I5 0 v5 AC {Wtest*(-1/64)}
+Rg5 v5 0 {Zpart*1e12}
+I6 0 v6 AC {Wtest*(-1/64)}
+Rg6 v6 0 {Zpart*1e12}
+I7 0 v7 AC {Wtest*(-1/64)}
+Rg7 v7 0 {Zpart*1e12}
+I8 0 v8 AC {Wtest*(-1/64)}
+Rg8 v8 0 {Zpart*1e12}
+I9 0 v9 AC {Wtest*(-1/64+max(0,1-abs(place-2)))}
+Rg9 v9 0 {Zpart*1e12}
+I10 0 v10 AC {Wtest*(-1/64)}
+Rg10 v10 0 {Zpart*1e12}
+I11 0 v11 AC {Wtest*(-1/64)}
+Rg11 v11 0 {Zpart*1e12}
+I12 0 v12 AC {Wtest*(-1/64)}
+Rg12 v12 0 {Zpart*1e12}
+I13 0 v13 AC {Wtest*(-1/64)}
+Rg13 v13 0 {Zpart*1e12}
+I14 0 v14 AC {Wtest*(-1/64)}
+Rg14 v14 0 {Zpart*1e12}
+I15 0 v15 AC {Wtest*(-1/64)}
+Rg15 v15 0 {Zpart*1e12}
+I16 0 v16 AC {Wtest*(-1/64)}
+Rg16 v16 0 {Zpart*1e12}
+I17 0 v17 AC {Wtest*(-1/64)}
+Rg17 v17 0 {Zpart*1e12}
+I18 0 v18 AC {Wtest*(-1/64+max(0,1-abs(place-3)))}
+Rg18 v18 0 {Zpart*1e12}
+I19 0 v19 AC {Wtest*(-1/64)}
+Rg19 v19 0 {Zpart*1e12}
+I20 0 v20 AC {Wtest*(-1/64)}
+Rg20 v20 0 {Zpart*1e12}
+I21 0 v21 AC {Wtest*(-1/64)}
+Rg21 v21 0 {Zpart*1e12}
+I22 0 v22 AC {Wtest*(-1/64)}
+Rg22 v22 0 {Zpart*1e12}
+I23 0 v23 AC {Wtest*(-1/64)}
+Rg23 v23 0 {Zpart*1e12}
+I24 0 v24 AC {Wtest*(-1/64)}
+Rg24 v24 0 {Zpart*1e12}
+I25 0 v25 AC {Wtest*(-1/64)}
+Rg25 v25 0 {Zpart*1e12}
+I26 0 v26 AC {Wtest*(-1/64)}
+Rg26 v26 0 {Zpart*1e12}
+I27 0 v27 AC {Wtest*(-1/64+max(0,1-abs(place-4)))}
+Rg27 v27 0 {Zpart*1e12}
+I28 0 v28 AC {Wtest*(-1/64)}
+Rg28 v28 0 {Zpart*1e12}
+I29 0 v29 AC {Wtest*(-1/64)}
+Rg29 v29 0 {Zpart*1e12}
+I30 0 v30 AC {Wtest*(-1/64)}
+Rg30 v30 0 {Zpart*1e12}
+I31 0 v31 AC {Wtest*(-1/64)}
+Rg31 v31 0 {Zpart*1e12}
+I32 0 v32 AC {Wtest*(-1/64)}
+Rg32 v32 0 {Zpart*1e12}
+I33 0 v33 AC {Wtest*(-1/64)}
+Rg33 v33 0 {Zpart*1e12}
+I34 0 v34 AC {Wtest*(-1/64)}
+Rg34 v34 0 {Zpart*1e12}
+I35 0 v35 AC {Wtest*(-1/64)}
+Rg35 v35 0 {Zpart*1e12}
+I36 0 v36 AC {Wtest*(-1/64+max(0,1-abs(place-5)))}
+Rg36 v36 0 {Zpart*1e12}
+I37 0 v37 AC {Wtest*(-1/64)}
+Rg37 v37 0 {Zpart*1e12}
+I38 0 v38 AC {Wtest*(-1/64)}
+Rg38 v38 0 {Zpart*1e12}
+I39 0 v39 AC {Wtest*(-1/64)}
+Rg39 v39 0 {Zpart*1e12}
+I40 0 v40 AC {Wtest*(-1/64)}
+Rg40 v40 0 {Zpart*1e12}
+I41 0 v41 AC {Wtest*(-1/64)}
+Rg41 v41 0 {Zpart*1e12}
+I42 0 v42 AC {Wtest*(-1/64)}
+Rg42 v42 0 {Zpart*1e12}
+I43 0 v43 AC {Wtest*(-1/64)}
+Rg43 v43 0 {Zpart*1e12}
+I44 0 v44 AC {Wtest*(-1/64)}
+Rg44 v44 0 {Zpart*1e12}
+I45 0 v45 AC {Wtest*(-1/64+max(0,1-abs(place-6)))}
+Rg45 v45 0 {Zpart*1e12}
+I46 0 v46 AC {Wtest*(-1/64)}
+Rg46 v46 0 {Zpart*1e12}
+I47 0 v47 AC {Wtest*(-1/64)}
+Rg47 v47 0 {Zpart*1e12}
+I48 0 v48 AC {Wtest*(-1/64)}
+Rg48 v48 0 {Zpart*1e12}
+I49 0 v49 AC {Wtest*(-1/64)}
+Rg49 v49 0 {Zpart*1e12}
+I50 0 v50 AC {Wtest*(-1/64)}
+Rg50 v50 0 {Zpart*1e12}
+I51 0 v51 AC {Wtest*(-1/64)}
+Rg51 v51 0 {Zpart*1e12}
+I52 0 v52 AC {Wtest*(-1/64)}
+Rg52 v52 0 {Zpart*1e12}
+I53 0 v53 AC {Wtest*(-1/64)}
+Rg53 v53 0 {Zpart*1e12}
+I54 0 v54 AC {Wtest*(-1/64+max(0,1-abs(place-7)))}
+Rg54 v54 0 {Zpart*1e12}
+I55 0 v55 AC {Wtest*(-1/64)}
+Rg55 v55 0 {Zpart*1e12}
+I56 0 v56 AC {Wtest*(-1/64)}
+Rg56 v56 0 {Zpart*1e12}
+I57 0 v57 AC {Wtest*(-1/64)}
+Rg57 v57 0 {Zpart*1e12}
+I58 0 v58 AC {Wtest*(-1/64)}
+Rg58 v58 0 {Zpart*1e12}
+I59 0 v59 AC {Wtest*(-1/64)}
+Rg59 v59 0 {Zpart*1e12}
+I60 0 v60 AC {Wtest*(-1/64)}
+Rg60 v60 0 {Zpart*1e12}
+I61 0 v61 AC {Wtest*(-1/64)}
+Rg61 v61 0 {Zpart*1e12}
+I62 0 v62 AC {Wtest*(-1/64)}
+Rg62 v62 0 {Zpart*1e12}
+I63 0 v63 AC {Wtest*(-1/64+max(0,1-abs(place-8)))}
+Rg63 v63 0 {Zpart*1e12}
+Cw0 v0 v16 {1*Cwall}
+Cw1 v0 v4 {1*Cwall}
+Cw2 v0 v1 {1*Cwall}
+Cw3 v1 v17 {1*Cwall}
+Cw4 v1 v5 {1*Cwall}
+Cw5 v1 v2 {1*Cwall}
+Cw6 v2 v18 {1*Cwall}
+Cw7 v2 v6 {1*Cwall}
+Cw8 v2 v3 {1*Cwall}
+Cw9 v3 v19 {1*Cwall}
+Cw10 v3 v7 {1*Cwall}
+Cw11 v3 v0 {1*Cwall}
+Cw12 v4 v20 {1*Cwall}
+Cw13 v4 v8 {1*Cwall}
+Cw14 v4 v5 {1*Cwall}
+Cw15 v5 v21 {1*Cwall}
+Cw16 v5 v9 {1*Cwall}
+Cw17 v5 v6 {1*Cwall}
+Cw18 v6 v22 {1*Cwall}
+Cw19 v6 v10 {1*Cwall}
+Cw20 v6 v7 {1*Cwall}
+Cw21 v7 v23 {1*Cwall}
+Cw22 v7 v11 {1*Cwall}
+Cw23 v7 v4 {1*Cwall}
+Cw24 v8 v24 {1*Cwall}
+Cw25 v8 v12 {1*Cwall}
+Cw26 v8 v9 {1*Cwall}
+Cw27 v9 v25 {1*Cwall}
+Cw28 v9 v13 {1*Cwall}
+Cw29 v9 v10 {1*Cwall}
+Cw30 v10 v26 {1*Cwall}
+Cw31 v10 v14 {1*Cwall}
+Cw32 v10 v11 {1*Cwall}
+Cw33 v11 v27 {1*Cwall}
+Cw34 v11 v15 {1*Cwall}
+Cw35 v11 v8 {1*Cwall}
+Cw36 v12 v28 {1*Cwall}
+Cw37 v12 v0 {1*Cwall}
+Cw38 v12 v13 {1*Cwall}
+Cw39 v13 v29 {1*Cwall}
+Cw40 v13 v1 {1*Cwall}
+Cw41 v13 v14 {1*Cwall}
+Cw42 v14 v30 {1*Cwall}
+Cw43 v14 v2 {1*Cwall}
+Cw44 v14 v15 {1*Cwall}
+Cw45 v15 v31 {1*Cwall}
+Cw46 v15 v3 {1*Cwall}
+Cw47 v15 v12 {1*Cwall}
+Cw48 v16 v32 {1*Cwall}
+Cw49 v16 v20 {1*Cwall}
+Cw50 v16 v17 {1*Cwall}
+Cw51 v17 v33 {1*Cwall}
+Cw52 v17 v21 {1*Cwall}
+Cw53 v17 v18 {1*Cwall}
+Cw54 v18 v34 {1*Cwall}
+Cw55 v18 v22 {1*Cwall}
+Cw56 v18 v19 {1*Cwall}
+Cw57 v19 v35 {1*Cwall}
+Cw58 v19 v23 {1*Cwall}
+Cw59 v19 v16 {1*Cwall}
+Cw60 v20 v36 {1*Cwall}
+Cw61 v20 v24 {1*Cwall}
+Cw62 v20 v21 {1*Cwall}
+Cw63 v21 v37 {1*Cwall}
+Cw64 v21 v25 {1*Cwall}
+Cw65 v21 v22 {1*Cwall}
+Cw66 v22 v38 {1*Cwall}
+Cw67 v22 v26 {1*Cwall}
+Cw68 v22 v23 {1*Cwall}
+Cw69 v23 v39 {1*Cwall}
+Cw70 v23 v27 {1*Cwall}
+Cw71 v23 v20 {1*Cwall}
+Cw72 v24 v40 {1*Cwall}
+Cw73 v24 v28 {1*Cwall}
+Cw74 v24 v25 {1*Cwall}
+Cw75 v25 v41 {1*Cwall}
+Cw76 v25 v29 {1*Cwall}
+Cw77 v25 v26 {1*Cwall}
+Cw78 v26 v42 {1*Cwall}
+Cw79 v26 v30 {1*Cwall}
+Cw80 v26 v27 {1*Cwall}
+Cw81 v27 v43 {1*Cwall}
+Cw82 v27 v31 {1*Cwall}
+Cw83 v27 v24 {1*Cwall}
+Cw84 v28 v44 {1*Cwall}
+Cw85 v28 v16 {1*Cwall}
+Cw86 v28 v29 {1*Cwall}
+Cw87 v29 v45 {1*Cwall}
+Cw88 v29 v17 {1*Cwall}
+Cw89 v29 v30 {1*Cwall}
+Cw90 v30 v46 {1*Cwall}
+Cw91 v30 v18 {1*Cwall}
+Cw92 v30 v31 {1*Cwall}
+Cw93 v31 v47 {1*Cwall}
+Cw94 v31 v19 {1*Cwall}
+Cw95 v31 v28 {1*Cwall}
+Cw96 v32 v48 {1*Cwall}
+Cw97 v32 v36 {1*Cwall}
+Cw98 v32 v33 {1*Cwall}
+Cw99 v33 v49 {1*Cwall}
+Cw100 v33 v37 {1*Cwall}
+Cw101 v33 v34 {1*Cwall}
+Cw102 v34 v50 {1*Cwall}
+Cw103 v34 v38 {1*Cwall}
+Cw104 v34 v35 {1*Cwall}
+Cw105 v35 v51 {1*Cwall}
+Cw106 v35 v39 {1*Cwall}
+Cw107 v35 v32 {1*Cwall}
+Cw108 v36 v52 {1*Cwall}
+Cw109 v36 v40 {1*Cwall}
+Cw110 v36 v37 {1*Cwall}
+Cw111 v37 v53 {1*Cwall}
+Cw112 v37 v41 {1*Cwall}
+Cw113 v37 v38 {1*Cwall}
+Cw114 v38 v54 {1*Cwall}
+Cw115 v38 v42 {1*Cwall}
+Cw116 v38 v39 {1*Cwall}
+Cw117 v39 v55 {1*Cwall}
+Cw118 v39 v43 {1*Cwall}
+Cw119 v39 v36 {1*Cwall}
+Cw120 v40 v56 {1*Cwall}
+Cw121 v40 v44 {1*Cwall}
+Cw122 v40 v41 {1*Cwall}
+Cw123 v41 v57 {1*Cwall}
+Cw124 v41 v45 {1*Cwall}
+Cw125 v41 v42 {1*Cwall}
+Cw126 v42 v58 {1*Cwall}
+Cw127 v42 v46 {1*Cwall}
+Cw128 v42 v43 {1*Cwall}
+Cw129 v43 v59 {1*Cwall}
+Cw130 v43 v47 {1*Cwall}
+Cw131 v43 v40 {1*Cwall}
+Cw132 v44 v60 {1*Cwall}
+Cw133 v44 v32 {1*Cwall}
+Cw134 v44 v45 {1*Cwall}
+Cw135 v45 v61 {1*Cwall}
+Cw136 v45 v33 {1*Cwall}
+Cw137 v45 v46 {1*Cwall}
+Cw138 v46 v62 {1*Cwall}
+Cw139 v46 v34 {1*Cwall}
+Cw140 v46 v47 {1*Cwall}
+Cw141 v47 v63 {1*Cwall}
+Cw142 v47 v35 {1*Cwall}
+Cw143 v47 v44 {1*Cwall}
+Cw144 v48 v0 {1*Cwall}
+Cw145 v48 v52 {1*Cwall}
+Cw146 v48 v49 {1*Cwall}
+Cw147 v49 v1 {1*Cwall}
+Cw148 v49 v53 {1*Cwall}
+Cw149 v49 v50 {1*Cwall}
+Cw150 v50 v2 {1*Cwall}
+Cw151 v50 v54 {1*Cwall}
+Cw152 v50 v51 {1*Cwall}
+Cw153 v51 v3 {1*Cwall}
+Cw154 v51 v55 {1*Cwall}
+Cw155 v51 v48 {1*Cwall}
+Cw156 v52 v4 {1*Cwall}
+Cw157 v52 v56 {1*Cwall}
+Cw158 v52 v53 {1*Cwall}
+Cw159 v53 v5 {1*Cwall}
+Cw160 v53 v57 {1*Cwall}
+Cw161 v53 v54 {1*Cwall}
+Cw162 v54 v6 {1*Cwall}
+Cw163 v54 v58 {1*Cwall}
+Cw164 v54 v55 {1*Cwall}
+Cw165 v55 v7 {1*Cwall}
+Cw166 v55 v59 {1*Cwall}
+Cw167 v55 v52 {1*Cwall}
+Cw168 v56 v8 {1*Cwall}
+Cw169 v56 v60 {1*Cwall}
+Cw170 v56 v57 {1*Cwall}
+Cw171 v57 v9 {1*Cwall}
+Cw172 v57 v61 {1*Cwall}
+Cw173 v57 v58 {1*Cwall}
+Cw174 v58 v10 {1*Cwall}
+Cw175 v58 v62 {1*Cwall}
+Cw176 v58 v59 {1*Cwall}
+Cw177 v59 v11 {1*Cwall}
+Cw178 v59 v63 {1*Cwall}
+Cw179 v59 v56 {1*Cwall}
+Cw180 v60 v12 {1*Cwall}
+Cw181 v60 v48 {1*Cwall}
+Cw182 v60 v61 {1*Cwall}
+Cw183 v61 v13 {1*Cwall}
+Cw184 v61 v49 {1*Cwall}
+Cw185 v61 v62 {1*Cwall}
+Cw186 v62 v14 {1*Cwall}
+Cw187 v62 v50 {1*Cwall}
+Cw188 v62 v63 {1*Cwall}
+Cw189 v63 v15 {1*Cwall}
+Cw190 v63 v51 {1*Cwall}
+Cw191 v63 v60 {1*Cwall}
+* all that lies outside the box: one capacitor in series
+If 0 far AC {Wtest}
+Cfar far 0 {17.7159687*Cwall}
+Rgf far 0 {Zpart*1e12}
+E1_0 J j1 v0 0 {0.5*Qe**2*SLOW*max(0,1-abs(place-1))}
+E2_1 j1 j2 v9 0 {0.5*Qe**2*SLOW*max(0,1-abs(place-2))}
+E3_2 j2 j3 v18 0 {0.5*Qe**2*SLOW*max(0,1-abs(place-3))}
+E4_3 j3 j4 v27 0 {0.5*Qe**2*SLOW*max(0,1-abs(place-4))}
+E5_4 j4 j5 v36 0 {0.5*Qe**2*SLOW*max(0,1-abs(place-5))}
+E6_5 j5 j6 v45 0 {0.5*Qe**2*SLOW*max(0,1-abs(place-6))}
+E7_6 j6 j7 v54 0 {0.5*Qe**2*SLOW*max(0,1-abs(place-7))}
+E8_7 j7 j8 v63 0 {0.5*Qe**2*SLOW*max(0,1-abs(place-8))}
+Ef j8 0 far 0 {0.5*Qe**2*SLOW}
+.ends CHARGED

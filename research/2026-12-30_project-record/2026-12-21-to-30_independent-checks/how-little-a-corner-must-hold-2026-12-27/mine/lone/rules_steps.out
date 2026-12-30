@@ -1,0 +1,114 @@
+## step 1
+kelvin: 81 shapes, for a corner [2.0, 6.0, 22.0, 89.5, 390.0] pieces, rings [(4, 0.5)]
+  price 1, loose 1, exclude +      -1.49199 [-0.944, -1.38, -1.458, -1.485, -1.492], over the flip rule +0.00000 [0.0, 0.0, 0.0, 0.0]; rings bring {4: (1, -0.0528)}
+  price 1, loose 1, exclude -      -1.39471 [-0.944, -1.329, -1.38, -1.386, -1.395], over the flip rule +0.09728 [0.0503, 0.0777, 0.0996, 0.0973]; rings bring {4: (-1, -0.0177)}
+  price 1, loose 1, share +        -1.41686 [-0.944, -1.329, -1.377, -1.41, -1.417], over the flip rule +0.07513 [0.0503, 0.0804, 0.0753, 0.0751]; rings bring {4: (-1, -0.0478)}
+  price 1, loose 1, share -        -1.44599 [-0.944, -1.38, -1.455, -1.448, -1.446], over the flip rule +0.04600 [-0.0, 0.0032, 0.0377, 0.046]; rings bring {4: (1, -0.0133)}
+  price 1, loose 1, share + plain  -1.44599 [-0.944, -1.38, -1.455, -1.448, -1.446], over the flip rule +0.04600 [-0.0, 0.0032, 0.0377, 0.046]; rings bring {4: (1, -0.0133)}
+  price 1, loose 1, share - plain  -1.41686 [-0.944, -1.329, -1.377, -1.41, -1.417], over the flip rule +0.07513 [0.0503, 0.0804, 0.0753, 0.0751]; rings bring {4: (-1, -0.0478)}
+  price 1.5, loose 0.9, exclude +      -1.33520 [-0.904, -1.252, -1.302, -1.329, -1.335], over the flip rule +0.00000 [0.0, 0.0, 0.0, 0.0]; rings bring {4: (1, -0.0436)}
+  price 1.5, loose 0.9, exclude -      -1.25256 [-0.904, -1.208, -1.239, -1.246, -1.253], over the flip rule +0.08264 [0.0439, 0.0629, 0.083, 0.0826]; rings bring {4: (-1, -0.0148)}
+  price 1.5, loose 0.9, share +        -1.27166 [-0.904, -1.208, -1.237, -1.268, -1.272], over the flip rule +0.06354 [0.0439, 0.0651, 0.0616, 0.0635]; rings bring {4: (-1, -0.0393)}
+  price 1.5, loose 0.9, share -        -1.29874 [-0.904, -1.252, -1.299, -1.298, -1.299], over the flip rule +0.03645 [-0.0, 0.0025, 0.0308, 0.0365]; rings bring {4: (1, -0.0116)}
+  price 1.5, loose 0.9, share + plain  -1.29874 [-0.904, -1.252, -1.299, -1.298, -1.299], over the flip rule +0.03645 [-0.0, 0.0025, 0.0308, 0.0365]; rings bring {4: (1, -0.0116)}
+  price 1.5, loose 0.9, share - plain  -1.27166 [-0.904, -1.208, -1.237, -1.268, -1.272], over the flip rule +0.06354 [0.0439, 0.0651, 0.0616, 0.0635]; rings bring {4: (-1, -0.0393)}
+## step 1.25
+kelvin: 81 shapes, for a corner [2.0, 6.0, 22.0, 89.5, 390.0] pieces, rings [(4, 0.5)]
+  price 2.75, loose 0.65, exclude +      -1.08803 [-0.816, -1.03, -1.054, -1.084, -1.088], over the flip rule +0.00000 [0.0, 0.0, 0.0, 0.0]; rings bring {4: (1, -0.0397)}
+  price 2.75, loose 0.65, exclude -      -1.01096 [-0.816, -0.98, -0.99, -1.007, -1.011], over the flip rule +0.07707 [0.0501, 0.0633, 0.0769, 0.0771]; rings bring {4: (-1, -0.0201)}
+  price 2.75, loose 0.65, share +        -1.02038 [-0.816, -0.98, -0.988, -1.021, -1.02], over the flip rule +0.06765 [0.0501, 0.0653, 0.063, 0.0677]; rings bring {4: (-1, -0.0336)}
+  price 2.75, loose 0.65, share -        -1.06417 [-0.816, -1.03, -1.051, -1.062, -1.064], over the flip rule +0.02386 [-0.0, 0.0023, 0.0214, 0.0239]; rings bring {4: (1, -0.0195)}
+  price 2.75, loose 0.65, share + plain  -1.06417 [-0.816, -1.03, -1.051, -1.062, -1.064], over the flip rule +0.02386 [-0.0, 0.0023, 0.0214, 0.0239]; rings bring {4: (1, -0.0195)}
+  price 2.75, loose 0.65, share - plain  -1.02038 [-0.816, -0.98, -0.988, -1.021, -1.02], over the flip rule +0.06765 [0.0501, 0.0653, 0.063, 0.0677]; rings bring {4: (-1, -0.0336)}
+## step 1.5
+kelvin: 81 shapes, for a corner [2.0, 6.0, 22.0, 89.5, 390.0] pieces, rings [(4, 0.5)]
+  price 4.1, loose 0.6, exclude +      -0.88556 [-0.66, -0.824, -0.852, -0.878, -0.886], over the flip rule +0.00000 [0.0, 0.0, 0.0, 0.0]; rings bring {4: (1, -0.0338)}
+  price 4.1, loose 0.6, exclude -      -0.81768 [-0.66, -0.785, -0.797, -0.813, -0.818], over the flip rule +0.06788 [0.0398, 0.0551, 0.0652, 0.0679]; rings bring {4: (-1, -0.02)}
+  price 4.1, loose 0.6, share +        -0.82364 [-0.66, -0.785, -0.796, -0.821, -0.824], over the flip rule +0.06193 [0.0398, 0.0562, 0.0576, 0.0619]; rings bring {4: (-1, -0.0285)}
+  price 4.1, loose 0.6, share -        -0.87046 [-0.66, -0.824, -0.851, -0.866, -0.87], over the flip rule +0.01510 [-0.0, 0.0012, 0.012, 0.0151]; rings bring {4: (1, -0.0213)}
+  price 4.1, loose 0.6, share + plain  -0.87046 [-0.66, -0.824, -0.851, -0.866, -0.87], over the flip rule +0.01510 [-0.0, 0.0012, 0.012, 0.0151]; rings bring {4: (1, -0.0213)}
+  price 4.1, loose 0.6, share - plain  -0.82364 [-0.66, -0.785, -0.796, -0.821, -0.824], over the flip rule +0.06193 [0.0398, 0.0562, 0.0576, 0.0619]; rings bring {4: (-1, -0.0285)}
+## step 2
+kelvin: 81 shapes, for a corner [2.0, 6.0, 22.0, 89.5, 390.0] pieces, rings [(4, 0.5)]
+  price 6.6, loose 0.4, exclude +      -0.64114 [-0.505, -0.597, -0.613, -0.634, -0.641], over the flip rule +0.00000 [0.0, 0.0, 0.0, 0.0]; rings bring {4: (1, -0.0254)}
+  price 6.6, loose 0.4, exclude -      -0.58851 [-0.505, -0.564, -0.57, -0.585, -0.589], over the flip rule +0.05264 [0.0321, 0.043, 0.0489, 0.0526]; rings bring {4: (-1, -0.0173)}
+  price 6.6, loose 0.4, share +        -0.59093 [-0.505, -0.564, -0.57, -0.589, -0.591], over the flip rule +0.05021 [0.0321, 0.0435, 0.0456, 0.0502]; rings bring {4: (-1, -0.0208)}
+  price 6.6, loose 0.4, share -        -0.63438 [-0.505, -0.597, -0.613, -0.629, -0.634], over the flip rule +0.00676 [0.0, 0.0006, 0.0053, 0.0068]; rings bring {4: (1, -0.0199)}
+  price 6.6, loose 0.4, share + plain  -0.63438 [-0.505, -0.597, -0.613, -0.629, -0.634], over the flip rule +0.00676 [0.0, 0.0006, 0.0053, 0.0068]; rings bring {4: (1, -0.0199)}
+  price 6.6, loose 0.4, share - plain  -0.59093 [-0.505, -0.564, -0.57, -0.589, -0.591], over the flip rule +0.05021 [0.0321, 0.0435, 0.0456, 0.0502]; rings bring {4: (-1, -0.0208)}
+## step 1
+ports: 36 shapes, for a corner [2.0, 6.0, 22.0, 91.0, 408.0] pieces, rings []
+  price 1, loose 1, exclude +      -1.43944 [-0.944, -1.38, -1.458, -1.443, -1.439], over the flip rule +0.00000 [0.0, 0.0, 0.0, 0.0]; rings bring {}
+  price 1, loose 1, exclude -      -1.37663 [-0.944, -1.329, -1.38, -1.374, -1.377], over the flip rule +0.06282 [0.0503, 0.0777, 0.069, 0.0628]; rings bring {}
+  price 1, loose 1, share +        -1.36932 [-0.944, -1.329, -1.377, -1.368, -1.369], over the flip rule +0.07012 [0.0503, 0.0805, 0.0753, 0.0701]; rings bring {}
+  price 1, loose 1, share -        -1.43257 [-0.944, -1.38, -1.455, -1.436, -1.433], over the flip rule +0.00687 [0.0, 0.0032, 0.0071, 0.0069]; rings bring {}
+  price 1, loose 1, share + plain  -1.43257 [-0.944, -1.38, -1.455, -1.436, -1.433], over the flip rule +0.00687 [0.0, 0.0032, 0.0071, 0.0069]; rings bring {}
+  price 1, loose 1, share - plain  -1.36932 [-0.944, -1.329, -1.377, -1.368, -1.369], over the flip rule +0.07012 [0.0503, 0.0805, 0.0753, 0.0701]; rings bring {}
+  price 1.5, loose 0.9, exclude +      -1.29175 [-0.904, -1.252, -1.302, -1.293, -1.292], over the flip rule +0.00000 [0.0, 0.0, 0.0, 0.0]; rings bring {}
+  price 1.5, loose 0.9, exclude -      -1.23752 [-0.904, -1.208, -1.239, -1.236, -1.238], over the flip rule +0.05424 [0.0439, 0.0629, 0.0571, 0.0542]; rings bring {}
+  price 1.5, loose 0.9, share +        -1.23259 [-0.904, -1.208, -1.237, -1.232, -1.233], over the flip rule +0.05917 [0.0439, 0.0651, 0.0616, 0.0592]; rings bring {}
+  price 1.5, loose 0.9, share -        -1.28706 [-0.904, -1.252, -1.299, -1.288, -1.287], over the flip rule +0.00469 [0.0, 0.0025, 0.0049, 0.0047]; rings bring {}
+  price 1.5, loose 0.9, share + plain  -1.28706 [-0.904, -1.252, -1.299, -1.288, -1.287], over the flip rule +0.00469 [0.0, 0.0025, 0.0049, 0.0047]; rings bring {}
+  price 1.5, loose 0.9, share - plain  -1.23259 [-0.904, -1.208, -1.237, -1.232, -1.233], over the flip rule +0.05917 [0.0439, 0.0651, 0.0616, 0.0592]; rings bring {}
+## step 1.25
+ports: 36 shapes, for a corner [2.0, 6.0, 22.0, 91.0, 408.0] pieces, rings []
+  price 2.75, loose 0.65, exclude +      -1.04837 [-0.816, -1.03, -1.054, -1.05, -1.048], over the flip rule +0.00000 [0.0, 0.0, 0.0, 0.0]; rings bring {}
+  price 2.75, loose 0.65, exclude -      -0.99063 [-0.816, -0.98, -0.99, -0.99, -0.991], over the flip rule +0.05773 [0.0501, 0.0633, 0.0595, 0.0577]; rings bring {}
+  price 2.75, loose 0.65, share +        -0.98683 [-0.816, -0.98, -0.988, -0.987, -0.987], over the flip rule +0.06154 [0.0501, 0.0653, 0.063, 0.0615]; rings bring {}
+  price 2.75, loose 0.65, share -        -1.04453 [-0.816, -1.03, -1.051, -1.046, -1.045], over the flip rule +0.00383 [-0.0, 0.0023, 0.004, 0.0038]; rings bring {}
+  price 2.75, loose 0.65, share + plain  -1.04453 [-0.816, -1.03, -1.051, -1.046, -1.045], over the flip rule +0.00383 [-0.0, 0.0023, 0.004, 0.0038]; rings bring {}
+  price 2.75, loose 0.65, share - plain  -0.98683 [-0.816, -0.98, -0.988, -0.987, -0.987], over the flip rule +0.06154 [0.0501, 0.0653, 0.063, 0.0615]; rings bring {}
+## step 1.5
+ports: 36 shapes, for a corner [2.0, 6.0, 22.0, 91.0, 408.0] pieces, rings []
+  price 4.1, loose 0.6, exclude +      -0.85171 [-0.66, -0.825, -0.852, -0.853, -0.852], over the flip rule +0.00000 [0.0, 0.0, 0.0, 0.0]; rings bring {}
+  price 4.1, loose 0.6, exclude -      -0.79751 [-0.66, -0.785, -0.797, -0.797, -0.798], over the flip rule +0.05421 [0.0398, 0.0551, 0.0556, 0.0542]; rings bring {}
+  price 4.1, loose 0.6, share +        -0.79510 [-0.66, -0.785, -0.796, -0.795, -0.795], over the flip rule +0.05661 [0.0398, 0.0562, 0.0576, 0.0566]; rings bring {}
+  price 4.1, loose 0.6, share -        -0.84902 [-0.66, -0.825, -0.851, -0.851, -0.849], over the flip rule +0.00269 [0.0, 0.0012, 0.0024, 0.0027]; rings bring {}
+  price 4.1, loose 0.6, share + plain  -0.84902 [-0.66, -0.825, -0.851, -0.851, -0.849], over the flip rule +0.00269 [0.0, 0.0012, 0.0024, 0.0027]; rings bring {}
+  price 4.1, loose 0.6, share - plain  -0.79510 [-0.66, -0.785, -0.796, -0.795, -0.795], over the flip rule +0.05661 [0.0398, 0.0562, 0.0576, 0.0566]; rings bring {}
+## step 2
+ports: 36 shapes, for a corner [2.0, 6.0, 22.0, 91.0, 408.0] pieces, rings []
+  price 6.6, loose 0.4, exclude +      -0.61572 [-0.505, -0.597, -0.613, -0.616, -0.616], over the flip rule +0.00000 [0.0, 0.0, 0.0, 0.0]; rings bring {}
+  price 6.6, loose 0.4, exclude -      -0.57113 [-0.505, -0.564, -0.57, -0.571, -0.571], over the flip rule +0.04459 [0.0321, 0.043, 0.0447, 0.0446]; rings bring {}
+  price 6.6, loose 0.4, share +        -0.57006 [-0.505, -0.564, -0.57, -0.57, -0.57], over the flip rule +0.04566 [0.0321, 0.0435, 0.0456, 0.0457]; rings bring {}
+  price 6.6, loose 0.4, share -        -0.61443 [-0.505, -0.597, -0.613, -0.615, -0.614], over the flip rule +0.00129 [0.0, 0.0006, 0.0011, 0.0013]; rings bring {}
+  price 6.6, loose 0.4, share + plain  -0.61443 [-0.505, -0.597, -0.613, -0.615, -0.614], over the flip rule +0.00129 [0.0, 0.0006, 0.0011, 0.0013]; rings bring {}
+  price 6.6, loose 0.4, share - plain  -0.57006 [-0.505, -0.564, -0.57, -0.57, -0.57], over the flip rule +0.04566 [0.0321, 0.0435, 0.0456, 0.0457]; rings bring {}
+## step 1
+wp: 527 shapes, for a corner [2.0, 6.0, 22.0, 91.0, 403.826] pieces, rings [(5, 1.0435)]
+  price 1, loose 1, exclude +      -1.48055 [-0.944, -1.38, -1.458, -1.443, -1.481], over the flip rule +0.00000 [0.0, 0.0, 0.0, 0.0]; rings bring {5: (1, -0.0414)}
+  price 1, loose 1, exclude -      -1.37671 [-0.944, -1.329, -1.38, -1.374, -1.377], over the flip rule +0.10384 [0.0502, 0.0774, 0.0688, 0.1038]; rings bring {5: (1, -0.0001)}
+  price 1, loose 1, share +        -1.36941 [-0.944, -1.329, -1.378, -1.368, -1.369], over the flip rule +0.11114 [0.0502, 0.0802, 0.0751, 0.1111]; rings bring {5: (1, -0.0)}
+  price 1, loose 1, share -        -1.43251 [-0.944, -1.38, -1.455, -1.436, -1.433], over the flip rule +0.04804 [-0.0, 0.0031, 0.0071, 0.048]; rings bring {5: (1, -0.0001)}
+  price 1, loose 1, share + plain  -1.43827 [-0.944, -1.38, -1.455, -1.436, -1.438], over the flip rule +0.04228 [-0.0, 0.0031, 0.0071, 0.0423]; rings bring {5: (-1, -0.0059)}
+  price 1, loose 1, share - plain  -1.36941 [-0.944, -1.329, -1.378, -1.368, -1.369], over the flip rule +0.11114 [0.0502, 0.0802, 0.0751, 0.1111]; rings bring {5: (1, -0.0)}
+  price 1.5, loose 0.9, exclude +      -1.32499 [-0.904, -1.252, -1.302, -1.293, -1.325], over the flip rule +0.00000 [0.0, 0.0, 0.0, 0.0]; rings bring {5: (1, -0.0334)}
+  price 1.5, loose 0.9, exclude -      -1.23759 [-0.904, -1.208, -1.239, -1.236, -1.238], over the flip rule +0.08739 [0.0438, 0.0627, 0.0569, 0.0874]; rings bring {5: (1, -0.0)}
+  price 1.5, loose 0.9, share +        -1.23267 [-0.904, -1.208, -1.237, -1.232, -1.233], over the flip rule +0.09231 [0.0438, 0.0648, 0.0614, 0.0923]; rings bring {5: (1, -0.0)}
+  price 1.5, loose 0.9, share -        -1.28700 [-0.904, -1.252, -1.299, -1.288, -1.287], over the flip rule +0.03799 [-0.0, 0.0025, 0.0049, 0.038]; rings bring {5: (1, -0.0001)}
+  price 1.5, loose 0.9, share + plain  -1.29137 [-0.904, -1.252, -1.299, -1.288, -1.291], over the flip rule +0.03361 [-0.0, 0.0025, 0.0049, 0.0336]; rings bring {5: (-1, -0.0044)}
+  price 1.5, loose 0.9, share - plain  -1.23267 [-0.904, -1.208, -1.237, -1.232, -1.233], over the flip rule +0.09231 [0.0438, 0.0648, 0.0614, 0.0923]; rings bring {5: (1, -0.0)}
+## step 1.25
+wp: 527 shapes, for a corner [2.0, 6.0, 22.0, 91.0, 403.826] pieces, rings [(5, 1.0435)]
+  price 2.75, loose 0.65, exclude +      -1.08009 [-0.816, -1.03, -1.053, -1.05, -1.08], over the flip rule +0.00000 [0.0, 0.0, 0.0, 0.0]; rings bring {5: (1, -0.0318)}
+  price 2.75, loose 0.65, exclude -      -0.99073 [-0.816, -0.98, -0.99, -0.99, -0.991], over the flip rule +0.08936 [0.05, 0.0631, 0.0593, 0.0894]; rings bring {5: (1, -0.0)}
+  price 2.75, loose 0.65, share +        -0.98694 [-0.816, -0.98, -0.988, -0.987, -0.987], over the flip rule +0.09315 [0.05, 0.0651, 0.0628, 0.0931]; rings bring {5: (1, 0.0)}
+  price 2.75, loose 0.65, share -        -1.04445 [-0.816, -1.03, -1.051, -1.046, -1.044], over the flip rule +0.03563 [0.0, 0.0023, 0.004, 0.0356]; rings bring {5: (-1, -0.0)}
+  price 2.75, loose 0.65, share + plain  -1.04783 [-0.816, -1.03, -1.051, -1.046, -1.048], over the flip rule +0.03225 [0.0, 0.0023, 0.004, 0.0323]; rings bring {5: (1, -0.0034)}
+  price 2.75, loose 0.65, share - plain  -0.98694 [-0.816, -0.98, -0.988, -0.987, -0.987], over the flip rule +0.09315 [0.05, 0.0651, 0.0628, 0.0931]; rings bring {5: (-1, 0.0)}
+## step 1.5
+wp: 527 shapes, for a corner [2.0, 6.0, 22.0, 91.0, 403.826] pieces, rings [(5, 1.0435)]
+  price 4.1, loose 0.6, exclude +      -0.87391 [-0.66, -0.824, -0.852, -0.853, -0.874], over the flip rule +0.00000 [0.0, 0.0, 0.0, 0.0]; rings bring {5: (1, -0.0223)}
+  price 4.1, loose 0.6, exclude -      -0.79759 [-0.66, -0.785, -0.797, -0.797, -0.798], over the flip rule +0.07631 [0.0396, 0.0549, 0.0554, 0.0763]; rings bring {5: (-1, -0.0)}
+  price 4.1, loose 0.6, share +        -0.79520 [-0.66, -0.785, -0.796, -0.795, -0.795], over the flip rule +0.07871 [0.0396, 0.056, 0.0574, 0.0787]; rings bring {5: (1, 0.0)}
+  price 4.1, loose 0.6, share -        -0.84894 [-0.66, -0.824, -0.851, -0.85, -0.849], over the flip rule +0.02497 [-0.0, 0.0012, 0.0024, 0.025]; rings bring {5: (1, 0.0)}
+  price 4.1, loose 0.6, share + plain  -0.85552 [-0.66, -0.824, -0.851, -0.85, -0.856], over the flip rule +0.01839 [-0.0, 0.0012, 0.0024, 0.0184]; rings bring {5: (1, -0.0066)}
+  price 4.1, loose 0.6, share - plain  -0.79520 [-0.66, -0.785, -0.796, -0.795, -0.795], over the flip rule +0.07871 [0.0396, 0.056, 0.0574, 0.0787]; rings bring {5: (1, 0.0)}
+## step 2
+wp: 527 shapes, for a corner [2.0, 6.0, 22.0, 91.0, 403.826] pieces, rings [(5, 1.0435)]
+  price 6.6, loose 0.4, exclude +      -0.63099 [-0.505, -0.596, -0.613, -0.616, -0.631], over the flip rule +0.00000 [0.0, 0.0, 0.0, 0.0]; rings bring {5: (1, -0.0153)}
+  price 6.6, loose 0.4, exclude -      -0.57120 [-0.505, -0.564, -0.57, -0.571, -0.571], over the flip rule +0.05979 [0.032, 0.0428, 0.0445, 0.0598]; rings bring {5: (1, -0.0)}
+  price 6.6, loose 0.4, share +        -0.57014 [-0.505, -0.564, -0.57, -0.57, -0.57], over the flip rule +0.06085 [0.032, 0.0433, 0.0454, 0.0608]; rings bring {5: (1, 0.0)}
+  price 6.6, loose 0.4, share -        -0.61436 [-0.505, -0.596, -0.613, -0.614, -0.614], over the flip rule +0.01662 [0.0, 0.0006, 0.0011, 0.0166]; rings bring {5: (-1, 0.0)}
+  price 6.6, loose 0.4, share + plain  -0.62265 [-0.505, -0.596, -0.613, -0.614, -0.623], over the flip rule +0.00834 [0.0, 0.0006, 0.0011, 0.0083]; rings bring {5: (1, -0.0083)}
+  price 6.6, loose 0.4, share - plain  -0.57014 [-0.505, -0.564, -0.57, -0.57, -0.57], over the flip rule +0.06085 [0.032, 0.0433, 0.0454, 0.0608]; rings bring {5: (1, 0.0)}

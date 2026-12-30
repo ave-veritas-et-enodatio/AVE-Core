@@ -1,0 +1,140 @@
+[
+{
+"case": "all visible matter, stars x8",
+"big": 0.261,
+"small": 0.189,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.1
+],
+"big": [
+69,
+141,
+1.08
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 0.99,
+"big_gal_over_gas": 1.01,
+"small_within_250": 8.5
+},
+{
+"case": "all visible matter, stars x20",
+"big": 0.308,
+"small": 0.249,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.67
+],
+"big": [
+42,
+167,
+1.26
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.26,
+"big_gal_over_gas": 1.09,
+"small_within_250": 10.7
+},
+{
+"case": "all visible matter, stars x25",
+"big": 0.319,
+"small": 0.27,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.95
+],
+"big": [
+35,
+174,
+1.26
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.37,
+"big_gal_over_gas": 1.09,
+"small_within_250": 11.3
+},
+{
+"case": "all visible matter, stars x30",
+"big": 0.34,
+"small": 0.294,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+2.25
+],
+"big": [
+29,
+181,
+1.41
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.51,
+"big_gal_over_gas": 1.14,
+"small_within_250": 11.6
+},
+{
+"case": "all visible matter, stars x35",
+"big": 0.365,
+"small": 0.319,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+2.58
+],
+"big": [
+26,
+184,
+1.52
+]
+},
+"P": true,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.7,
+"big_gal_over_gas": 1.22,
+"small_within_250": 11.8
+},
+{
+"case": "all visible matter, stars x40",
+"big": 0.391,
+"small": 0.347,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+2.98
+],
+"big": [
+19,
+191,
+1.52
+]
+},
+"P": true,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.89,
+"big_gal_over_gas": 1.3,
+"small_within_250": 12.1
+}
+]

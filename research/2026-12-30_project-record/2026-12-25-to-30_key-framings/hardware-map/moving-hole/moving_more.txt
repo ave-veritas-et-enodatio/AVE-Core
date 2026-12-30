@@ -1,0 +1,12 @@
+largest lean | k per part at most (head on) | inertia of one lost wave in hbar/(c s), cross terms by sin k | by 2 sin(k/2)
+ 1.80 | 1.96 | -0.6972 +- 0.0118 | -1.0364 +- 0.0129 | over k^3: -0.092
+ 1.50 | 1.68 | -0.6104 +- 0.0077 | -0.8881 +- 0.0090 | over k^3: -0.128
+ 1.20 | 1.17 | -0.3042 +- 0.0046 | -0.4088 +- 0.0039 | over k^3: -0.189
+ 1.10 | 0.86 | -0.1296 +- 0.0021 | -0.1795 +- 0.0034 | over k^3: -0.204
+ 1.05 | 0.62 | -0.0501 +- 0.0012 | -0.0709 +- 0.0017 | over k^3: -0.210
+ 1.02 | 0.40 | -0.0133 +- 0.0008 | -0.0177 +- 0.0005 | over k^3: -0.214
+does the shell of lost waves reach the grid's edge when the hole moves?
+lean 1.05, largest k at pace 0.00 c: 0.63; 0.10 c: 0.54; 0.20 c: 0.59; 0.25 c: 0.64; 0.30 c: 0.52; 0.35 c: 3.14 EDGE
+lean 1.20, largest k at pace 0.00 c: 1.27; 0.10 c: 1.34; 0.20 c: 1.29; 0.25 c: 1.27; 0.30 c: 3.11 EDGE; 0.35 c: 3.14 EDGE
+lean 1.50, largest k at pace 0.00 c: 2.00; 0.10 c: 1.95; 0.20 c: 1.84; 0.25 c: 3.13 EDGE; 0.30 c: 3.14 EDGE; 0.35 c: 3.14 EDGE
+30 s

@@ -1,0 +1,2 @@
+- 11:13Z my guess of 11:12Z and clicks_wrong_sign.py had the braid condition with the wrong sign (trace of A B, not of A B^-1, has to be 1). Forward with forward obeys the rule, not forward with back.
+12:00Z after.py tried one sideways direction at 20 degrees: "2 and 2 in all 24 cases" is a near-axis result (skeptic two). T5 second half and T7 'alone' were wrong in the draft (skeptic one; T5, T7 checked by kept.py).

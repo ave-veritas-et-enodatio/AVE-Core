@@ -1,0 +1,16 @@
+unit 903.3 J, hop 451.6 J
+mean gap 0.9234 of the cube, areas 0.3248 0.1250, triangle round a seam 0.3536, triangle/edge 1.0000
+one unit 5.64e+12 GeV, 1/strong 36.2, wrong ring 37.3 hops, line 1.60 and 4.81 hops
+   a voxel: rings give 100990 J, lines take 4702 J, halves take 2371 J, less stored 93916 J
+   ring current over the tipping point 18.3 times
+   bare lines lie lower by 5.11 hops, 2309 J; hold needed more 0.426 hop = 2.3 in 100
+   an untied pair stops 4 or 6 rings: 33663 to 50495 J
+one hop 2.82e+12 GeV, 1/strong 35.5, wrong ring 36.5 hops, line 1.64 and 4.91 hops
+   a voxel: rings give 98837 J, lines take 4805 J, halves take 2371 J, less stored 91661 J
+   ring current over the tipping point 17.7 times
+   bare lines lie lower by 5.11 hops, 2307 J; hold needed more 0.426 hop = 2.3 in 100
+   an untied pair stops 4 or 6 rings: 32946 to 49418 J
+leash with the best ring at 1.5000: 59.3 J a voxel, 1.7e+30 N
+leash with the best ring at 1.4515: 31.1 J a voxel, 8.9e+29 N
+half a unit on a voxel 339 J, two halves that cancel save 677 J
+a pair, from light's speed: 193.6 J; price 14 of them 2709.9 J; two halves saved in steps 3.50

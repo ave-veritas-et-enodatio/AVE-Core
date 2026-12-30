@@ -1,0 +1,38 @@
+== 1. miss of the electron's curve, parts 1e-31 m
+k=mc/hbar 2589605075616.9175 ka 2.589605075616918e-19 (ka)^2/24 2.794189353192043e-39
+time smooth, at rest (p=0): 0 exactly; at p=mc: dE/E=(ka)^2/48 1.3970946765960215e-39
+time stepped too, at rest: 2 asin(m tau/2)/(m tau)-1 = (ka)^2/24, check at ka=1e-3: 4.1666671446449755e-08 4.166666666666666e-08
+  coarse check ka= 0.1 0.00020828559273233793 0.00020833333333333337
+  coarse check ka= 0.01 2.08332855911042e-06 2.0833333333333334e-06
+light 500 nm ka 1.2566370614359173e-24 (ka)^2/24 6.579736267392906e-50
+light 1 PeV ka 5.067730717679396e-10 (ka)^2/24 1.0700789427879718e-20
+Crab electron 2.3 PeV ka 1.165578065066261e-09 (ka)^2/24 5.660717607348371e-20
+own rest weight in the 2.3 PeV electron: (m/E)^2/2 2.4680522391408555e-20
+cubic net light 500nm: along an edge /24, along the long diagonal /72: 6.579736267392907e-50 2.1932454224643025e-50
+== 2. copies: electron stepping on a cubic net
+two-part wave, plain steps: meeting points 8 -> 4 left + 4 right = 4 four-part electrons
+one state a place, half-turn flux: zero levels at k=0: 8 -> four-part waves: 2
+levels at k=(.1,.05,.02): [-0.1134 -0.1134 -0.1134 -0.1134  0.1134  0.1134  0.1134  0.1134] |sin k| 0.11342211032191797
+== 3. how many color waves out of three pieces
+all three alike, every mix as good: 8  two alike: 4  none alike / counts kept one by one: 2
+electron = f1 f2 f3: under any SU(3) mix it changes by det = (0.9999999999999998-2.7755575615628914e-17j)
+== 4. spin-one pair: conserved one-place operators against the knob angle
+0 deg: kept, without the trivial one: 3
+20 deg: kept, without the trivial one: 3
+44 deg: kept, without the trivial one: 3
+45 deg: kept, without the trivial one: 8
+46 deg: kept, without the trivial one: 3
+60 deg: kept, without the trivial one: 3
+== 5. full turn of a charge-flux pair (switch net): string of Z through a loop of X
+moving the charge once round the flux: ZXZX = -1  twice: 1
+== 6. step 15's own boxes
+2 {'fundamental': 1, 'emergent': 4, 'open': 2}
+4 {'fundamental': 4, 'open': 1, 'emergent': 1, 'half': 1}
+5 {'half': 2, 'emergent': 1, 'open': 1, 'fundamental': 3}
+7 {'half': 4, 'open': 2, 'fundamental': 1}
+8 {'emergent': 4, 'open': 3}
+12 {'half': 4, 'open': 3}
+3 [('smooth', 'everywhere', 'fundamental'), ('ours', 'bulk', 'half'), ('rows', 'bulk', 'half'), ('flashes', 'bulk', 'emergent'), ('readings', 'open', 'open'), ('links', 'edge', 'fundamental'), ('strings', 'everywhere', 'fundamental')]
+9 [('smooth', 'everywhere', 'fundamental'), ('ours', 'bulk', 'fundamental'), ('rows', 'open', 'open'), ('flashes', 'open', 'open'), ('readings', 'part', 'fundamental'), ('links', 'bulk', 'emergent'), ('strings', 'part', 'emergent')]
+10 [('smooth', 'whole', 'fundamental'), ('ours', 'whole', 'fundamental'), ('rows', 'whole', 'fundamental'), ('flashes', 'open', 'open'), ('readings', 'whole', 'fundamental'), ('links', 'whole', 'fundamental'), ('strings', 'whole', 'fundamental')]
+11 [('smooth', 'everywhere', 'fundamental'), ('ours', 'part', 'fails'), ('rows', 'open', 'open'), ('flashes', 'open', 'open'), ('readings', 'open', 'open'), ('links', 'open', 'open'), ('strings', 'part', 'half')]

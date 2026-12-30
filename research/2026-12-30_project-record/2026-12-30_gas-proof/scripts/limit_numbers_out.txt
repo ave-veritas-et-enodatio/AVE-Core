@@ -1,0 +1,14 @@
+part, box                                    |log(e)|   log of it   reach of a x t
+argon atom 3.4e-10 m, a room of 1 m              21.8       3.08         1.76
+part of 1e-31 m, a room of 1 m                   71.4       4.27         2.07
+part of 1e-31 m, visible universe 8.8e26 m      133.4       4.89         2.21
+part of 1.6e-35 m, visible universe             142.2       4.96         2.23
+argon in a room: free path 7.08e-08 m, so a = 1.4e+07 free paths across the room, for one crossing
+to allow a x t = 3    the width over the box has to be below 10^-(3.52e+03)
+to allow a x t = 10   the width over the box has to be below 10^-(1.17e+43)
+share of space filled by the gas in the proof: (pi/6) a e, goes to nought. Argon in the room: 6.0e-04
+touching round parts, three contacts each (srs)      0.1851 of space
+touching round parts, four contacts each (diamond)   0.3401 of space
+touching round parts, cubes                          0.5236 of space
+touching round parts, body-centered                  0.6802 of space
+touching round parts, closest packing                0.7405 of space

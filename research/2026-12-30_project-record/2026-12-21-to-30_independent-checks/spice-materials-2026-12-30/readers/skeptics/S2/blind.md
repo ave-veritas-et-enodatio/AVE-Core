@@ -1,0 +1,11 @@
+# S2 blind (before opening Q2 and Q3 reports)
+- N=1.306e57 voxels in 13.8 Gyr. Leak 3e-4: 2.05e63 ohm, 1e-4: 6.15e63 ohm. Seam 1.08e-58, 3.6e-59 ohm.
+- My FIRAS fit (43 channels, T + galaxy + gray; table from memory, chi2 45): gray loss -0.7e-5 +- 4.6e-5, so <1e-4.
+- Resistor at fixed 2.7 K while the light cooled from 3000 K: limit only 1.6 times weaker (3.9e63). Resistor exactly as warm as the light all along: FIRAS blind, but far suns are hotter; 5 % loss to z=1 gives >7e60 ohm.
+- Coil across wall 1e-18 eV: 6.1e47 H. Direct dispersion (bursts, few 1e-15 eV) about 1e41 H.
+- Turn: equal turn = gyrators tying the two sideways walls (Hall sheets): passive, lossless; but one direction (sign by cos). Equal in all directions needs current along B: grows at long waves.
+- GRB hand: h E^2 L a/2: 1e-19.
+- Bend: 100 GeV scale: 1.5e28 V/m, 1.5 mV a voxel, 2e5/V^2; Euler-Heisenberg 6e21/V^2 at slow beats.
+- Chance: Rayleigh 1/l = d^2 k^4 a^3/6pi: 10 %: 2.9e9 m at 1 PeV; 1.4 kpc: 8.1e-7; 3.7 PeV over 9 kpc: 2.3e-8.
+- Anisotropic walls (in step): GRB phase kL=1.5e38 so 1e-38.
+- Held charge cubes endless: 4582 J.

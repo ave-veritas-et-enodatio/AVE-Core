@@ -1,0 +1,46 @@
+# Audit of the row (9PJ sections 1, 2 rows, 3, 8, 9; 9CB). Plain words
+
+Order kept: QUESTION.md, own work, own_verdict.md (08:05Z), then test note, scripts, outputs, then result notes, then living document.
+Own code in WORK/own/: rows.py (two-site DMRG, own MPO, two readings of the end), scan.py, thr.py, theirs.py, tail.py, second.py, moving.py, moving2.py, tree.py, cross.py, dense.py, dense2.py, mixed.py, e2price.py, store.py; outputs beside them (*.txt, *.out).
+I ran no saved script (another helper does). From theirs I used only the path generator, in theirs.py, so that the geometry is the same.
+
+## Answer to the main question
+A single row, held by hand in its lowest state, with exactly one unit on each voxel, contacts that favour slipping (they add inertia), twist held at least about 0.5 to 0.7 as firmly as sliding: YES, half a unit is loose at its end, and it stays with the end when the end hops, also when the hopping is several times the row's gap (worked in full to nine voxels).
+In the vacuum the notes describe, with a magnet contact strong enough that a lone row is free: NO support. At that strength (a) each voxel of the row would rather hold two units, and then the end holds a whole one; (b) the vacuum would rather be full of lines, by hundreds of joules a voxel, and then there is no row.
+
+## What I ran or derived
+1. Even contact: exactly an uneven straight spin-one chain on an open row (T is a proper rotation). Long random rows of 40 (paths through foams, never repeated): 8 of 8, moment 96-100 % on the free half, film twice -1. Could only have failed through the unevenness of strengths.
+2. Flat walls, long random rows of 40 bent: moment smeared over the row (33-83 %), no clean end. Flat and straight: half unit stays at the cap (6 of 6), sign +1 (6 of 6).
+   Parts: twist as firm as slide, rolling flat: 6 of 6 good. Rolling free, twist flat: as bad as flat. So the failure is the weak twist; rolling hardly matters; bends help a little (they freeze the units instead of making the row empty).
+   Threshold, rolling free, twist x times slide: x=0.3 none clean; 0.4 1 of 6; 0.5 2 of 6; 0.6 3 of 6; 0.7 3 of 6 above 95 %, all above 82 %; sign -1 in 6 of 6 from 0.5 on. Interpolating both flat->even: >=0.5 of the way 8 of 8 above 83 %. (My first verdict said 0.3 to 0.5 of the way; as a twist ratio that is about 0.5 to 0.7.)
+3. Their twenty flat rows, own code, 65 voxels: clean half unit only Kelvin 1 and foam 8. Kelvin 3 and foam 1, which they count as "yes", have the moment smeared (0.63 on the free half). The rest smeared. Two even rows (0, 6): clean.
+4. Reading rule: the sign alone would give 9 and 8 of ten "yes". With their rule 2 and 2. Moving the limits (memory 0.5 to 0.99, standing 0.02 to 0.1) gives 0 to 3. So the verdict hangs on HAVING a rule for standing units and memory, which is right physics, and not on its exact numbers. They say in the text that it was settled after.
+5. Weak walls: on area-weighted paths 1 % of walls has under 0.20 and 0.1 % under 0.06 of the mean strength. A weak wall holds two half units with about 1.1 times its own strength (end voxel carries 0.532, squared and times four). With strengths evenly spread from nought: 3 of 5 rows clean at 40 voxels; heavier tail: none settled within numerical accuracy.
+6. Touching off the line: 41 % (Kelvin) and 46 % (no order) of voxels two apart on a row share a wall. If that wall resists as well (even, by area): three rows of 30, moment on the free half drops from 0.97-0.99 to 0.61-0.83; sign still -1.
+7. Scales. J = 903.3/1.4015 = 644.5 J; gap 0.4105 J = 265 J; pair or step at light's speed 903.3/(14/3) = 193.6 J, 14 of them 2710 J. Hand-over between lowest rows has amplitude 0.544 falling to 0.528 (weight 0.28), all of one kind. So for 193.6 J to be left, the wall's own move must be some 367 J.
+   Row with cap and hopping end, 9 voxels, all units: share in lowest rows 0.98, 0.89, 0.79, 0.67 at step/J = 0.3, 1.09, 2.1, 4; energy won 1.4 to 1.55 times what lowest rows give. All levels stay in pairs. Moment on the end's half 0.82-0.89 (0.3), 0.75-0.83 (2.1), 0.65-0.71 (4.2); on the last voxel itself 0.9 -> 0.3-0.6 -> 0.05-0.36.
+   Kelvin's 14 directions as a tree, 3 voxels deep: share in lowest rows 0.91 at 194 J, 0.85 at 300 J. (Depth 3 is small; it can only understate the effect.)
+8. Rotor. The contact keeps each voxel's L, so patterns can be compared one by one. Per voxel at J = 0.7135 U: ones 0; twos 3 - 4.7612 x 0.7135 = -0.397 U = -359 J (4.761248: White's S=2 chain, cond-mat/9501115; own finite rows -4.750). Exact rows of six: lowest pattern 1 2 2 2 2 1. Ones are never lowest at any J: noughts below 0.63 U, twos above. To hold the ones, two units must cost more than 3.40 U (rotor 3 U), and a voxel on a line must not be allowed to drop to nought (an empty row ties with a free one). A row of twos ends in a whole unit.
+9. Crossing with ONE unit in the middle, exact: 1 arm 1/2, 2 arms nothing, 3 arms 1/2, 4 arms a loose WHOLE unit (gap above 0.80-0.95 J), 5 arms 3/2. Rule (Lieb and Mattis): |lines/2 - 1|. To be quiet a voxel needs half a unit for each line.
+10. All line patterns of five mutually touching voxels, even contacts with real directions, exact: none 0; ring of three -108; seven lines down to -1125; all ten lines -2761 J.
+    Whole foams, safe upper bound (one fixed direction per voxel): random closed patterns with about 7 lines a voxel -470 to -1060 J a voxel; lines on all walls -1190 to -1890 J a voxel. So at J = 645 J the empty vacuum is nowhere near the lowest. The contact at which the all-lines pattern stops winning is at most 0.31 U on Kelvin's net (0.28 U on one without order); there a lone row costs over 500 J a voxel.
+11. Ring of three: product of the three half turns is a half turn; -1.4574 J a wall; 3 x 903.3 - 3 x 1.4574 x 644.5 = -108 J. Confirmed.
+12. Contacts that store: rows of 6 and 8 closed, exact: 903 J falls to 219, 70, 10.3 and 3.1 J a voxel at contact inertia 1, 4, 30, 100 times the voxel's. Their own saved files (rows/strong_*.json) say 220, 71, 10.7 and 3.3 J once put in joules. The price is a small gap (19 and 6 J in rows of eight) and an end some 35 voxels long at 30 (their estimate).
+13. Exactly nought? Second-order estimate on Kelvin's net (12 seams, 7 walls a voxel): lines run free while a line costs less than about 3.9 times the strength of a seam flip; on Kelvin's net the same with the sign turned (all-lines pattern is a mirror). By hand, rough; the seam-flip strength itself is not known here.
+
+## Faults
+F1 (high) Row's gap against the moves is nowhere stated. "The half unit travels with the electron: Yes" is worked only for rows in their lowest state. 265 J stands against 14 x 194 J. The kind survives in my small case; the shares, and "one step 194 J" as the wall's own strength, do not.
+F2 (high) At the contact strength that makes a row pay, the note's own price law U L(L+1)/2 (used in Q2086 for the middle voxel only) makes every voxel of the row take two units. Then the end holds a whole unit. The note never says that the 645 J payer destroys the half unit unless a second unit is made dearer than 3.4 U.
+F3 (high) "The vacuum would fill up with small rings", 108 J, "4 in 100 apart" is far too mild. It would fill with lines everywhere, by 500 to 1900 J a voxel. The two balances (lone row, full vacuum) are apart by more than a factor of two in J.
+F4 (high) Ledger: "nothing, by contacts that store"; living: "give back too little at any strength". Their own saved numbers give back 76 % at strength 1 and 99.6 % at 100. Only "never below nought" is true.
+F5 (medium) Section 6 point 2 ("what pays for a row keeps them from cancelling") and section 3 ("a line that just pays for itself") need a cost of exactly nought. A line runs free below a threshold. With storing contacts the crossing does cancel (their Q2086), so that route to the minus is closed on a demand that is not needed.
+F6 (medium) One unit on a voxel with four lines leaves a loose whole unit, with five lines 3/2. Not said. "One unit on every voxel that a line reaches" can not be kept in a vacuum with seven lines a voxel.
+F7 (medium) "Fades over some six voxels" is for walls nearly alike. On long rows the weakest wall sets the gap. The ten rows are eight walls repeated, so the tail is never met.
+F8 (medium) It is assumed, unsaid, that only walls with a line on them hold. Nearly half of the voxels two apart on a row share another wall.
+F9 (low) "With flat walls on four of twenty" (living): two of the four are not clean (memory 0.83 and 0.86, rising with the states kept; smeared in my rows).
+F10 (low) Q2079 is listed as one that "could have gone otherwise". With even contacts bends drop out exactly; only uneven strengths were tested, and the spin-one chain is known to stand a lot of that.
+
+## Verified directly / inferred
+Directly: 1 to 12 above, with own code; arithmetic of the ledger; counts under other reading limits from saved files.
+Inferred: that the kind survives on a whole foam with hopping (only rows to 9 voxels and a tree of depth 3 worked); how the pair share changes; the inequality's threshold; that a storing contact with a cost of a few joules is below it; the 35 voxels.
+Not checked: Q2081, Q2085, Q2089 beyond reading; light-electron lines; exclusion; section 4; reruns.

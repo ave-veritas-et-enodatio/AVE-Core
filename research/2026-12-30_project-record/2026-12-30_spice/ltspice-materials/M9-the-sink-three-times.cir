@@ -1,0 +1,115 @@
+* M9-the-sink-three-times.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* M9-the-sink-three-times.asc
+RWh11 N001 N002 {Rw}
+RWv11 N001 N003 {Rw}
+VWrim N002 N004 0
+RWh12 N004 N005 {Rw}
+RWv12 N002 tapW {Rw}
+RWh13 N005 N006 {Rw}
+RWv13 N005 halfW {Rw}
+RWh14 N006 N007 {Rw}
+RWv14 N006 0 {Rw}
+RWv15 N007 N008 {Rw}
+RWh21 N003 tapW {Rw}
+RWv21 N003 N009 {Rw}
+VWmid tapW N010 0
+RWh22 N010 halfW {Rw}
+RWv22 tapW N011 {Rw}
+RWh23 halfW 0 {Rw}
+RWv23 halfW N012 {Rw}
+RWh24 0 N008 {Rw}
+RWv24 0 N013 {Rw}
+RWv25 N008 N014 {Rw}
+RWh31 N009 N011 {Rw}
+RWh32 N011 N012 {Rw}
+RWh33 N012 N013 {Rw}
+RWh34 N013 N014 {Rw}
+VPW pump_water 0 PWL(0 0 1m {pw} 1 {pw} 1.001 0)
+LW pump_water tapW {squares*Lw} Rser=1u Rpar=1e15
+BMW water 0 V=I(VWmid)/{flow}
+BRW water_rim 0 V=I(VWrim)/{flow}
+BPW 0 bill_water I=-V(pump_water)*I(VPW)
+CPW bill_water 0 1
+RPW bill_water 0 1e12
+LCh11 N015 N016 {Lc} Rser=1u Rpar=1e15
+LCv11 N015 N017 {Lc} Rser=1u Rpar=1e15
+VCrim N016 N018 0
+LCh12 N018 N019 {Lc} Rser=1u Rpar=1e15
+LCv12 N016 tapC {Lc} Rser=1u Rpar=1e15
+LCh13 N019 N020 {Lc} Rser=1u Rpar=1e15
+LCv13 N019 halfC {Lc} Rser=1u Rpar=1e15
+LCh14 N020 N021 {Lc} Rser=1u Rpar=1e15
+LCv14 N020 0 {Lc} Rser=1u Rpar=1e15
+LCv15 N021 N022 {Lc} Rser=1u Rpar=1e15
+LCh21 N017 tapC {Lc} Rser=1u Rpar=1e15
+LCv21 N017 N023 {Lc} Rser=1u Rpar=1e15
+VCmid tapC N024 0
+LCh22 N024 halfC {Lc} Rser=1u Rpar=1e15
+LCv22 tapC N025 {Lc} Rser=1u Rpar=1e15
+LCh23 halfC 0 {Lc} Rser=1u Rpar=1e15
+LCv23 halfC N026 {Lc} Rser=1u Rpar=1e15
+LCh24 0 N022 {Lc} Rser=1u Rpar=1e15
+LCv24 0 N027 {Lc} Rser=1u Rpar=1e15
+LCv25 N022 N028 {Lc} Rser=1u Rpar=1e15
+LCh31 N023 N025 {Lc} Rser=1u Rpar=1e15
+LCh32 N025 N026 {Lc} Rser=1u Rpar=1e15
+LCh33 N026 N027 {Lc} Rser=1u Rpar=1e15
+LCh34 N027 N028 {Lc} Rser=1u Rpar=1e15
+VPC tapC 0 PWL(0 0 1u {pc} 10m {pc} 10.001m 0 2 0 2.000001 {-pc} 2.01 {-pc} 2.010001 0)
+BMC cold 0 V=I(VCmid)/{flow}
+BRC cold_rim 0 V=I(VCrim)/{flow}
+BPC 0 bill_cold I=-V(tapC)*I(VPC)
+CPC bill_cold 0 1
+RPC bill_cold 0 1e12
+CJh11 N029 aJ {Cj} Rser=1u Rpar=1e15
+CJv11 N029 N030 {Cj} Rser=1u Rpar=1e15
+VJrim aJ N031 0
+CJh12 N031 bJ {Cj} Rser=1u Rpar=1e15
+CJv12 aJ tapJ {Cj} Rser=1u Rpar=1e15
+CJh13 bJ N032 {Cj} Rser=1u Rpar=1e15
+CJv13 bJ halfJ {Cj} Rser=1u Rpar=1e15
+CJh14 N032 N033 {Cj} Rser=1u Rpar=1e15
+CJv14 N032 0 {Cj} Rser=1u Rpar=1e15
+CJv15 N033 N034 {Cj} Rser=1u Rpar=1e15
+CJh21 N030 tapJ {Cj} Rser=1u Rpar=1e15
+CJv21 N030 N035 {Cj} Rser=1u Rpar=1e15
+VJmid tapJ N036 0
+CJh22 N036 halfJ {Cj} Rser=1u Rpar=1e15
+CJv22 tapJ N037 {Cj} Rser=1u Rpar=1e15
+CJh23 halfJ 0 {Cj} Rser=1u Rpar=1e15
+CJv23 halfJ N038 {Cj} Rser=1u Rpar=1e15
+CJh24 0 N034 {Cj} Rser=1u Rpar=1e15
+CJv24 0 N039 {Cj} Rser=1u Rpar=1e15
+CJv25 N034 N040 {Cj} Rser=1u Rpar=1e15
+CJh31 N035 N037 {Cj} Rser=1u Rpar=1e15
+CJh32 N037 N038 {Cj} Rser=1u Rpar=1e15
+CJh33 N038 N039 {Cj} Rser=1u Rpar=1e15
+CJh34 N039 N040 {Cj} Rser=1u Rpar=1e15
+IPJ 0 N041 PWL(0 0 1u {pj} 10m {pj} 10.001m 0 2 0 2.000001 {-pj} 2.01 {-pj} 2.010001 0)
+VPJ N041 tapJ 0
+BMJ jelly 0 V={Cj}*(V(tapJ)-V(halfJ))/{shift}
+BRJ jelly_rim 0 V={Cj}*(V(aJ)-V(bJ))/{shift}
+BPJ 0 bill_jelly I=V(tapJ)*I(VPJ)
+CPJ bill_jelly 0 1
+RPJ bill_jelly 0 1e12
+.param gap=1                      ; mm between two glass plates. The thin sheet between them is cut into squares of 1 cm
+.param sticky=1.0 dense=1.0       ; water: stickiness in mPa s, grams for each cubic centimeter
+.param cold=0.145                 ; a liquid without friction, here cold helium: grams for each cubic centimeter
+.param stiff=100                  ; jelly: pascals against shear
+.param Rw={12*sticky/gap**3} Lw={1.2*dense/gap} Lc={cold/gap} Cj={1m*gap**3/(12*stiff)}     ; one square of each
+.param flow=0.1 shift=1e-4        ; cubic centimeters a second that run, cubic centimeters that the jelly is pushed on
+.param squares=0.94736842         ; the whole net counts as this many squares in a row (18/19)
+.param pw={flow*squares*Rw} pc={100*flow*squares*Lc} pj={100*shift}     ; how hard the three pumps push
+.options method=gear reltol=1e-5 plotwinsize=0
+.tran 0 3 0 1m uic
+.meas tran mid_water FIND V(water) AT=0.9
+.meas tran mid_cold FIND V(cold) AT=1.5
+.meas tran mid_jelly FIND V(jelly) AT=1.5
+.meas tran rim_water FIND V(water_rim) AT=0.9
+.meas tran rim_cold FIND V(cold_rim) AT=1.5
+.meas tran rim_jelly FIND V(jelly_rim) AT=1.5
+.meas tran water_later FIND V(water) AT=1.5
+.meas tran paid_water FIND V(bill_water) AT=1.9
+.meas tran paid_cold FIND V(bill_cold) AT=1.9
+.meas tran paid_jelly FIND V(bill_jelly) AT=1.9
+.end

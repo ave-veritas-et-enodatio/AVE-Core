@@ -1,0 +1,3 @@
+simple cubic: contact side 0.0e+00, ring side -0.0e+00
+four-port net: contact side -1.6e-06, ring side -6.7e-17
+three-contact net: contact side -1.691e-02, ring side -1.735e-02  (divided by kd: -0.169, -0.173)

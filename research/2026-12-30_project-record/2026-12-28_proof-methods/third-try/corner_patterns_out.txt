@@ -1,0 +1,27 @@
+swaps of two voxels (one wall)
+  voxels 1 and 2: 0.6667 0.1667 0.1667
+  voxels 1 and 3: 0.6667 0.1667 0.1667
+  voxels 1 and 4: 0.6667 0.1667 0.1667
+  voxels 2 and 3: 0.0000 0.5000 0.5000
+  voxels 2 and 4: 0.0000 0.5000 0.5000
+  voxels 3 and 4: 0.0000 0.5000 0.5000
+two swaps at once (two walls that face each other)
+  0.3333 0.3333 0.3333
+  0.3333 0.3333 0.3333
+  0.3333 0.3333 0.3333
+what each gives for the first angle, sin^2, with the third angle as measured
+  wall of the odd voxel, as the lightest: 0.3183 +- 0.0004
+    JUNO alone, 207 days (arXiv 2609.37895): 0.3036 +- 0.0064, 2.3 sigma off
+    global fit of December 2026 (arXiv 2612.18488): 0.3033 +- 0.0057, 2.6 sigma off
+    NuFit 7.0 (arXiv 2612.27390): 0.3039 +- 0.0054, 2.7 sigma off
+  two walls at once, as the middle one: 0.3409 +- 0.0002
+    JUNO alone, 207 days (arXiv 2609.37895): 0.3036 +- 0.0064, 5.8 sigma off
+    global fit of December 2026 (arXiv 2612.18488): 0.3033 +- 0.0057, 6.6 sigma off
+    NuFit 7.0 (arXiv 2612.27390): 0.3039 +- 0.0054, 6.8 sigma off
+handing the four labels along: once round a wall with n sides, the labels of the voxels around it come back
+  3 sides: swapped
+  4 sides: in place
+  5 sides: swapped
+  6 sides: in place
+  7 sides: swapped
+  8 sides: in place

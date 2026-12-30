@@ -1,0 +1,32 @@
+line     smooth      ours      rows   flashes  readings     links   strings
+   1         in      hand      hand      hand      open        in        in
+   2         in        in        in      open      open        in        in
+   3         in      hand      hand    itself      open        in        in
+   4         in        in        in      open        in    itself        in
+   5         in        in        in      open        in        in        in
+   6       hand      hand      open      hand      hand     fails      open
+   7         in      hand        in      open      hand        in      hand
+   8     itself      hand    itself      open      open      open      hand
+   9         in      hand      open      open      hand    itself    itself
+  10         in        in        in      open        in        in        in
+  11         in     fails      open      open      open      open      hand
+  12         in      hand        in      open      open      open        in
+  13         in      hand        in      open      hand        in      hand
+  14         in      hand        in        in      hand      hand      hand
+  15       open      open      open      open      open      open      open
+  16       open      open      open      open      open      open      open
+
+   smooth runs 12 of 13 (was 12), 13 of 16; {'in': 12, 'hand': 1, 'itself': 1, 'open': 2}
+     ours runs 4 of 13 (was 4), 4 of 16; {'hand': 9, 'in': 4, 'fails': 1, 'open': 2}
+     rows runs 8 of 13 (was 8), 9 of 16; {'hand': 2, 'in': 8, 'open': 5, 'itself': 1}
+  flashes runs 1 of 13 (was 1), 2 of 16; {'hand': 2, 'open': 12, 'itself': 1, 'in': 1}
+ readings runs 3 of 13 (was 3), 3 of 16; {'open': 8, 'in': 3, 'hand': 5}
+    links runs 9 of 13 (was 8), 9 of 16; {'in': 7, 'itself': 2, 'fails': 1, 'open': 5, 'hand': 1}
+  strings runs 8 of 13 (was 9), 8 of 16; {'in': 7, 'open': 3, 'hand': 5, 'itself': 1}
+
+moved among the 91 old boxes: 3
+  line 7 strings: open -> hand
+  line 11 strings: in -> hand
+  line 13 links: open -> in
+
+marks by reading: {'in': 176, 'open': 147, 'other line': 22, 'hand': 30, 'itself': 35, 'fails': 3}

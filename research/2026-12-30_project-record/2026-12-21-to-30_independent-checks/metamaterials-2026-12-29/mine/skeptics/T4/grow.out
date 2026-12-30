@@ -1,0 +1,24 @@
+weight wave, chi=a phi: 0 = 0, so chi''+(k^2+(m a)^2-a''/a)chi=0
+light: sqrt(g) g^00 g^11 = -1 , g^11 g^22 = 1  (no a left: matched, same beat on the rows for ever)
+spinor: damping term 3a'/(2a) minus from a^(-3/2): 0
+gravity wave: k**2*h(eta) + Derivative(h(eta), (eta, 2)) + 2*Derivative(a(eta), eta)*Derivative(h(eta), eta)/a(eta)  -> its ohms go as a^2: NOT matched; with a=eta (light's age) a''=0, with a=eta^2 (matter's age) a''/a=2/eta^2
+Planck length 1.616e-35 m
+part's width in meters if it stretches
+  today 3.70e-31: half size 1.8e-31 m = 1.1e+04 lP; oldest light 3.4e-34 m = 2.1e+01 lP; first minutes 1.2e-39 m = 7.6e-05 lP; first minutes 9.2e-40 m = 5.7e-05 lP ; reaches lP at 1+z=22893
+  today 1.00e-31: half size 5.0e-32 m = 3.1e+03 lP; oldest light 9.2e-35 m = 5.7e+00 lP; first minutes 3.3e-40 m = 2.1e-05 lP; first minutes 2.5e-40 m = 1.5e-05 lP ; reaches lP at 1+z=6187
+  today 4.85e-35: half size 2.4e-35 m = 1.5e+00 lP; oldest light 4.4e-38 m = 2.8e-03 lP; first minutes 1.6e-43 m = 1.0e-08 lP; first minutes 1.2e-43 m = 7.5e-09 lP ; reaches lP at 1+z=3
+  today's width that gives lP in the first minutes: 4.8e-27 to 6.5e-27 m
+  gravity between two quanta of a part, (lP/s)^2: today 2.6e-08, first minutes 2.4e+09 to 4.2e+09
+noise per m3 today 7.55e+98 J (755,000 J a cube), against all of space's reading 7.7e-10: 1e+108 times
+noise of a fixed number of parts: each 1/a, per volume 1/a^4, push +1/3: like light. rho+p = 4/3 rho, not nought
+a part gives up 1.7e-12 J a second to the growth; ratio to the old light always 2e+112
+room for extra light-like energy (0.3 of a neutrino kind): 2.8e-15 J/m3 -> trim to 4e-114; steady level 5.25e-10 -> trim to 7e-109
+if it weighed: growth rate 2.2e+36 per s against 2.2e-18
+level drops by a share 4*H0: 2.8e-10 a year of itself = 2.1e+89 J/m3 a year
+1/137 read by atoms, parts' setting left alone, known particles, one loop: 1/alpha moves 0.58 per e-fold: 0.30 % since half size, 2.9e-13 a year now
+1/137 read by atoms, parts' setting left alone, matter only (sum Q^2=8): 1/alpha moves 1.70 per e-fold: 0.86 % since half size, 8.6e-13 a year now
+strong setting has to move 1/alpha_s by 1.11 per e-fold; left alone the proton's weight on the rows rises only as a^(2/9): p/e off by 42 % since half size
+stack w^N, N=61,54,50 at 6 dB: raising the common share by x lifts e, mu, tau by N x: for a factor 2 on e, mu/e off by 7.6 %
+shares needed in the first minutes against today (ln 3.5e8=19.7): e 0.362, mu 0.347, tau 0.337 where today 0.5
+gravity on the rows falls 2H0 = 1.4e-10 a year; atoms' reading holds to about 1e-14..1e-13
+weights on rows rise H0 = 6.9e-11 a year

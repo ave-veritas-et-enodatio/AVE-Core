@@ -1,0 +1,4 @@
+# Challenge, num-dec22 (computation: c.py)
+F1 upheld. Bound is on mean/outer radius. Two shells, E=1, L=1/2 (hbar=m=c=1): 51% of E at 1e-6, rest at 1.02 -> half-energy radius 1e-6. The half unit's own half-radius has infimum hbar/4mc (L/2 <= r_h E/c), so line 170 also fails if "spread" means the defined width.
+F2 upheld. The unit's flux splits equally over 3 rings by the 3-fold symmetry: 1/3 turn exactly; the frozen model's corner is at 1/2; lock result lines 71, 104, 909 say the same. 2/3 of the knee. A half-turn field on a ring is reached only midway through a hop (lines 929-931).
+F3 upheld, with nuance. Per-axis operator norm at p=0 is hbar/2mc (falls with p); arXiv 0806.0985 states hbar/2mc. Three-axis rms is sqrt(3)/2 hbar/mc = 3.34e-13 m, the note's own Darwin figure, so "spread over about l_node" (CENTRE line 146) survives. The quoted Wikipedia phrase is genuine.

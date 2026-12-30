@@ -1,0 +1,46 @@
+A. THE BILL
+  level from the measured shares 5.25e-10, used 5.25e-10 J/m3; bill 3.44e-27 W per m3; an Earth-sized room 3.7e-06 W
+  out to 14.5 billion light-years 3.73e+52 W = 1.028 c^5/G; per square meter of that edge 0.157 W; pull times area times c 3.73e+52 W
+B. THE WAY FROM THERE TO HERE
+  what sets out today from beyond 16.7 billion light-years never gets here
+  what sets out today where space recedes at light's speed gets here in 35.5 billion years, space 8.07 times wider, so with 1/8.1 of its energy
+  what gets here today was there at redshift 1.59, 9.7 billion years ago
+  redshift 0.5: 5.2 billion years ago
+  redshift 0.72: 6.6 billion years ago
+  redshift 1: 8.0 billion years ago
+  redshift 2: 10.5 billion years ago
+C. HOW MUCH WOULD BE UNDER WAY, for a payer of the whole bill, over the level (by hand: 3/4 x ((growth on the way)^4 - 1))
+  a flow that is to go on: 3184 times, today. My first pass, with a space that stands still, had 0.75 to 3.6
+  a flow that ends today and set out at redshift 0.50: 3.0 times the level at that time, 1.19 times all other energy there; paying 1 per cent of the bill it makes space grow 0.6 per cent faster there
+  a flow that ends today and set out at redshift 1.00: 11.2 times the level at that time, 2.40 times all other energy there; paying 1 per cent of the bill it makes space grow 1.2 per cent faster there
+  a flow that ends today and set out at redshift 1.59: 32.9 times the level at that time, 3.67 times all other energy there; paying 1 per cent of the bill it makes space grow 1.8 per cent faster there
+  a flow that ends today and set out at redshift 2.00: 60.0 times the level at that time, 4.47 times all other energy there; paying 1 per cent of the bill it makes space grow 2.2 per cent faster there
+D. THE FIT
+  no supernovae: a steady level has chi squared 14.49 on 16 numbers, h 0.6833, matter 0.3011
+    like light, set in at redshift 0.5, used up today: at most 10.39 per cent (best 0.00, gain 0.00)
+    like light, set in at redshift 1.0, used up today: at most 2.94 per cent (best 0.82, gain 0.72)
+    like light, set in at redshift 1.6, used up today: at most 0.91 per cent (best 0.00, gain 0.00)
+    like light, set in at redshift 2.0, used up today: at most 0.63 per cent (best 0.00, gain 0.00)
+    over the edge at all times, and it goes on: at most 0.00468 per cent (best 0.00000, gain 0.00)
+  with Union3.1: a steady level has chi squared 45.07 on 37 numbers, h 0.6826, matter 0.3020
+    like light, set in at redshift 0.5, used up today: at most 8.30 per cent (best 2.20, gain 0.59)
+    like light, set in at redshift 1.0, used up today: at most 3.02 per cent (best 1.14, gain 1.72)
+    like light, set in at redshift 1.6, used up today: at most 1.08 per cent (best 0.00, gain 0.00)
+    like light, set in at redshift 2.0, used up today: at most 0.74 per cent (best 0.00, gain 0.00)
+    over the edge at all times, and it goes on: at most 0.00103 per cent (best 0.00000, gain 0.00)
+E. BLACK HOLES
+  5e7 suns per cubic megaparsec: 3.97e-04 of everything; empty after 2.80 million years; 0.082 per cent of what the room since redshift 0.5 holds
+  a hole of ten suns would give off 2e+34 W, 5.3e+07 Suns; it glows with 9e-31 W by itself
+  A0620-00: the round would get longer by 18.8 ms a year; seen -0.6 +- 0.08; apart by 242 errors
+  XTE J1118+480: the round would get longer by 10.2 ms a year; seen -1.9 +- 0.57; apart by 21 errors
+  voxels out of one hole in 100 cubic megaparsecs outrun light within 2.39e+05 light-years
+F. LIGHT'S NOISE
+  voxels of 3.5e-29 m: 1.02e+04 J each, 4.5e+98 times the level; out to the edge 1.7e+151 W; a flow of 2 c^5/G = 7.26e+52 W feeds a ball of 2.2e-07 m
+  voxels of 3.65e-31 m: 9.78e+05 J each, 3.8e+106 times the level; out to the edge 1.4e+159 W; a flow of 2 c^5/G = 7.26e+52 W feeds a ball of 5.1e-10 m
+  a supply that doesn't answer to the pull has to match the room to 1 part in 1.8e+99 to 4.5e+100
+  gravity's own purse 7.66e-10 J/m3, 3.1e+98 times too small for the noise
+G. ENERGY, one cubic meter of today's room since redshift 0.5
+  share of the room that came in since 0.704; in from the pull 3.69e-10 J, stored 5.25e-10 J, there before 1.56e-10 J, out nothing
+  matter it would use up without the pull: 1.53 times all there is
+  one new voxel of 3.5e-29 m: 2.25e-95 J from the pull; its walls take 1.5e-112 W
+  matter that leaves over the event horizon 0.400 of the bill inside, 2.27e+52 W

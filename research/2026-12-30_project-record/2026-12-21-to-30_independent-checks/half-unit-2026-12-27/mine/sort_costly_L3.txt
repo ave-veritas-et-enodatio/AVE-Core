@@ -1,0 +1,19 @@
+L 3 price 100.0
+phi    1  alike -0.41475 (seams 0.455..0.455)   best of 12 starts -0.50000 (seams 0.000..1.000)  next -0.50000
+phi   20  alike -0.51373 (seams 0.507..0.507)   best of 12 starts -0.51866 (seams 0.156..0.972)  next -0.51853
+phi   30  alike -0.62981 (seams 0.561..0.561)   best of 12 starts -0.62344 (seams 0.493..0.617)  next -0.62228
+phi   40  alike -0.78221 (seams 0.625..0.625)   best of 12 starts -0.77846 (seams 0.606..0.644)  next -0.77801
+phi   50  alike -0.96353 (seams 0.694..0.694)   best of 12 starts -0.96145 (seams 0.689..0.700)  next -0.96137
+phi   60  alike -1.16386 (seams 0.763..0.763)   best of 12 starts -1.16285 (seams 0.760..0.764)  next -1.16279
+phi   70  alike -1.37062 (seams 0.828..0.828)   best of 12 starts -1.37022 (seams 0.827..0.828)  next -1.37020
+phi   80  alike -1.56924 (seams 0.886..0.886)   best of 12 starts -1.56913 (seams 0.886..0.886)  next -1.56911
+phi   90  alike -1.74448 (seams 0.934..0.934)   best of 12 starts -1.74446 (seams 0.934..0.934)  next -1.74446
+phi  105  alike -1.93268 (seams 0.983..0.983)   best of 12 starts -1.93268 (seams 0.983..0.983)  next -1.93268
+phi  120  alike -2.00000 (seams 1.000..1.000)   best of 12 starts -2.00000 (seams 1.000..1.000)  next -2.00000
+phi  135  alike -1.93278 (seams 0.983..0.983)   best of 12 starts -1.93277 (seams 0.983..0.983)  next -1.93277
+phi  150  alike -1.74763 (seams 0.935..0.935)   best of 12 starts -1.74754 (seams 0.935..0.935)  next -1.74753
+phi  165  alike -1.50022 (seams 0.866..0.866)   best of 12 starts -1.49837 (seams 0.862..0.868)  next -1.49834
+
+real	0m8.070s
+user	0m5.078s
+sys	0m0.213s

@@ -1,0 +1,15 @@
+put_in	brought_by	said_by	note
+.41253	.49475 .73162 .70674	F78	Plain parts at a corner: the small part brings the half unit, the switches bring the rest, and the vacuum picks it because it costs the least
+.41253	.75373	F78	A new corner takes it on from its neighbors. That moves it back to a first patch
+.41253	.66835	F78	New voxels and swaps leave no other rule, if a finer cut mustn't show
+.4806	.12480	F65	A voxel that holds its last beat like a neighbor
+.54245	.76142	F91	A vacuum that settles by itself. Needs a given number of voxels, or one price for all, and that price is this rule in other words
+.60474	.23537	F27 F72	A row of waves at each port
+.60474	.12030	F37	The balanced mix of plus and minus
+.24807	.54042	F86	Film and vapor for a wall
+.17881	.12480	F42 F71	Nothing at a voxel tells time from space. Then gravity's waves keep pace, too
+.21750	.3099	F73	Only half of it: the law for beats follows if only the whole has a state. As many out as in stays put in
+.8953	k:color	independent check, 20:02 on December 27	Computed, not proven: color's own law keeps in whatever doesn't have the same count on all three phases
+.26485	.9448	independent check, 20:02 on December 27	Not worked: a foam that flows without friction may take walls that carry little but light, or the other way round. Then the two are one demand
+.5394	.24807	independent check, 20:02 on December 27	Not worked: if every voxel keeps one favorite size, space can only grow by new ones
+.42501	.41590 .41934	independent check, 20:02 on December 27	Not worked: one footprint for a step and a pair may follow from these two

@@ -1,0 +1,1 @@
+Asked by two threads on December 30, 2026. The circuits thread (21:06Z and 21:09Z): sheets M9 and M9b, notes/wheels.py, notes/must_move.py; "A counter-case would be worth more than a nod". The sweep thread (21:19Z): the pair rule in version 8, "please hunt for holes in it".

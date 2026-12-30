@@ -1,0 +1,34 @@
+1. THE LINE
+  ok     ohms from 1/137 alone, 2 alpha h/e^2: 376.7303134 (wanted 376.7303134)
+  per meter: coil 1.256637e-06 H, capacitor 8.854188e-12 F ; power factor 1, standing-wave ratio 1
+2. NO REST BEAT
+  weight under 1e-18 eV: beat under 2.42e-04 Hz, slower than once in 69 minutes; a coil to ground of at least 4.9e+16 henry meters; range over 1.97e+11 m = 1.32 of the way to the sun
+3. WHY NO COIL TO GROUND: four lines hang on the bias through one node
+  ok     300 pairs of strengths picked at random, one node: smallest of the four weights: 4.277689965e-16 (wanted 0)
+  ok     and the W over the Z always sits at g/sqrt(g^2+g'^2): 2.431388424e-14 (wanted 0)
+  the opposite, tried: two nodes that point different ways, lightest weight over heaviest: median 0.230, never nought (least 0.0132). So the free line needs ONE node, or all nodes lined up
+  first 60 of them, for the figure: [0.049, 0.073, 0.077, 0.093, 0.107, 0.111, 0.131, 0.135, 0.137, 0.149, 0.15, 0.159, 0.16, 0.167, 0.171, 0.183, 0.186, 0.189, 0.194, 0.198, 0.199, 0.202, 0.202, 0.206, 0.207, 0.211, 0.213, 0.23, 0.231, 0.239, 0.247, 0.254, 0.256, 0.257, 0.265, 0.276, 0.293, 0.298, 0.308, 0.308, 0.311, 0.322, 0.322, 0.328, 0.331, 0.333, 0.342, 0.346, 0.347, 0.349, 0.384, 0.433, 0.44, 0.44, 0.448, 0.453, 0.457, 0.466, 0.475, 0.484]
+  the photon under 1e-18 eV against the Z: a second node may be out of line by 1.1e-29 at most
+  measured strengths: weights [ 0.    80.362 80.362 91.188] GeV ; light is 0.777 of line B and 0.223 of line W3 in power
+4. TWO WAYS TO SWAY, NOT THREE
+  ok     glow of a black body, calculated: 5.670374419 (wanted 5.670374419)
+  measured 5.66967(76)e-8 (Quinn and Martin 1985): number of waves 1.99975 +- 0.00027
+5. HIGH LEVEL: the line bends
+  critical field 1.3233e+18 V/m, 4.4140e+09 T
+  ok     a magnet of 2.5 T splits the two waves by 3 A B^2: 2.48375373 (wanted 2.5)
+  measured (12 +- 17)e-23 (arXiv 2005.12913): the needle is 7 times too coarse. The 3 is 7 - 4, the two waves' shares
+  light off light at the collider: 120 +- 22 nb against 78 +- 8 and 80 +- 8 (arXiv 2008.05355): 1.8 uncertainties
+  a laser at 1e22 W/cm^2 reaches 2.7e+14 V/m, 0.0002 of critical
+6. ONE PACE
+  turned by direction: (9.2 +- 10.7)e-19 (arXiv 1412.6954) ; by color: 7 TeV light within 6e-17 of slow light (E over 10 Planck energies, arXiv 2402.06009)
+7. TWO ALIKE at a half-and-half coupler: both through plus both turned
+  ok     amplitude to leave by different doors: 0 (wanted 0)
+  ok     chance to leave together: 1 (wanted 1)
+8. LINKED PAIRS
+  circuit of four joint lines 2.828427 ; measured 2.82759 +- 0.00051 (arXiv 1506.01865), 1.6 uncertainties below the limit
+9. ENERGY
+  noise of half a count a tone, summed to a voxel of 1e-31 m: 4e+98 J/m^3, against 5.3e-10 seen: 108 powers of ten too much. Nobody has paid this bill
+  one count of green light: 3.973e-19 J
+  one count of hydrogen's 21 cm light: 9.459e-25 J
+
+7 of 7 checks pass

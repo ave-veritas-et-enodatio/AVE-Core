@@ -1,0 +1,13 @@
+one turn unit is 1.97e+24 eV; hardest light seen 3.7e15 eV = 1.9e-09 per part, hardest cosmic ray 3e20 eV = 0.00015 per part
+ahead by the power 2 of the turn: light falls apart from 2.3e+15 eV, a proton gives off light from 4.8e+16 eV on; ahead by 2e-09 at 3e20 eV
+ahead by the power 4 of the turn: light falls apart from 2.7e+18 eV, a proton gives off light from 2e+19 eV on; ahead by 1e-17 at 3e20 eV
+ahead by the power 5 of the turn: light falls apart from 2.1e+19 eV, a proton gives off light from 1.1e+20 eV on; ahead by 8e-22 at 3e20 eV
+ahead by the power 6 of the turn: light falls apart from 9.6e+19 eV, a proton gives off light from 4.1e+20 eV on; ahead by 5e-26 at 3e20 eV
+ahead by the power 8 of the turn: light falls apart from 8.2e+20 eV, a proton gives off light from 2.6e+21 eV on; ahead by 3e-34 at 3e20 eV
+space, light ahead by the sixth power, lean 1.50, pace 0.05: inertia +0.0000 +- 0.0000, levels per beat 0.230, largest turn per part along a row 2.50
+space, light ahead by the sixth power, lean 1.50, pace 0.20: inertia +0.0000 +- 0.0000, levels per beat 0.234, largest turn per part along a row 2.50
+space, light ahead by the sixth power, lean 1.20, pace 0.05: inertia +0.0000 +- 0.0000, levels per beat 0.236, largest turn per part along a row 2.09
+space, light ahead by the sixth power, lean 1.20, pace 0.20: inertia +0.0000 +- 0.0000, levels per beat 0.241, largest turn per part along a row 2.09
+space, light ahead by the sixth power, lean 1.05, pace 0.05: inertia +0.0000 +- 0.0000, levels per beat 0.142, largest turn per part along a row 1.64
+space, light ahead by the sixth power, lean 1.05, pace 0.20: inertia +0.0000 +- 0.0000, levels per beat 0.145, largest turn per part along a row 1.64
+the same links, boosted all the way: -0.436 +- 0.069

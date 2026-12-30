@@ -1,0 +1,38 @@
+0. LIGHT'S SCALAR PART.  quaternion derivative of (phi, A): scalar part = d(phi)/dt/c^2 + div A
+ok    scalar part = Lorenz's sum S, vector part = I (E + I B)
+ok    derivative of the FIELDS: its scalar part is Gauss's law and no poles, so that scalar was kept, as two of the four equations
+ok    kept alive, the scalar is fed only by charge that appears or vanishes: box S = d(rho)/dt + div J
+
+1. READING ONE: gravity is a sag of the 174 GeV supply near matter (every weight hangs on it, so everything is pulled)
+   shape: a sag s(r) pulls with c^2 times its slope, the same for all things that hang on the supply. Right shape.
+   strength between two electrons, close by: 1.96e+32 times Newton's
+   reach: hbar c/125.2 GeV = 1.576e-18 m; Newton is stronger from 1.17e-16 m outward
+   at a proton's radius (0.84 fm) it is down by 10^-231
+   what it pulls: electron 1.00 of its weight, proton 0.31, light 0
+   titanium against platinum, from their electrons alone: 7.4e-05 of the pull; measured below about 3e-15
+ok    reading one fails on reach, and even with a soft supply on titanium against platinum by more than 1e9
+   light: the supply's sag changes light's C' up and L' down by the same share, so its pace stays: no bending. Measured 1.75 arcsec.
+
+2. READING TWO: a soft scalar that scales every weight alike, color's too (Nordstrom 1913)
+   light bent by 0.00 arcsec against 1.75; Mercury -7.2 against +42.98 arcsec a century
+ok    reading two fails on light and on Mercury
+   why: a scalar grips weight at rest only. Light has none.
+
+3. READING THREE: a scalar that slows the medium itself, pace down, rulers short, clocks slow (Dicke 1957 and later)
+   light 1.75 arcsec, Mercury 42.98: both right
+   but nothing drags: moving matter has no magnet-like part. Then the first-order books need alpha1 = -8.0, alpha2 = -1;
+   measured below about 1e-4 and 1e-8, and gyroscopes near the turning Earth do turn (37.2 +- 7.2 against 39.2 mas a year)
+   and its waves would breathe, the same in every direction; the waves heard stretch one way and squeeze the other (10^23 to 1)
+ok    reading three passes light and Mercury, fails where matter moves and on the waves
+
+4. THE OTHER WAY ROUND: could the supply give gravity its stiffness?
+   it would take a coupling of 9.8e+31; collider data allow at most 2.6e15, so at most 3e-17 of the stiffness
+ok    the supply cannot be what makes gravity stiff
+
+5. WHERE THE SCALAR PART LIVES: the supply is four numbers, one quaternion
+   scalar part: the 174 GeV level, its ripple is the 125 GeV Higgs; three vector parts: the lengthwise waves of W+, W- and Z
+   lengthwise share of the W's from top quarks: measured 0.693 +- 0.014; from the weights alone:
+   mt^2/(mt^2 + 2 mW^2) = 0.697
+ok    lengthwise share from the two weights within one uncertainty
+
+8 of 8 checks pass

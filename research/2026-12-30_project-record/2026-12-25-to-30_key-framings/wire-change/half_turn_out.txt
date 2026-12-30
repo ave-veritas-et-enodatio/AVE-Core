@@ -1,0 +1,31 @@
+Kelvin's foam: 130 walls
+   walks on: largest part about the wall's line 2.4e-17 (a half turn would be 0.5 a corner)
+   changes wires: each corner gives 0.5 about the wall's line, off by at most 1.1e-17
+   part without a turn against the half turn: middle 0.894, from 0.775 to 0.894; about lines in the wall: middle 0.000
+   walls with 4 corners: 0.8944 by hand: 0.8944
+   walls with 6 corners: 0.7746 by hand: 0.7746
+voxels thrown by chance 1: 3076 walls
+   walks on: largest part about the wall's line 3.0e-15 (a half turn would be 0.5 a corner)
+   changes wires: each corner gives 0.5 about the wall's line, off by at most 2.2e-16
+   part without a turn against the half turn: middle 0.771, from 0.091 to 1.000; about lines in the wall: middle 0.285
+voxels thrown by chance 2: 3178 walls
+   walks on: largest part about the wall's line 8.7e-16 (a half turn would be 0.5 a corner)
+   changes wires: each corner gives 0.5 about the wall's line, off by at most 2.2e-16
+   part without a turn against the half turn: middle 0.769, from 0.070 to 0.997; about lines in the wall: middle 0.289
+voxels thrown by chance 3: 3303 walls
+   walks on: largest part about the wall's line 6.1e-16 (a half turn would be 0.5 a corner)
+   changes wires: each corner gives 0.5 about the wall's line, off by at most 2.2e-16
+   part without a turn against the half turn: middle 0.774, from 0.097 to 0.999; about lines in the wall: middle 0.287
+voxels thrown by chance 4: 3172 walls
+   walks on: largest part about the wall's line 9.6e-16 (a half turn would be 0.5 a corner)
+   changes wires: each corner gives 0.5 about the wall's line, off by at most 2.2e-16
+   part without a turn against the half turn: middle 0.768, from 0.108 to 0.999; about lines in the wall: middle 0.290
+voxels thrown by chance 5: 3075 walls
+   walks on: largest part about the wall's line 2.6e-15 (a half turn would be 0.5 a corner)
+   changes wires: each corner gives 0.5 about the wall's line, off by at most 2.2e-16
+   part without a turn against the half turn: middle 0.766, from 0.078 to 0.998; about lines in the wall: middle 0.299
+walls without order in all: 15804
+
+one hop at 3.5e-29 m 452 J; an end 28 to 41 hops = 12646 to 18518 J = 14 to 20.5 beats
+moves win back 33.3 hops = 15040 J (ordered), 51 to 56 = 23034 to 25292 J (uneven)
+an electron's 8.187e-14 J against that: 1 part in 1.8e+17

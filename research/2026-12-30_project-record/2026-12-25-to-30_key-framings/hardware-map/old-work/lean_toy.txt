@@ -1,0 +1,32 @@
+steep lean, up to 4.6 times the pace of a wave in the middle
+  t     0  outside    1.0000  inside     0.0000  whole  1.000000  sum of sizes 1
+  t   100  outside    1.0000  inside     0.0000  whole  1.000000  sum of sizes 1
+  t   200  outside    0.9959  inside     0.0041  whole  1.000000  sum of sizes 1
+  t   300  outside    0.1292  inside     0.8708  whole  1.000000  sum of sizes 1.14
+  t   400  outside    0.0000  inside     1.0000  whole  1.000000  sum of sizes 51.6
+  t   500  outside    0.0000  inside     1.0000  whole  1.000000  sum of sizes 24
+  t   600  outside    0.0058  inside     0.9942  whole  1.000000  sum of sizes 20.3
+  t   700  outside    4.7927  inside    -3.7927  whole  1.000000  sum of sizes 264
+  t   800  outside    9.8378  inside    -8.8378  whole  1.000000  sum of sizes 328
+  t   900  outside    9.9661  inside    -8.9661  whole  1.000000  sum of sizes 214
+  t  1000  outside   30.1966  inside   -29.1966  whole  1.000000  sum of sizes 1.5e+03
+  t  1100  outside   83.5257  inside   -82.5257  whole  1.000000  sum of sizes 3.79e+03
+  t  1200  outside   91.7461  inside   -90.7461  whole  1.000000  sum of sizes 2.54e+03
+  t  1300  outside  221.4677  inside  -220.4677  whole  1.000000  sum of sizes 1.04e+04
+1 s
+gentle lean, 1.5 at most, falling to nothing in the middle
+  t     0  outside    1.0000  inside     0.0000  whole  1.000000  sum of sizes 1
+  t   100  outside    1.0000  inside     0.0000  whole  1.000000  sum of sizes 1
+  t   200  outside    0.9961  inside     0.0039  whole  1.000000  sum of sizes 1
+  t   300  outside    0.1519  inside     0.8481  whole  1.000000  sum of sizes 1
+  t   400  outside    0.0000  inside     1.0000  whole  1.000000  sum of sizes 1
+  t   500  outside    0.0000  inside     1.0000  whole  1.000000  sum of sizes 1.9
+  t   600  outside    0.0000  inside     1.0000  whole  1.000000  sum of sizes 1.54
+  t   700  outside    0.0022  inside     0.9978  whole  1.000000  sum of sizes 1.01
+  t   800  outside    0.5896  inside     0.4104  whole  1.000000  sum of sizes 1
+  t   900  outside    0.9995  inside     0.0005  whole  1.000000  sum of sizes 1
+  t  1000  outside    1.0000  inside    -0.0000  whole  1.000000  sum of sizes 1
+  t  1100  outside    1.0000  inside    -0.0000  whole  1.000000  sum of sizes 1
+  t  1200  outside    1.0000  inside    -0.0000  whole  1.000000  sum of sizes 1
+  t  1300  outside    1.0000  inside    -0.0000  whole  1.000000  sum of sizes 1
+1 s

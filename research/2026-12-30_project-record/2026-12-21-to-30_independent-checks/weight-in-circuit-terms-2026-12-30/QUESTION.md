@@ -1,0 +1,3 @@
+# The question behind this check
+Asked at 16:01 UTC on 2026-12-30 by the thread "Map known physics onto electrical engineering": check the tab "Weight, in circuit terms" of https://claude.ai/artifact/6YpBG8nmSi1ZCDkzXVbReC and the two programs in ee-map/step1, because the page had already gone to Grant. Where its author would look first: the 29.2 GHz of the coil takes the voltage in by known physics' rule; "only one link may hang on the bias" rests on 0.95 and 0.97 +- 0.12; the three readings of one scalar borrow the first-order bookkeeping of gravity tests.
+Standing part of every check since 15:14 UTC (the coordinator's wording): hunt for baked-in assumptions, borrowed laws and verdicts by label.

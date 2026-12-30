@@ -1,0 +1,4 @@
+m c^2 hbar c / p^2 = 1.906e-32 m
+clock simply runs                          any hop 3.43e-31 m, textbook hop 2.43e-31 m
+steps in time like steps along the rows    any hop 1.98e-31 m, textbook hop 1.40e-31 m
+sum of fourth powers of the direction: edge 1, face 0.5, corner 0.333. Every ring reaches at least 0.51

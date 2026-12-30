@@ -1,0 +1,9 @@
+one direction:
+  M 0.3 speed 0.98516 offset 0.98516 M/sinhM 0.98516 inertia = offset/speed^2 = 1.0151
+  M 1.0 speed 0.85092 offset 0.85092 M/sinhM 0.85092 inertia = offset/speed^2 = 1.1752
+  M 2.0 speed 0.55144 offset 0.55144 M/sinhM 0.55144 inertia = offset/speed^2 = 1.8134
+three directions (cubes):
+  M 1 cut-off 3 speed 0.98735 offset 0.96204 ; (2+offset)/3=0.98735 ; drop ratio 3.00 ; inertia 0.9869
+  M 1 cut-off 5 speed 0.98719 offset 0.96156 ; (2+offset)/3=0.98719 ; drop ratio 3.00 ; inertia 0.9867
+  M 3 cut-off 3 speed 0.91271 offset 0.73813 ; (2+offset)/3=0.91271 ; drop ratio 3.00 ; inertia 0.8861
+  M 3 cut-off 5 speed 0.91291 offset 0.73874 ; (2+offset)/3=0.91291 ; drop ratio 3.00 ; inertia 0.8864

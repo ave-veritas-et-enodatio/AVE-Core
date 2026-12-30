@@ -1,0 +1,56 @@
+PLANE, lopsided holes (no symmetry)
+   width | rows: middle (from to), holes tried | count | rows/count | rings or shells
+      20 | 0.123 (0.064 0.197), 6 | 0.080 | 1.53 | 0.247
+      28 | 0.113 (0.085 0.153), 6 | 0.138 | 0.82 | 0.121
+      40 | 0.110 (0.085 0.130), 6 | 0.084 | 1.31 | 0.202
+      56 | 0.081 (0.065 0.107), 6 | 0.092 | 0.89 | 0.224
+      80 | 0.076 (0.049 0.108), 6 | 0.081 | 0.94 | 0.156
+     113 | 0.051 (0.032 0.075), 4 | 0.071 | 0.73 | 0.151
+     160 | 0.057 (0.036 0.094), 3 | 0.064 | 0.89 | 0.083
+   falls as width^(-0.44 +- 0.08)
+PLANE, perfectly round holes
+   width | rows: middle (from to), holes tried | count | rows/count | rings or shells
+     160 | 0.107 (0.080 0.134), 3 | 0.097 | 1.10 | 0.083
+     226 | 0.093 (0.079 0.106), 3 | 0.088 | 1.06 | 0.079
+     320 | 0.080 (0.054 0.117), 3 | 0.080 | 1.00 | 0.176
+     452 | 0.057 (0.048 0.062), 3 | 0.073 | 0.77 | -
+   falls as width^(-0.59 +- 0.18)
+   rings: width^(-0.16 +- 0.07), 14 to 1280
+SPACE, lopsided holes (no symmetry)
+   width | rows: middle (from to), holes tried | count | rows/count | rings or shells
+       8 | 0.422 (0.419 0.426), 2 | 0.212 | 1.99 | 0.441
+      10 | 0.368 (0.348 0.381), 3 | 0.173 | 2.13 | 0.603
+      12 | 0.343 (0.332 0.355), 2 | 0.071 | 4.80 | 0.321
+      14 | 0.243 (0.220 0.268), 2 | 0.058 | 4.22 | 0.454
+      17 | 0.178 (0.144 0.208), 3 | 0.038 | 4.74 | 0.452
+      20 | 0.133 (0.107 0.155), 3 | 0.066 | 2.02 | 0.387
+      24 | 0.098 (0.067 0.144), 2 | 0.118 | 0.83 | 0.352
+   falls as width^(-1.56 +- 0.17) from 10 parts on
+SPACE, three mirrors only (1 in 8)
+   width | rows: middle (from to), holes tried | count | rows/count | rings or shells
+      14 | 0.180 (0.150 0.214), 2 | 0.150 | 1.19 | 0.454
+      17 | 0.244 (0.240 0.248), 2 | 0.104 | 2.36 | 0.452
+      20 | 0.229 (0.228 0.230), 2 | 0.129 | 1.78 | 0.387
+      24 | 0.193 (0.180 0.207), 2 | 0.218 | 0.89 | 0.352
+      30 | 0.151 (0.151 0.151), 1 | 0.230 | 0.66 | -
+      36 | 0.163 (0.163 0.163), 1 | 0.129 | 1.26 | -
+SPACE, perfectly round holes
+   width | rows: middle (from to), holes tried | count | rows/count | rings or shells
+      24 | 0.228 (0.207 0.260), 3 | 0.265 | 0.86 | 0.352
+      28 | 0.243 (0.225 0.268), 3 | 0.298 | 0.81 | 0.263
+      34 | 0.203 (0.181 0.217), 3 | 0.203 | 1.00 | 0.272
+      42 | 0.136 (0.073 0.236), 3 | 0.146 | 0.93 | 0.270
+      50 | 0.140 (0.106 0.234), 3 | 0.171 | 0.82 | 0.264
+      60 | 0.151 (0.119 0.208), 3 | 0.157 | 0.96 | 0.227
+      70 | 0.134 (0.097 0.183), 3 | 0.130 | 1.03 | 0.232
+      85 | 0.094 (0.077 0.104), 3 | 0.129 | 0.73 | -
+     100 | 0.116 (0.086 0.146), 3 | 0.120 | 0.97 | 0.210
+   falls as width^(-0.58 +- 0.12), 24 to 100
+   shells: width^(-0.32 +- 0.05), 8 to 200
+rows/count, space round 24 to 100: from 0.73 to 1.03, middle 0.90
+rows/count, space mirrors 24 to 36: from 0.66 to 1.26, middle 0.90
+rows/count, space lopsided 24: from 0.83 to 0.83, middle 0.83
+rows/count, space lopsided 8 to 20: from 1.99 to 4.80, middle 3.06
+rows/count, plane lopsided: from 0.73 to 1.53, middle 0.98
+rows/count, plane round: from 0.77 to 1.10, middle 0.97
+a 250 Hz wave at 68 suns: 7.5 lanes lead outside, 3.6e+72 run round inside: a first echo has 2e-72 of the energy

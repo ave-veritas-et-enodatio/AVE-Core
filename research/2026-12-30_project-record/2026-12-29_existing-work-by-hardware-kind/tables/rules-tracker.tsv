@@ -1,0 +1,111 @@
+id	pile	need	bite	strike	pile_first	need_first	bite_first	pile_second_reader	need_second_reader	bite_second_reader	why	text
+.60628	one design	design	none		one design	design	none					An electron owes nothing for the field on its own voxel
+.3173	software	any	none		software	any	none					What flows in flows out or stays as charge
+.3260	software	any	none		software	any	none					Charge comes in whole units
+.38198	one design	design	none		one design	design	none					A voxel that turns like a flywheel pays at most 2.8 beats for its first whole unit
+.3457	one design	design	none		one design	design	none					53 to 71 charges on one voxel make a pair pop out
+.11337	one design	design	none		one design	design	none					A voxel without charge sits at the average of its neighbors
+.22092	narrowing	last	bill	2	narrowing	last	bill	trait	last	opens		A voxel that lasts can tell its own next beat from a neighbor's
+.52856	one design	design	none		one design	design	none					Four ports give a voxel a hand only if all four differ
+.48175	one design	design	none		one design	design	none					Light's noise makes neighboring walls trade thickness
+.3763	software	any	none		software	any	none					An electron crosses a wall by matching its phase
+.3830	one design	design	none		one design	design	none					Driven hard, a port's coil bends along AVE's curve
+.11536	software	any	none		software	any	none	one design	design	opens		On three alike phases the shared part is charge, the differences are color
+.11703	one design	design	none		one design	design	none					Opening a wall is cogging, not inertia
+.19679	one design	design	none		one design	design	none					Full shells of charge push two voxels apart
+.23336	one design	design	none		one design	design	none					A line's end that changes wires at a wall turns by half a turn
+.58508	one design	design	none		one design	design	none					Plus and minus voxels wind up as mirror images, for free
+.3898	software	any	none		software	any	none					Around a loop, voltages add up to the change of flux inside
+.4091	one design	design	none		one design	design	none					A field that turns around a seam drives its three walls in three-phase
+.8845	one design	design	none		one design	design	none					Each of the three voxels at a seam holds exactly a third
+.4180	one design	design	none		one design	design	none					The sheet between plus and minus never ends and never forks
+.4258	one design	design	none		one design	design	none					The lines through odd rings never end
+.4314	trait	flow	opens		trait	flow	opens					When voxels trade neighbors, counts are handed over through a third voxel
+.20247	trait	flow	opens		trait	flow	opens					A swap of neighbors hands light's lines on
+.9898	trait	flow	opens		trait	flow	opens					A new wall starts with no line and no phase, its rings pull it into step
+.19224	software	any	none		software	any	none					Run backwards, only no turn and half a turn stay as they are
+.4406	software	any	none		software	any	none					One full turn flips an electron's sign
+.4482	software	any	none		software	any	none					Two electrons that trade places count minus
+.30957	one design	design	none		one design	design	none					Where three voxels meet, half a unit asks for never sharing
+.32668	one design	design	none		one design	design	none					What every wall turns over can't run freely through a foam
+.42267	one design	design	none		one design	design	none					An electron leaves a footprint on every seam it passes
+.49347	one design	design	none		one design	design	none					An electron and its positron step with the same sign
+.42604	one design	design	none		one design	design	none					An electron's step is at most 0.75 times as strong as the making of a pair
+.33124	software	any	none		software	any	none					A mirror-alike electron takes one number set by hand to be light
+.41064	software	any	none		software	any	none					Two alike electrons can't share a place, not even one corner
+.41407	one design	design	none		one design	design	none					Any number of electrons keep apart, exactly
+.58133	one design	design	none		one design	design	none					That holds at a crooked corner, too
+.49475	one design	design	none		one design	design	none	one design	design	opens		The vacuum picks Grant's flip rule, because it costs the least
+.73162	one design	design	none		one design	design	none					Four plain switches a corner turn into the flip rule
+.73518	one design	design	none		one design	design	none					With one switch for all kinds an electron would be far too heavy
+.49702	one design	design	none		one design	design	none					Two unlike ends at one corner count minus
+.49860	one design	design	none		one design	design	none					A corner winds itself up until every port is different
+.70674	one design	design	none		one design	design	none					A plain small part winds up to half a unit by itself
+.75373	one design	design	none		one design	design	none	one design	design	opens		A new corner takes both halves of the flip rule on from its neighbors
+.50039	one design	design	none		one design	design	none					A new corner takes the flip rule on
+.57413	one design	design	none		one design	design	none					A new corner needs a ground, or a wrong one stays behind
+.64599	one design	design	none		one design	design	none					A new corner's seams get the right signs only if a footprint costs a little
+.66835	one design	design	none		one design	design	none	one design	design	none		New voxels and swaps ask for the flip rule
+.54434	one design	design	none		one design	design	none	one design	design	none		The states along a port form a trefoil on the map of all states
+.57616	one design	design	none		one design	design	none					An uneven corner hands an electron on with nothing lost
+.46329	one design	design	none		one design	design	none					Two more half units cost a corner next to nothing
+.41807	one design	design	none		one design	design	none					An electron takes a half unit of its own along when it steps
+.42068	narrowing	parts	out	16	narrowing	parts	out					A charge that stays in one voxel could never be light
+.11840	one design	design	none		one design	design	none					In foam a voxel can't be opposite to all its neighbors
+.14382	one design	design	none		one design	design	none					Two line ends side by side would split a spin's two states
+.21064	one design	design	none		one design	design	none					Two alike wires keep a spin's two states together
+.28594	one design	design	none		one design	design	none					A swap of two wires can't turn spin up into spin down
+.4625	software	any	none		software	any	none					Magnetic lines never end
+.4668	software	any	none		software	any	none					Light is two sideways waves at one speed
+.4750	software	any	none		software	any	none					One charge loads light's line by 1/137
+.4925	software	any	none		software	any	none					A weak tie between its two halves gives an electron weight and inertia
+.12030	one design	design	none		one design	design	none					Plus and minus voxels that mirror each other hold one weightless electron
+.14277	one design	design	none		one design	design	none					Levels that only count against neighbors add up to zero
+.12155	one design	design	none		one design	design	none					The electron's own noise tips plus and minus out of balance
+.5014	software	any	none		software	any	none					Near 1.3e18 V/m the field makes pairs
+.57107	software	any	none		software	any	none					A spot of charge trips the vacuum by its whole net charge
+.12289	software	any	none		software	any	none					In a strong field light slows a little and flux crowds inward
+.5074	software	any	none		software	any	none					The line hums with half a quantum for each wave
+.5139	narrowing	parts	limit	3	narrowing	parts	limit	narrowing	parts	limit		Light has a hard edge far up, and a tiny delay below it
+.10694	narrowing	step	out	15	narrowing	step	out					Voxels lock in step and mirror light once their walls couple strongly enough
+.16450	trait	parts	none		trait	parts	none					Light stops where a voxel's line has 9 to 17 times its 377 ohms
+.19393	one design	design	none		one design	design	none	one design	design	none		Filled levels choose half a turn on squares, no special turn in a foam
+.23537	one design	design	none		one design	design	none	one design	design	opens		A row of waves at a port settles into strong and weak steps by itself
+.10837	one design	design	none		one design	design	none					By our own hop rules voxels are 1.4 to 24e-32 m wide at most
+.64016	narrowing	still	limit	3	narrowing	still	limit	narrowing	still	limit		Voxels that stand still are 3.7e-31 m wide at most
+.23785	narrowing	uneven	out	4	narrowing	uneven	out					A foam without order that stands still throws a fast electron off
+.56648	narrowing	uneven	out	4	narrowing	uneven	out					An electron's own field throws it off its way on uneven voxels that stand still
+.12480	trait	rows	opens		trait	rows	opens					Light and electrons share one top speed, if a voxel holds its last beat like a neighbor
+.12626	narrowing	rows	bill	2	narrowing	rows	bill					Voxels in good order give the vacuum a state of rest
+.5231	software	any	none		software	any	none					Near a mass, L and C rise together (gravity as a sag)
+.17952	narrowing	last	bill	6	narrowing	last	bill					Light's noise slows gravity's waves
+.20416	trait	flow	opens		trait	flow	opens					The vacuum runs into a black hole and stays still around a star
+.53834	one design	design	none		one design	design	none					A fixed price for walls, seams or room can't hold a foam
+.54042	one design	design	none		one design	design	none					Film and vapor hold a voxel only if the vapor is sealed in
+.59116	one design	design	none		one design	design	none	one design	design	opens		Walls with a favorite size hold while a voxel is charged up
+.24908	one design	design	none		one design	design	none	narrowing	parts	bill		Known particles' flicker makes a voxel shrink
+.26258	narrowing	flow	limit	5	narrowing	flow	limit					How many kinds of waves run on its walls decides whether a foam flows
+.27564	one design	design	none		one design	design	none					No part that only pulls can tie an electron's wires with the right sign
+.27746	narrowing	parts	bill	10	narrowing	parts	bill					No rule for how voxels are arranged can hold one electron that light
+.52991	narrowing	parts	out	8	narrowing	parts	out					A push that each voxel makes by itself leaves as many left as right halves
+.53153	one design	design	none		one design	design	none					Mirror-wound voxels run left and right waves at two speeds
+.58781	one design	design	none		one design	design	none					In a foam every voxel winds up by itself, all the same way round
+.31146	one design	design	none		one design	design	none					An electron has two spin states, and they travel with it
+.33962	one design	design	none		one design	design	none					The second line costs an electron nothing for its length
+.38500	one design	design	none		one design	design	none					An electron runs free, because the vacuum is full of footprints
+.21920	narrowing	last	bill	2	narrowing	last	bill					Voxels in no order give a state of rest, too
+.20511	narrowing	still	out	12	narrowing	still	out	narrowing	still	out		A vacuum that stands still can't make a black hole black
+.20708	software	any	none		software	any	none					A black hole's edge keeps only charge, mass, momentum and turn
+.5302	software	any	none		software	any	none					Empty space holds 5e-10 J in each cubic meter, also while it grows
+.76142	trait	last	opens		trait	last	opens					A foam settles by itself at no pressure
+.76412	one design	design	none		one design	design	none					377 ohms stay, for soft walls as for stiff ones
+.5458	software	any	none		software	any	none					A closed universe has as much plus as minus
+.5548	software	any	none		software	any	none					The edge sets how strong gravity is
+.10430	software	any	none		software	any	none					Nothing settles by itself, what is let go leaves as a wave
+.53314	narrowing	parts	bill	8	narrowing	parts	bill	software	any	out		What hides an electron's twin has to turn over in a mirror
+.12724	software	any	none		software	any	none					Gravity can't tell plus from minus
+.22227	software	any	none		software	any	none					What holds one half of an electron isn't a direction in space
+.26664	software	any	none		software	any	none					Any light wave of two halves has a magnet twice as strong
+.34166	software	any	none		software	any	none					A light electron can't do without never sharing a place
+.68908	software	any	none		software	any	none					A light end that keeps its like away has just half a unit of turning
+.71035	one design	design	none		one design	design	none	one design	design	opens		One price for every corner keeps an electron light in a crooked foam

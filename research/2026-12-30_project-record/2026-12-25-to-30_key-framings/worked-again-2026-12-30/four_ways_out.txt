@@ -1,0 +1,6 @@
+plain grid, 8 links k*link = 0.8 pace off by -4.952e-02 to -3.315e-02 
+plain grid, 8 links k*link = 0.4 pace off by -1.307e-02 to -8.727e-03 falls with the power 1.92
+plain grid, 8 links k*link = 0.2 pace off by -3.317e-03 to -2.212e-03 falls with the power 1.98
+densest grid, 24 links k*link = 0.8 pace off by -5.421e-06 to 5.063e-04 
+densest grid, 24 links k*link = 0.4 pace off by -8.466e-08 to 3.161e-05 falls with the power 4.00
+densest grid, 24 links k*link = 0.2 pace off by -1.323e-09 to 1.975e-06 falls with the power 4.00

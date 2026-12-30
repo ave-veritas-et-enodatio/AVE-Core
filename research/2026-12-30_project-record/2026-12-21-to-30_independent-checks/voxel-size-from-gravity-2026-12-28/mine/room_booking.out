@@ -1,0 +1,9 @@
+evened  10 stiff  6.25: c0   -4.27 c1  -16.20 c2  13.70; own -0.347 -> 7.49; c0 under nought, no bare spring; whole middle term on the room +0.211
+evened  10 stiff    10: c0    5.84 c1  -34.54 c2  21.92; own -0.340 -> 7.51; bare spring l0 0.52, -35.7 beats a room; share +0.071 -> 8.78; whole middle term on the room +0.850
+evened  10 stiff    19: c0   30.10 c1  -78.55 c2  41.65; own -0.322 -> 7.57; bare spring l0 0.85, -23.2 beats a room; share -0.055 -> 8.41; whole middle term on the room +2.384
+evened  60 stiff  6.25: c0   -2.03 c1  -17.89 c2  13.70; own -0.319 -> 7.29; c0 under nought, no bare spring; whole middle term on the room +0.276
+evened  60 stiff    10: c0    8.28 c1  -36.36 c2  21.92; own -0.310 -> 7.32; bare spring l0 0.61, -28.3 beats a room; share +0.003 -> 8.32; whole middle term on the room +0.899
+evened  60 stiff    19: c0   33.02 c1  -80.71 c2  41.65; own -0.289 -> 7.39; bare spring l0 0.89, -19.6 beats a room; share -0.072 -> 8.09; whole middle term on the room +2.394
+evened 200 stiff  6.25: c0   -1.30 c1  -18.43 c2  13.70; own -0.354 -> 7.34; c0 under nought, no bare spring; whole middle term on the room +0.251
+evened 200 stiff    10: c0    9.07 c1  -36.95 c2  21.92; own -0.345 -> 7.37; bare spring l0 0.64, -26.2 beats a room; share -0.058 -> 8.29; whole middle term on the room +0.869
+evened 200 stiff    19: c0   33.96 c1  -81.40 c2  41.65; own -0.324 -> 7.44; bare spring l0 0.90, -18.6 beats a room; share -0.121 -> 8.10; whole middle term on the room +2.352

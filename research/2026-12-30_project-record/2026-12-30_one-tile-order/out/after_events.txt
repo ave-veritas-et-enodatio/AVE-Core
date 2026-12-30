@@ -1,0 +1,6 @@
+(a) pure boosts of this kind: 12 , pace 0.9428 , growth numbers [0.172 1.    1.    5.828]
+(b) of 6560 partners within four steps, left alone by all of them: 0
+    partners that move but have no growing and no shrinking share: 0
+(c) after 1000 boosts one wave has been in 0.216 of the 4096 cells of all waves
+(c) after 10000 boosts one wave has been in 0.908 of the 4096 cells of all waves
+(c) after 60000 boosts one wave has been in 1.000 of the 4096 cells of all waves

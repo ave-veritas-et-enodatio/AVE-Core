@@ -1,0 +1,6 @@
+cubes: 1 places in the cube, 6 ports; first order x**2 + y**2 + z**2; next order -(x**4 + y**4 + z**4)/12; hides its directions: False
+centered cubes: 2 places in the cube, 8 ports; first order x**2 + y**2 + z**2; next order -(x**4 + 6*x**2*y**2 + 6*x**2*z**2 + y**4 + 6*y**2*z**2 + z**4)/48; hides its directions: False
+stacked oranges: 4 places in the cube, 12 ports; first order x**2 + y**2 + z**2; next order -(x**4 + 3*x**2*y**2 + 3*x**2*z**2 + y**4 + 3*y**2*z**2 + z**4)/48; hides its directions: False
+four-port net (diamond): 8 places in the cube, 4 ports; first order (x**2 + y**2 + z**2)/8; next order -(x**4 + 6*x**2*y**2 + 6*x**2*z**2 + y**4 + 6*y**2*z**2 + z**4)/1536; hides its directions: False
+our three-port net (srs): 8 places in the cube, 3 ports; first order (x**2 + y**2 + z**2)/16; next order -(x**4 + 6*x**2*y**2 + 6*x**2*z**2 + y**4 + 6*y**2*z**2 + z**4)/3072; hides its directions: False
+corners of Kelvin's foam joined by its seams (sodalite): 12 places in the cube, 4 ports; first order (x**2 + y**2 + z**2)/12; next order -(x**2 + y**2 + z**2)**2/1728; hides its directions: True

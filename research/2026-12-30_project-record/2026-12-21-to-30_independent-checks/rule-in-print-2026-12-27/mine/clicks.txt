@@ -1,0 +1,23 @@
+forward with forward: {np.True_}  forward with back: {np.False_}
+group of two clicks: 24 of four: 24
+A forward, B forward: (ABA)^2 = -1: True  (AB)^3 = -1: True A^3 = -1: True trace of ABA, AB: [0. 1.]
+in by one port, out by another: trace {np.float64(0.0)} group 8
+lines (0, 1) (2, 3) commute
+lines (0, 1) (3, 2) commute
+lines (0, 1) (0, 2) count a minus
+lines (0, 1) (1, 2) count a minus
+lines (0, 2) (1, 3) commute
+rule cos^2(phi/2) - sin^2(phi/2) cos g = 1/2 broken in 0 of some 700 tries
+level 2 turn 90.00, axes at 90.00 degrees (cos 0.000000) braid True group 48
+level 3 turn 108.00, axes at 103.65 degrees (cos -0.236068) braid True group 400
+level 4 turn 120.00, axes at 109.47 degrees (cos -0.333333) braid True group 24
+level 5 turn 128.57, axes at 112.58 degrees (cos -0.384043) braid True group 400
+level 6 turn 135.00, axes at 114.47 degrees (cos -0.414214) braid True group 400
+level 8 turn 144.00, axes at 116.57 degrees (cos -0.447214) braid True group 120
+level 10 turn 150.00, axes at 117.65 degrees (cos -0.464102) braid True group 401
+level 1000000 turn 180.00, axes at 120.00 degrees (cos -0.500000) braid True group 401
+golden: cos g = 2-root5 = -0.2360679774997898
+tetrahedral ports: turn that braids, both forward (cos -1/3): 120.00 degrees; one forward, one back (cos 1/3 for the turned axis): 75.52
+forward by a then back by b: all half turns True
+a b- a b- = -1: True ; three times (the closed braid of three linked rings): -0.0
+three clicks by one port, all forward = one full turn = -1: True ; six = home

@@ -1,0 +1,4 @@
+rightq all alike, best -5.88823 next -5.58125 (1, 1, 1, 1, 1, 1, 1, -1, -1, -1) 1 s
+chir 1 thirds/back/none [-5.88823 -5.88823 -5.52753]
+J 0.050: ends at -5.70932, right corner -5.80366 (0.0943 from it), turns [46 44 46 44], overlaps [0.7 1.  0.7 0.7 1.  0.7], gears [0.    0.064 0.936], 30 rounds | 61 s
+J 0.100: ends at -5.78319, right corner -5.75366 (-0.0295 from it), turns [146  88  85 142], overlaps [ 0.01  0.05 -0.42  0.46  0.05  0.02], gears [0.    0.999 0.   ], 88 rounds | 173 s

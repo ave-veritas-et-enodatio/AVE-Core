@@ -1,0 +1,5 @@
+24 random points, never evened                                     parts   24  pace^2 uneven by 5.8e-09, straight waves apart by 1.7e-09
+48 random points, never evened                                     parts   48  pace^2 uneven by 5.2e-09, straight waves apart by 2.4e-09
+30 points crowded into a third of the box                          parts   30  pace^2 uneven by 6.6e-08, straight waves apart by 5.1e-09
+   the same with every link and every coil alike                   parts   30  pace^2 uneven by 9.3e-01, straight waves apart by 1.5e-01
+cubes squeezed to half their height                                parts   54  pace^2 uneven by 4.3e-09, straight waves apart by 2.9e-10

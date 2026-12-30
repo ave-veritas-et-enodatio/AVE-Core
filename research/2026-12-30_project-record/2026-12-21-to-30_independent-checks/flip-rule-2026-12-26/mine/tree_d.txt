@@ -1,0 +1,2 @@
+tree x 3 t 0.75 eta -1 room 0 way mmp D 9: -0.98745 (D 5 rough -0.9018) exact nan  cut -2.5e-06  435 s
+tree x 3 t 0.75 eta -1 room 0 way pmm D 9: -0.92843 (D 5 rough -0.8410) exact nan  cut -1.6e-06  521 s

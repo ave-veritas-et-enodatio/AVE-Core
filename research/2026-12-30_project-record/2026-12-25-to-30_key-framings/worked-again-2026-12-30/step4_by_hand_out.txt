@@ -1,0 +1,11 @@
+barriers from the bias down: electron 110.65, muon 64.34, tau 39.82 dB; half of them 55.3, 32.2, 19.9
+electron over bias 2.935e-06; stages at 5 and at 4 dB: 22.1, 27.7; at 3.07 dB: 36.04, 20.96, 12.97
+double flash with a heavy pair of one unit: 0.632, of three: 0.148; read 1.075 +- 0.064, so one unit is 7.0 uncertainties off
+a wave held in a ball of 2.8e-19 m: 705 GeV, 1.38 million electrons
+stages of  2 TeV: the W loses 3.8e-03 of its grip
+stages of  5 TeV: the W loses 6.1e-04 of its grip
+stages of  7 TeV: the W loses 3.1e-04 of its grip
+stages of 10 TeV: the W loses 1.5e-04 of its grip
+light's noise up to f holds pi h f^4/c^3; it reaches 5.3e-10 J/m3 at 1.618 THz
+the bias switching on frees 2.477e+45 J/m3, 54.7 digits above the level that is left
+energy of the electron: 8.187e-14 J in, stored, and out only when it meets its opposite

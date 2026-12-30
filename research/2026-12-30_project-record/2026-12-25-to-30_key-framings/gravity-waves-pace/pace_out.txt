@@ -1,0 +1,21 @@
+voxel 3.5e-29 m: sliding share 3.58e-11
+   whole lines: lag 8.79e-12, 2.93e+03 times the allowed, after 130 million light years 10 hours late
+   plain springs: lag 6.06e-12, 2.02e+03 times the allowed, after 130 million light years 6.9 hours late
+   a setting has to be right to 1 part in 5.97e+03
+voxel 1e-31 m: sliding share 4.39e-06
+   whole lines: lag 1.08e-06, 3.59e+08 times the allowed, after 130 million light years 1.23e+06 hours late
+   plain springs: lag 7.42e-07, 2.47e+08 times the allowed, after 130 million light years 8.45e+05 hours late
+   a setting has to be right to 1 part in 7.31e+08
+voxel 1.62e-35 m: sliding share 168
+   whole lines: lag 41.2, 1.37e+16 times the allowed, after 130 million light years 4.7e+13 hours late
+   plain springs: lag 28.4, 9.47e+15 times the allowed, after 130 million light years 3.24e+13 hours late
+   a setting has to be right to 1 part in 2.8e+16
+a pattern held for N beats adds N/2 to sliding (by hand). Without a match:
+   3.5e-29 m, N=1: lag 2.68e-12, 893 times the allowed
+   3.5e-29 m, N=10: lag 2.68e-11, 8.93e+03 times the allowed
+   3.5e-29 m, N=100: lag 2.68e-10, 8.93e+04 times the allowed
+   3.5e-29 m, N=1000: lag 2.68e-09, 8.93e+05 times the allowed
+   1e-31 m, N=1: lag 3.28e-07, 1.09e+08 times the allowed
+   1e-31 m, N=10: lag 3.28e-06, 1.09e+09 times the allowed
+   1e-31 m, N=100: lag 3.28e-05, 1.09e+10 times the allowed
+   1e-31 m, N=1000: lag 0.000328, 1.09e+11 times the allowed

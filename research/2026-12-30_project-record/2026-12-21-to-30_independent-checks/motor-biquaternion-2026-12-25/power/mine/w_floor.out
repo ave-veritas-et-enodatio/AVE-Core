@@ -1,0 +1,7 @@
+delta/pi 0.1 floor/kd^2: 0.28495 336830516.96036  36*floor/kd^2*sin^2(delta) 0.9796 | speed (each level)*3/kd 1.01020 -0.98968 half distance 0.999942
+delta/pi 0.25 floor/kd^2: 0.05519 1788007241.91050  36*floor/kd^2*sin^2(delta) 0.9934 | speed (each level)*3/kd 1.00332 -0.99666 half distance 0.999989
+delta/pi 0.4 floor/kd^2: 0.03064 3249076340.51835  36*floor/kd^2*sin^2(delta) 0.9979 | speed (each level)*3/kd 1.00108 -0.99891 half distance 0.999994
+delta/pi 0.5 floor/kd^2: 0.02778 3599873335.38933  36*floor/kd^2*sin^2(delta) 1.0000 | speed (each level)*3/kd 0.99999 -0.99999 half distance 0.999994
+delta/pi 0.6 floor/kd^2: 0.03078 3263182437.30751  36*floor/kd^2*sin^2(delta) 1.0022 | speed (each level)*3/kd 0.99891 -1.00108 half distance 0.999994
+delta/pi 0.75 floor/kd^2: 0.05593 1812006086.36358  36*floor/kd^2*sin^2(delta) 1.0067 | speed (each level)*3/kd 0.99666 -1.00332 half distance 0.999989
+delta/pi 0.9 floor/kd^2: 0.29689 350937347.84800  36*floor/kd^2*sin^2(delta) 1.0206 | speed (each level)*3/kd 0.98968 -1.01020 half distance 0.999942

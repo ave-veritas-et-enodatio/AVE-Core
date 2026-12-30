@@ -1,0 +1,7 @@
+silicon: 4.22e-45 J/s = 2.63e-26 eV/s an electron, k 2.95e-63 GeV^3
+two and more loose: 0.55 a gram and day, 73 times rarer, energy share 2.7 %
+trap: k 4.47e-46 GeV^3, all three directions 3.99e-09 eV/s = 6.4e-28 J/s; ratio 1.5e+17
+memory of the electron's own length at 1e-31 m: 6.6e-61 GeV^3, 225 times over silicon, 6.7e+14 times under the trap
+shortest memory that passes: trap 3.5e-17 m, silicon 1.7e-12 m = 4.4 own lengths; own length passes for flashes closer than 1.3e-32 m
+one hop lasts about 1.3e-21 s; light of 4.9 eV swings once in 8.4e-16 s, its angle by one radian in 1.3e-16 s
+since the beginning: silicon 1.1e-08 eV, trap 1.7e+09 eV

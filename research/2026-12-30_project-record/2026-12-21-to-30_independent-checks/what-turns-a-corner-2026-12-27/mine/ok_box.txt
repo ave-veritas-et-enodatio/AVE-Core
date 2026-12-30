@@ -1,0 +1,48 @@
+box x 3.0 minus dim 13584 ring classes 32
+no turn at all, best rings: -5.015141
+120 degrees about the seams, best rings: -5.701504
+  follows to -5.701504 after 0; products of dials [0. 0. 0. 0.]
+nearly none: start -5.01744, end -5.701503 after 56 (pull 0.00008), rings searched anew -5.701503, next level +0.0000; largest product of two dials at each corner [1. 1. 1. 1.]
+[[[ 1.    -0.224  0.     0.   ]
+  [-0.224  1.     0.001  0.001]
+  [ 0.     0.001  1.     1.   ]
+  [ 0.     0.001  1.     1.   ]]
+
+ [[ 1.    -0.127  0.     0.   ]
+  [-0.127  1.     0.     0.   ]
+  [ 0.     0.     1.     1.   ]
+  [ 0.     0.     1.     1.   ]]
+
+ [[ 1.    -0.224  0.     0.   ]
+  [-0.224  1.     0.001  0.001]
+  [ 0.     0.001  1.     1.   ]
+  [ 0.     0.001  1.     1.   ]]
+
+ [[ 1.    -0.127  0.     0.   ]
+  [-0.127  1.     0.     0.   ]
+  [ 0.     0.     1.     1.   ]
+  [ 0.     0.     1.     1.   ]]]
+nearly none: start -5.02078, end -5.701502 after 143 (pull 0.00010), rings searched anew -5.701483, next level +0.0000; largest product of two dials at each corner [1. 1. 1. 1.]
+nearly none: start -5.01874, end -5.701503 after 60 (pull 0.00009), rings searched anew -5.701503, next level +0.1725; largest product of two dials at each corner [0.953 0.772 0.772 0.953]
+by lot: start -5.49188, end -5.701503 after 30 (pull 0.00008), rings searched anew -5.701503, next level +0.2340; largest product of two dials at each corner [0.521 0.49  0.49  0.521]
+[[[ 1.     0.366 -0.     0.   ]
+  [ 0.366  1.     0.     0.   ]
+  [-0.     0.     1.    -0.521]
+  [ 0.     0.    -0.521  1.   ]]
+
+ [[ 1.     0.289 -0.     0.   ]
+  [ 0.289  1.    -0.001 -0.   ]
+  [-0.    -0.001  1.     0.49 ]
+  [ 0.    -0.     0.49   1.   ]]
+
+ [[ 1.    -0.366 -0.     0.001]
+  [-0.366  1.     0.001  0.   ]
+  [-0.     0.001  1.     0.49 ]
+  [ 0.001  0.     0.49   1.   ]]
+
+ [[ 1.     0.289  0.    -0.   ]
+  [ 0.289  1.     0.     0.   ]
+  [ 0.     0.     1.     0.521]
+  [-0.     0.     0.521  1.   ]]]
+by lot: start -5.25456, end -5.701503 after 38 (pull 0.00009), rings searched anew -5.701503, next level +0.2340; largest product of two dials at each corner [0.704 0.619 0.332 0.704]
+by lot: start -5.36367, end -5.701503 after 34 (pull 0.00009), rings searched anew -5.701503, next level +0.2340; largest product of two dials at each corner [0.609 0.766 0.609 0.766]

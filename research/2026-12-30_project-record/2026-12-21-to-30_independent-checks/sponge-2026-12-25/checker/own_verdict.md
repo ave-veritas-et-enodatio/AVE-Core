@@ -1,0 +1,32 @@
+# Own verdict, written before opening saved scripts, outputs or the result note
+Own code: /home/user/audit11/run/sponge/own (lib.py plane-wave FFT solver for D=sigma.p-iM; colour.py; foam2.py; weight.py; share.py; facets.py; layer.py; misfit.py; rnd.py; fkm.py).
+Units: s = distance of nearest voxel centres (D bond, K hexagon neighbour, G srs edge); beats hbar v/s; n = s/depth.
+
+Basis: alpha=sigma tau_x, beta=tau_y, gamma5=tau_x, C=i beta gamma5 ~ tau_z. C anticommutes with H for ANY M. Pi (r->-r alone, no matrix) gives -H when M(-r)=-M(r).
+Count: tr Pi over the zero space is fixed = value at M=0 = 4. Exact. Needs: an odd centre, zero mean, one v (or v even), k=0. Broken by: mean of M, unequal depth (= uniform offset for a two-valued pattern), an even part along beta gamma5, an even scalar potential, any misfit. No protection from C alone (index 0). Alternative protection: translation with M(r+a)=-M(r) times gamma5.
+Same identity: P0 gamma5 P0 and P0 beta P0 are the same overlap <a|b>=c. So c is BOTH the share of old handedness and the weight per uniform offset.
+
+Q1625 holds, provable (tetra has 2+2; alike edge forces ring opposite; propagates) and by search on L=2,4,6: 6 = 2 K1 (8 unlike,6 alike) + 4 K2 (10 unlike,4 alike, tetrahedral). (odd box 3: 2.) Could have failed. Standard: K1=CsCl (P surface), K2=double diamond, D=zincblende, G = double gyroid; all genus 3.
+ K2 is odd only about the unlike HEXAGON windows, even about the square ones: "a window" in the test note is too wide.
+Q1626 holds: WP 0.739 on 2x2x2 (0.609 on one repeat), Poisson .68-.69, relaxed .70 (lower bounds, annealing).
+Q1627 zero count holds exactly (cannot fail). Next level at rest: D 4.47/3.25, K1 5.42/4.82, K2 4.61/3.71, G 2.88/2.32 at n=1/12: over 1. But "nowhere under 0.3 from a quarter on" FAILS for G at n=12: 0.252 at a quarter of the way (N), trivially the electron itself with v=.66 (depends on G length unit and on direction). Others: .387 D, .462 K1, .395 K2.
+Q1628 speeds n=1: .981 .985 .978 .953; n=12: .658 .687 .675 .662. Holds.
+Q1629 equal density: exact, cannot fail (C is local and swaps the NEW halves; T gives the rest). Wall share: K2 hexagon 1.01, square .98 at n=12. Holds. But this is said of the NEW halves. OLD halves of a new-left wave: (1+c)/2 left, (1-c)/2 right.
+ c: n=.1 .9984-.9995 | n=1: D .944 K1 .954 K2 .935 G .860 | n=2 .80 .835 .774 .580 | n=3 .633 .685 .586 .344 | n=6 .265 .320 .209 .077 | n=12 .064 .084 .042 .021(coarse).
+ wrong half in the low left wave: n=1 2.3-7 %, n=12 46-49 %. A W that takes only the old left half would see g_A/g_V=c: near pure vector at n=12. Measured electron axial coupling fixes c>~.999 -> n below ~0.1.
+ spin projected: n=1 .91-.97, n=12 .34-.38 (limit 1/3).
+Q1630 zero at every depth: exact by Pi, cannot fail; also for smooth odd walls.
+Q1631 room imbalance mu: n=.3 .30; n=1 .96 .97 .95 .89; n=2 1.71 1.77 1.63 1.30; n=4 2.37 2.65 2.08 1.26; n=12 2.03 2.61 1.63 ~1.2-2 (G grid coarse). thin-wall Gauss-Bonnet estimate .81 1.61 1.30 .78 (n->inf). K1 just over 2.5: slope claim fails narrowly there. straight to 1-3 %. For weak bias weight = mean bias = n*dp.
+ Unequal STRENGTH eps: slope c*n: .94-.95 (n=1), 1.6 (2), 1.9 (4), .77 1.05 .55 .32 (n=12), falls as 1/n. So the depth DOES matter for unequal strength.
+ Size of trim: m_e = 9.06e-17 (3.5e-29 m), 2.59e-19 (1e-31 m) beats; dp = that/mu: ~4-10e-17 for n>=1; but for weak bias dp = m/M0, not universal. Protected (technically natural) if the law has the exact plus-minus exchange (discrete chiral symmetry); not of itself.
+Q1632 single sign change: fill .50 at n=1, .485 K1 n=4, .48 D, .47 G; n=12: K1 .40, D .40, G .33. So 40-60 % holds to about 12 depths but not for G at 12; crossing drifts to thinner layers with n (width about 2.2 depths at n=12). Holds in the main, range fails at strong bias.
+Q1633 misfit W (hbar v/s x voxel room), mean of the two signs: K1 .60 (n=.3) 1.9 (1) 3.27 (2) 4.3 (4) 4.4 (6); D 1.83 2.94 3.38; 16 against 54 voxels within 5 %; opposite sign. Holds for n>=~.5; 2n for weak bias.
+Q1634 sigma=(W k)^2/(2 pi hbar^2 v^2): grows as k^2, flips helicity, backward-leaning (1-cos)/2. k=1.17e22/m, radius 6.85e14 m (circumference 4.3e15; the note says "turn once in 6.9e14": that is the radius), synchrotron path 4.1e15 m. Ceiling: 1.3-6e-31 (radius) or 2-10e-32 (life); swapped pairs 0.5-3e-18 (radius). Order holds. Elastic scattering off fixed spots costs no energy, so it is an inference that the Crab electrons forbid it. For weak bias ceiling rises as 1/(2n)^2.
+Q1635 depends on strength and wavelength. n=1: Born path ~25-40 voxels at ks=.5; box spectra (3456 voxels): peaks survive at n=1,2,4,6 at ks=.45, E=.425 .365 .29 .255, width barely over resolution, path >=5-14 s. Path grows as 1/k^2: 3D random mass is irrelevant at weak disorder (Harris, nu=1>2/3; one-loop RG has no transition for a pure single-node random mass; strong-bias numerics find a diffusive thermal metal). So "no electron is left" expected to FAIL on long waves for weak/moderate strength; strongly biased (n>>1) open. The exact zero is lost: box mean ~ 1/sqrt(N).
+Q1636 holds for every cut-off by convexity: tr V=0 for V=i beta alpha.grad M, H^2=p^2+M0^2+V, so Tr f(H^2)>=Tr f(p^2+M0^2) for convex f (-sqrt with proper-time cut-off). Could not fail. SIZE depends on the cut-off (sharp wall: linear).
+Q1637 holds. m_x = a u_x + b u_y u_z (T_d allows it): deviation depends on the hop law; mine 8 % at a twentieth. E(u)=E(-u) exactly iff u_x u_y u_z=0. For (110) the third weight does not vanish: ~u_x u_y.
+Q1638 holds: 111 flip u->-u 3 (111 cut) or 1 (001, 110 cuts); two signs 2 or 0; one sign 1. E(u)-E(-u)=c u^3 to 2 % over a factor 4.
+Q1639 If EVERY port flips: gauge only on bipartite nets. If only the ports between unlike voxels flip (t_ij -> eta_i eta_j t_ij) it is a renaming on EVERY net, foam included: the "in foam it can not" half holds only for the first reading.
+Smooth medium (j): count, equal density, convexity, offset identity need no voxels. Q1625/26, misfit size, ceiling, port signs do.
+Balance (k): at the balanced surface a shift by t lowers area by |int K| t^2: hilltop, unstable; nothing holds it.
+Lies on walls (d): share of wave within one depth of a wall / share of room: n=1 1.00/1.00; n=2 1.00/1.00 (G .97/.94); n=3 .975/.95 (G .90/.70); n=6 .89-.91/.56-.66 (G .88/.38); n=12 .88-.92/.32-.42 (G .90/.20). "Sits on the walls" is true from about 6 depths (G 3), not at 1-3.

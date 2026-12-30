@@ -1,0 +1,11 @@
+check against loopgain.py, open outside, W=2000: l=0 (it had 5.38 65.91 627.7 7028), l=1 (0.0662 0.3733 0.3872 0.3885)
+  l=0  5.376 65.84 627 7020
+  l=1  0.06619 0.3734 0.3874 0.3886
+  l=2  0.03767 0.05188 0.05324 0.05342
+W=   24  l=0, open outside, beat 1 .3 .1 .03:    4.401    46.32    228.6    319.6 | soft absorber as in the grids:    4.164     23.6    92.94    138.3 | l=1:  0.144  0.556  0.477  0.414
+W=   50  l=0, open outside, beat 1 .3 .1 .03:    4.408    54.13    302.5    598.5 | soft absorber as in the grids:    4.186    26.84      117    225.1 | l=1: 0.0544  0.382  0.408  0.391
+W=  100  l=0, open outside, beat 1 .3 .1 .03:    5.048    60.89    519.8     2644 | soft absorber as in the grids:    4.845     31.7    205.9    999.7 | l=1: 0.0701  0.377    0.4  0.403
+W=  200  l=0, open outside, beat 1 .3 .1 .03:    5.517    67.65    638.6     6976 | soft absorber as in the grids:    5.208    35.22    251.4     2629 | l=1: 0.0619  0.364  0.381  0.382
+W=  452  l=0, open outside, beat 1 .3 .1 .03:    5.401    66.01    629.3     7033 | soft absorber as in the grids:    5.133    34.33      247     2640 | l=1: 0.0657  0.372  0.385  0.386
+W= 1000  l=0, open outside, beat 1 .3 .1 .03:    5.353    65.59    624.3     6976 | soft absorber as in the grids:    5.078    34.22    246.6     2636 | l=1: 0.0668  0.375  0.389   0.39
+W= 4000  l=0, open outside, beat 1 .3 .1 .03:    5.388    66.01    628.6     7039 | soft absorber as in the grids:    5.111    34.43    248.4     2660 | l=1: 0.0661  0.373  0.387  0.389

@@ -1,0 +1,6 @@
+24 parts, largest lean 1.5, near beat 0.00 c/R: 0.2188 at 0.28  0.2188 at -0.28  0.1122 at 1.33 | growing 10 of 24 found, from beat -1.85 to 1.85  1s
+24 parts, largest lean 1.5, near beat 0.70 c/R: 0.2188 at 0.28  0.2188 at -0.28  0.1122 at 1.33 | growing 9 of 24 found, from beat -1.29 to 2.63  1s
+24 parts, largest lean 1.5, near beat 1.40 c/R: 0.2188 at -0.28  0.2188 at 0.28  0.1122 at 1.33 | growing 9 of 24 found, from beat -0.62 to 3.35  1s
+24 parts, largest lean 1.5, near beat 2.10 c/R: 0.2188 at 0.28  0.1122 at 1.33  0.0730 at 0.81 | growing 7 of 24 found, from beat 0.00 to 4.11  1s
+24 parts, largest lean 1.5, near beat 2.80 c/R: 0.1122 at 1.33  0.0730 at 0.81  0.0594 at 2.48 | growing 7 of 24 found, from beat 0.75 to 4.83  1s
+24 parts, largest lean 1.5, near beat 3.50 c/R: 0.0594 at 2.48  0.0525 at 3.35  0.0491 at 4.83 | growing 5 of 24 found, from beat 1.64 to 5.34  1s

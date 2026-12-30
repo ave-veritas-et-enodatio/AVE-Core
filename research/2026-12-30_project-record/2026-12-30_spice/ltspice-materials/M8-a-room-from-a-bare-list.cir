@@ -1,0 +1,15 @@
+* M8-a-room-from-a-bare-list.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* M8-a-room-from-a-bare-list.asc
+I1 0 a AC 1
+XA a ROOMA
+I2 0 b AC 1
+XB b ROOMB
+BM mix 0 V={w}*V(a)+(1-{w})*V(b)
+.include rooms.lib
+.param loss=0.01                   ; share of its swing that everything loses each second, only there so that the tones have a width
+.param w=0.5                       ; for the reading V(mix): the weight of list A. Nobody knows such weights
+.ac lin 1181 0.01 0.6
+.options meascplxfmt=cartesian
+.meas ac firsttone FIND V(a) AT=0.18709
+.meas ac same_beat_in_b FIND V(b) AT=0.18709
+.end

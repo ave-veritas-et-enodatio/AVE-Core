@@ -1,0 +1,4 @@
+b4 smooth rank 25 fails {} | of the 26 now follow: [('top', [['higgs']])]
+b4 rows rank 25 fails {} | of the 26 now follow: [('top', [['higgs']])]
+b4 ours rank 26 fails {'T5': 'brute force over 67,108,864 sets: in 0 of them others follow; rank says 26 independent of 26; 1004 sets checked both ways'} | of the 26 now follow: [('top', [['higgs']])]
+b4 readings rank 25 fails {} | of the 26 now follow: [('top', [['higgs']])]

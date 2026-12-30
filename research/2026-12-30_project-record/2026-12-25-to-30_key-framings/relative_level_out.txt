@@ -1,0 +1,16 @@
+1. random foam of 400 voxels, walls per voxel 15.405
+   own value minus its plain mean? size of a level 3.068077081227938  sum over all / sum of sizes -1.7369415360542036e-17  share of plus voxels 0.315  skew 3.4672969092592516
+2. mean, strength, skew: in turn 0.0 1.0 0.0  three to one -0.0 1.0 1.155  seven to one -0.0 2.268
+   cut 4 swing  0.03: weight in turn 1.03e-14 | three to one 4.563e-07 = 0.0169 s^3 | seven to one 1.079e-06 = 0.0400 s^3
+   cut 4 swing  0.10: weight in turn 1.83e-14 | three to one 1.688e-05 = 0.0169 s^3 | seven to one 3.988e-05 = 0.0399 s^3
+   cut 4 swing  0.30: weight in turn 1.95e-14 | three to one 4.521e-04 = 0.0167 s^3 | seven to one 1.057e-03 = 0.0391 s^3
+   cut 4 swing  1.00: weight in turn 2.36e-14 | three to one 1.532e-02 = 0.0153 s^3 | seven to one 3.231e-02 = 0.0323 s^3
+   cut 4 swing  3.00: weight in turn 9.37e-15 | three to one 2.333e-01 = 0.0086 s^3 | seven to one 3.522e-01 = 0.0130 s^3
+   cut 4 offset 0.001 on top: in turn, swing 1: 9.624e-04
+   cut 5 swing  0.03: weight in turn 3.03e-14 | three to one 4.584e-07 = 0.0170 s^3 | seven to one 1.082e-06 = 0.0401 s^3
+   cut 5 swing  0.10: weight in turn 4.63e-14 | three to one 1.696e-05 = 0.0170 s^3 | seven to one 4.000e-05 = 0.0400 s^3
+   cut 5 swing  0.30: weight in turn 1.91e-14 | three to one 4.541e-04 = 0.0168 s^3 | seven to one 1.059e-03 = 0.0392 s^3
+   cut 5 swing  1.00: weight in turn 1.04e-14 | three to one 1.534e-02 = 0.0153 s^3 | seven to one 3.222e-02 = 0.0322 s^3
+   cut 5 swing  3.00: weight in turn 4.57e-14 | three to one 2.272e-01 = 0.0084 s^3 | seven to one 3.374e-01 = 0.0125 s^3
+   cut 5 offset 0.001 on top: in turn, swing 1: 9.622e-04
+3. corners per voxel in the random foam 6.7025  corners each voxel touches: mean 26.81 from 12 to 50

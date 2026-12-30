@@ -1,0 +1,4 @@
+pieces [2.0, 6.0, 22.0, 89.5, 390.0, 1784.6666666666667] classes 322 7.5
+kelvin step 1.0 kinds 1 price 2.0 loose 0.8 rule -1 | level -0.8664 -1.1388 -1.1685 -1.1945 -1.1989 -1.2028 | lone -0.2671 0.1844 0.2736 0.3623 0.3443 0.3713 | overlap 0.84 slip 0 230s
+kelvin step 1.0 kinds 1 price 1.5 loose 0.9 rule -1 | level -0.9038 -1.2517 -1.3018 -1.3292 -1.3352 -1.3390 | lone -0.6925 -0.0968 0.0510 0.1699 0.1418 0.1625 | overlap 0.82 slip 0 230s
+kelvin step 1.0 kinds 1 price 1.0 loose 1.0 rule -1 | level -0.9443 -1.3796 -1.4579 -1.4853 -1.4920 -1.4954 | lone -1.1115 -0.3511 -0.1264 0.0341 -0.0142 -0.0152 | overlap 0.79 slip 0 252s

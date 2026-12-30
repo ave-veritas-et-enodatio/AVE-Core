@@ -1,0 +1,74 @@
+1. The factor: 3.5e-29 m over 1e-31 m = 350. At 3.65e-31 m, the widest that test 11 leaves, it was 96; a factor of 100 fits 3.5e-31 m
+   1e-31 m is 6187 Planck lengths, and 3.65 times finer than the widest that test 11 leaves (2.17 times on its strictest net)
+2. Go as one over the width
+  a beat: 903.3 -> 3.162e+05 J
+  a pair on a seam: 1769 -> 6.191e+05 J
+  light's own noise: 1.052e+04 -> 3.683e+06 J
+  flicker of one kind: 1.4e+04 to 1.86e+04 -> 4.9e+06 to 6.51e+06 J
+  one charge pushed onto one voxel: 17.6 -> 6160 J
+  up to the first pair: 4.84e+04 to 8.5e+04 -> 1.694e+07 to 2.975e+07 J
+  10 percent more room: 27 to 550 -> 9450 to 1.925e+05 J
+  10 percent more gap: 2.45 -> 857.5 J
+  a jolt at a swap: 5500 to 9500 -> 1.925e+06 to 3.325e+06 J
+  light's hump at a swap: 5500 -> 1.925e+06 J
+  strain ahead, walls alone: 10.5 to 11.1 -> 3675 to 3885 J
+  saved on a step: 13.8 to 16 -> 4830 to 5600 J
+  a step: 170 to 452 -> 5.95e+04 to 1.582e+05 J
+  own field with our present tie: 31 to 46 -> 1.085e+04 to 1.61e+04 J
+  flicker's own field: 7.02 to 8 -> 2457 to 2800 J
+  winding a voxel: 670 -> 2.345e+05 J
+  a corner takes the rule on: 370 to 980 -> 1.295e+05 to 3.43e+05 J
+  one wrong seam: 704 -> 2.464e+05 J
+  next best rule, five-sided walls: 362 to 371 -> 1.267e+05 to 1.298e+05 J
+  two alike at one corner, asked for: 1.6e+04 to 3.8e+04 -> 5.6e+06 to 1.33e+07 J
+  their own push: 170 -> 5.95e+04 J
+  holding an electron at one corner: 4000 to 7700 -> 1.4e+06 to 2.695e+06 J
+  the vacuum below signs at random: 900 to 4100 -> 3.15e+05 to 1.435e+06 J
+  next best rule, crooked foam: 330 -> 1.155e+05 J
+  ports turning: 210 to 1970 -> 7.35e+04 to 6.895e+05 J
+  a new voxel's flicker, first corners: 1.51e+04 to 3.41e+04 -> 5.285e+06 to 1.193e+07 J
+  flicker at a new corner of three seams: 2900 to 3500 -> 1.015e+06 to 1.225e+06 J
+  winding a corner up: 1700 to 1800 -> 5.95e+05 to 6.3e+05 J
+  half unit, a corner: 2350 -> 8.225e+05 J
+  price of a footprint at most: 140 -> 4.9e+04 J
+  dearest footprint in the run: 3.5 -> 1225 J
+  full turn at most: 620 to 940 -> 2.17e+05 to 3.29e+05 J
+  a held count: 4.5e+16 to 7.5e+16 electron weights (it was 1.3e+14 to 2.1e+14)
+3. Go with other powers
+  the pull's work on one new voxel: 2.251e-95 -> 5.25e-103 J
+  light's noise over what empty space holds: 4.675e+98 -> 7.015e+108 times
+  an even corner throws back, each voxel (an electron's weight in beats): 9.064e-17 -> 2.59e-19 
+  voxels in an electron's wave: 1.103e+16 -> 3.862e+18 
+  voxels that light crosses in 13.8 billion years: 3.73e+54 -> 1.306e+57 
+  light's loss a voxel, if less than half is lost: 1.858e-55 -> 5.309e-58 
+  voxels that a Crab electron crosses: 1.174e+44 -> 4.109e+46 
+  top of light's band on four ports, 2c over the width: 1.128e+22 -> 3.947e+24 eV
+  2.3 PeV flies, uneven voxels that stand still, our present tie, least uneven: 3.66e-10 -> 1.281e-07 m
+  2.3 PeV flies, the same, halves kept apart, least uneven: 0.0003303 -> 0.1156 m
+  2.3 PeV flies, all seams alike at crooked corners: 1.698e-12 -> 5.941e-10 m
+  one crossing of a Crab circle asks for uneven under, beats: 1.389e-15 -> 2.598e-14 
+4. With a logarithm in them
+  at 3.50e-29 m: 68.5 to 1 reads 56.7 (by the charge-limit script 57.2), color's strength 0.0277
+  at 3.65e-31 m: 68.5 to 1 reads 55.4 (by the charge-limit script 55.9), color's strength 0.0242
+  at 1.00e-31 m: 68.5 to 1 reads 55.0 (by the charge-limit script 55.5), color's strength 0.0234
+  one charge on one voxel, if its store went with light's strength close in: 6350 J instead of 6160
+  an electron's own field: 13.4 -> 15.4 percent of its weight, 1.09e-14 -> 1.26e-14 J; over 36.9 -> 42.8 factors of 2.718
+  stages at 3.5e-29 m: 35: 4.2 weights, 36: 2 weights, 37: 0.93 weights, 38: 0.44 weights -> 37 or more
+  stages at 1.0e-31 m: 43: 3.7 weights, 44: 1.7 weights, 45: 0.83 weights, 46: 0.4 weights -> 45 or more
+  first pair on a small ball: 120.0 charges at 3.50e-29 m, 120.4 charges at 7.00e-29 m, 117.8 charges at 8.90e-31 m, 116.5 charges at 1.00e-31 m, 116.9 charges at 2.00e-31 m, 138.0 charges at 1.00e-18 m
+5. A voxel at rest
+  light's noise 3.68e+06 J, the flicker of each kind takes 4.9e+06 to 6.51e+06 J off; with 24 kinds -1.53e+08 to -1.14e+08 J in all
+  the 174 GeV: its dip holds 2.48e+45 J/m3, so 2.5e-48 J a voxel, 5e+54 times what empty space weighs
+  two states that differ by one pair on one seam: 6.19e+05 J, for good or until it flips back
+6. Where gravity's zero is
+  a zero 5.25e-10 J/m3 below deep space drives things apart by 3.27e-36 1/s2 times the distance
+    to the Moon: the offset moves by 3e-36
+    across the Sun's planets, 30 times as far as Earth: the offset moves by 4e-28
+    our galaxy, 50,000 light-years: the offset moves by 4e-12
+    Andromeda, 2.5 million light-years: the offset moves by 1e-08
+  Earth's own offset at its ground is 7e-10, the Sun's at Earth 9.9e-09
+  the level over a voxel: 5.25e-103 J
+7. Does 1e-31 m pass every limit? No
+  the hardest cosmic ray, light behind, iron at its kindest reading 2.6 Planck lengths: 2380 times too wide, so the slowing has to be nought to 1 part in 2.31e+07 to 1.88e+08
+  a Crab electron at 2.3 PeV, any handoff: 3.65 times finer than asked. Our own rules: the simplest hop 1.4 to 2.4e-32 m, so 4.2 to 7.1 times too wide; a matched handoff 3 to 10.5e-32 m, on Kelvin's foam 2.6 to 17e-32 m, so only its kindest settings pass
+  tops at 1e-31 m, PeV: any handoff 4.4, the simplest hop 0.86 to 1.13, matched 1.26 to 3.0

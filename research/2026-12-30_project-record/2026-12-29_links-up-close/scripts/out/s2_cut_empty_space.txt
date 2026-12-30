@@ -1,0 +1,23 @@
+one chain: links (nats) across the middle, matrix of noise against the corner formula
+   w0      N   matrix        corner(e=pi K'/K)   corner(e=pi K'/2K)
+  2.00    40   0.01362476    0.01362476          0.18691155
+  1.00    60   0.05590040    0.05590040          0.36702492
+  0.50   100   0.13547595    0.13547595          0.58284915
+  0.20   220   0.27262670    0.27262670          0.88388819
+  0.10   420   0.38508026    0.38508026          1.11431048
+
+one chain: energy to have no links across the middle, finite chain against closed formula (hbar c/a)
+ w0=2.0: raw 0.0179668/0.0179668  best 0.0088999/0.0088999  switch 0.0164168/0.0164168  spring 0.1906899/0.1906899
+ w0=0.5: raw 0.1409138/0.1409138  best 0.0610296/0.0610296  switch 0.0943041/0.0943041  spring 0.2960841/0.2960841
+ w0=0.1: raw 0.3803187/0.3803187  best 0.1148793/0.1148793  switch 0.1588581/0.1588581  spring 0.3167665/0.3167665
+
+whole plane, one plain wave, for each square of the grid
+ grid  24: S 0.024237  raw 0.028681  best 0.013440  switch 0.023301  spring 0.198967
+ grid  48: S 0.024256  raw 0.028699  best 0.013441  switch 0.023302  spring 0.198967
+ grid  96: S 0.024260  raw 0.028704  best 0.013441  switch 0.023302  spring 0.198967
+ best value: S 0.02426  raw 0.02871  best 0.01344  switch 0.02330  spring 0.19897
+ cross-check, 12 x 12 sideways waves by matrices: S 0.023861 raw 0.028322 best 0.013387;  by formulas: S 0.023861 raw 0.028322 best 0.013387
+
+ plain wave: 0.0243 nats = 0.0350 links a square; cheapest state without links 0.0134 hbar c/a a square
+ light, counted as two plain waves: 0.0485 nats = 0.0700 links, 0.0269 hbar c/a
+ energy for each link that is cut: 0.384 hbar c/a;   cost = 2.05 hbar c x (links per area)^1.5 for one plain wave

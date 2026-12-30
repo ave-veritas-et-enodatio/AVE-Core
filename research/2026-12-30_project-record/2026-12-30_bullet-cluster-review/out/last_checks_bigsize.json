@@ -1,0 +1,42 @@
+[
+{
+"case": "newton",
+"big_125x250": 0.82,
+"big_125x156": 0.81
+},
+{
+"case": "all",
+"big_125x250": 0.83,
+"big_125x156": 0.81
+},
+{
+"case": "all_4",
+"big_125x250": 0.87,
+"big_125x156": 0.86
+},
+{
+"case": "stars",
+"big_125x250": 1.0,
+"big_125x156": 1.02
+},
+{
+"case": "every galaxy (listed), none for the gas",
+"big_125x250": 1.16,
+"big_125x156": 1.14
+},
+{
+"case": "every galaxy (with the faint tail), none for the gas",
+"big_125x250": 1.18,
+"big_125x156": 1.17
+},
+{
+"case": "every galaxy (listed) and gas cloud",
+"big_125x250": 1.03,
+"big_125x156": 1.01
+},
+{
+"case": "every galaxy (with the faint tail) and gas cloud",
+"big_125x250": 1.08,
+"big_125x156": 1.06
+}
+]

@@ -1,0 +1,46 @@
+author
+  smooth    13 [1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14]  {'in': 12, 'hand': 1, 'itself': 1, 'open': 2}
+  rows       9 [2, 4, 5, 7, 8, 10, 12, 13, 14]  {'hand': 2, 'in': 8, 'open': 5, 'itself': 1}
+  strings    8 [1, 2, 3, 4, 5, 9, 10, 12]  {'in': 7, 'open': 3, 'hand': 5, 'itself': 1}
+  links      9 [1, 2, 3, 4, 5, 7, 9, 10, 13]  {'in': 7, 'itself': 2, 'fails': 1, 'open': 5, 'hand': 1}
+  ours       4 [2, 4, 5, 10]  {'hand': 9, 'in': 4, 'fails': 1, 'open': 2}
+  readings   3 [4, 5, 10]  {'open': 8, 'in': 3, 'hand': 5}
+  flashes    2 [3, 14]  {'hand': 2, 'open': 12, 'itself': 1, 'in': 1}
+kind
+  smooth    14 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]  {'in': 13, 'itself': 1, 'open': 2}
+  rows       8 [2, 4, 5, 7, 10, 12, 13, 14]  {'open': 6, 'in': 8, 'hand': 2}
+  strings    8 [1, 2, 3, 4, 5, 9, 10, 12]  {'in': 7, 'open': 3, 'hand': 5, 'itself': 1}
+  links      6 [1, 3, 4, 5, 9, 10]  {'in': 6, 'hand': 2, 'fails': 2, 'open': 6}
+  ours       5 [2, 4, 5, 6, 10]  {'open': 3, 'in': 5, 'hand': 7, 'fails': 1}
+  readings   3 [4, 5, 10]  {'open': 8, 'in': 3, 'hand': 5}
+  flashes    2 [3, 14]  {'hand': 2, 'open': 12, 'itself': 1, 'in': 1}
+strict
+  smooth    13 [1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14]  {'in': 12, 'hand': 1, 'itself': 1, 'open': 2}
+  rows       4 [4, 5, 10, 12]  {'open': 7, 'hand': 5, 'in': 4}
+  strings    6 [1, 3, 4, 5, 10, 12]  {'in': 6, 'hand': 7, 'open': 3}
+  links      4 [1, 3, 5, 10]  {'in': 4, 'hand': 4, 'fails': 2, 'open': 6}
+  ours       3 [4, 5, 10]  {'open': 3, 'hand': 9, 'in': 3, 'fails': 1}
+  readings   2 [5, 10]  {'open': 8, 'hand': 6, 'in': 2}
+  flashes    0 []  {'hand': 2, 'open': 14}
+6 smooth hand in hand
+1 rows hand open open
+2 rows in in hand
+7 rows in in hand
+8 rows itself hand hand
+13 rows in in hand
+14 rows in in open
+2 strings in in hand
+9 strings itself itself hand
+2 links in hand hand
+4 links itself in hand
+7 links in hand hand
+9 links itself in hand
+13 links in open open
+14 links hand fails fails
+1 ours hand open open
+2 ours in in hand
+6 ours hand in hand
+4 readings in in hand
+3 flashes itself itself open
+14 flashes in in open
+21

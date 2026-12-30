@@ -1,0 +1,32 @@
+* M0-one-voxel-drawn-open.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* M0-one-voxel-drawn-open.asc
+Cx wx 0 {Cwall}
+Rx wx 0 {Zpart*1e8}
+Cy wy 0 {Cwall}
+Ry wy 0 {Zpart*1e8}
+Cz wz 0 {Cwall}
+Rz wz 0 {Zpart*1e8}
+I1 wy 0 AC 1
+Xx1 wz 0 N001 N002 WIND n={sy}
+Xx2 wy 0 N002 N003 WIND n={-sz}
+Lx N001 0 {Lseam} Rser=1u Rpar=1e15
+Rox N003 0 {Zpart*1e-8}
+Xy1 wx 0 N004 N005 WIND n={sz}
+Xy2 wz 0 N005 N006 WIND n={-sx}
+Ly N004 0 {Lseam} Rser=1u Rpar=1e15
+Roy N006 0 {Zpart*1e-8}
+Xz1 wy 0 N007 N008 WIND n={sx}
+Xz2 wx 0 N008 N009 WIND n={-sy}
+Lz N007 0 {Lseam} Rser=1u Rpar=1e15
+Roz N009 0 {Zpart*1e-8}
+.include medium.lib
+.param cells=20                ; how many voxels long the wave is
+.param nx=1 ny=0 nz=0          ; which way it runs
+.param fw={Cl/(cells*width)/SLOW}   ; hertz on this sheet that a smooth line would give
+.param nn={sqrt(nx**2+ny**2+nz**2)} kk={TwoPi/cells}
+.param sx={2*sin(kk*nx/nn/2)} sy={2*sin(kk*ny/nn/2)} sz={2*sin(kk*nz/nn/2)}   ; how much two walls differ that face each other across a voxel
+.ac lin 1601 {0.3*fw} {1.9*fw}
+.options meascplxfmt=cartesian
+.meas ac beat WHEN Im(1/V(wy))=0 FALL=1
+.meas ac pace PARAM beat/fw
+.end

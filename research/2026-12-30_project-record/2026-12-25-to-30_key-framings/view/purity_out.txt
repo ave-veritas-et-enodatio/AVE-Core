@@ -1,0 +1,16 @@
+cut 22 waves 59 swing  0.020: at rest 1.1e-14  p 0.99998  wrong share 0.00001 = 0.0289 s^2  front to back  49.37 dB   even part: right hand 1.0000, wrong hand 3.3e-32
+cut 22 waves 59 swing  0.050: at rest 1.7e-14  p 0.99986  wrong share 0.00007 = 0.0289 s^2  front to back  41.41 dB   even part: right hand 0.9999, wrong hand 1.5e-32
+cut 22 waves 59 swing  0.100: at rest 4.9e-15  p 0.99942  wrong share 0.00029 = 0.0289 s^2  front to back  35.39 dB   even part: right hand 0.9997, wrong hand 1.7e-32
+cut 22 waves 59 swing  0.250: at rest 1.0e-14  p 0.99640  wrong share 0.00180 = 0.0288 s^2  front to back  27.43 dB   even part: right hand 0.9982, wrong hand 5.5e-32
+cut 22 waves 59 swing  0.500: at rest 9.2e-15  p 0.98571  wrong share 0.00714 = 0.0286 s^2  front to back  21.43 dB   even part: right hand 0.9928, wrong hand 3.3e-32
+cut 22 waves 59 swing  1.000: at rest 1.0e-14  p 0.94480  wrong share 0.02760 = 0.0276 s^2  front to back  15.47 dB   even part: right hand 0.9722, wrong hand 7.2e-32
+cut 22 waves 59 swing  2.000: at rest 1.0e-14  p 0.80613  wrong share 0.09694 = 0.0242 s^2  front to back   9.69 dB   even part: right hand 0.8997, wrong hand 5.6e-32
+cut 22 waves 59 swing  4.000: at rest 1.9e-14  p 0.48703  wrong share 0.25649 = 0.0160 s^2  front to back   4.62 dB   even part: right hand 0.7121, wrong hand 1.4e-31
+cut 30 waves 113 swing  0.020: at rest 1.0e-14  p 0.99998  wrong share 0.00001 = 0.0290 s^2  front to back  49.35 dB   even part: right hand 1.0000, wrong hand 3.9e-32
+cut 30 waves 113 swing  0.050: at rest 9.3e-15  p 0.99985  wrong share 0.00007 = 0.0290 s^2  front to back  41.39 dB   even part: right hand 0.9999, wrong hand 9.4e-33
+cut 30 waves 113 swing  0.100: at rest 2.2e-14  p 0.99942  wrong share 0.00029 = 0.0290 s^2  front to back  35.37 dB   even part: right hand 0.9997, wrong hand 8.6e-32
+cut 30 waves 113 swing  0.250: at rest 9.3e-15  p 0.99638  wrong share 0.00181 = 0.0289 s^2  front to back  27.42 dB   even part: right hand 0.9982, wrong hand 4.3e-32
+cut 30 waves 113 swing  0.500: at rest 1.0e-14  p 0.98567  wrong share 0.00717 = 0.0287 s^2  front to back  21.42 dB   even part: right hand 0.9928, wrong hand 1.9e-31
+cut 30 waves 113 swing  1.000: at rest 3.9e-14  p 0.94463  wrong share 0.02768 = 0.0277 s^2  front to back  15.46 dB   even part: right hand 0.9721, wrong hand 9.4e-32
+cut 30 waves 113 swing  2.000: at rest 1.3e-14  p 0.80560  wrong share 0.09720 = 0.0243 s^2  front to back   9.68 dB   even part: right hand 0.8994, wrong hand 1.8e-31
+cut 30 waves 113 swing  4.000: at rest 1.0e-14  p 0.48320  wrong share 0.25840 = 0.0161 s^2  front to back   4.58 dB   even part: right hand 0.7108, wrong hand 1.4e-31

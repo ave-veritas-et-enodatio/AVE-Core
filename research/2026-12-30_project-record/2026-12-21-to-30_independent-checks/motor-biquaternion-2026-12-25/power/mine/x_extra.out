@@ -1,0 +1,25 @@
+1. first-order boost of E and cB, back EMF alone (E'=E+v x B, B'=B) against the whole boost; |E|=|cB|=1 random
+  b 0.001 miss in E part/b^2 0.385 | miss in cB part/b 0.770 (first order) | miss in cB if E~vB, /b^2 0.860
+  b 0.01 miss in E part/b^2 0.387 | miss in cB part/b 0.774 (first order) | miss in cB if E~vB, /b^2 0.833
+  b 0.1 miss in E part/b^2 0.398 | miss in cB part/b 0.791 (first order) | miss in cB if E~vB, /b^2 0.860
+2. ideal transformer in a line against the boost, full standing wave f=b=1/sqrt2
+  real transformer 1.000: f 0.707 b 0.707 P 0.000 |Gamma| 1.000 || boost f*n b/n with n=1.000: P/S 0.000 |Gamma| 1.000
+  real transformer 1.414: f 1.000 b 1.000 P 0.000 |Gamma| 1.000 || boost f*n b/n with n=1.414: P/S 0.600 |Gamma| 0.500
+  real transformer 2.000: f 1.414 b 1.414 P 0.000 |Gamma| 1.000 || boost f*n b/n with n=2.000: P/S 0.882 |Gamma| 0.250
+  at .6c start: real transformer N=1.414: f 0.894->1.107 b 0.447->0.791 ; f^2-b^2 0.600->0.600 ; f*b 0.400->0.875
+3. slip pair against boost pair where machines run
+  rotor/sync 0.1 slip pair 0.900 1.100  boost 0.905 1.106  common factor 1.01
+  rotor/sync 0.5 slip pair 0.500 1.500  boost 0.577 1.732  common factor 1.15
+  rotor/sync 0.9 slip pair 0.100 1.900  boost 0.229 4.359  common factor 2.29
+  rotor/sync 0.97 slip pair 0.030 1.970  boost 0.123 8.103  common factor 4.11
+  rotor/sync 0.999 slip pair 0.001 1.999  boost 0.022 44.710  common factor 22.37
+   at synchronous speed: slip pair 0 and 2, no finite factor; above it 1-b<0
+4. bench tank Ld .20 Lq .22 mH, 100uF, R
+  R 0.000 ohm: T 9.55 ms, 10.5 cycles, Q inf, energy left 1.0000, first-sense share start 0.9947 end 0.0000
+  R 0.010 ohm: T 9.55 ms, 10.5 cycles, Q 145, energy left 0.6342, first-sense share start 0.9952 end 0.0001
+  R 0.050 ohm: T 9.55 ms, 10.5 cycles, Q 29, energy left 0.1031, first-sense share start 0.9970 end 0.0030
+  R 0.100 ohm: T 9.55 ms, 10.5 cycles, Q 15, energy left 0.0108, first-sense share start 0.9987 end 0.0122
+  R 0.200 ohm: T 9.55 ms, 10.5 cycles, Q 7, energy left 0.0001, first-sense share start 1.0000 end 0.0496
+6. one axis alone at .6c: share on electron and positron level
+   psi/2 (electron) and its mirror psi_c/2 (positron): equal norms -> 0.5/0.5 at every speed
+7. chance conditions already in g_lz.out

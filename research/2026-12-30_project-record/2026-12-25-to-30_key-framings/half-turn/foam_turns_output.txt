@@ -1,0 +1,8 @@
+48 voxels, seed 1: walls a voxel 14.88, seams a wall 5.19; best -2.2674 (all starts -2.2672 -2.2674), no turn -1.9305, chance -2.0711; evenness 0.942; gap 2.35 hops (no turn 0.020)
+   seams within .05 of a quarter 25 in 100, of none or half 14 in 100, mean 0.249; chance gives 20, 20, .25
+64 voxels, seed 2: walls a voxel 15.19, seams a wall 5.21; best -2.3477 (all starts -2.3436 -2.3477), no turn -2.0022, chance -2.1447; evenness 0.941; gap 2.23 hops (no turn 0.103)
+   seams within .05 of a quarter 26 in 100, of none or half 14 in 100, mean 0.250; chance gives 20, 20, .25
+64 voxels, seed 3: walls a voxel 14.94, seams a wall 5.20; best -2.2728 (all starts -2.2728 -2.2709), no turn -1.9273, chance -2.0705; evenness 0.943; gap 2.33 hops (no turn 0.095)
+   seams within .05 of a quarter 24 in 100, of none or half 15 in 100, mean 0.253; chance gives 20, 20, .25
+96 voxels, seed 4: walls a voxel 14.98, seams a wall 5.20; best -2.2832 (all starts -2.2832), no turn -1.9419, chance -2.0785; evenness 0.945; gap 2.99 hops (no turn 0.104)
+   seams within .05 of a quarter 25 in 100, of none or half 16 in 100, mean 0.249; chance gives 20, 20, .25

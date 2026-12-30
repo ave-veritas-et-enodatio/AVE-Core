@@ -1,0 +1,19 @@
+check, argon: 1/X over f^2 = 1.93e-11 s^2/m, pace of sound 322.6 m/s
+same from the free path alone: 1.93e-11
+THIN GAS: free path that lets a wave fall to 1/2.7 only after the distance
+  green light, 5e-7 m, from 1.3e26 m (13.5 billion light years)      below 6.9e-41 m
+  radio, 0.21 m, across 1e25 m                                       below 1.6e-28 m
+  gamma rays of 12 TeV, from z = 0.151, 1.8e25 m on the way          below 2.0e-65 m
+TOUCHING PARTS: least shear/(rho c d) = 0.275, at 0.36 of space filled
+  parts of 1.0e-31 m, green light, 5e-7 m, from 1.3e26 m (13.5 billion light years)      fades within 3.5e+17 m = 3.6e+01 light years
+  parts of 1.0e-31 m, radio, 0.21 m, across 1e25 m                                       fades within 6.1e+28 m = 6.4e+12 light years
+  parts of 1.0e-31 m, gamma rays of 12 TeV, from z = 0.151, 1.8e25 m on the way          fades within 1.4e-08 m = 1.5e-24 light years
+  parts of 1.6e-35 m, green light, 5e-7 m, from 1.3e26 m (13.5 billion light years)      fades within 2.2e+21 m = 2.3e+05 light years
+  parts of 1.6e-35 m, radio, 0.21 m, across 1e25 m                                       fades within 3.8e+32 m = 4.0e+16 light years
+  parts of 1.6e-35 m, gamma rays of 12 TeV, from z = 0.151, 1.8e25 m on the way          fades within 8.9e-05 m = 9.4e-21 light years
+  largest part that lets it through: green light, 5e-7 m, from 1.3e26 m (13.5 billion light years)      2.7e-40 m
+  largest part that lets it through: radio, 0.21 m, across 1e25 m                                       6.1e-28 m
+  largest part that lets it through: gamma rays of 12 TeV, from z = 0.151, 1.8e25 m on the way          7.9e-65 m
+SIDEWAYS WAVES in a liquid run only if shorter than 4 pi c x (time a part keeps its neighbors) (arXiv 1904.01419, eq. 18: k = 1/(2 c t)).
+  a sideways wave falls by exp(-time/(2 t)). To last 13.8 billion years: t above 2.2e+17 s = 6.9 billion years
+real	0m0.119s

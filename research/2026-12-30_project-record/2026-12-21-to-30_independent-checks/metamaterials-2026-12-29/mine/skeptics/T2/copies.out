@@ -1,0 +1,32 @@
+== plain cubes
+share mu= 0.000 hand -1  places 3  COPY (0.0, 0.0, 0.5) (0.5, 0.0, 0.0)
+    slopes at (0.0, 0.0, 0.5) [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, -1.0]]
+    slopes at (0.5, 0.0, 0.0) [[-1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
+    slopes at (0.0, 0.5, 0.0) [[1.0, 0.0, 0.0], [0.0, -1.0, 0.0], [0.0, 0.0, 1.0]]
+share mu= 2.000 hand +1  places 3   (0.5, 0.5, 0.0) (0.0, 0.5, 0.5)
+share mu=-2.000 hand +1  places 1   (0.0, 0.0, 0.0) 
+share mu= 4.000 hand -1  places 1   (0.5, 0.5, 0.5) 
+smallest gap inside the stack 1.0
+== two copies
+share mu= 0.000 hand +1  places 2  COPY (0.0, 0.0, 0.0) (0.5, 0.5, 0.5)
+    slopes at (0.0, 0.0, 0.0) [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
+    slopes at (0.5, 0.5, 0.5) [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
+share mu=-3.000 hand -1  places 8   (0.75, 0.25, 0.75) (0.25, 0.25, 0.25)
+share mu=-4.000 hand +0  places 1196   (0.5, 0.4891, 0.0) (0.0, 0.5, 0.3175)
+smallest gap inside the stack 0.791
+== three on centred cubes
+share mu=-0.000 hand +1  places 1  COPY (0.0, 0.0, 0.0) 
+    slopes at (0.0, 0.0, 0.0) [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
+share mu=-0.100 hand +1  places 1  COPY (0.75, 0.75, 0.75) 
+    slopes at (0.75, 0.75, 0.75) [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
+share mu= 0.500 hand +1  places 1  COPY (0.25, 0.25, 0.25) 
+    slopes at (0.25, 0.25, 0.25) [[1.0, -0.0, -0.0], [-0.0, 1.0, -0.0], [-0.0, -0.0, 1.0]]
+share mu= 1.980 hand -1  places 4   (0.8333, 0.8333, 0.8333) (0.8333, 0.5, 0.8333)
+share mu= 2.370 hand -1  places 4   (0.1667, 0.1667, 0.5) (0.5, 0.1667, 0.1667)
+share mu= 4.200 hand +1  places 6   (0.5, 0.5, 0.0) (0.5, 0.0, 0.5)
+share mu= 8.400 hand -1  places 1   (0.5, 0.5, 0.5) 
+smallest gap inside the stack 0.393
+== stack of 24 layers, three copies: weights (lowest level at the point) and share^24*(1-share^2)
+centre share 0.000 levels [0. 0. 0.] formula 0.000e+00 pace over directions min 0.999945 max 1.000033
++P share 0.500 levels [4.47034832e-08 4.47034833e-08 4.47034839e-08] formula 4.470e-08 pace over directions min 0.988471 max 1.010782
+-P share -0.100 levels [1.49281249e-16 2.13613792e-16 2.35462061e-16] formula 9.900e-25 pace over directions min 0.989182 max 1.011485

@@ -1,0 +1,28 @@
+  way (---) positrons other: mine -15.95119  table by hand -15.95119
+  way (--+) positrons alike: mine  -7.74378  table by hand  -7.74378
+  way (--+) positrons other: mine  14.30732  table by hand  14.30732
+  way (+--) positrons alike: mine  19.93601  table by hand  19.93601
+  way (+--) positrons other: mine  -2.11509  table by hand  -2.11509
+  way (+-+) positrons alike: mine -10.32251  table by hand -10.32251
+  way (+-+) positrons other: mine   5.62868  table by hand   5.62868
+one crooked corner, three draws, seven ways: off by at most 1e-14  [1 s]
+four ports at right angles: 9.104024510, the flip rule itself 9.104024510
+four ports that don't turn at all: 33.680691705 above, the way (+--) with positrons alike 3Q + R - P^2 = 33.680691705
+what crooked ports lose for each of 1 kind(s), 8 draws: sum over pairs of ports of overlap^2 x (3.000000 pull^2 pull^2 -2.000000 pull step pull step cos(angle between seams)); off by 7e-14  [4 s]
+what crooked ports lose for each of 2 kind(s), 4 draws: sum over pairs of ports of overlap^2 x (7.000000 pull^2 pull^2 -2.000000 pull step pull step cos(angle between seams)); off by 1e-13  [17 s]
+an even corner with one seam whose step is stronger: the positron's other sign gains from 4.24 times, (--+) gains from 5.62 times, (+-+) gains from 5.96 times
+overlap of two thirds of a turn about seams at an angle: (1 + 3 cos)/4 to 2e-16, nought at 109.47 degrees
+step by the triangle, 5642 corners of my own: 2.8 in 100 break (A), 0.18 break (B); with a pair of ports that would rather not part: 0.00 for 1 kind(s), 0.00 for 2 kind(s), 0.00 for 3 kind(s), 0.00 for 12 kind(s)
+step by the triangle over the length, 5642 corners of my own: 43.9 in 100 break (A), 35.70 break (B); with a pair of ports that would rather not part: 19.50 for 1 kind(s), 12.97 for 2 kind(s), 10.10 for 3 kind(s), 4.98 for 12 kind(s)
+four pulls miss by 7 in 100 of their sum in the middle
+angles between seams: nine in ten between 56 and 152 degrees
+dear electron, ports let go from nearly no turn, step by the triangle: 100.00 of 100 corners end within half a degree of right angles, 100.00 within six  [29 s]
+dear electron, ports let go from nearly no turn, step by the triangle over the length: 79.35 of 100 corners end within half a degree of right angles, 79.53 within six  [39 s]
+pairs to joules at 3.5e-29 m, 1,769 J a pair:
+  lead, uneven foams, by the triangle: 325 to 341 J
+  even nets: 285 to 376 J
+  stretched voxels in full: 345 to 359 J
+  over the length: 32 to 140 J
+  voxels over the length: 60 to 258 J
+  dear electron, lead: 55 to 60 J
+  thirds about their own seams: 280 to 482 J

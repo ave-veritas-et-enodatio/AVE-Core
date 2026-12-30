@@ -1,0 +1,2 @@
+kinds of contact seen from one side 30 , counted once for each pair 17
+neighbors on a side, inner parts: {8: 1019, 7: 1746} mean 7.368535262206148 of 2765

@@ -1,0 +1,21 @@
+* M7b-one-cell-of-kelvins-net.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* M7b-one-cell-of-kelvins-net.asc
+I1 light 0 AC 1
+X1 light NC_01 NC_02 NC_03 KELVIN bar=1e6
+V1 N001 0 AC 1
+Vstiff N001 N002 0
+X2 NC_04 NC_05 NC_06 N002 KELVIN bar=1e6
+V2 N003 0 AC 1
+Vgiving N003 N004 0
+X3 NC_07 NC_08 NC_09 N004 KELVIN bar=50
+.include medium.lib
+.include material-flywheels.txt
+.param cells=20                ; how many voxels long the wave is
+.param nx=1 ny=0 nz=0          ; which way it runs
+.param px=0 py=1 pz=0          ; which way side1 swings. Square to the line above
+.param fw={Cl/(cells*width)/SLOW}   ; hertz on this sheet that a smooth line would give
+.ac lin 8001 {0.02*fw} {20*fw}
+.options meascplxfmt=cartesian
+.meas ac beat WHEN Im(1/V(light))=0 FALL=1
+.meas ac pace PARAM beat/fw
+.end

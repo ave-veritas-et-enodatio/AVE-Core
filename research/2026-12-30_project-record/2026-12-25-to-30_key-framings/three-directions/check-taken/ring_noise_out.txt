@@ -1,0 +1,4 @@
+ring    voxels 128 corners 768 waves 766 | noise a voxel 7.0818 = 3554057 J | slowest waves [0.205 0.205 0.205 0.205]
+Kelvin  voxels 128 corners 768 waves 766 | noise a voxel 7.0887 = 3557546 J | slowest waves [0.765 0.765 0.765 0.765]
+ring    voxels 250 corners 1500 waves 1498 | noise a voxel 7.0820 = 3554156 J | slowest waves [0.105 0.105 0.105 0.105]
+Kelvin  voxels 250 corners 1500 waves 1498 | noise a voxel 7.0897 = 3558039 J | slowest waves [0.618 0.618 0.618 0.618]

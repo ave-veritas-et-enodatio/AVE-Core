@@ -1,0 +1,64 @@
+f 1.0 even net -1.2551215224531251 exclusion, whole box: alike -20.08194, turned at the strong seam -20.07198, turned everywhere -19.27719
+  way mmma D 5 whole box -18.65051 57 s
+  way mmmt D 5 whole box -18.64506 56 s
+  way pmpa D 5 whole box -16.86363 40 s
+  way pmpo D 5 whole box -16.47947 40 s
+  way pmpt D 5 whole box -16.87058 45 s
+  way mmpa D 5 whole box -15.74664 66 s
+  way mmpo D 5 whole box -15.37432 61 s
+  way mmpt D 5 whole box -15.74772 56 s
+  way pmma D 5 whole box -14.68348 37 s
+  way pmmo D 5 whole box -14.43947 48 s
+f 13.0 even net -1.2551215224531251 exclusion, whole box: alike -18.51356, turned at the strong seam -18.69246, turned everywhere -17.90289
+  way mmma D 5 whole box -16.93349 56 s
+  way mmmt D 5 whole box -17.16059 62 s
+  way pmpa D 5 whole box -15.43341 47 s
+  way pmpo D 5 whole box -15.25705 46 s
+  way pmpt D 5 whole box -15.70343 51 s
+  way mmpa D 5 whole box -14.71564 71 s
+  way mmpo D 5 whole box -14.11522 54 s
+  way mmpt D 5 whole box -14.45373 69 s
+  way pmma D 5 whole box -13.76851 41 s
+  way pmmo D 5 whole box -13.33025 44 s
+f 130.0 even net -1.2551215224531251 exclusion, whole box: alike -17.94624, turned at the strong seam -18.24231, turned everywhere -17.47028
+  way mmma D 5 whole box -15.32951 61 s
+  way mmmt D 5 whole box -15.55050 54 s
+  way pmpa D 5 whole box -14.15466 49 s
+  way pmpo D 5 whole box -14.11088 45 s
+  way pmpt D 5 whole box -14.55512 33 s
+  way mmpa D 5 whole box -13.80077 55 s
+  way mmpo D 5 whole box -13.07370 65 s
+  way mmpt D 5 whole box -13.33385 70 s
+  way pmma D 5 whole box -12.92936 50 s
+  way pmmo D 5 whole box -12.36572 45 s
+evened 16 voxels 102 corners law 1 price mean 3.7656
+  exclusion exact, alike -1.45832, other sign -1.40009 4 s
+  way mmm+ D 5 -1.35157 369 s
+  way pmp- D 5 -1.20148 293 s
+  way pmp+ D 5 -1.22780 292 s
+  way mmp+ D 5 -1.15198 332 s
+  way mmp- D 5 -1.12245 324 s
+evened 16 voxels 102 corners law 2 price mean 13.4465
+  exclusion exact, alike -0.89813, other sign -0.89640 3 s
+  way mmm+ D 5 -0.78877 366 s
+  way pmp- D 5 -0.77110 282 s
+  way pmp+ D 5 -0.74533 322 s
+  way mmp+ D 5 -0.77603 365 s
+  way mmp- D 5 -0.68813 496 s
+evened 16 voxels 102 corners law 1 price mean 7.5312
+  exclusion exact, alike -0.75922, other sign -0.74886 3 s
+  way mmm+ D 5 -0.74008 414 s
+  way pmp- D 5 -0.70757 355 s
+  way pmp+ D 5 -0.71518 443 s
+  way mmp+ D 5 -0.69521 509 s
+evened 16 voxels 102 corners law 2 price mean 26.8929
+  exclusion exact, alike -0.37205, other sign -0.37184 2 s
+  way mmm+ D 5 -0.36378 555 s
+  way pmp- D 5 -0.35920 473 s
+  way pmp+ D 5 -0.35888 621 s
+  way mmp+ D 5 -0.35880 900 s
+evened 16 voxels 102 corners law 1 price mean 3.3301
+  exclusion exact, alike -1.64863, other sign -1.58569 6 s
+  way mmm+ D 5 -1.49603 742 s
+  way pmp- D 5 -1.31431 495 s
+  way pmp+ D 5 -1.33950 497 s

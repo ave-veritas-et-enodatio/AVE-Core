@@ -1,0 +1,11 @@
+at rest
+  weights over (sum of roots) squared: 0.6666645, the rule says 0.6666667, -0.0003 per cent off
+  part of the pattern that comes back from the joint: +0.000003
+  energy into the joint 1883.099, out of it 1883.099
+  the tau by the rule: 1776.97 MeV, looked up 1776.93
+as seen at the Z
+  weights over (sum of roots) squared: 0.6679242, the rule says 0.6666667, +0.1886 per cent off
+  part of the pattern that comes back from the joint: -0.001883
+  energy into the joint 1849.407, out of it 1849.407
+  the tau by the rule: 1724.43 MeV, looked up 1746.2
+at rest that is 0.4 sigma

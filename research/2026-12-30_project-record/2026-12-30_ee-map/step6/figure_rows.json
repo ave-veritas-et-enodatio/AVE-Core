@@ -1,0 +1,42 @@
+[
+ {
+  "id": "alpha",
+  "name": "Clarke’s alpha mode",
+  "who": "JUNO, six years of data",
+  "bet": 2.25,
+  "half": 0.515,
+  "spread": 1.0308,
+  "share": 4,
+  "sunk": 93
+ },
+ {
+  "id": "split",
+  "name": "A magnet splits light",
+  "who": "a first reading, good to a third",
+  "bet": -0.558,
+  "half": 0.099,
+  "spread": 1.0012,
+  "share": 7,
+  "sunk": 90
+ },
+ {
+  "id": "ring",
+  "name": "The ring, for the tau’s weight",
+  "who": "a planned collider in China",
+  "bet": 0.433,
+  "half": 0.267,
+  "spread": 1.0088,
+  "share": 19,
+  "sunk": 72
+ },
+ {
+  "id": "root",
+  "name": "The root of 2",
+  "who": "JUNO, six years of data",
+  "bet": -0.021,
+  "half": 0.488,
+  "spread": 1.0294,
+  "share": 36,
+  "sunk": 48
+ }
+]

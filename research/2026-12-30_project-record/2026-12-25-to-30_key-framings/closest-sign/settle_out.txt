@@ -1,0 +1,17 @@
+growth of information taken: 1.57
+today 2.7 sigma | drift real: 3.4 +- 0.75, 5 or more  1.6 %, 3 to 5 67.7 %, under 3 30.7 % | steady: 2.2 +- 0.60, 5 or more 0.000 %, under 3 91.9 %
+today 3.2 sigma | drift real: 4.0 +- 0.75, 5 or more  9.3 %, 3 to 5 81.6 %, under 3  9.1 % | steady: 2.6 +- 0.60, 5 or more 0.002 %, under 3 77.0 %
+today 3.8 sigma | drift real: 4.8 +- 0.75, 5 or more 37.3 %, 3 to 5 61.7 %, under 3  1.0 % | steady: 3.0 +- 0.60, 5 or more 0.055 %, under 3 47.6 %
+dice, today 3.2: real 9.3 / 81.6 / 9.1 %, steady 0.001 / 23.0 / 77.0 % (5 or more / 3 to 5 / under 3)
+steady                           there at redshift 0.5: 1.56e-10 J, in from the pull: 3.69e-10 J, there today: 5.25e-10 J, miss -1.2e-20
+drift, 2025 fit with Pantheon+   there at redshift 0.5: 1.66e-10 J, in from the pull: 3.59e-10 J, there today: 5.25e-10 J, miss 1.2e-20
+drift, 2025 fit with DES         there at redshift 0.5: 1.75e-10 J, in from the pull: 3.50e-10 J, there today: 5.25e-10 J, miss 2.1e-20
+1/137 of a radian = 0.418 degrees, half of it 0.209
+turn 0.277 +- 0.057: 4.9 sigma, error has to shrink by 1.03 for 5
+turn 0.200 +- 0.074: 2.7 sigma, error has to shrink by 1.85 for 5
+BICEP3 alone at 0.078: 2.6 to 3.6 sigma
+BICEP3 alone at 0.055: 3.6 to 5.0 sigma
+sugar water at 90 GHz: voxels 1e-31 m with a full hand turn the oldest light by 5.3e+03 rad; 0.3 degrees leave a hand of 1e-06 at most
+sugar water at 150 GHz: voxels 1e-31 m with a full hand turn the oldest light by 1.5e+04 rad; 0.3 degrees leave a hand of 4e-07 at most
+between 90 and 150 GHz such a turn grows by 2.8
+factors still missing: drift 1.56 to 1.85 in sharpness (from 3.2 and 2.7), 2.4 to 3.4 in data

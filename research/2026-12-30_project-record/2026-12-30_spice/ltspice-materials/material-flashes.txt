@@ -1,0 +1,22 @@
+* material-flashes.txt   flashes. Swap this file in a bench and the bench runs the other material.
+* Light: a smooth line, as far as anybody has shown. An electron gets a jolt from every flash it meets.
+* 6.4e-28 W is the MOST that one electron in a trap allows. The kind itself does not say how hard.
+.param atoms_follow=0        ; 1: atoms stretch along with space (sheet M3)
+.param jolt_watts=6.4e-28        ; watts that one electron gets out of nowhere (sheet M4)
+
+.subckt CELL side1 side2 push
+* one wave of light on a smooth line, closed on itself. No cell, so width is only a ruler here
+T1 side1 0 side1 0 Td={cells*width/Cl*SLOW} Z0={Zpart}
+R1 side1 0 {Zpart*1e8}
+T2 side2 0 side2 0 Td={cells*width/Cl*SLOW} Z0={Zpart}
+R2 side2 0 {Zpart*1e8}
+* no line for a push-pull wave: the field only stands there, like a charged capacitor
+C3 push 0 {Cwall}
+R3 push 0 {Zpart*1e8}
+.ends CELL
+
+.subckt ROW10 x1 y1 x2 y2 params: from=0
+* ten widths of smooth line, both sideways waves. Distributed, no loss
+Tx x1 0 x2 0 Td={10*width/Cl*SLOW} Z0={Zpart}
+Ty y1 0 y2 0 Td={10*width/Cl*SLOW} Z0={Zpart}
+.ends ROW10

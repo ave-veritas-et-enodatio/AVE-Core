@@ -1,0 +1,12 @@
+swing 0.1  front to back in true hands, running at k d = 0.01: 35.39 dB (split 5e-15) | 0.1: 35.38 dB (split 2e-15) | 0.3: 35.32 dB (split 2e-15) | 0.6: 35.12 dB (split 3e-15) | 1.0: 34.63 dB (split 4e-15)
+swing 0.5  front to back in true hands, running at k d = 0.01: 21.43 dB (split 1e-15) | 0.1: 21.42 dB (split 3e-15) | 0.3: 21.36 dB (split 6e-16) | 0.6: 21.16 dB (split 9e-16) | 1.0: 20.68 dB (split 1e-15)
+swing 1.0  front to back in true hands, running at k d = 0.01: 15.47 dB (split 1e-15) | 0.1: 15.46 dB (split 3e-15) | 0.3: 15.41 dB (split 4e-15) | 0.6: 15.21 dB (split 4e-15) | 1.0: 14.75 dB (split 8e-16)
+swing 2.0  front to back in true hands, running at k d = 0.01: 9.69 dB (split 1e-14) | 0.1: 9.69 dB (split 5e-16) | 0.3: 9.64 dB (split 2e-15) | 0.6: 9.47 dB (split 1e-15) | 1.0: 9.07 dB (split 3e-15)
+swing 4.0  front to back in true hands, running at k d = 0.01: 4.63 dB (split 3e-15) | 0.1: 4.63 dB (split 9e-16) | 0.3: 4.59 dB (split 5e-15) | 0.6: 4.49 dB (split 3e-15) | 1.0: 4.23 dB (split 5e-16)
+offset 0.001, swing 1, k d 0.0: energy 0.000945, true hands 0.000 dB
+offset 0.001, swing 1, k d 0.0003: energy 0.000990, true hands 2.509 dB
+offset 0.001, swing 1, k d 0.001: energy 0.001362, true hands 7.213 dB
+offset 0.001, swing 1, k d 0.003: energy 0.003093, true hands 12.771 dB
+offset 0.001, swing 1, k d 0.01: energy 0.009861, true hands 15.131 dB
+offset 0.001, swing 1, k d 0.03: energy 0.029463, true hands 15.430 dB
+offset 0.001, swing 1, k d 0.1: energy 0.098162, true hands 15.459 dB

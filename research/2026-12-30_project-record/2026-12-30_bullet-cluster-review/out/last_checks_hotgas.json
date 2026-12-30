@@ -1,0 +1,82 @@
+[
+{
+"case": "every galaxy, all, cut by plasma, n_c 1e-04",
+"a0_times": 1.0,
+"big": 0.175,
+"small": 0.124,
+"ratio": 0.74,
+"ratio_big": 0.93,
+"P": false,
+"S": false
+},
+{
+"case": "every galaxy, all, cut by plasma, n_c 3e-04",
+"a0_times": 1.0,
+"big": 0.221,
+"small": 0.161,
+"ratio": 0.81,
+"ratio_big": 0.98,
+"P": false,
+"S": false
+},
+{
+"case": "every galaxy, all, cut by plasma, n_c 1e-03",
+"a0_times": 1.0,
+"big": 0.291,
+"small": 0.209,
+"ratio": 0.89,
+"ratio_big": 1.06,
+"P": false,
+"S": true
+},
+{
+"case": "every galaxy, all, cut by plasma, n_c 2e-03",
+"a0_times": 1.0,
+"big": 0.34,
+"small": 0.231,
+"ratio": 0.91,
+"ratio_big": 1.11,
+"P": false,
+"S": true
+},
+{
+"case": "every galaxy, all, cut by plasma, n_c 3e-03",
+"a0_times": 1.0,
+"big": 0.37,
+"small": 0.24,
+"ratio": 0.91,
+"ratio_big": 1.14,
+"P": false,
+"S": true
+},
+{
+"case": "every galaxy, all, cut by plasma, n_c 5e-03",
+"a0_times": 1.0,
+"big": 0.406,
+"small": 0.248,
+"ratio": 0.91,
+"ratio_big": 1.17,
+"P": false,
+"S": true
+},
+{
+"case": "every galaxy, all, cut by plasma, n_c 1e-02",
+"a0_times": 1.0,
+"big": 0.451,
+"small": 0.254,
+"ratio": 0.9,
+"ratio_big": 1.2,
+"P": false,
+"S": true
+},
+{
+"case": "every galaxy, all, cut by plasma, n_c 3e-02",
+"a0_times": 1.0,
+"big": 0.498,
+"small": 0.256,
+"ratio": 0.89,
+"ratio_big": 1.21,
+"P": false,
+"S": false
+}
+]

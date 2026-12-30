@@ -1,0 +1,64 @@
+blocks against full matrices, largest miss 1.4e-17
+
+M=0.500, share 0.500, the ridge near the far copies 1/(3-M)=0.400
+  L=12 N=20: bare 7.15e-07, first order/bare 1.49 = 0.0747 a stage; jump end to end alone -3.97e-10, that over bare -0.00; share after the force 0.5359
+  L=12 N=30: bare 6.98e-10, first order/bare 2.27 = 0.0758 a stage; jump end to end alone -1.54e-13, that over bare -0.00; share after the force 0.5359
+  L=12 N=40: bare 6.82e-13, first order/bare 3.06 = 0.0764 a stage; jump end to end alone -6.44e-17, that over bare -0.00; share after the force 0.5359
+  L=12 N=50: bare 6.66e-16, first order/bare 3.84 = 0.0768 a stage; jump end to end alone -2.76e-20, that over bare -0.00; share after the force 0.5359
+  L=12 N=61: bare 3.25e-19, first order/bare 4.70 = 0.0770 a stage; jump end to end alone -5.53e-24, that over bare -0.00; share after the force 0.5359
+  L=16 N=40: bare 6.82e-13, first order/bare 3.07 = 0.0766 a stage; jump end to end alone -1.52e-16, that over bare -0.00; share after the force 0.5359
+  L=16 N=61: bare 3.25e-19, first order/bare 4.72 = 0.0773 a stage; jump end to end alone -2.50e-23, that over bare -0.00; share after the force 0.5359
+
+M=1.500, share 0.500, the ridge near the far copies 1/(3-M)=0.667
+  L=12 N=20: bare 7.15e-07, first order/bare -1.07 = -0.0537 a stage; jump end to end alone -5.42e-10, that over bare -0.00; share after the force -0.4729
+  L=12 N=30: bare 6.98e-10, first order/bare -1.61 = -0.0538 a stage; jump end to end alone -1.15e-12, that over bare -0.00; share after the force -0.4737
+  L=12 N=40: bare 6.82e-13, first order/bare -2.15 = -0.0538 a stage; jump end to end alone -2.67e-15, that over bare -0.00; share after the force -0.4737
+  L=12 N=50: bare 6.66e-16, first order/bare -2.69 = -0.0538 a stage; jump end to end alone -6.31e-18, that over bare -0.01; share after the force -0.4737
+  L=12 N=61: bare -3.25e-19, first order/bare -3.30 = -0.0541 a stage; jump end to end alone -8.16e-21, that over bare 0.03; share after the force -0.4737
+  L=16 N=40: bare 6.82e-13, first order/bare -2.14 = -0.0536 a stage; jump end to end alone -1.47e-14, that over bare -0.02; share after the force -0.4737
+  L=16 N=61: bare -3.25e-19, first order/bare -3.74 = -0.0613 a stage; jump end to end alone -2.10e-19, that over bare 0.65; share after the force -0.4737
+
+M=0.369, share 0.631, the ridge near the far copies 1/(3-M)=0.380
+  L=12 N=20: bare 6.03e-05, first order/bare 1.06 = 0.0529 a stage; jump end to end alone -2.46e-09, that over bare -0.00; share after the force 0.6637
+  L=12 N=30: bare 6.03e-07, first order/bare 1.59 = 0.0531 a stage; jump end to end alone -4.04e-12, that over bare -0.00; share after the force 0.6636
+  L=12 N=40: bare 6.03e-09, first order/bare 2.13 = 0.0532 a stage; jump end to end alone -6.86e-15, that over bare -0.00; share after the force 0.6636
+  L=12 N=50: bare 6.04e-11, first order/bare 2.66 = 0.0532 a stage; jump end to end alone -1.17e-17, that over bare -0.00; share after the force 0.6636
+  L=12 N=61: bare 3.81e-13, first order/bare 3.25 = 0.0533 a stage; jump end to end alone -1.06e-20, that over bare -0.00; share after the force 0.6636
+  L=16 N=40: bare 6.03e-09, first order/bare 2.13 = 0.0534 a stage; jump end to end alone -5.10e-14, that over bare -0.00; share after the force 0.6636
+  L=16 N=61: bare 3.81e-13, first order/bare 3.26 = 0.0534 a stage; jump end to end alone -3.11e-19, that over bare -0.00; share after the force 0.6636
+
+M=1.631, share 0.631, the ridge near the far copies 1/(3-M)=0.730
+  L=12 N=20: bare 6.03e-05, first order/bare -0.87 = -0.0436 a stage; jump end to end alone -1.13e-09, that over bare -0.00; share after the force -0.6035
+  L=12 N=30: bare 6.03e-07, first order/bare -1.31 = -0.0437 a stage; jump end to end alone -4.00e-12, that over bare -0.00; share after the force -0.6036
+  L=12 N=40: bare 6.03e-09, first order/bare -1.75 = -0.0438 a stage; jump end to end alone -1.50e-14, that over bare -0.00; share after the force -0.6036
+  L=12 N=50: bare 6.04e-11, first order/bare -2.19 = -0.0438 a stage; jump end to end alone -5.67e-17, that over bare -0.00; share after the force -0.6036
+  L=12 N=61: bare -3.81e-13, first order/bare -2.68 = -0.0439 a stage; jump end to end alone -1.23e-19, that over bare 0.00; share after the force -0.6036
+  L=16 N=40: bare 6.03e-09, first order/bare -1.75 = -0.0439 a stage; jump end to end alone -1.30e-13, that over bare -0.00; share after the force -0.6036
+  L=16 N=61: bare -3.81e-13, first order/bare -2.68 = -0.0439 a stage; jump end to end alone -6.49e-18, that over bare 0.00; share after the force -0.6036
+
+M=0.700, share 0.300, the ridge near the far copies 1/(3-M)=0.435
+  L=12 N=20: bare 3.17e-11, first order/bare 11.40 = 0.5699 a stage; jump end to end alone -1.89e-11, that over bare -0.59; share after the force 0.3594
+  L=12 N=30: bare 1.87e-16, first order/bare 87.70 = 2.9235 a stage; jump end to end alone -9.26e-16, that over bare -4.94; share after the force 0.3606
+  L=12 N=40: bare 1.11e-21, first order/bare 1033.15 = 25.8288 a stage; jump end to end alone -5.94e-20, that over bare -53.71; share after the force 0.3606
+  L=12 N=50: bare 6.53e-27, first order/bare 14801.50 = 296.0299 a stage; jump end to end alone -4.52e-24, that over bare -691.67; share after the force 0.3606
+  L=12 N=61: bare 1.16e-32, first order/bare 300882.72 = 4932.5036 a stage; jump end to end alone -1.48e-28, that over bare -12823.67; share after the force 0.3606
+  L=16 N=40: bare 1.11e-21, first order/bare 1434.58 = 35.8644 a stage; jump end to end alone -8.41e-20, that over bare -76.00; share after the force 0.3606
+  L=16 N=61: bare 1.16e-32, first order/bare 814256.49 = 13348.4671 a stage; jump end to end alone -4.16e-28, that over bare -35950.91; share after the force 0.3606
+
+M=0.800, share 0.200, the ridge near the far copies 1/(3-M)=0.455
+  L=12 N=20: bare 1.01e-14, first order/bare 5883.27 = 294.1634 a stage; jump end to end alone -1.37e-11, that over bare -1360.96; share after the force 0.3046
+  L=12 N=30: bare 1.03e-21, first order/bare 5485264.96 = 182842.1653 a stage; jump end to end alone -1.04e-15, that over bare -1005741.46; share after the force 0.3089
+  L=12 N=40: bare 1.06e-28, first order/bare 6607787969.56 = 165194699.2389 a stage; jump end to end alone -1.13e-19, that over bare -1074043848.60; share after the force 0.3089
+  L=12 N=50: bare 1.08e-35, first order/bare 8591460098034.29 = 171829201960.6857 a stage; jump end to end alone -1.41e-23, that over bare -1306158096530.92; share after the force 0.3089
+  L=12 N=61: bare 2.21e-43, first order/bare 23716464380284288.00 = 388794498037447.3750 a stage; jump end to end alone -7.62e-28, that over bare -3440599723628451.00; share after the force 0.3089
+  L=16 N=40: bare 1.06e-28, first order/bare 11660384418.81 = 291509610.4702 a stage; jump end to end alone -1.91e-19, that over bare -1807330175.76; share after the force 0.3090
+  L=16 N=61: bare 2.21e-43, first order/bare 88732083225836592.00 = 1454624315177649.0000 a stage; jump end to end alone -2.72e-27, that over bare -12271617087672734.00; share after the force 0.3090
+
+M=1.300, share 0.300, the ridge near the far copies 1/(3-M)=0.588
+  L=12 N=20: bare 3.17e-11, first order/bare 1.76 = 0.0878 a stage; jump end to end alone -1.53e-10, that over bare -4.82; share after the force nan
+  L=12 N=30: bare 1.87e-16, first order/bare 548.69 = 18.2896 a stage; jump end to end alone -1.32e-13, that over bare -704.14; share after the force -0.3034
+  L=12 N=40: bare 1.11e-21, first order/bare 96152.41 = 2403.8103 a stage; jump end to end alone -1.32e-16, that over bare -119537.08; share after the force -0.3034
+  L=12 N=50: bare 6.53e-27, first order/bare 17258543.11 = 345170.8623 a stage; jump end to end alone -1.39e-19, that over bare -21234367.03; share after the force -0.3034
+  L=12 N=61: bare -1.16e-32, first order/bare -5267764680.11 = -86356798.0345 a stage; jump end to end alone -7.47e-23, that over bare 6453625723.84; share after the force -0.3034
+  L=16 N=40: bare 1.11e-21, first order/bare 380292.46 = 9507.3114 a stage; jump end to end alone -4.45e-16, that over bare -402421.28; share after the force -0.3045
+  L=16 N=61: bare -1.16e-32, first order/bare -69628485744.64 = -1141450585.9778 a stage; jump end to end alone -8.29e-22, that over bare 71661892585.41; share after the force -0.3045

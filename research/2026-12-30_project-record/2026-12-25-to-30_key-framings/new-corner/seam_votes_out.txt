@@ -1,0 +1,26 @@
+a seam between a finished and a plain corner
+   1 kinds:  0.044 pairs,        26963 J at 1e-31 m,           77 J at 3.5e-29 m | four such seams   0.17 pairs
+   2 kinds:  0.175 pairs,       108397 J at 1e-31 m,          310 J at 3.5e-29 m | four such seams   0.70 pairs
+   3 kinds:  0.365 pairs,       225784 J at 1e-31 m,          645 J at 3.5e-29 m | four such seams   1.46 pairs
+  24 kinds:  8.332 pairs,      5157325 J at 1e-31 m,        14739 J at 3.5e-29 m | four such seams  33.33 pairs
+
+one new corner in a wide foam, one kind (pairs from the note's table)
+  1e-31 m: gap 0.42 =    259980 J, with the quarter 0.58 =    359020 J, part 0.111 =    69018 J, left over    190962 J
+  3.5e-29 m: gap 0.42 =       743 J, with the quarter 0.58 =      1026 J, part 0.111 =      197 J, left over       546 J
+
+the two branches meet near 38 degrees at 0.507, so the hump is 0.087 pairs =    53679 J at 1e-31 m,      153 J at 3.5e-29 m
+
+24 kinds on one body
+  1e-31 m: first half unit 1 to 1.5 pairs =    619000 to    928500 J; flip rule's lead 0.77 to 2.2 pairs =    476630 to   1361800 J
+      a corner among four finished ones, 34.7 pairs =     21479300 J
+  3.5e-29 m: first half unit 1 to 1.5 pairs =      1769 to      2654 J; flip rule's lead 0.77 to 2.2 pairs =      1362 to      3892 J
+      a corner among four finished ones, 34.7 pairs =        61384 J
+
+one kind, whole vacuum: part 69 kJ, lead 20 to 56 kJ, missing 13 to 49 kJ a corner at 1e-31 m, 37 to 140 J at 3.5e-29 m
+
+ports that aren't straight, six corners (one voxel) of the wide foam
+  a sign for one of the two alone: sharing wins by 0.6 to 0.9 pairs a voxel =    371400 to    557100 J at 1e-31 m,      1061 to      1592 J at 3.5e-29 m
+  a one-way phase: sharing wins by 2.2 or more pairs a voxel =   1361800 or more J at 1e-31 m,      3892 or more J at 3.5e-29 m
+  a turn of the spin: sharing wins by 4.5 or more pairs a voxel =   2785500 or more J at 1e-31 m,      7960 or more J at 3.5e-29 m
+
+a line of wrong walls, 0.11 to 0.16 pairs a voxel distance: 5.6e-09, 8.2e-09 as G mu / c^2, for one kind at 1e-31 m

@@ -1,0 +1,8 @@
+at rest: tau 1776.969 MeV, off 0.43 uncertainties, 22.0 ppm; twist 12.73 deg
+sum 1883.1 MeV = 3.017e-10 J; common part 0.5000 of it
+tau own rate   ring set there gives a tau of 1756.8 MeV at rest (-20.2 off); the rule reads 0.66781, off 2/3 by 0.17 %
+               first order only: -20.3 off
+1e5 GeV        ring set there gives a tau of 1756.8 MeV at rest (-20.2 off); the rule reads 0.66781, off 2/3 by 0.17 %
+               first order only: -21.1 off
+voxel 1e-31 m  ring set there gives a tau of 1756.8 MeV at rest (-20.2 off); the rule reads 0.66781, off 2/3 by 0.17 %
+               first order only: -23.1 off

@@ -1,0 +1,14 @@
+S 0.5 step 0.75 least weight at rest 1.01343 by hand 2/(3t) 0.8889 k x seam (this zone) 0.492 | wave length in voxels 5.69
+S 0.5 step 1.5 least weight at rest 0.43416 by hand 2/(3t) 0.4444 k x seam (this zone) 0.907 | wave length in voxels 3.09
+S 0.5 step 3.0 least weight at rest 0.21987 by hand 2/(3t) 0.2222 k x seam (this zone) 0.328 | wave length in voxels 8.53
+S 0.5 step 7.5 least weight at rest 0.08872 by hand 2/(3t) 0.0889 k x seam (this zone) 0.133 | wave length in voxels 21.03
+S 0.5 step 22.5 least weight at rest 0.02962 by hand 2/(3t) 0.0296 k x seam (this zone) 0.044 | wave length in voxels 63.00
+S 0.5 step 75.0 least weight at rest 0.00889 by hand 2/(3t) 0.0089 k x seam (this zone) 0.013 | wave length in voxels 209.92
+S 1.0 step 0.75 least weight at rest 0.94949 by hand 2/(3t) 0.8889 k x seam (this zone) 1.571 | wave length in voxels 1.78
+S 1.0 step 1.5 least weight at rest 0.42492 by hand 2/(3t) 0.4444 k x seam (this zone) 0.486 | wave length in voxels 5.76
+S 1.0 step 3.0 least weight at rest 0.21956 by hand 2/(3t) 0.2222 k x seam (this zone) 0.327 | wave length in voxels 8.55
+S 1.0 step 7.5 least weight at rest 0.08871 by hand 2/(3t) 0.0889 k x seam (this zone) 0.133 | wave length in voxels 21.05
+S 1.0 step 22.5 least weight at rest 0.02962 by hand 2/(3t) 0.0296 k x seam (this zone) 0.044 | wave length in voxels 62.97
+S 1.0 step 75.0 least weight at rest 0.00889 by hand 2/(3t) 0.0089 k x seam (this zone) 0.013 | wave length in voxels 209.89
+S 1.5 step 0.75 least weight at rest 0.76708 by hand 2/(3t) 0.8889 k x seam (this zone) 1.581 | wave length in voxels 1.77
+S 1.5 step 7.5 least weight at rest 0.08871 by hand 2/(3t) 0.0889 k x seam (this zone) 0.133 | wave length in voxels 21.02

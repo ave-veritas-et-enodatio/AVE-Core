@@ -1,0 +1,25 @@
+== where our line sits
+1/(2 alpha) = 68.5180 ; h/e^2 = 25812.807 ohm ; light's line 2 alpha h/e^2 = 376.730 ohm
+electric strength x pole strength = 0.0073 x 34.2590 = 0.250000
+== own-dual points of one line, angle allowed: turns of whole numbers with |trace|<2
+  242 such swaps with entries up to 25: largest 1/(2 alpha) at an own-dual point = 1.000000, so alpha is at least 0.500
+== several lines locked together, each its own dual (25,813 ohm each)
+  known loads: 4.55 channels up to the Z, then 0.672 per factor of ten in size
+  voxel 3.5e-29 m: line's own count 56.71
+  voxel 1e-30 m: line's own count 55.68
+  voxel 1e-31 m: line's own count 55.01
+  voxel 1e-32 m: line's own count 54.33
+  voxel 1e-33 m: line's own count 53.66
+  voxel 1.62e-35 m: line's own count 52.46
+  one whole step of the count moves the voxel's size by a factor 31
+  one own-dual line alone would need 67.5 channels of load outside; known loads give 11.9 to 16.3, so 51.2 to 55.6 are missing
+== ledger at d = 1e-31 m
+  hbar c/d = 3.162e+05 J ; one charge unit's own field 0.8688 alpha hbar c/d = 2004 J ; one pole at rest 29.8 hbar c/d = 9.42e+06 J = 2.62 kWh = 5.88e+16 GeV
+  ratio pole/charge = 4700 = (1/(2 alpha))^2 = 4695
+== left-over step of each particle round a whole pole h/e, in degrees
+  neutrino     0.0
+  electron     0.0
+  up         240.0
+  down       240.0
+== star-delta with switches: root of p^3-3p+1 = [0.347296] ; 2 sin(pi/18) = 0.347296
+== hand limit: 2 x 1.0e-16 x Planck length = 3.23e-51 m ; at 1e-31 m: 3.2e-20

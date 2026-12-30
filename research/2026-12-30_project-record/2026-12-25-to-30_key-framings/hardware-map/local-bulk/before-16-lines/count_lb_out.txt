@@ -1,0 +1,26 @@
+comes out by itself on the map, but not emergent here: []
+emergent here, by the old mark: Counter({'in': 8, 'itself': 6, 'hand': 1})
+"put in" on the map, and where it comes from here: Counter({'fundamental': 18, 'half': 13, 'emergent': 8})
+
+kind      fundamental        half    emergent        open       fails |       part       bulk       edge      whole everywhere
+smooth              7           4           2           0           0 |          0          0          0          1         12
+ours                5           5           2           0           1 |          5          7          0          1          0
+rows                4           3           3           3           0 |          3          6          0          1          0
+flashes             0           2           1          10           0 |          1          2          0          0          0
+readings            5           2           0           6           0 |          4          2          0          1          0
+links               2           2           4           4           1 |          0          4          4          1          0
+strings             2           5           3           3           0 |          6          0          0          1          3
+
+ 1 everywhere, emergent | part, fundamental | part, fundamental | part, half | open | edge, emergent | everywhere, emergent
+ 2 everywhere, fundamental | bulk, emergent | bulk, emergent | open | open | bulk, emergent | part, emergent
+ 3 everywhere, fundamental | bulk, half | bulk, half | bulk, emergent | open | edge, fundamental | everywhere, fundamental
+ 4 everywhere, fundamental | part, fundamental | part, fundamental | open | part, fundamental | bulk, emergent | everywhere, half
+ 5 everywhere, half | part, half | bulk, emergent | open | part, half | edge, half | part, half
+ 6 everywhere, half | bulk, half | open | bulk, half | bulk, half | bulk, fails | open
+ 7 everywhere, half | bulk, half | bulk, half | open | part, fundamental | edge, half | open
+ 8 everywhere, emergent | bulk, emergent | bulk, emergent | open | open | open | open
+ 9 everywhere, fundamental | bulk, fundamental | open | open | bulk, fundamental | bulk, emergent | part, emergent
+10 whole, fundamental | whole, fundamental | whole, fundamental | open | whole, fundamental | whole, fundamental | whole, fundamental
+11 everywhere, fundamental | part, fails | open | open | open | open | part, half
+12 everywhere, half | bulk, half | bulk, half | open | open | open | part, half
+13 everywhere, fundamental | part, fundamental | part, fundamental | open | part, fundamental | open | part, half

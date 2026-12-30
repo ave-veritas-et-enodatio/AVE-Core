@@ -1,0 +1,18 @@
+pieces [2.0, 6.0, 22.0, 89.5, 390.0] classes 81 0.6
+kelvin step 1.5 kinds 1 price 5.0 loose 0.5 rule -1 | level -0.6015 -0.7141 -0.7279 -0.7471 -0.7516 | lone 0.2029 0.4675 0.5181 0.5697 0.5728 | overlap 0.94 slip 0 4s
+kelvin step 1.5 kinds 1 price 4.5 loose 0.5 rule -1 | level -0.6491 -0.7774 -0.7932 -0.8163 -0.8215 | lone -0.2018 0.1184 0.1876 0.2525 0.2490 | overlap 0.93 slip 0 5s
+kelvin step 1.5 kinds 1 price 4.0 loose 0.6 rule -1 | level -0.6703 -0.8399 -0.8681 -0.8955 -0.9030 | lone -0.6594 -0.2467 -0.1274 -0.0394 -0.0457 | overlap 0.92 slip 0 7s
+kelvin step 1.5 kinds 1 price 3.5 loose 0.6 rule -1 | level -0.7296 -0.9256 -0.9581 -0.9908 -0.9987 | lone -1.0408 -0.5419 -0.3861 -0.2772 -0.3146 | overlap 0.90 slip 0 6s
+pieces [2.0, 6.0, 22.0, 89.5, 390.0] classes 81 0.7
+kelvin step 2.0 kinds 1 price 7.0 loose 0.4 rule -1 | level -0.4808 -0.5636 -0.5778 -0.5960 -0.6018 | lone -0.0385 0.2011 0.2613 0.3128 0.3185 | overlap 0.96 slip 0 5s
+kelvin step 2.0 kinds 1 price 6.5 loose 0.4 rule -1 | level -0.5110 -0.6053 -0.6227 -0.6444 -0.6518 | lone -0.4780 -0.1934 -0.1130 -0.0495 -0.0518 | overlap 0.95 slip 0 5s
+kelvin step 2.0 kinds 1 price 6.0 loose 0.5 rule -1 | level -0.5242 -0.6450 -0.6724 -0.6991 -0.7095 | lone -0.9517 -0.6040 -0.4816 -0.3962 -0.4028 | overlap 0.95 slip 0 5s
+pieces [2.0, 6.0, 22.0, 91.0, 408.0] classes 36 0.2
+diamond step 1.5 kinds 1 price 5.0 loose 0.5 rule -1 | level -0.6015 -0.7141 -0.7279 -0.7282 -0.7278 | lone 0.2029 0.4675 0.5182 0.5119 0.4965 | overlap 0.94 slip 0 2s
+diamond step 1.5 kinds 1 price 4.5 loose 0.5 rule -1 | level -0.6491 -0.7774 -0.7932 -0.7931 -0.7924 | lone -0.2018 0.1184 0.1878 0.1815 0.1568 | overlap 0.93 slip 0 2s
+diamond step 1.5 kinds 1 price 4.0 loose 0.6 rule -1 | level -0.6703 -0.8399 -0.8681 -0.8690 -0.8677 | lone -0.6594 -0.2467 -0.1273 -0.1203 -0.1547 | overlap 0.92 slip 0 2s
+diamond step 1.5 kinds 1 price 3.5 loose 0.6 rule -1 | level -0.7296 -0.9256 -0.9581 -0.9577 -0.9552 | lone -1.0408 -0.5419 -0.3859 -0.3779 -0.4454 | overlap 0.90 slip 0 2s
+pieces [2.0, 6.0, 22.0, 91.0, 408.0] classes 36 0.2
+diamond step 2.0 kinds 1 price 7.0 loose 0.4 rule -1 | level -0.4808 -0.5636 -0.5778 -0.5799 -0.5800 | lone -0.0385 0.2011 0.2613 0.2642 0.2474 | overlap 0.96 slip 0 2s
+diamond step 2.0 kinds 1 price 6.5 loose 0.4 rule -1 | level -0.5110 -0.6053 -0.6227 -0.6253 -0.6253 | lone -0.4780 -0.1933 -0.1130 -0.1073 -0.1368 | overlap 0.95 slip 0 2s
+diamond step 2.0 kinds 1 price 6.0 loose 0.5 rule -1 | level -0.5242 -0.6450 -0.6724 -0.6777 -0.6782 | lone -0.9517 -0.6040 -0.4816 -0.4607 -0.5015 | overlap 0.95 slip 0 2s

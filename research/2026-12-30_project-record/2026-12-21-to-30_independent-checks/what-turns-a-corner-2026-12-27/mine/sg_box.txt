@@ -1,0 +1,1 @@
+box exclude -1.57188, no turn lowest seen -0.83130 {'-0.8313 -> -1.5719 (not all at right angles, 1.00)': 4, '-0.8313 -> -1.4244 (not all at right angles, 1.00)': 3, '-0.8313 -> -1.3976 (not all at right angles, 1.00)': 1}

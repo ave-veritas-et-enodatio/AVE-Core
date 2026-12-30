@@ -1,0 +1,28 @@
+number   verdict    follows from                     worked out       measured       off  moved by
+weight   calibrate                                  6.63352e-26    6.63352e-26    0.000%  weight
+warmth   calibrate                                          300            300    0.000%  warmth
+push     calibrate                                       101325         101325    0.000%  warmth, count
+sticky   calibrate                                  2.28352e-05      2.283e-05    0.023%  weight, size, warmth
+heat     follows    weight, sticky                    0.0179838        0.01761    2.123%  weight, size, warmth
+hot      follows    warmth, sticky                  2.94802e-05      3.403e-05  -13.370%  weight, size
+sound    follows    weight, warmth                      322.593        322.616   -0.007%  weight, warmth
+prandtl  calculate                                     0.660697       0.674568   -2.056%  
+ratio    calculate                                      1.66667        1.66667   -0.000%  
+verdicts as expected: True
+T1   pass     every field filled in
+T2   pass     meter, second, kilogram and coulomb changed: largest slip 3.3e-16
+T3   not run  no net to draw on the bench, the drawing is words
+T4   pass     misses, as it should: heat, hot, prandtl
+T5   pass     brute force over 512 sets: in 478 of them others follow; rank says 4 independent of 9; 217 sets checked both ways
+T6   pass     the calibrated numbers come back from their settings
+T7   not run  all its numbers are measured
+T8   not run  real materials are not on the map
+T9   not run  light is not what this material is made of
+T10  pass     in: the warmth it was filled with. Pays: the flow pays for the heat
+T11  not run  no marks for it
+T12  pass     calculated: prandtl, ratio, each from counts or angles
+T13  not run  run from build.py
+hard balls against one direct reading of the heat conduction: +2.1 percent, +- 0.6
+size set at 300 K, then  500 K: stickiness 29.48 worked out, 34.03 best calculated (uPa s), off -13 percent; the size that would fit there: 3.36e-10 m
+size set at 300 K, then 1000 K: stickiness 41.69 worked out, 55.59 best calculated (uPa s), off -25 percent; the size that would fit there: 3.12e-10 m
+ten times thinner: stickiness 2.284e-05 and 2.284e-05 Pa s, free path 7.08e-08 and 7.08e-07 m

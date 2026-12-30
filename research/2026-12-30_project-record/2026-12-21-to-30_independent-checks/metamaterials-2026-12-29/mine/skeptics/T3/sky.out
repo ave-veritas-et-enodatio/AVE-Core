@@ -1,0 +1,33 @@
+H 2.194e-18
+first order: |int kappa exp(i alpha t^2) dt|^2 = pi kappa^2/alpha = pi w d^2/(4H)
+visible n 8.09e-18 d 8.54e-26, time on resonance 1/sqrt(Hw) = 12.1 s, sqrt(pi/(Hw)) = 21.5 s
+1 GeV n 1.45e-56 d 1.63e-49, time on resonance 5.5e-04 s = 164 km
+only 12 light-seconds pumped, d=8.5e-26: sky 1.9e-25 W/m2/sr against 7.1e-09 left over: share 2.7e-17. Swing allowed then 1.7e-17
+line width dw/w = 2.7e-17
+half beat at 0.400 um, seen at 0.9 um: made at z=1.25, 8.8 billion years ago, H then 2.05 times today's, d by 1.43
+half beat at 0.608 um, seen at 0.9 um: made at z=0.48, 5.0 billion years ago, H then 1.30 times today's, d by 1.14
+
+Q2: the parts' own beat
+age 4.35e+17 s; with thinning as (1+z)^4, a steady pump counts for 9.74e+16 s
+Fermi isotropic 0.1 to 820 GeV: 2.80e-06 GeV/cm2/s/sr = 1.18e-06 eV/cm3 = 1.88e-19 J/m3
+pump at 2c/s, light at c/s light 1.97e+24 eV, power 7.54e+136 d^2 W/m3
+   all light 60 nW                                  u=2.5e-15 J/m3: d under 2.8e-85 (age) to 5.9e-85 (thinned)
+   all of Fermi's isotropic                         u=1.9e-19 J/m3: d under 2.4e-87 (age) to 5.1e-87 (thinned)
+   30 percent lands there                           u=6.3e-19 J/m3: d under 4.4e-87 (age) to 9.2e-87 (thinned)
+   what sources leave, 8e-8 eV/cm3 (memory)         u=1.3e-20 J/m3: d under 6.4e-88 (age) to 1.3e-87 (thinned)
+   no shower of 2e24 eV in 1e5 km2 sr yr (by head)  u=1.3e-20 J/m3: d under 6.2e-88 (age) to 1.3e-87 (thinned)
+   any radiation, 5 percent of the critical density u=3.9e-11 J/m3: d under 3.4e-83 (age) to 7.3e-83 (thinned)
+pump at c/s, light at c/2s light 9.87e+23 eV, power 2.36e+135 d^2 W/m3
+   all light 60 nW                                  u=2.5e-15 J/m3: d under 1.6e-84 (age) to 3.3e-84 (thinned)
+   all of Fermi's isotropic                         u=1.9e-19 J/m3: d under 1.4e-86 (age) to 2.9e-86 (thinned)
+   30 percent lands there                           u=6.3e-19 J/m3: d under 2.5e-86 (age) to 5.2e-86 (thinned)
+   what sources leave, 8e-8 eV/cm3 (memory)         u=1.3e-20 J/m3: d under 3.6e-87 (age) to 7.6e-87 (thinned)
+   no shower of 2e24 eV in 1e5 km2 sr yr (by head)  u=1.3e-20 J/m3: d under 3.5e-87 (age) to 7.4e-87 (thinned)
+   any radiation, 5 percent of the critical density u=3.9e-11 J/m3: d under 1.9e-82 (age) to 4.1e-82 (thinned)
+on the oldest light: sqrt(s)=7.1e+10 eV; two-pair production 6.5e-34 m2 x 4.11e8 /m3: free path 3.7e+24 m = 121 Mpc
+  electron 1e+24 eV in 1e-09 G: synchrotron light 6.5e+19 eV, loss length 3.9e+00 pc
+  electron 1e+24 eV in 1e-12 G: synchrotron light 6.5e+16 eV, loss length 3.9e+06 pc
+  electron 1e+24 eV in 1e-15 G: synchrotron light 6.5e+13 eV, loss length 3.9e+12 pc
+  on rows, beat 1.0 c/s along a row: phase pace 0.9549 c
+  on rows, beat 0.5 c/s along a row: phase pace 0.9894 c
+energy a background quantum needs to turn it into a pair if it's slower by 1 percent: 1e+22 eV

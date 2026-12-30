@@ -1,0 +1,20 @@
+matrix equals its own mirror (must be 0): 4.4e-16
+four ports alike: gap at the three X places: ['4.9e-16', '4.9e-16', '5.0e-16']
+places with gap under 0.02 on a grid of 41^3: 18 all of the sorts [[0.0, 0.0, 1.0], [0.0, 1.0, 1.0]] = the three X places and their repeats
+lam=0.125: pace of copy x along x 1.0000, along y 0.5000, along z 0.5000, along (1,1,1) 0.7071
+lam=0.250: pace of copy x along x 1.0000, along y 1.0000, along z 1.0000, along (1,1,1) 1.0000
+lam=0.500: pace of copy x along x 1.0000, along y 2.0000, along z 2.0000, along (1,1,1) 1.7321
+weights when the ports differ a little (1+d1..1+d4), half the gap against sum of d_p*sign:
+  d=(0.001, 0, 0, 0) -> weights ['1.0000e-03', '1.0000e-03', '1.0000e-03'], rule ['1.0000e-03', '1.0000e-03', '1.0000e-03']
+  d=(0.001, -0.001, 0, 0) -> weights ['2.4650e-16', '2.0000e-03', '2.0000e-03'], rule ['0.0000e+00', '2.0000e-03', '2.0000e-03']
+  d=(0.004, 0.001, -0.002, -0.003) -> weights ['1.0000e-02', '4.0000e-03', '2.0000e-03'], rule ['1.0000e-02', '4.0000e-03', '2.0000e-03']
+ports for electron, muon, tau (scale 1e-6 a unit): d= ['9.212e-04', '-9.207e-04', '-8.178e-04', '8.173e-04']  sum 2.2e-19  weights ['1.0000e-06', '2.0677e-04', '3.4770e-03']
+  only z-weight 1e-3 of the hop: change of copy x's pace-squared matrix (units a^2 t^2/16... raw), xy 2.50e-04 xz -3.39e-16 yz -6.78e-17 diag ['1.1e-16', '6.2e-08', '0.0e+00']
+  only z-weight 1e-3 of the hop: change of copy y's pace-squared matrix (units a^2 t^2/16... raw), xy 2.50e-04 xz 0.00e+00 yz -2.03e-16 diag ['6.2e-08', '1.1e-16', '5.6e-16']
+  only z-weight 1e-3 of the hop: change of copy z's pace-squared matrix (units a^2 t^2/16... raw), xy -2.50e-04 xz -4.40e-16 yz -2.03e-16 diag ['-6.2e-08', '-6.2e-08', '-6.2e-08']
+  pace squared itself: ['1.0000', '1.0000', '1.0000']
+hop 8.54e+23 eV
+  electron: pace differs between two diagonals by 1.5e-19
+  muon: pace differs between two diagonals by 3.1e-17
+  tau: pace differs between two diagonals by 5.2e-16
+best case, light skewed like the other two copies: the electron's own weight still leaves 3.0e-19, limit about 1e-21, so parts under 3e-34 m

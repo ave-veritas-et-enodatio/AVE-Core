@@ -1,0 +1,21 @@
+law: growth^3 = (R/r1)^2 kap1 kap2 / (2 pi^3 x 0.0995 x W^2), so growth = 2.164 / W^(2/3) in c/R
+   W=    100: solved 0.08446 at beat 0.00, law 0.10043, ratio 0.841
+   W=    300: solved 0.03227 at beat 0.00, law 0.04828, ratio 0.668
+   W=   1000: solved 0.01890 at beat 0.00, law 0.02164, ratio 0.873
+   W=   3000: solved 0.00935 at beat 0.00, law 0.01040, ratio 0.899
+   W=  10000: solved 0.00442 at beat 0.00, law 0.00466, ratio 0.948
+   W=  30000: solved 0.00217 at beat 0.00, law 0.00224, ratio 0.967
+   W= 100000: solved 0.00099 at beat 0.00, law 0.00100, ratio 0.983
+REAL HOLES, parts 1e-31 m
+          1 suns: edge 2.95e+03 m, 3.0e+34 parts, growth 2.26e-23 c/R, 2.7 times more in 1.4e+10 years (perfectly round and centered on the rows: 3.8e+09)
+          3 suns: edge 8.86e+03 m, 8.9e+34 parts, growth 1.09e-23 c/R, 2.7 times more in 8.6e+10 years (perfectly round and centered on the rows: 2.4e+10)
+         10 suns: edge 2.95e+04 m, 3.0e+35 parts, growth 4.88e-24 c/R, 2.7 times more in 6.4e+11 years (perfectly round and centered on the rows: 1.8e+11)
+       67.9 suns: edge 2.01e+05 m, 2.0e+36 parts, growth 1.36e-24 c/R, 2.7 times more in 1.6e+13 years (perfectly round and centered on the rows: 4.3e+12)
+    4.3e+06 suns: edge 1.27e+10 m, 1.3e+41 parts, growth 8.56e-28 c/R, 2.7 times more in 1.6e+21 years (perfectly round and centered on the rows: 4.3e+20)
+    6.5e+09 suns: edge 1.92e+13 m, 1.9e+44 parts, growth 6.50e-30 c/R, 2.7 times more in 3.1e+26 years (perfectly round and centered on the rows: 8.6e+25)
+   68 suns, parts 1.6e-35 m: 5.3e+15 years
+   68 suns, parts 1.0e-31 m: 1.6e+13 years
+   68 suns, parts 3.5e-29 m: 3.1e+11 years
+   68 suns, parts 1.4e-22 m: 1.2e+07 years
+   68 suns: quiet for the age of the universe needs growth under 1.5e-21 c/R; from 0.12 at 100 parts it has to fall at least as W^(-0.58)
+   the inner edge: time is in proportion to r1/R (kap1 = 1/r1): age of the universe reached at r1/R = 1.8e-04, that is 36 m

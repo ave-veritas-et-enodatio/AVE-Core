@@ -1,0 +1,46 @@
+id	now	proposed	into	leans_on	for	short name	why	source
+.3529	Put in	Put in			any	Only differences count	The row on charge falls without it	scorecard
+.3587	Put in	Put in			any	A full turn of the phase is no turn	Charge comes whole because of it	scorecard, framings 17 and 18
+.4806	Put in	Put in			any	One top speed for everything	Six rows fall without it. Takes in the line on gravity's waves	scorecard, line 3 of the spec
+.10255	Put in	Put in			any	In is stored plus out, and nothing turns into heat	Line 1 of the spec. Takes in the line on energy	line 1 of the spec
+.5722	Put in	Put in			any	Planck's constant ties energy to rate, and charge to phase	Charge comes whole because of it	framing 18
+.4866	Put in	Put in			any	The steady bias of 174 GeV	The row on the weak force needs it. Its size stands on the parameter list as well	scorecard
+.8953	Put in	Put in			any	Only the same count on all three phases can be alone	The row on color needs it. It would follow once color has a line of its own (computed, not proven)	scorecard, line 12 of the spec
+.14500	Put in	Put in			any	The weak force grips only the left half	The row on the weak force needs it	scorecard
+.48404	Put in	Put in			any	One pace runs everything at a place	The row on gravity needs it. The tracker marks it as needing voxels, because its words are about walls and seams. The rule behind it is for any vacuum	scorecard, framing 80
+.54245	Put in	Put in			any	Gravity reads only changes	The row on the vacuum's noise needs it. Takes in dark energy's level as its one number	scorecard, framings 5 and 91
+.3099	Put in	Put in			any	Only the whole has a state. States add up like waves, and the odds go by the square	The rows on links and on weight and speed need it. Takes in that states add up like waves and that the odds go by the square, because the 85 in 100 of the row on links needs both. The tracker marks it as needing voxels, but any vacuum needs it	scorecard, framings 10 and 89
+.3011	Put in	Put in			light	One potential all through a voxel	The row on light needs it	framings 38, 40 and 51
+.4544	Put in	Put in			light	Three voxels at a seam, four at a corner	Four rows fall without it	framings 32 and 34
+.3641	Put in	Put in			light	The wall is the capacitor, area over gap	The row on light needs it. Still waits for Grant's yes (framing 14)	framings 29 and 32
+.10571	Put in	Put in			light	A wall is as thick as one fixed share of the way	The row on light needs it, for how thick a wall is. In the case that we use the share is the whole way. Square walls are noted under it, as one of two ways to an even pace. The other one is that nothing favors a direction, and that was worked for long waves only	framing 38, check of test 17
+.4002	Put in	Put in			light	The coil sits around a seam, sized by its triangle over the seam's length	The row on light needs it. With all coils alike light's speed would differ by direction, by some 6 to 13 percent on foams of 40 and 80 voxels (small sum by the independent check, run again here)	framings 32 and 70
+.41253	Put in	Put in			electron	Grant's flip rule at each corner	Three rows fall without it	framings 34 and 78
+.41590	Put in	Put in			electron	Half units fit at a corner only in twos	The rows on never sharing and on spin need it	framing 34
+.41934	Put in	Put in			electron	An electron's charge and its turning are one thing	The rows on never sharing and on spin need it	framing 34
+.42501	Put in	Put in			electron	A step and a pair leave the same footprint	The rows on never sharing and on spin need it. It may follow from only in twos and from charge and turning being one thing, but nobody has worked that	framing 34
+.38382	Put in	Put in			electron	Nothing outruns light, down to waves about as short as a voxel	The row on spin names it. It caps how strongly an electron steps	scorecard, framing 34
+.60474	Put in	Put in			electron	The two halves are kept apart at every voxel	The row on weight and speed needs it	scorecard, framing 89
+.75776	Put in	Put in			electron	A port hands an electron and a positron on straight and alike	The row on never sharing needs it	scorecard, framing 78
+.57929	Put in	Put in			electron	Each seam pulls as strongly as its triangle	The row on weight and speed needs it, for corners that are uneven	scorecard, framing 89
+.24807	Put in	Put in			hold	One favorite size	Something has to hold a voxel's size while it flows	framings 73, 74 and 86
+.5394	Put in	Put in			hold	Space grows by new voxels	Dark energy's level stays put because of it. Grant's working assumption. It may follow from one favorite size, but nobody has worked that	framings 5 and 14
+.21750	Put in	Put in			hold	As many voxels go out of a place as come in	The row on gravity needs it	scorecard, framing 73
+.9448	Put in	Put in			hold	Voxels last, and flow like a quiet liquid	The rows on gravity and on weight and speed need it	scorecard, framings 68 and 89
+.61447	Put in	Put in			hold	A moving voxel hands its light on	If light stayed where it was, its top speed would double	framing 75
+.26485	Put in	Put in			hold	A voxel's walls carry light and very little else	A foam flows only that way, so it may be one demand with the quiet liquid. Nobody has worked that. Still waits for Grant's yes (asked at 18:52 on December 25)	scorecard, framing 75
+.67274	Put in	Put in			hold	A very short seam acts like a wire	Without it every swap of neighbors would jolt the flicker by 5,500 to 9,500 J for each kind of particle, at the widest voxel	framing 78, checked at 07:02 on December 27
+.4750	Put in	Form out, number in		.3529 .5722 n:alpha	number	One charge loads light's line by 1/137	That a charge loads the line at all follows from two others: only differences count, and charge is tied to phase. How much is a number, and it's one of the 27	parameter list
+.5302	Put in	Form out, number in		.5394 .24807 .54245 n:dark	number	5 x 10^-10 J in each cubic meter, also while space grows	The tracker says why the level never moves: new voxels all come in at one size. How high it is is a number, one of the 27, and the line on gravity's zero names it a second time	tracker, parameter list
+.46329	Put in	Form out, number in		.41590 n:footprint	number	Two more half units cost a corner next to nothing	That a corner can take two more half units follows from only in twos. What they cost follows from nothing. It's a number that is owed, one of the nine, with a ceiling, next to nothing, and the row on half spin rests on that ceiling	tracker, parameter list
+.3763	Put in	Comes out		.3529 .5722		An electron crosses a wall by matching its phase	It follows from two others: only differences count, and charge is tied to phase. Both blind readers dropped it for that	check of the count, P4
+.5661	Put in	Said twice	.10255			Energy in is energy stored plus energy out	Line 1 of the spec has the two as one, and both blind readers call them nearly the same	line 1 of the spec, check of the count, P4
+.17881	Put in	Said twice	.4806			Gravity's waves keep pace with light	One top speed is for everything, and line 3 of the spec counts gravity's waves in. The datasheet's own sort says that it follows	line 3 of the spec
+.3713	Put in	Not in use yet				Neighbors prefer to be opposite	One of two ways to keep an electron's halves apart. What we use is that they are kept apart, by whatever does it. It wants a pattern that lasts, and a foam that flows has none	framings 37, 62 and 75
+.23685	Put in	Not in use yet				Every voxel has the same number of waves at a port	The other way to do the same. It brings 28 kinds of waves, too many for a foam that flows. Whether it rests is a question that waits for Grant	framings 72 and 75, first tab
+.48050	Put in	Not in use yet				If a gap is a thing of its own, a stiff push holds it open	We use the other case, a gap that is the whole way between two voxels	framings 86 and 91
+.29852	Put in	Not in use yet				A voxel carries a full set of electron-like waves	It goes against walls that carry light and very little else, and that's the one we use. It also counts against the picture, because a voxel shrinks under it (framing 74)	framings 74 and 75
+.58379	Put in	Not in use yet				Every wall turns a wave by half a turn, the same way round	Only the lead on the weak force uses it, minus voxels wound as mirror images. The unseen twin stays all the same	framing 82
+.58964	Put in	Not in use yet				All ports of a voxel are alike	Only the same lead uses it	framing 82
+.3377	Put in	Not in use yet				Matter ends a second line, counted odd or even	It's for what has spin and no charge, neutrons and neutrinos, and those aren't in the picture yet	framing 34
+.5602	Put in	To the text				Distant matter sets inertia (Mach)	The tracker calls it a guess, and nothing leans on it. Its paragraph under the Machian boundary stays	tracker

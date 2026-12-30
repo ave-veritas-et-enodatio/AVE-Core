@@ -1,0 +1,29 @@
+* M9b-what-stands-behind-a-wall.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* M9b-what-stands-behind-a-wall.asc
+VH hand 0 PWL(0 0 1m 50 20m 50 21m 0)
+Bsp 0 spring I=V(hand)
+Csp spring 0 1
+Bwh 0 wheels I=V(hand)
+Cwh wheels 0 1
+Bturn 0 turns I=V(wheels)
+Cturn turns 0 1
+Bgi 0 gimbals I=V(hand)
+XT gimbals angle TIPS room={free}
+Bst 0 strong I=V(hand)
+Cst strong 0 1
+XGs strong steps GRIP pull={gripped}
+Bwe 0 weak I=0.5*V(hand)
+Cwe weak 0 1
+XGw weak steps2 GRIP pull={gripped}
+.include holds.lib
+.param gripped=0.8                ; amperes: how hard the voxels grip what streams through
+.param free=1                     ; the gimbals tip over after 1.57 x free seconds at 1 V. Light doesn't tell how long
+.options method=gear reltol=1e-6 plotwinsize=0
+.tran 0 5 0 1m uic
+.meas tran at4_spring FIND V(spring) AT=4
+.meas tran at4_wheels FIND V(wheels) AT=4
+.meas tran turned FIND V(turns) AT=4
+.meas tran gone WHEN V(gimbals)=0 FALL=1
+.meas tran caught WHEN V(weak)=0 FALL=1
+.meas tran streamed FIND V(steps) AT=4
+.end

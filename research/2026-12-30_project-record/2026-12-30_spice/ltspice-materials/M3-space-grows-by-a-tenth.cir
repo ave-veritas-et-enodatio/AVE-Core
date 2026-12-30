@@ -1,0 +1,15 @@
+* M3-space-grows-by-a-tenth.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* M3-space-grows-by-a-tenth.asc
+X1 light light_keeps light_paid GROWS by={grow}
+X2 atom atom_keeps atom_paid GROWS by={grow*atoms_follow}
+.include medium.lib
+.include material-rows.txt
+.param grow=0.1        ; space grows by this share between t = 20 and t = 60
+.tran 0 110 0 5m uic
+.options method=trap reltol=1e-6 plotwinsize=0
+.meas tran la WHEN V(light)=0 RISE=66
+.meas tran lb WHEN V(light)=0 RISE=96
+.meas tran aa WHEN V(atom)=0 RISE=66
+.meas tran ab WHEN V(atom)=0 RISE=96
+.meas tran redder PARAM (ab-aa)/(lb-la)       ; light's beat over the atom's, after the growth
+.end

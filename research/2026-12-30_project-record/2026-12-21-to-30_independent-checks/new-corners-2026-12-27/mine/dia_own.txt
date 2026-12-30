@@ -1,0 +1,4 @@
+corners 128 x 3 eta +1 uniform -1.205228 (gap 0.000) random -1.204785 +- 0.000123 (gap 0.73) one seam turned costs 0.0001
+corners 128 x 3 eta -1 uniform -1.284125 (gap 0.000) random -1.255112 +- 0.000905 (gap 0.79) one seam turned costs 0.1680
+corners 128 x 6 eta +1 uniform -0.646611 (gap 3.000) random -0.646620 +- 0.000001 (gap 3.57) one seam turned costs -0.0001
+corners 128 x 6 eta -1 uniform -0.657146 (gap 3.000) random -0.655603 +- 0.000094 (gap 3.61) one seam turned costs 0.0094

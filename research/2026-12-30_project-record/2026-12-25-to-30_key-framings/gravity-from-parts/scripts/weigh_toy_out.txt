@@ -1,0 +1,8 @@
+ T in beats | kick by the pull, step told against the probe's own spread | beat left: worked out, by hand exp(-(kick/spread)^2/8)
+       0 |   0.00 | 0.986, 0.986
+     0.5 |   0.84 | 0.903, 0.903
+       1 |   1.68 | 0.694, 0.694
+       2 |   3.35 | 0.242, 0.242
+       4 |   6.70 | 0.004, 0.004
+       8 |  13.40 | 0.000, 0.000
+      16 |  26.81 | 0.000, 0.000

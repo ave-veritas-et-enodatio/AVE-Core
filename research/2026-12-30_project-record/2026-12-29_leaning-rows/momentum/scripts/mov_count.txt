@@ -1,0 +1,8 @@
+momentum stencil off by at most 1.6e-02
+W=60 pace 0.00: levels below 0: 252.0 252.0 251.5 mean 251.83  (n=34596, 1s)
+W=60 pace 0.10: levels below 0: 245.5 245.5 245.5 mean 245.50  (n=34596, 2s)
+W=60 pace 0.20: levels below 0: 226.5 226.5 226.5 mean 226.50  (n=34596, 2s)
+momentum stencil off by at most 1.6e-02
+W=120 pace 0.00: levels below 0: 1007.0 1007.0 1007.5 mean 1007.17  (n=138384, 3s)
+W=120 pace 0.10: levels below 0: 981.0 981.0 981.0 mean 981.00  (n=138384, 10s)
+W=120 pace 0.20: levels below 0: 900.0 900.0 900.0 mean 900.00  (n=138384, 10s)

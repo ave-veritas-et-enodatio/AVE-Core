@@ -1,0 +1,7 @@
+3,000 random lattices: weakest cut against shortest step, tree sum against room squared, worst mismatch 6.4e-15
+  cubes                    six conductances [0. 0. 1. 0. 1. 1.]  weakest cut 1.000  trees 1.000  share 0.5235987756  all seven cuts [1. 1. 1. 3. 2. 2. 2.]
+  stacked oranges (fcc)    six conductances [1. 0. 1. 1. 0. 1.]  weakest cut 2.000  trees 4.000  share 0.7404804897  all seven cuts [2. 2. 2. 2. 2. 4. 2.]
+  centered cubes (bcc)     six conductances [1. 1. 1. 1. 1. 1.]  weakest cut 3.000  trees 16.000  share 0.6801747616  all seven cuts [3. 3. 3. 3. 4. 4. 4.]
+  400,000 random circuits: smallest tree sum / cut^3 = 0.544163 (the theorem says never under 1/2)
+PLANE: three conductances in a triangle. All equal: cut 2, trees 3, share (pi/4)*2/sqrt3 = 0.9068996821
+  turn one of the four equal ones of fcc by 1 percent: share falls by [np.float64(-0.373), np.float64(-0.373), np.float64(-0.373), np.float64(-0.373)] percent; close an open one by 1 percent of the rest: [np.float64(-0.496), np.float64(-0.496)]

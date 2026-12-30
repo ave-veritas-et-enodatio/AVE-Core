@@ -1,0 +1,1 @@
+15:02Z: shares.py and shares.txt take the footprint as two halves that cancel. That is not the definition of sections 9PL to 9PO (half-turned about the wall's line). fp_dark.py's quarter and three quarters are right. See CHECK.md, L2.

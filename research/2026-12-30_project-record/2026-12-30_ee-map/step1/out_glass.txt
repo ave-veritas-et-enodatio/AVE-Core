@@ -1,0 +1,14 @@
+1. TWIST ONLY
+  ok     largest difference from light's own law, 1 to 89 degrees, both ways to sway: 2.22045e-16 (wanted 0)
+  dark angle 56.31 degrees, as light has
+2. A SOLID THAT CAN'T BE SQUEEZED, glass denser
+  ok     books, worst angle: 1.11022e-15 (wanted 0)
+  sway in the plane: least share back 0.0210 at 49.2 degrees ; sway across: least 0.0400 at 0.5 degrees. Light: one of the two is dark at 56.3
+3. THE SAME SOLID, glass softer
+  ok     books, worst angle: 1.44329e-15 (wanted 0)
+  sway across: dark at 56.3 degrees, as light's ; sway in the plane: dips 1.5e-03 at 26.8 degrees ; light's other sway never sends back less than 0.040
+  furthest from light's law at 82.1 degrees: 0.449 against 0.613
+  at 45 degrees: 0.0678 against 0.0920
+4. NO OTHER MIX OF DENSITY AND STIFFNESS HELPS: sway across gives (mu1 q1 - mu2 q2)/(mu1 q1 + mu2 q2). That is light's law only for mu2 = mu1 or mu2 = mu1/n^2, the two cases above
+
+3 of 3 checks pass

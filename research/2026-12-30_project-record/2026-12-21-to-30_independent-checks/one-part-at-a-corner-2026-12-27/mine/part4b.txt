@@ -1,0 +1,17 @@
+J 0.15 states 434688 a corner right costs J
+T 0.00 y 0.00 level -5.1015 next +0.0864 share of lit seams 0.500, corners right 1.000 | 21 s
+T 0.05 y 0.00 level -5.0025 next +0.0863 share of lit seams 0.500, corners right 1.000 | 38 s
+T 0.10 y 0.00 level -4.9055 next +0.0862 share of lit seams 0.500, corners right 0.998 | 54 s
+T 0.20 y 0.00 level -4.7188 next +0.0856 share of lit seams 0.500, corners right 0.990 | 70 s
+T 0.40 y 0.00 level -4.3943 next +0.0843 share of lit seams 0.500, corners right 0.897 | 83 s
+T 0.60 y 0.00 level -4.1917 next +0.1539 share of lit seams 0.500, corners right 0.630 | 98 s
+T 0.80 y 0.00 level -4.0760 next +0.2957 share of lit seams 0.500, corners right 0.542 | 112 s
+T 0.00 y 0.05 level -4.9095 next +0.0847 share of lit seams 0.459, corners right 1.000 | 132 s
+T 0.00 y 0.10 level -4.7368 next +0.2246 share of lit seams 0.401, corners right 1.000 | 141 s
+T 0.00 y 0.15 level -4.5910 next +0.2447 share of lit seams 0.327, corners right 1.000 | 154 s
+T 0.10 y 0.05 level -4.7144 next +0.0843 share of lit seams 0.454, corners right 0.997 | 177 s
+T 0.20 y 0.05 level -4.5310 next +0.0824 share of lit seams 0.436, corners right 0.985 | 195 s
+T 0.40 y 0.05 level -4.2458 next +0.0927 share of lit seams 0.256, corners right 0.736 | 219 s
+T 0.10 y 0.10 level -4.5447 next +0.0765 share of lit seams 0.390, corners right 0.994 | 243 s
+T 0.20 y 0.10 level -4.3737 next +0.0704 share of lit seams 0.344, corners right 0.955 | 271 s
+T 0.40 y 0.10 level -4.1670 next +0.1377 share of lit seams 0.158, corners right 0.602 | 294 s

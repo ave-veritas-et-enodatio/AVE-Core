@@ -1,0 +1,4 @@
+walls 7 seams 12
+per level, joules: ['3.995e-03', '3.929e+05', '4.090e+05', '6.076e+05', '7.368e+05', '7.714e+05', '8.190e+05']
+all 3.737e+06, two light levels 8.019e+05, four fast ones 2.935e+06
+20 voxels a wave, lag of the two light levels in percent: [0.10193776 0.10193776]

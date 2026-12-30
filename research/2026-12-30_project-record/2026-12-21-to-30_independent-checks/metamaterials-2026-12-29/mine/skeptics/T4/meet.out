@@ -1,0 +1,16 @@
+share of meetings that lose a whole turn
+  3 waves, cut at None turn: 2.500e-01   4 waves: 3.334e-01   6 waves: 4.501e-01
+  3 waves, cut at 0.5 turn: 1.634e-02   4 waves: 9.541e-02   6 waves: 2.303e-01
+  3 waves, cut at 0.45 turn: 8.282e-04   4 waves: 4.138e-02   6 waves: 1.557e-01
+  3 waves, cut at 0.4 turn: 3.579e-07   4 waves: 8.570e-03   6 waves: 8.323e-02
+  3 waves, cut at 0.35 turn: 8.731e-29   4 waves: 1.987e-04   6 waves: 2.907e-02
+  3 waves, cut at 0.333 turn: 0.000e+00   4 waves: 1.696e-05   6 waves: 1.746e-02
+  3 waves, cut at 0.33 turn: 0.000e+00   4 waves: 9.108e-06   6 waves: 1.556e-02
+  3 waves, cut at 0.25 turn: 0.000e+00   4 waves: 0.000e+00   6 waves: 3.339e-05
+fade of the links |f(r)|/f(0): largest in r..1.5r
+  cut 0.333 [(3, '1.9e-01'), (10, '2.9e-03'), (20, '5.6e-04'), (40, '4.2e-05'), (80, '3.8e-07'), (160, '1.5e-09'), (320, '3.9e-13'), (640, '1.2e-17')]
+  cut 0.25 [(3, '1.0e-01'), (10, '2.3e-02'), (20, '4.0e-03'), (40, '1.3e-04'), (80, '3.0e-06'), (160, '1.8e-08'), (320, '1.7e-11'), (640, '8.6e-16')]
+  slope of ln f per part: [(10, np.float64(-0.165)), (20, np.float64(-0.1293)), (40, np.float64(-0.1174)), (80, np.float64(-0.0694)), (160, np.float64(-0.0515))]
+q=0.05 turn: charge missing at a place, largest |need-have|/max need: 0.98; waves of a charge sitting on ONE place that lie beyond the cut: 33 %
+with charge kept (no cut), share of electron waves a light wave of q turns carries over the edge (whole turn lost): q itself = 0.04583333333333333
+two particles, |[P,V]|/|V|: no cut 0.576, cut 0.45 0.204, cut 0.33 0.005, cut 0.25 turn 4.1e-18

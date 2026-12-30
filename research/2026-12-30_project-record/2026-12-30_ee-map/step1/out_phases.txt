@@ -1,0 +1,60 @@
+1. ONE WIRE, PARTS YOU CAN BUY: coil, capacitor and one ideal transformer of ratio 1 + dx in every cell, closed in a ring
+  lossless and the same both ways: A + A^T = 0.0e+00
+  ok     wavelength 2 pi over 0.0000: beat: 1 (wanted 1)
+  ok     wavelength 2 pi over 0.5236: beat: 1.1348335 (wanted 1.1348335)
+  ok     wavelength 2 pi over 1.0472: beat: 1.4666938 (wanted 1.4666938)
+  ok     wavelength 2 pi over 1.5708: beat: 1.8945817 (wanted 1.8945817)
+  so beat^2 = tie^2 + k^2, once the cells are small; the ratio n = 1 + dx also quickens light by dx/2, which the L and C of the cell take back
+  misses halve with the cell: 0.0174 then 0.0088 at the third tone
+  the four tones at each k are two running right and two running left: it works both ways
+2. POWER TRIANGLE on that wire: V and I of one running wave
+  ok     pace 0.000: power factor: 0 (wanted 0)
+  ok          reactive over apparent = weight over energy: 1 (wanted 1)
+       apparent^2 = real^2 + reactive^2: 1.000000 = 1.000000 ; standing-wave ratio inf ; share running back 0.500
+  ok     pace 0.600: power factor: 0.6 (wanted 0.6)
+  ok          reactive over apparent = weight over energy: 0.8 (wanted 0.8)
+       apparent^2 = real^2 + reactive^2: 1.000000 = 1.000000 ; standing-wave ratio 3 ; share running back 0.200
+  ok     pace 0.900: power factor: 0.9 (wanted 0.9)
+  ok          reactive over apparent = weight over energy: 0.43588989 (wanted 0.43588989)
+       apparent^2 = real^2 + reactive^2: 1.000000 = 1.000000 ; standing-wave ratio 1.595 ; share running back 0.050
+  ok     pace 0.999: power factor: 0.999 (wanted 0.999)
+  ok          reactive over apparent = weight over energy: 0.044710178 (wanted 0.044710178)
+       apparent^2 = real^2 + reactive^2: 1.000000 = 1.000000 ; standing-wave ratio 1.046 ; share running back 0.000
+3. THE WATTS IN TIME: one phase throbs, two balanced phases do not
+  pace 0.0: one phase -0.500 to 0.500, two phases -0.000000 to 0.000000 (steady value = pace)
+  ok      two phases steady: 2.7929048e-16 (wanted 0)
+  ok      one phase swings by: 1 (wanted 1)
+  pace 0.6: one phase -0.200 to 0.800, two phases 0.600000 to 0.600000 (steady value = pace)
+  ok      two phases steady: 5.5511151e-16 (wanted 0)
+  ok      one phase swings by: 0.99999986 (wanted 1)
+4. A VOLTAGE NEEDS THE SECOND PHASE. One real wire has every tone twice, +w and -w, so no voltage can shift them
+  k = 0.75, voltage 0.3: tones [-1.55 -0.95  0.95  1.55]  = +-(1.25 +- 0.3)
+  ok      tones: 5.5511151e-16 (wanted 0)
+  the coupling between the phases is the same gyrator in every cell: antisymmetric, stores nothing, loses nothing
+5. THE PORT IS A MIXER. Light's line sees the joules (charge) and the watts (current) of the electron's line: products of two amplitudes
+  ok     one tone: charge at a point throbs by: 1.4491846e-16 (wanted 0)
+  two tones: the charge throbs at 0.7069, the difference of the two beats is 0.6847, their sum would be 2.9208
+  ok      difference tone only: 0.70685835 (wanted 0.68474165)
+  so light carries the difference: Ritz's rule of 1908, all of the atom's lines are differences of two beats
+6. ELECTRON AND POSITRON TOGETHER beat at the sum, 2 at rest: 1.022 MeV, what light carries off when they meet
+   at rest: joules (charge) steady to 4.4e-16, watts (current) swing from -0.500 to 0.500 at 1.963 rest beats
+  ok      throbs at two rest beats: 1.9634954 (wanted 2)
+7. ALIKE IN THREE DIRECTIONS: the fewest real amounts, every one of them running at light's pace, with a weight
+  ok      four real amounts do it, worst broken rule: 0 (wanted 0)
+   two real amounts give two directions at most: of the 2 x 2 real matrices only two anticommute, square to +1 and are symmetric
+  ok      a full turn gives: -1 (wanted -1)
+  ok      two full turns give: 1 (wanted 1)
+   so the half turn comes along; on the SPICE bench, one direction only, it is put in by hand
+8. HYDROGEN-LIKE ATOMS ON THE RIM OF THE SMITH CHART: innermost electron of charge number Z, angle from the open end = arcsin(Z/137.036)
+   hydrogen  Z =  1: beat 0.999973, angle 0.42 deg, held by 0.0136 keV
+   carbon    Z =  6: beat 0.999041, angle 2.51 deg, held by 0.4900 keV
+   iron      Z = 26: beat 0.981836, angle 10.94 deg, held by 9.2817 keV
+   silver    Z = 47: beat 0.939344, angle 20.06 deg, held by 30.9950 keV
+   gold      Z = 79: beat 0.817104, angle 35.20 deg, held by 93.4599 keV
+   uranium   Z = 92: beat 0.741135, angle 42.17 deg, held by 132.2799 keV
+   uranium with one electron: the plain circuit holds it by 132.2799 keV, measured 0.4602 +- 0.0046 less (arXiv 1910.01373): angle 42.09 deg against 42.17. The calculated rest, nucleus size and light's load, is 0.4638 +- 0.0005
+9. THE SPICE BENCH DRAWS THE SAME CIRCUIT ANOTHER WAY: its lines A and B, tied capacitor to facing coil, ties T +- u
+  ok      largest difference between the two drawings: 2.220446e-16 (wanted 0)
+   so its two windings hide the gyrator: exchanging volts and amperes in one phase is what a gyrator does
+
+24 of 24 checks pass

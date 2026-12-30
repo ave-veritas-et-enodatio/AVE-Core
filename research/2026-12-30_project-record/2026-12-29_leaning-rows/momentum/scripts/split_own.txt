@@ -1,0 +1,13 @@
+1. All three waves on one row, against the lean. Beats add up where 4 v cos(a/4) cos(b/4) cos((a+b)/4) = 1:
+   largest miss of the formula over 20,000 tries: 4.4e-16. Smallest lean, for long waves: 1/4
+2. Dice in all directions, links to nearest neighbors: share of all short waves that can split, and of those near beat nought
+   lean 0.00: 0.00   near beat nought: nan
+   lean 0.20: 0.00   near beat nought: nan
+   lean 0.50: 0.39   near beat nought: nan
+   lean 1.00: 0.64   near beat nought: nan
+   lean 1.05: 0.68   near beat nought: 0.99
+   lean 1.20: 0.71   near beat nought: 1.00
+   lean 1.50: 0.71   near beat nought: 0.99
+3. Rule 3 (short waves outrun light, W = root of the sum of g(k_i)^2, g = k sqrt(1+(k/2.2)^6), links hold the whole turn):
+   beat of a wave minus the beats of its two halves: least 8.3e-10, never below nought (so each can split, whatever the lean: with S(k)=k the lean drops out)
+4. From one wave to the 6.1e+42 it takes to pull on the lean by order one: 99 steps of 2.7 times

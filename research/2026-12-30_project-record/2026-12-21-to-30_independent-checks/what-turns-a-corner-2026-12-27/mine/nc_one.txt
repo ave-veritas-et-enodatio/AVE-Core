@@ -1,0 +1,10 @@
+diamond3 54 corners, plain ring signs -1.21357 a corner; pulls 1.1762
+one new: 1 seams between new ones 0 to old ones 4
+k=0.030 wound level -1.1548 a corner | start +1.6540, end +0.0000, turns 117-118, new-new seams 0.00-0.00, new-old 1.00-1.00 (152) | start +1.6832, end +0.0000, turns 117-118, new-new seams 0.00-0.00, new-old 1.00-1.00 (137)
+k=0.100 wound level -1.0263 a corner | start +1.6216, end +0.0000, turns 111-112, new-new seams 0.00-0.00, new-old 0.99-0.99 (52) | start +1.6487, end +0.0000, turns 111-112, new-new seams 0.00-0.00, new-old 0.99-0.99 (70)
+k=0.200 wound level -0.8628 a corner | start +1.5498, end +0.0000, turns 104-104, new-new seams 0.00-0.00, new-old 0.98-0.98 (31) | start +1.5544, end +0.0000, turns 104-104, new-new seams 0.00-0.00, new-old 0.98-0.98 (37)
+k=0.300 wound level -0.7207 a corner | start +1.4803, end +0.0000, turns 96-96, new-new seams 0.00-0.00, new-old 0.96-0.96 (30) | start +1.4359, end +0.0000, turns 96-96, new-new seams 0.00-0.00, new-old 0.96-0.96 (32)
+k=0.400 wound level -0.5983 a corner | start +1.0155, end +0.1120, turns 0-81, new-new seams 0.00-0.00, new-old 0.00-0.94 (32) | start +1.3148, end +0.0000, turns 88-88, new-new seams 0.00-0.00, new-old 0.93-0.93 (28)
+k=0.500 wound level -0.4941 a corner | start +0.8497, end +0.0397, turns 0-75, new-new seams 0.00-0.00, new-old 0.00-0.90 (24) | start +1.1714, end +0.0000, turns 81-81, new-new seams 0.00-0.00, new-old 0.89-0.89 (23)
+k=0.600 wound level -0.4068 a corner | start +0.0819, end +0.0534, turns 0-0, new-new seams 0.00-0.00, new-old 0.00-0.95 (21) | start +0.0862, end +0.0534, turns 0-0, new-new seams 0.00-0.00, new-old 0.00-0.95 (21)
+k=0.800 wound level -0.2781 a corner | start +-0.1155, end +-0.1888, turns 0-0, new-new seams 0.00-0.00, new-old 0.00-0.94 (21) | start +-0.1179, end +-0.1888, turns 0-0, new-new seams 0.00-0.00, new-old 0.00-0.94 (21)

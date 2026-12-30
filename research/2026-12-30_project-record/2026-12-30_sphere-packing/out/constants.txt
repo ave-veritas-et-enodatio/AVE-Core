@@ -1,0 +1,25 @@
+PACKING SHARES, from the lattice: shortest step, room for each ball, share, touching neighbors
+  plane, hexagons            shortest step squared 2, room squared 3, share 0.9068996821171089, touching 6
+  3, stacked oranges (fcc)   shortest step squared 2, room squared 4, share 0.740480489693061, touching 12
+  4, D4                      shortest step squared 2, room squared 4, share 0.6168502750680849, touching 24
+  5, D5                      shortest step squared 2, room squared 4, share 0.4652576133092586, touching 40
+  6, E6                      shortest step squared 2, room squared 3, share 0.3729475455820649, touching 72
+  7, E7                      shortest step squared 2, room squared 2, share 0.2952978731457126, touching 126
+  8, E8                      shortest step squared 2, room squared 1, share 0.253669507901048, touching 240
+  closed forms: pi/sqrt12 0.9068996821171089  pi/sqrt18 0.740480489693061  pi^2/16 0.6168502750680849  pi^4/384 0.253669507901048
+GOLAY CODE, words by weight: {0: 1, 8: 759, 12: 2576, 16: 759, 24: 1}
+LEECH: basis of 24 steps, room = 68719476736 / 8^12 = 1.0
+   touching neighbors 1104 + 98304 + 97152 = 196560 ; shortest step squared 4 (32/8)
+   share pi^12/12! = 0.001929574309403923 0.001929574309403923
+THREE DIMENSIONS, local against bulk
+  one ball, its own room at least the regular dodecahedron: 5.55029102851551  share 0.7546973993374058
+  four balls touching (regular tetrahedron): 0.7796355700442529
+  bulk: 0.740480489693061
+  tetrahedra round an edge 2pi/acos(1/3) = 5.10429931212 ; five leave a gap of 7.3561032 degrees; walls if they did fit 12/(6-q) = 13.39733257
+WALLS OF A FOAM, wall area / room^(2/3), flat walls
+  truncated octahedron (Kelvin) 5.31473969997  = 3(1+2 sqrt3)/4^(2/3) = 5.31473969997
+  rhombic dodecahedron 5.34539230884 (12 walls of sqrt2/2 each, room 2); wall over the square of the ball inside 16.97056275 = 12 sqrt2
+  cube 6   hexagonal prism, best height 5.71910575798   ball 4.83597586205
+  Kelvin: 14 walls (8 of six corners, 6 of four), corners round a wall 5.1428571
+WIRE OF A NET, (length per repeat)^3 / room per repeat, all links alike
+  three ports (srs) 27/sqrt2 = 19.091883092   four ports (diamond) 12 sqrt3 = 20.7846096908   six ports (cubes) 27

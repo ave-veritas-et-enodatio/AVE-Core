@@ -1,0 +1,16 @@
+table err 8.881784197001252e-15   eigenvalues LS+-LD, both >0 for a passive machine; electron table: common +- w0, one below nought when common=0
+LD/LS 0.01 Q inf | T/cycles 50.00 peak at 1.010 T share back 0.99976 power left 1.006  max back/initial 1.006
+LD/LS 0.01 Q 100000.0 | T/cycles 50.00 peak at 1.010 T share back 0.99976 power left 1.003  max back/initial 1.003
+LD/LS 0.01 Q 1000 | T/cycles 50.00 peak at 1.010 T share back 0.99977 power left 0.7348  max back/initial 0.7444
+LD/LS 0.01 Q 100 | T/cycles 50.00 peak at 1.010 T share back 0.99977 power left 0.04347  max back/initial 0.1077
+LD/LS 0.01 Q 30 | T/cycles 50.00 peak at 1.010 T share back 0.99859 power left 2.854e-05  max back/initial 0.01309
+LD/LS 0.01 Q 10 | T/cycles 50.00 peak at 1.010 T share back 0.98742 power left 2.331e-14  max back/initial 0.001729
+LD/LS 0.0 Q inf | T/cycles 200.00 peak at 1.132 T share back 0.00000 power left 1  max back/initial 3.154e-29
+LD/LS 0.0 Q 100 | T/cycles 200.00 peak at 1.507 T share back 0.00000 power left 6.116e-09  max back/initial 9.937e-08
+LD/LS 0.1 Q inf | T/cycles 4.99 peak at 0.900 T share back 0.97684 power left 1.062  max back/initial 1.037
+LD/LS 0.1 Q 30 | T/cycles 4.99 peak at 1.101 T share back 0.98044 power left 0.3685  max back/initial 0.4468
+LD/LS 0.1 Q 10 | T/cycles 4.99 peak at 1.101 T share back 0.97766 power left 0.04544  max back/initial 0.147
+LD/LS 0.3 Q inf | T/cycles 1.63 peak at 0.915 T share back 0.98170 power left 1.177  max back/initial 1.155
+LD/LS 0.3 Q 30 | T/cycles 1.63 peak at 0.915 T share back 0.98082 power left 0.9367  max back/initial 0.9187
+LD/LS 0.3 Q 10 | T/cycles 1.63 peak at 0.915 T share back 0.96731 power left 0.6036  max back/initial 0.5838
+LD/LS 0.5 Q 10 | T/cycles 0.93 peak at 2.668 T share back 0.70631 power left 0.3006  max back/initial 0.5873

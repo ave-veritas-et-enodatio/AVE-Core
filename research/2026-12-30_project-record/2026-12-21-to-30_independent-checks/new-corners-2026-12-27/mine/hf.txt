@@ -1,0 +1,4 @@
+box all ends cos T 0.25 level -5.799245 right 0.9973
+box all ends cos T 0.45 level -5.428293 right 0.9896
+box all ends cos T 0.55 level -5.251597 right 0.9823
+cost stored a corner at half a pair: 390.9 J; flicker loses a corner 28.4 J

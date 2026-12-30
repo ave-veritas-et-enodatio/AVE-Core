@@ -1,0 +1,91 @@
+[
+{
+"case": "a halo per galaxy, listed",
+"big": 0.348,
+"small": 0.187,
+"small_gal_over_gas": 0.91,
+"big_gal_over_gas": 1.16,
+"weight_small": [
+1.22,
+1.35
+],
+"weight_big": [
+9.7,
+8.3
+],
+"small_within_250": 9.3,
+"big_within_250": 17.8,
+"humps": 0.95
+},
+{
+"case": "a halo per galaxy and gas cloud, listed",
+"big": 0.471,
+"small": 0.279,
+"small_gal_over_gas": 0.74,
+"big_gal_over_gas": 1.03,
+"weight_small": [
+1.79,
+2.41
+],
+"weight_big": [
+13.3,
+12.9
+],
+"small_within_250": 15.1,
+"big_within_250": 25.1
+},
+{
+"case": "a halo per galaxy, listed and the faint tail",
+"big": 0.533,
+"small": 0.257,
+"small_gal_over_gas": 0.85,
+"big_gal_over_gas": 1.18,
+"weight_small": [
+1.66,
+1.94
+],
+"weight_big": [
+15.0,
+12.7
+],
+"small_within_250": 13.7,
+"big_within_250": 27.9,
+"humps": 0.89
+},
+{
+"case": "a halo per galaxy, filled to I = 20",
+"big": 0.509,
+"small": 0.303,
+"small_gal_over_gas": 0.89,
+"big_gal_over_gas": 1.16,
+"weight_small": [
+1.95,
+2.2
+],
+"weight_big": [
+14.4,
+12.4
+],
+"small_within_250": 16.0,
+"big_within_250": 26.8,
+"humps": 0.92
+},
+{
+"case": "a halo per galaxy, filled, and the faint tail",
+"big": 0.801,
+"small": 0.428,
+"small_gal_over_gas": 0.85,
+"big_gal_over_gas": 1.17,
+"weight_small": [
+2.73,
+3.19
+],
+"weight_big": [
+22.9,
+19.5
+],
+"small_within_250": 23.8,
+"big_within_250": 43.1,
+"humps": 0.89
+}
+]

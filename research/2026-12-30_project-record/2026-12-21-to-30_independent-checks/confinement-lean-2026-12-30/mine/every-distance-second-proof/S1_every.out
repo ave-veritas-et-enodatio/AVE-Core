@@ -1,0 +1,9 @@
+'S1.SU_pair_confines_every_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S1.SU3_pair_every_distance_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S1.SU_gap_every_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S1.SU_energy_every_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S1.pair_held_every_distance_if_good_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m32.346s
+user	0m18.730s
+sys	0m1.333s

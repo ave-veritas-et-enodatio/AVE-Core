@@ -1,0 +1,14 @@
+Planck length 1.616e-35 m,  gravity's stiffness c^4/(8 pi G) = 4.82e+42 N
+s = 1.0e-31 m (6187 Planck lengths): noise 3.68e+06 J, film 3.13e+06 to 2.58e+07 J, gravity's stiffness 4.82e+11 J = 1.9e+04 to 1.5e+05 films
+     as a pull along the wall: film 3.1e+68 to 2.6e+69 N/m, gravity's 4.8e+73 N/m
+s = 3.5e-29 m (2165500 Planck lengths): noise 1.05e+04 J, film 8.94e+03 to 7.37e+04 J, gravity's stiffness 1.69e+14 J = 2.3e+09 to 1.9e+10 films
+     as a pull along the wall: film 7.3e+60 to 6.0e+61 N/m, gravity's 1.4e+71 N/m
+k = 0.3: the two are even at 29 to 83 Planck lengths = 4.7e-34 to 1.3e-33 m
+      light's noise there 2.8e+08 to 7.9e+08 J a voxel
+k = 1.0: the two are even at 16 to 45 Planck lengths = 2.5e-34 to 7.3e-34 m
+      light's noise there 5e+08 to 1.4e+09 J a voxel
+k = 3.0: the two are even at 9 to 26 Planck lengths = 1.5e-34 to 4.2e-34 m
+      light's noise there 8.7e+08 to 2.5e+09 J a voxel
+what we quote is 6187 Planck lengths: 137 to 392 times wider than k = 1 gives
+noise at one Planck length 2.3e+10 J
+at 1e-31 m the film's pull would make gravity 1.9e+04 to 1.5e+05 times stronger than it is

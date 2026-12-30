@@ -1,0 +1,15 @@
+   it 0 mu/hop 0.699 ring over mu [-19.702 -19.553 -19.336 -19.056] lvl 0.033 -> bare 10.735
+   it 1 mu/hop 0.699 ring over mu [-19.562 -19.414 -19.199 -18.92 ] lvl 0.000 -> bare 10.735
+alike m 0.0 scale 1.0 | mu 0.699 hop, bare 10.735, E 12.367 (first -0.057 pull 0.665/0.587 own 0.121) X [0.975 0.971] <L2> 4.36 <F> 17.57 F at mean 19.48 | RINGS -19.30 DARK -19.11 (one -18.37 more 0.12 rings -0.01 voxel -0.86) LEAD 0.19
+   it 0 mu/hop 0.420 ring over mu [-23.548 -23.425 -23.235 -22.983] lvl 0.035 -> bare 10.731
+   it 1 mu/hop 0.418 ring over mu [-23.457 -23.48  -23.474 -23.442] lvl 0.000 -> bare 10.731
+alike m 1.0 scale 1.0 | mu 0.418 hop, bare 10.731, E 11.708 (first 0.490 pull 0.011/-0.005 own 0.083) X [0.978 0.974] <L2> 4.86 <F> 14.71 F at mean 16.44 | RINGS -23.44 DARK -21.22 (one -20.50 more 0.17 rings -0.01 voxel -0.87) LEAD 2.22
+   it 0 mu/hop 0.394 ring over mu [-26.322 -26.215 -26.048 -25.825] lvl 0.163 -> bare 10.844
+   it 1 mu/hop 0.395 ring over mu [-25.776 -25.797 -25.793 -25.765] lvl 0.000 -> bare 10.844
+alike m 2.0 scale 1.0 | mu 0.395 hop, bare 10.844, E 11.765 (first 0.382 pull 0.045/0.031 own 0.077) X [0.98  0.977] <L2> 4.99 <F> 12.18 F at mean 13.51 | RINGS -25.77 DARK -22.73 (one -22.18 more 0.21 rings -0.03 voxel -0.73) LEAD 3.04
+   it 0 mu/hop 0.328 ring over mu [-29.981 -29.914 -29.806 -29.657] lvl 0.364 -> bare 11.033
+   it 1 mu/hop 0.331 ring over mu [-28.639 -28.655 -28.653 -28.634] lvl -0.001 -> bare 11.032
+alike m 4.0 scale 1.0 | mu 0.331 hop, bare 11.032, E 11.805 (first 0.262 pull 0.036/0.028 own 0.064) X [0.985 0.982] <L2> 5.32 <F> 9.10 F at mean 9.82 | RINGS -28.65 DARK -24.62 (one -24.37 more 0.26 rings -0.09 voxel -0.42) LEAD 4.03
+   it 0 mu/hop 0.233 ring over mu [-33.788 -33.766 -33.726 -33.668] lvl 0.620 -> bare 11.291
+   it 1 mu/hop 0.239 ring over mu [-31.308 -31.316 -31.317 -31.308] lvl -0.000 -> bare 11.290
+alike m 8.0 scale 1.0 | mu 0.239 hop, bare 11.290, E 11.847 (first 0.142 pull 0.015/0.013 own 0.046) X [0.991 0.99 ] <L2> 5.88 <F> 6.08 F at mean 6.33 | RINGS -31.32 DARK -26.29 (one -26.19 more 0.30 rings -0.27 voxel -0.15) LEAD 5.02

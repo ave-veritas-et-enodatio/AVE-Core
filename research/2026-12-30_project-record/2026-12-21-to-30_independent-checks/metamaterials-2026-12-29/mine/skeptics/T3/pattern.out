@@ -1,0 +1,34 @@
+Q3 matched (z=0), W>cK: growth of the slanted pair w1=w2=W/2 against (aW/4)(cK/W)^2
+  cK/W=0.0: 0.000000, formula 0.000000
+  cK/W=0.3: 0.000450, formula 0.000450
+  cK/W=0.6: 0.001802, formula 0.001800
+  cK/W=0.9: 0.004047, formula 0.004050
+  other shares of the beat at cK/W=0.6 (formula (a/2) sqrt(w1 w2)(1+cos)/2):
+   w1=0.500 angle to K 53 deg: 0.001802, formula 0.001800
+   w1=0.400 angle to K 71 deg: 0.001634, formula 0.001633
+   w1=0.300 angle to K 96 deg: 0.001092, formula 0.001091
+   w1=0.220 angle to K 139 deg: 0.000279, formula 0.000280
+   w1=0.200 angle to K 177 deg: 0.000000, formula 0.000001
+  waves along the line only (one dimension), cK/W=0.6: largest growth 4.4e-16
+  slower patterns, cK/W=2, matched and not: largest growth over 400 dice waves
+   a=0.20 z=0.00: 1.5e-14
+   a=0.00 z=0.20: 1.3e-15
+   a=0.10 z=0.15: 8.9e-16
+
+Q4(i) lean of long waves, pace along minus pace against; formula (z^2-a^2) b/(1-b^2)
+  b=0.25 a=0.05 z=0.00: lean -6.66591e-04 formula -6.66667e-04 | there-and-back along minus across -6.677e-04, a^2/(4(1-b^2)) = 6.667e-04 | across, two polarisations split 1.9e-13
+  b=0.25 a=0.00 z=0.05: lean +6.67035e-04 formula +6.66667e-04 | there-and-back along minus across -6.673e-04, a^2/(4(1-b^2)) = 0.000e+00 | across, two polarisations split 7.6e-13
+  b=0.25 a=0.05 z=0.05: lean +6.43092e-09 formula +0.00000e+00 | there-and-back along minus across -1.335e-03, a^2/(4(1-b^2)) = 6.667e-04 | across, two polarisations split 2.7e-03
+  b=0.25 a=0.05 z=0.03: lean -4.26631e-04 formula -4.26667e-04 | there-and-back along minus across -9.077e-04, a^2/(4(1-b^2)) = 6.667e-04 | across, two polarisations split 1.6e-03
+  b=0.50 a=0.05 z=0.00: lean -1.66609e-03 formula -1.66667e-03 | there-and-back along minus across -8.346e-04, a^2/(4(1-b^2)) = 8.333e-04 | across, two polarisations split 1.9e-12
+  b=0.50 a=0.00 z=0.05: lean +1.66704e-03 formula +1.66667e-03 | there-and-back along minus across -8.344e-04, a^2/(4(1-b^2)) = 0.000e+00 | across, two polarisations split 2.0e-12
+  b=0.50 a=0.05 z=0.05: lean +2.95758e-08 formula +0.00000e+00 | there-and-back along minus across -1.668e-03, a^2/(4(1-b^2)) = 8.333e-04 | across, two polarisations split 3.3e-03
+  b=0.50 a=0.05 z=0.03: lean -1.06612e-03 formula -1.06667e-03 | there-and-back along minus across -1.134e-03, a^2/(4(1-b^2)) = 8.333e-04 | across, two polarisations split 2.0e-03
+  b=-0.50 a=0.05 z=0.00: lean +1.66609e-03 formula +1.66667e-03 | there-and-back along minus across -8.346e-04, a^2/(4(1-b^2)) = 8.333e-04 | across, two polarisations split 4.7e-13
+  b=-0.50 a=0.00 z=0.05: lean -1.66704e-03 formula -1.66667e-03 | there-and-back along minus across -8.344e-04, a^2/(4(1-b^2)) = 0.000e+00 | across, two polarisations split 6.2e-14
+  b=-0.50 a=0.05 z=0.05: lean -2.95745e-08 formula -0.00000e+00 | there-and-back along minus across -1.668e-03, a^2/(4(1-b^2)) = 8.333e-04 | across, two polarisations split 3.3e-03
+  b=-0.50 a=0.05 z=0.03: lean +1.06612e-03 formula +1.06667e-03 | there-and-back along minus across -1.134e-03, a^2/(4(1-b^2)) = 8.333e-04 | across, two polarisations split 2.0e-03
+  b=0.80 a=0.05 z=0.00: lean -5.58157e-03 formula -5.55556e-03 | there-and-back along minus across -1.750e-03, a^2/(4(1-b^2)) = 1.736e-03 | across, two polarisations split 2.3e-12
+  b=0.80 a=0.00 z=0.05: lean +5.54726e-03 formula +5.55556e-03 | there-and-back along minus across -1.741e-03, a^2/(4(1-b^2)) = 0.000e+00 | across, two polarisations split 3.7e-13
+  b=0.80 a=0.05 z=0.05: lean +5.79408e-07 formula +0.00000e+00 | there-and-back along minus across -3.486e-03, a^2/(4(1-b^2)) = 1.736e-03 | across, two polarisations split 7.0e-03
+  b=0.80 a=0.05 z=0.03: lean -3.56762e-03 formula -3.55556e-03 | there-and-back along minus across -2.374e-03, a^2/(4(1-b^2)) = 1.736e-03 | across, two polarisations split 4.2e-03

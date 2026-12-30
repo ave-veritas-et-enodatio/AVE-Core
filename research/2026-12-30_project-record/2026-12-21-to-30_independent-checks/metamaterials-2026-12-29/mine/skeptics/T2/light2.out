@@ -1,0 +1,21 @@
+centre 14 (pace-1)/alpha before light's own shift: [-1.5528 -1.5528 -1.5528]
+centre 22 (pace-1)/alpha before light's own shift: [-1.5536 -1.5536 -1.5536]
+centre 30 (pace-1)/alpha before light's own shift: [-1.6692 -1.6692 -1.6692]
+(pi,0,0) 14 (pace-1)/alpha before light's own shift: [-1.138  -1.3104 -1.3104]
+(pi,0,0) 22 (pace-1)/alpha before light's own shift: [-1.1388 -1.3112 -1.3112]
+(pi,0,0) 30 (pace-1)/alpha before light's own shift: [-1.2544 -1.4268 -1.4268]
+share 0.00 own-across /alpha 0.1724 0.1724  -> 1.258e-03
+share 0.30 own-across /alpha 0.1817 0.1817  -> 1.326e-03
+share 0.50 own-across /alpha 0.1906 0.1906  -> 1.391e-03
+share 0.60 own-across /alpha 0.1958 0.1958  -> 1.429e-03
+share -0.30 own-across /alpha 0.1694 0.1693  -> 1.236e-03
+share -0.50 own-across /alpha 0.1726 0.1725  -> 1.259e-03
+--- running down, light even (copies' skews add to nought): exp(-(4 alpha/3 pi) ln)
+ln=42.8 alpha=1/137 keeps 0.876
+ln=42.8 alpha=1/128 keeps 0.868
+ln=34.6 alpha=1/137 keeps 0.898
+ln=34.6 alpha=1/128 keeps 0.891
+digits at limit 1e-21 18.0
+digits at limit 1e-20 17.0
+digits at limit 1e-17 14.0
+dial b in d=sin k + b sin 2k that cures it: 3.14e-04

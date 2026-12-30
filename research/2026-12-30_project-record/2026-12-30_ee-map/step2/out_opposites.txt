@@ -1,0 +1,44 @@
+READINGS with FLAG 2024 (frozen choice): nuclei 0.97367(32), neutron 0.97453(86), K_to_pi 0.22330(53), ratio 0.23126(50)
+   shares add up to 1, left halves only           chi2  14.1 for 3 free  worst pull 2.5  
+   a. a fourth output                             chi2   7.7 for 2 free  worst pull 1.9  the fourth output takes 0.16 +- 0.06 % (-28 dB)
+   b1. right halves in the strange winding only   chi2   6.4 for 2 free  worst pull 2.5  leak -4.49 +- 1.62 thousandths in amplitude (-47 dB in power)
+   b2. right halves in both windings              chi2   0.9 for 1 free  worst pull 0.9  leak -0.73 +- 0.31 (down) and -4.95 +- 1.63 (strange) thousandths
+READINGS with the PDG's own average: nuclei 0.97367(32), neutron 0.97453(86), K_to_pi 0.22330(53), ratio 0.23108(48)
+   shares add up to 1, left halves only           chi2  13.3 for 3 free  worst pull 2.4  
+   a. a fourth output                             chi2   6.7 for 2 free  worst pull 1.8  the fourth output takes 0.16 +- 0.06 % (-28 dB)
+   b1. right halves in the strange winding only   chi2   6.7 for 2 free  worst pull 2.5  leak -4.07 +- 1.59 thousandths in amplitude (-48 dB in power)
+   b2. right halves in both windings              chi2   0.9 for 1 free  worst pull 0.9  leak -0.75 +- 0.31 (down) and -4.58 +- 1.61 (strange) thousandths
+READINGS with PACS 22 for the kaon-to-pion number: nuclei 0.97367(32), neutron 0.97453(86), K_to_pi 0.22523(118), ratio 0.23126(50)
+   shares add up to 1, left halves only           chi2   3.4 for 3 free  worst pull 1.7  
+   a. a fourth output                             chi2   0.9 for 2 free  worst pull 0.9  the fourth output takes 0.10 +- 0.06 % (-30 dB)
+   b1. right halves in the strange winding only   chi2   3.3 for 2 free  worst pull 1.6  leak 1.20 +- 2.74 thousandths in amplitude (-58 dB in power)
+   b2. right halves in both windings              chi2   0.9 for 1 free  worst pull 0.9  leak -0.51 +- 0.33 (down) and -0.44 +- 2.95 (strange) thousandths
+   a fourth output goes halfway: the sum closes, but the kaon's two readings of the strange share still differ, 0.22517 and 0.22330, 2.6 uncertainties
+  ok    a fourth output leaves the two kaon readings more than 2 uncertainties apart
+   right halves in both windings: chi2 falls by 13.2 for two settings more. By luck once in 748
+  ok    a leak of right halves closes it
+   the muon allows an amplitude of up to 2.9 % (its rate allows 8.2e-4 of right halves), the kaons ask for 0.50 %
+  ok    so the muon doesn't shut this door
+   or one number gives: the kaon-to-pion number 0.9611 instead of 0.9698(17), 5.1 of its errors ; or the ratio of grips 1.2047 instead of 1.1934(19), 6.0 of its errors
+   or the kaon's muon door is 62.37 % and not 63.56 +- 0.11, 11 of its errors. One experiment (2006) carries most of that number
+c. THE NEUTRON: counting protons in a beam 888.0(2.0) s, counting what is left in a bottle 878.3(0.4) s. A hidden door would take 1.09 +- 0.23 %
+   the filter (told angle) says a neutron makes a proton once in 878.8(1.5) s: 3.7 uncertainties from the beam, -0.3 from the bottle
+   the filter (nuclei) says a neutron makes a proton once in 879.9(1.6) s: 3.2 uncertainties from the beam, -0.9 from the bottle
+  ok    with a hidden door the filter would be off by 1 % and more than 3 uncertainties
+   the third way of counting, electrons in a beam (Japan, 2024): 877.2 +- 1.7 +4.0 -3.6 s, with the bottle
+d. A LATCH ON THE EDGE, WITH NOISE: dx/dt = x - x^3 + noise, 3000 copies
+   mean wait 232, spread 222 (ratio 0.959; 1 means it never ages), the click itself 2.9: 80 times shorter
+   those still waiting after one mean wait: 228 more on average (0.98 of the first)
+   hi-pot reading: Weibull shape 1.055 from the start, 1.020 +- 0.015 once it has settled (25 of its own times). 1 = no wear. The start shows because every copy begins at the very bottom of its well
+  ok    once settled it goes at a random moment, with no wear
+  ok    and all at once
+   but 10 % more noise makes it go 1.41 times as fast (law: 1.42). The muon: in a magnet alloy and in quartz the same life to 2 parts in a million (2196979.9 +- 2.7 and 2196981.2 +- 3.8 ps)
+   so the noise would have to be the same in both to 5.5e-07
+  ok    a latch set off by noise of its surroundings is out; one set off by a noise that is the same everywhere is not
+e. OTHER CIRCUITS WITH THE SAME SLOPE
+   two short antennas fed opposite: power climbs as the 6.000th power of the beat, counts per second as the 5.000th
+  ok    a differential pair of antennas has the fifth power as well
+   from the muon to the tau the slope is 5.0013 +- 0.0010, over a factor of 16.8 in weight
+  ok    and it is 5
+   what tells the filter from a pair of antennas: the electron shares its energy with two others, and the slope bends to 3 above the corner (top quark). The slope alone does not.
+9 of 9 checks hold

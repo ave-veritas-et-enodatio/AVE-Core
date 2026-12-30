@@ -1,0 +1,191 @@
+{
+ "kinds": [
+  {
+   "name": "Two-step link through the net's own upper levels (see-saw form)",
+   "sort": "a second copy with its own link",
+   "mechanism": "The two hands of a copy are not joined directly. A pattern of strength V with no clean first-order link joins each hand to the net's other levels, about one hop away; the rest rate is the second-order term, V squared over that gap. A rate of 1e-15 of the hop then needs V of about 3e-8 of the hop. In the ratio V cancels: each copy's rate is V squared times a fixed sum over the upper levels, so the two rates stand in a pure number of the net, or one is zero when a single upper level does the joining (the see-saw's rank-one case). Published as the see-saw (Minkowski; Gell-Mann, Ramond, Slansky; Yanagida) and the universal see-saw for charged states (Berezhiani; Davidson and Wali), all from memory; the amplitudes are free there. Fixing them by the net's own levels is my reasoning.",
+   "what_the_medium_must_have": "Other levels at the wave vector where the two hands meet, and a count-keeping pattern whose first-order rest-rate part is zero by its own symmetry while it does not treat the two copies alike. On simple cubic all eight levels sit at the meeting, so the pattern there must have a longer period than the doubled cell.",
+   "has_the_medium_got_it": "In part. Diamond at quarter filling and face-centred have other levels at the meeting. No such pattern has been looked for; the parallel lane's lines are first order. A symmetry of the net that exchanges the copies would force equal rates.",
+   "new_continuous_numbers_needed": 0,
+   "ratio_form": "A pure algebraic number of the net from small fixed matrices, with no alpha; or zero (one copy unlinked), in which case the next kind takes over and the form becomes number over alpha.",
+   "value_for_muon": "Not fixed. Missing: the second-order sum on diamond and face-centred. V replaces the electron's link as the calibrated input and drops out of the ratio. Reaching 206.8 directly from eight-by-eight matrices is unlikely; equal rates or one zero are the likely outcomes.",
+   "value_for_tau": "None. Every case found has two copies.",
+   "what_keeps_the_muon_from_decaying_by_light": "The copy label is a wave-vector label of the net. Long-wave light cannot change it; the photon would need a wave number near pi/d. Mixing is down by powers of 2.7e-13 (muon rate times d/c at the grain's bound, computed). The same fact leaves the muon stable.",
+   "measurements_that_count_against": [
+    "The muon would be stable: the medium has no neutral partner and no weak force (measured life 2.197 microseconds)",
+    "No seat for the tau",
+    "Nothing bears on the two-step form itself: the heavy levels sit at the grain, out of reach"
+   ],
+   "cheap_decisive_check": "Small fixed matrices. On diamond (half a turn through every six-ring, quarter filling) and on face-centred: for each count-keeping pattern that repeats with the cell and has zero first-order rest-rate part (the parallel lane's own definitions), form V P (E0 - H0)^-1 P V on the levels at the meeting, split it by the same definitions, and read the two copies' rest rates. Three outcomes: equal (closed on that net); unequal by a pure number (compare with 210.5, the grain-level target, structure fixed first); one zero (go to the next kind). Outcome not known to me.",
+   "knowledge_status": "my own reasoning",
+   "my_estimate": "About 2 per cent that it meets the charter alone; it is mainly the gate to the next kind. Perhaps 25 per cent that the check gives anything other than equal rates. Main reason: symmetries of a net that exchange the copies usually force equality, and there is no seat for the tau."
+  },
+  {
+   "name": "Link on one copy only, the other filled in by light at order alpha (radiative generation)",
+   "sort": "a second copy with its own link",
+   "mechanism": "Weinberg (1972, from memory) and Georgi and Glashow (Phys. Rev. D 7, 2457; abstract retrieved): only the muon's rate is put in; the electron has none at lowest order and gets a finite, calculable one of order alpha times the muon's. Barr and Zee (Phys. Rev. D 17, 1854; retrieved) reach m_e/m_mu = N alpha/(pi sin^2 theta_W) with N of order one (N = 0.481 for measured values, computed). In the medium (my mapping): the link joins one combination of the two copies. The unlinked copy's own hand-symmetry is not a symmetry of the net, and light with wavelength near the grain turns one copy into the other (standard for this lattice form, from memory). The unlinked copy then has a rate equal to the linked one's times alpha/(8 pi) times the difference of two pure zone integrals. The electron is the light copy; its measured rate fixes the muon's link.",
+   "what_the_medium_must_have": "Two copies at one level; a link that acts on one combination of them only, for a reason of structure and not by a dial (the third outcome of the previous kind, or a single heavy level, would give it); light at the grain that mixes the copies; a copy label kept at long wavelength.",
+   "has_the_medium_got_it": "In part. The copies, the mixing by short-wave light and the kept label are there on simple cubic, diamond and face-centred. The one-copy link is not shown, and on a lattice it is not protected: the pattern alike for both copies and the pattern opposite for them are separate quantities, so equality of the two is a dial unless something forces it.",
+   "new_continuous_numbers_needed": 1,
+   "ratio_form": "Geometric number over alpha: m_mu/m_e = 8 pi/(alpha Dc), Dc the difference of two order-alpha dressing constants (pure zone integrals), then lowered 1.86 per cent by light's logarithm between the two rates. The number counted above is hidden: alpha here is the coupling at the grain, which depends on ln d (0.4 per cent per decade of d per charged copy, computed); zero only if d is fixed elsewhere and the one-copy link is earned.",
+   "value_for_muon": "Not fixed. Missing: Dc. Needed (computed): Dc = 16.4 with alpha = 1/137.04, or 14.8 with the coupling at the grain's bound (1/124.0 for two copies). Scale only: the mean-link piece alone is 12.0 per hop of the pattern (mean square link angle 0.01392, mean link 0.99306; computed), which gives 287 for a one-hop pattern and 144 for a two-hop one. Neither matches; the full integral is not known. Warning: 4 pi/(3 alpha ln 16) = 207.03 turned up when I solved for a logarithm; a fit, not a result.",
+   "value_for_tau": "None with two copies. With three copies and one linked, muon over tau would need a constant of 102 in the same units, six times the electron-muon one (computed), so one law does not give both.",
+   "what_keeps_the_muon_from_decaying_by_light": "The copy label is a wave-vector label of the net; long-wave light is blind to it and couples to both copies alike. The same fact leaves the muon stable.",
+   "measurements_that_count_against": [
+    "The muon would be stable in this medium (measured life 2.197 microseconds)",
+    "No seat for the tau, which is needed even for the measured running of alpha",
+    "The predicted value moves with the grain's size through the coupling at the grain, and d is only bounded",
+    "In the published versions the heavy bosons that feed the electron's mass also give muon to electron plus photon; those bosons are not in the medium"
+   ],
+   "cheap_decisive_check": "An ordinary integral over the zone. On simple cubic with half a turn through every square, take the two link patterns the parallel lane ends with (one alike for both copies, one opposite) and compute to first order in alpha how lattice light dresses each (time integral in closed form, then a three-dimensional zone integral of fixed functions). A pass needs the difference Dc to be free of the grain and of the link (no logarithm), and 8 pi/(alpha Dc), lowered by 1.86 per cent, to land within tolerance of 206.77 with the meaning of alpha fixed first. Outcome not known to me.",
+   "knowledge_status": "published but not accepted",
+   "my_estimate": "About 3 per cent. It is the only kind that explains why the ratio has the form number over alpha, and its check is an honest unknown. Against it: the one-copy link is not protected on a lattice, the value depends on the grain, and the tau has no seat."
+  },
+  {
+   "name": "Three equal channels: democratic matrix and Koide's relation in three-phase form",
+   "sort": "a second copy with its own link",
+   "mechanism": "Three equivalent channels joined by a matrix unchanged by a cyclic shift: a on each, b between neighbours. Its values are a + 2|b|cos(theta + 2 pi n/3): the common part and the two rotating parts of a three-phase set. With all entries equal only the common part has a rate (democratic form; Harari, Haut, Weyers 1978, from memory). Koide (1982) takes the values as square roots of the rates with a^2 = 2|b|^2; from e and mu this gave a tau of 1.777 GeV when 1.784 was measured (retrieved, arXiv:hep-ph/0505220). The phase is 2/9 radian to five figures (Brannen; from memory). Sumino (arXiv:0903.3640, abstract retrieved) adds a family force whose correction cancels light's. Nobody derives 2/9 or the equal weights. Texture forms (Fritzsch, from memory) tie rates to mixing angles and fix no ratio of the three rates alone.",
+   "what_the_medium_must_have": "(1) Exactly three copies turned into one another by a three-fold axis. (2) A rate that is the square of an amplitude (the two-step link gives that). (3) Equal weight of common and rotating parts: in the reciprocal case mutual over self = 1/sqrt 2 exactly (computed). (4) A link that is not reciprocal and has no swap of two channels, with phase 2/9 radian. My reasoning: if the three-fold turn acts alike on both hands, then either a swap symmetry or reciprocity makes two of the three rates exactly equal; positive- and negative-sequence values differ only in a rotating machine. (5) The relation must hold for measured rates.",
+   "has_the_medium_got_it": "No. Three-fold sets exist as geometry (the three contacts of an srs sphere, whose two-fold axes are swaps; the three cube axes) but not as copies; every case found has two copies. The medium is reciprocal by choice (half a turn reads the same run backwards). There is no square law.",
+   "new_continuous_numbers_needed": 2,
+   "ratio_form": "A pure number with no alpha: [(1 + sqrt2 cos(theta + 4 pi/3)) / (1 + sqrt2 cos(theta + 2 pi/3))]^2 at theta = 2/9. The two numbers counted above are the weight ratio and the phase; they are zero only if sqrt 2 and 2/9 are derived, which nobody has done.",
+   "value_for_muon": "206.7703 if sqrt 2 and 2/9 are taken as given (computed): +0.0010 per cent, inside the charter's tolerance, but 442 times the measurement's error away, so the pair is not exact. Otherwise not fixed. Note theta = pi/12 gives a massless electron and muon over tau = 0.0718 against 0.0595 measured (computed).",
+   "value_for_tau": "3477.47 with sqrt 2 and 2/9 (computed): +0.007 per cent against 3477.23, +0.003 against 3477.37. From e and mu alone Koide gives 3477.44 (1776.97 MeV).",
+   "what_keeps_the_muon_from_decaying_by_light": "Light couples to the three channels alike, so its coupling stays diagonal in whichever combinations have definite rates; the sequence number of the three-phase set is kept.",
+   "measurements_that_count_against": [
+    "Computed here: on links at the grain (light's logarithm taken out) Q = 0.6677 to 0.6678, off by 1.0e-3 to 1.1e-3; on measured rates Q - 2/3 is -6e-6 (tau 1776.86) or -2e-6 (1776.93). A law acting on links at the grain would not show the relation this well unless something cancels the logarithm, and Sumino's cancelling force is not in the medium",
+    "Exact 2/3 with exact 2/9 misses the measured muon ratio by 0.0020, 442 times its error",
+    "Two copies, not three, on every net found",
+    "A non-reciprocal link for the charge: the branch found that a sense in the rule parts the two hands' levels"
+   ],
+   "cheap_decisive_check": "Two parts. (a) By characters, small fixed matrices: for each three-fold set the nets offer, write the most general link its own symmetry and reciprocity allow and count the distinct rates. I expect one plus two equal in every case, so this part is largely known. (b) Open: a static lattice sum for mutual over self between the three contacts of one sphere, for the hopping unit at the sea's top. Koide's 2/3 needs exactly 0.7071; whole-number path counts give Q = 1/2 or 1 (computed), so it would have to be an irrational number of the net. Outcome of (b) not known, and it depends on how the channels are defined, which must be fixed first.",
+   "knowledge_status": "published but not accepted",
+   "my_estimate": "1 to 2 per cent. It is the only relation in this literature that passed a forward test, and with 2/9 it gives both ratios. But the medium lacks all of the things it needs, nothing derives 2/9, and its accuracy for measured rates argues against an origin in links at the grain."
+  },
+  {
+   "name": "Exactly three copies from a third of a turn (families as a count of flux)",
+   "sort": "a second copy with its own link",
+   "mechanism": "With a fixed fraction 1/q of a turn through each ring, the net's shifts along two directions no longer commute: they differ by that fraction. Every level of the hopping unit then comes in exactly q equal copies at q wave vectors (standard: magnetic translations). Half a turn gives the two copies found on the branch. A third of a turn would give exactly three and no fourth, tied by a clock-and-shift pair of three-by-three matrices, which is the cyclic form of the previous kind. The published relative is the number of families as the number of flux units through a torus, with couplings from overlaps of the three states (Cremades, Ibanez, Marchesano, arXiv:hep-th/0404229; title retrieved, content from memory). This kind supplies the count and the matrix form only. The rates are still set by a link.",
+   "what_the_medium_must_have": "A third-of-a-turn ring rule under which the sea's top touches the empty levels at points only, with both hands at one level; and a filled sea with no Hall response, or light's polarisation would turn as it travels.",
+   "has_the_medium_got_it": "Not tested. Already against it on the branch: a third of a turn has a sense, and a sense in the rule parted the two hands' levels on simple cubic (0.035 hops per degree, tried with the doubled cell). Half a turn was chosen because it has none.",
+   "new_continuous_numbers_needed": 2,
+   "ratio_form": "None follows. The count needs no number; the two ratios still need the two numbers of the previous kind (counted above), unless the link is one fixed pattern, in which case its phases are whole multiples of a sixth of a turn and the ratios are algebraic numbers.",
+   "value_for_muon": "Not fixed. Missing: the link's cyclic matrix.",
+   "value_for_tau": "No value, but the count: exactly three states and no fourth, which no other kind here gives.",
+   "what_keeps_the_muon_from_decaying_by_light": "The copy label is again a wave-vector label; long-wave light cannot change it.",
+   "measurements_that_count_against": [
+    "A sea with a sense turns light's polarisation over cosmic paths; that is bounded very tightly (Carroll, Field and Jackiw 1990, from memory)",
+    "The branch's own result that a hand in the rule parts the two hands' levels",
+    "A vacuum that is not the same run backwards"
+   ],
+   "cheap_decisive_check": "Small fixed matrices. Simple cubic with a third of a turn through every square (flux along the body diagonal, three-site cell, three bands). (i) Are the levels repeated three times across the zone? (ii) At some filling does the sea's top touch at points only, with both hands at one level? (iii) Is the filled sea's Hall number zero on all three planes? All three must hold. (i) is expected by algebra; (ii) and (iii) I do not know, and I lean to no.",
+   "knowledge_status": "my own reasoning",
+   "my_estimate": "About 1 per cent. It is the only route I know to exactly three, but a ring value with a sense is what the branch has already found to part the hands."
+  },
+  {
+   "name": "Nambu's unit m_e/alpha, Barut's formula, MacGregor's scheme",
+   "sort": "the electron plus a kept part",
+   "mechanism": "Nambu (Prog. Theor. Phys. 7, 595, 1952; citation retrieved, content from memory) noted weights in steps of m_e/alpha = 70.03 MeV, the muon at 3/2 steps. Barut (Phys. Rev. Lett. 42, 1251; abstract retrieved: a quantized magnetic self-energy added to the rest mass, with a new quantum number) wrote m = m_e[1 + (3/2 alpha) sum n^4], n = 0, 1, 2 for e, mu, tau (formula retrieved through arXiv:hep-ph/0505220). MacGregor's scheme (from memory) is the same unit carried to hadrons and lifetimes. The unit is hbar c over the classical electron radius, alpha times the electron's own length: anything held by one unit of action at 2.8e-15 m weighs one unit. The second state is the electron plus a quantum of magnetic energy at that radius. The 3/2 and the n^4 are posits; I know no derivation.",
+   "what_the_medium_must_have": "A holder for one unit of kept action at alpha times the electron's length (5.6e12 grains), neutral to light at every probe, keeping spin one-half and the plain magnetic moment, with a kept number.",
+   "has_the_medium_got_it": "In part, and not where needed. The unit does arise with no new number: one pole unit's flux outside radius r weighs hbar c/(8 alpha r), 17.13 electron masses at the electron's own length (computed). But the poles sit at the grain, nothing holds flux at the electron's length (sections 9E and 9F), and the number is 1/8, not 3/2.",
+   "new_continuous_numbers_needed": 0,
+   "ratio_form": "Geometric number over alpha, plus one: 1 + 3/(2 alpha).",
+   "value_for_muon": "206.554 (Barut, -0.104 per cent); 205.554 (Nambu, -0.587 per cent). Computed from CODATA 2022 alpha.",
+   "value_for_tau": "3495.42 (+0.52 per cent: between the charter's two lines). The same sum puts a fourth state at 20,145 electron masses = 10.29 GeV and a fifth at 37.2 GeV (computed).",
+   "what_keeps_the_muon_from_decaying_by_light": "Nothing. An electron plus a magnetic quantum has the electron's charge and no kept number, so it radiates.",
+   "measurements_that_count_against": [
+    "No charged lepton at 10.29 GeV or 37.2 GeV; the limit is 100.8 GeV",
+    "The muon acts as a point to about 1e-19 m in electron-positron collisions, and its magnetic moment matches a point particle's to parts in a thousand million (from memory); this picture stores its weight at 2.8e-15 m",
+    "The limit on muon to electron plus photon"
+   ],
+   "cheap_decisive_check": "Closed form, done here, outcome against. A unit charge circling in the field of one Bohr magneton with kept action n hbar: fast motion gives E = (2/alpha) n^2 m_e c^2, which is 274.07 for n = 1 (+32.6 per cent) and goes as n^2, not n^4; slow motion gives n^4 but with 2/alpha^2 = 37,558. The plain model gives neither Barut's 3/2 nor his n^4. (Afterwards I saw that kept action squared of 3/4 in the fast case gives 3/(2 alpha) exactly. Found after the fact; a coincidence unless a model fixes it first.)",
+   "knowledge_status": "published but not accepted",
+   "my_estimate": "Under 0.5 per cent. Its own tower and the point-like muon rule it out; what survives is the observation that the ratio is a number over alpha."
+  },
+  {
+   "name": "A whole-number second count with one small base (Froggatt-Nielsen powers, split-fermion overlaps)",
+   "sort": "a second copy with its own link",
+   "mechanism": "Each copy carries a different whole number n of a second kept count. Its two hands can be joined only through n steps by way of heavy levels, each step costing one fixed small factor (Froggatt and Nielsen 1979, from memory); or its two hands sit n grains apart and the link is their overlap, falling as exp(-a n^2) (Arkani-Hamed and Schmaltz 2000, from memory); or through a barrier n steps thick, as in the branch's first attempt. The rate is the base to the power n or n squared. On the branch's two threaded nets the two hands could sit 1.2247 d apart, which is this picture at n = 1. The published versions never fix a value: Froggatt-Nielsen carries a free factor of order one for every state, and the split-fermion positions are free.",
+   "what_the_medium_must_have": "A second whole-number count that differs from copy to copy, and a base fixed by the net or by alpha.",
+   "has_the_medium_got_it": "In part. Whole-number counts exist and the two nets give a natural separation, but nothing gives the copies different counts and nothing fixes the base.",
+   "new_continuous_numbers_needed": 1,
+   "ratio_form": "Base to a whole power, or to the square of a whole number. No form with a value follows.",
+   "value_for_muon": "Not fixed. Missing: the base (and in Froggatt-Nielsen proper a free factor for each state).",
+   "value_for_tau": "With the base fitted to the muon the tau is a test, and it fails (computed here): no three whole numbers up to 12, used plainly or squared, put the tau within 1 per cent. Best: -14.5 per cent (steps 3 to 2) and +5.0 per cent (squares of 8, 5, 2). The same holds against the grain-level targets 210.5 and 3573.",
+   "what_keeps_the_muon_from_decaying_by_light": "The second count, if kept exactly. In Froggatt-Nielsen proper the base itself breaks it, and only the height of the heavy levels (the grain) keeps the decay slow.",
+   "measurements_that_count_against": [
+    "The tau: measured ln(tau/e)/ln(mu/e) = 1.5294 is not a ratio of small whole numbers or of their squares",
+    "No value has ever been fixed by this kind in the literature"
+   ],
+   "cheap_decisive_check": "Done here: the whole-number scan above, which extends the branch's one-base closure to squared exponents (Gaussian overlaps). Closed. Two different bases would reopen it, and that is two numbers.",
+   "knowledge_status": "published but not accepted",
+   "my_estimate": "Under 0.5 per cent. Closed by the tau in every form with one base."
+  },
+  {
+   "name": "Composite: the electron plus a kept neutral part (preons)",
+   "sort": "the electron plus a kept part",
+   "mechanism": "The muon is the electron's pattern bound to something neutral that carries a kept number, or both are bound states of smaller parts (Harari; Shupe; Fritzsch and Mandelbaum; Terazawa; all from memory). The rest rate is set by the binding at the size of the bound state. For a bound state far lighter than hbar c over its size, 't Hooft's condition applies (from memory): an unbroken hand-symmetry of the parts must be carried by the bound states, and it then protects all of them alike, so a ratio between two of them is again a breaking term that is put in. In the medium the only candidates for the kept part are grain-sized: a pole, a lock, a seated ring. Each weighs at the grain's level, so the muon's extra 105 MeV would be what is left after a cancellation to 2.7e-13 of the part's own weight.",
+   "what_the_medium_must_have": "A neutral kept part that is a point to light at every probe, a hand-symmetry that protects the bound state, and a cancellation to thirteen places.",
+   "has_the_medium_got_it": "No. The branch's charge near a pole carries a pole, is too heavy and does not bind.",
+   "new_continuous_numbers_needed": 1,
+   "ratio_form": "None follows.",
+   "value_for_muon": "Not fixed. Missing: the remainder of the binding, which is a number put in.",
+   "value_for_tau": "Not fixed.",
+   "what_keeps_the_muon_from_decaying_by_light": "Only a kept number on the neutral part, which has to be added.",
+   "measurements_that_count_against": [
+    "The muon acts as a point to about 1e-19 m and has a point particle's magnetic moment (from memory)",
+    "Searches for excited leptons at LEP and after (from memory)",
+    "The limit on muon to electron plus photon unless the part's number is kept exactly"
+   ],
+   "cheap_decisive_check": "A static sum: the binding of one unit of the count to one pole unit at one grain, from the branch's own Coulomb sum and the pole's field. Unless it cancels the pair's weight to one part in 1e12, closed. I expect closed; the branch's earlier result already says the pair does not bind.",
+   "knowledge_status": "published but not accepted",
+   "my_estimate": "Under 0.5 per cent. The measurements that killed these models in the literature apply unchanged, and the grain-sized parts are thirteen places too heavy."
+  },
+  {
+   "name": "Overtone of a held charged shell (Dirac 1962)",
+   "sort": "an inner state of the same pattern",
+   "mechanism": "Dirac (Proc. Roy. Soc. A 268, 57, 1962; citation retrieved) took the electron as a charged conducting surface held shut by a surface tension against its own repulsion. The size and the tension are fixed by the charge and the weight, so nothing is left free. The first radial overtone, by the old quantum rule, was to be the muon. It came out at about a quarter of the muon's weight (retrieved); the figure I remember is 53 electron masses. This is the nearest published relative of a pattern on a surface that gives a definite value with no new number. It is also the ladder case the branch has closed: an overtone of the same pattern has the same charge and no kept number, so light de-excites it.",
+   "what_the_medium_must_have": "A tension that holds a charged surface shut at about the classical electron radius.",
+   "has_the_medium_got_it": "No. Section 9E found no holder, and a charge-braced width is far above the measured limit on the electron's size.",
+   "new_continuous_numbers_needed": 0,
+   "ratio_form": "A pure number at leading order, no alpha.",
+   "value_for_muon": "About 53 (from memory; 'about a quarter of the muon' retrieved): about -74 per cent.",
+   "value_for_tau": "The next overtone; I do not recall a published figure.",
+   "what_keeps_the_muon_from_decaying_by_light": "Nothing.",
+   "measurements_that_count_against": [
+    "The value itself",
+    "Searches for excited electrons",
+    "The limit on muon to electron plus photon: an overtone radiates at about 1.17e21 per second, and the allowed rate is 5.8e-29 of that (computed)"
+   ],
+   "cheap_decisive_check": "None needed: the published value fails and the brief's ladder closure covers it. Listed so that a surface-tension version is not proposed afresh.",
+   "knowledge_status": "published but not accepted",
+   "my_estimate": "Zero. Closed by its own value and by the kept-number rule."
+  },
+  {
+   "name": "Self-consistent rest rate from light's own pull (gap equation)",
+   "sort": "other",
+   "mechanism": "With no link put in, a rest rate can appear by itself if the pull between the two hands through exchange of light is strong enough: the gap equation of Nambu and Jona-Lasinio and, for light itself, the work of Baker, Johnson and Willey, Maskawa and Nakajima, and Miransky (all from memory). Above a critical coupling of pi/3 the rate is the cut-off times exp(-pi n/sqrt(alpha/alpha_c - 1)) for n = 1, 2, 3: exponentially small with no small number put in, and with a tower of further solutions. Besides a barrier leak it is the one published route to the electron's smallness against the grain. It fails here twice: the medium's coupling is 143 times below critical, and the tower is a one-base exponent law whose higher members are unstable vacua, not particles.",
+   "what_the_medium_must_have": "A coupling between the unit and light just above pi/3 at the grain (0.8 per cent above for a rate of 1e-15 of the cut-off; computed).",
+   "has_the_medium_got_it": "No. The coupling is 1/137 at long wavelength and about 1/124 at the grain's bound, against 1.047 needed. The pole side has 1/(4 alpha) = 34.3, far above critical, which gives rates at the grain's level and no smallness.",
+   "new_continuous_numbers_needed": 0,
+   "ratio_form": "exp(pi/sqrt(alpha/alpha_c - 1)) for each step: one base.",
+   "value_for_muon": "None: there is no solution at alpha = 1/137.",
+   "value_for_tau": "None.",
+   "what_keeps_the_muon_from_decaying_by_light": "Nothing; the higher solutions are other vacua, not states in ours.",
+   "measurements_that_count_against": [
+    "alpha itself: 143.5 times below the critical value (computed)",
+    "The measured ratio of logarithms 1.5294, against 2 for a one-base tower"
+   ],
+   "cheap_decisive_check": "Closed form, done: alpha over the critical value is 0.00697, so the equation has no solution. Closed.",
+   "knowledge_status": "from memory, unverified",
+   "my_estimate": "Zero for the medium as it stands. Listed because it is the published way to get a small rate from the grain with nothing small put in, and it needs a coupling the medium has not got."
+  }
+ ],
+ "best_three": [
+  "Two-step link through the net's own upper levels (see-saw form)",
+  "Link on one copy only, the other filled in by light at order alpha (radiative generation)",
+  "Exactly three copies from a third of a turn (families as a count of flux)"
+ ],
+ "what_is_being_overlooked": "1. Direction. The oldest regularity reads m_e = 0.663 alpha m_mu: the electron as the muon's order-alpha remnant (Georgi and Glashow). Calibrating on the electron and seeking a heavier state may be the wrong way round.\n2. The dial may be set at second order: with no first-order link, the pattern's strength cancels in the ratio and leaves a pure number of the net.\n3. Three different rates from three symmetric channels need a link that is not reciprocal (positive and negative sequence differ only in a rotating machine). The medium was chosen reciprocal.\n4. Koide's relation holds for measured rates to 2 to 6 parts in a million and misses by 1.0e-3 on links at the grain (computed). If real, it is not a law about links at the grain.\n5. Any grain-level law in alpha depends on the grain's size through the coupling there.\n6. Three states, no fourth, and a way to decay are harder than the number; no kind here gives all three.\n7. Seventy years of published forms hold no accepted derivation. Two near-hits turned up by accident in my checks (207.03 and 3/(2 alpha)); neither is support.\nScripts: /tmp/claude-0/-home-user/624d6bd3-4688-5f98-aa66-cdc3e4ff1368/scratchpad/second-state/literature/ . Nothing here comes from the project memory store.",
+ "errors_or_doubts_in_the_brief": "(1) Tolerance. Between two links fixed at the grain, light's dressing differs by (3 alpha/2 pi) ln(m_mu/m_e) = 1.86 per cent (tau 2.84), textbook one-loop, computed. A grain-level law must give about 210.5 and 3573, not 206.77 and 3477; the near-miss list is scored against a target right only for laws about measured rates. The electron's measured rate also exceeds its link by 12 per cent at the grain's bound. (2) 'g^2 = 4 pi alpha' holds at long wavelength; at the grain's bound 1/alpha is 129.9, 124.0 or 118.6 for one, two or three charged copies (computed). (3) Two copies cannot seat three states. (4) Nothing in the medium lets the muon decay; the charter forbids G_F yet requires decay. (5) '5.9e-29 times too fast' should read: the allowed rate is 5.8e-29 of it. (6) 3477.2 is the 2022 value; 2024 gives 3477.37. (7) Barut's own tower has a lepton at 10.29 GeV."
+}

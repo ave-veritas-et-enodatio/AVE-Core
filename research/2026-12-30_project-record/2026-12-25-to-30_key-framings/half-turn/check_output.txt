@@ -1,0 +1,7 @@
+cubic net: none 1.0024, half a turn 1.1938 hops a voxel
+gain 0.0957 beats a voxel = 5.39e+20 eV at 3.5e-29 m
+price for light's own phase: 65.4 beats a voxel (cosine), 161.4 (square); 684 and 1687 times the gain
+break-even a square: 0.0319 beats
+once round a square:  [[(-1+0j), 0j], [(-0+0j), (-1+0j)]]
+round 1000 seams the two states come back turned by -1/4 and +1/4, worst miss 5.6e-17
+beat at 3.5e-29 m 5.64e+21 eV, at 1e-31 m 1.97e+24 eV; a carrier of 0.26 to 0.31 beats is 2.9e+15 to 3.4e+15 electrons

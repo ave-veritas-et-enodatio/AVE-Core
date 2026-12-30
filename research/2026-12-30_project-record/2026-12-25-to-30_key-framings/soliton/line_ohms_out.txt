@@ -1,0 +1,9 @@
+single charges 377 ohm: beta^2 0.09170123694565607  turn over cut-off 86.92199596467788  (stiff limit 8/beta^2) 87.23982648937391  | free point Z 51625.61488697702  = times light 137.03599899973267  ratio there 0.5000000000024675
+pairs 377 ohm: beta^2 0.3668049477826243  turn over cut-off 21.49358559633272  (stiff limit 8/beta^2) 21.809956622343478  | free point Z 12906.403721744255  = times light 34.25899974993317  ratio there 0.5000000000024675
+if the turn weighs an electron at 377 ohm, single charges: cut-off keV 5.878822090183623  width 3.3565734331342083e-11
+exponent of cos: beta^2/4pi 0.07748091734611053  Z/(2 RQ) 0.07748091734611054
+average rule: (electron/beat)^2 at the widest 8.21491670724347e-33
+one turn, shaft 1, cogging K=4e-4: energy 0.15999911112770332  8 sqrt(K) 0.16  largest step deg 2.2916784070550253  width 1/sqrt K 50.0
+K 0.0004 energy 0.16 width 50.0
+K 0.0001 energy 0.08 width 100.0
+ring radius for J=hbar/2, E=511 keV 3.861592677631434e-13

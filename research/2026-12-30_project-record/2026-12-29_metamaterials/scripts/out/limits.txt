@@ -1,0 +1,48 @@
+GIVEN: part s=1e-31 m, its quantum hbar c/s = 3.16e+05 J = 1.97e+24 eV, growth H=2.19e-18 /s = 6.92e-11 a year, age 4.35e+17 s
+
+1 PUMPED, slow: do the ohms stay while space grows?
+  drift of 1/137 1.8e-19 +- 2.5e-19 a year against growth 6.92e-11 a year: under 1e-08 of the growth (2 sigma)
+
+2 HOW MANY QUANTA SIT IN ONE WAVE OF THE DARK SKY, n = I_nu c^2/(2 h nu^3)
+  visible 0.608 um: all of it 1.28e-17, unexplained at most 8.09e-18 (2 sigma)
+  gamma 1 GeV: 1.45e-56
+  gamma 100 GeV: 3.31e-65
+
+3 PUMPED, fast: ohms swing as 1 + d cos(Wt), all of space in step
+  a wave at W/2 grows at rate W d/4 (pump.py). Growth of space sweeps it through: n = pi w d^2/(4H), w=W/2
+  waves visible : swing under 8.5e-26 at a pump beat of 9.9e+14 Hz
+  waves 1 GeV   : swing under 1.6e-49 at a pump beat of 4.8e+23 Hz
+  waves 100 GeV : swing under 7.8e-55 at a pump beat of 4.8e+25 Hz
+  power made per cubic meter = hbar w^5 d^2/(4 pi c^3): at the parts' own beat w=c/s: 7.54e+136 d^2 W/m3
+  all light of the sky besides the oldest, about 60 nW/m2/sr = 2.5e-15 J/m3, over the age: 5.8e-33 W/m3 at most, so the swing stays under 3e-85
+  the oldest light's shape (y under 1.5e-5): under 5.7e-36 W/m3
+
+4 POWERED: gain and loss in balance add g quanta a meter to every wave
+  over the sky's 1.31e+26 m: e-folds of hidden gain under 8e-18 (visible), 1e-56 (1 GeV)
+
+5 NEGATIVE and long links: does the pace depend on the beat?
+  LHAASO: E_QG,1 > 1.22e+29 eV: 10 TeV light keeps pace to 8e-17. E_QG,2 > 7.33e+20 eV
+  rms reach of links in light's line under sqrt(12) hbar c/E_QG,2 = 9.3e-28 m
+  photon weight under 1e-18 eV: no gap above 2.4e-04 Hz
+
+6 NONLINEAR: double refraction in 2.5 T: 12 +- 17 against 2.5, all e-23: leftover under 4.3e-22 (2 sigma), 18 times the known bend
+
+7 DEPTH: stages for a weight m = (hbar c/s) (1-w^2) w^N, w = share kept a stage
+  neutrino 0.05 eV  511.9 dB, at half a stage 85 stages; at 5 dB 102, at 4 dB 127
+  electron          371.7 dB, at half a stage 61 stages; at 5 dB 74, at 4 dB 92
+  muon              325.4 dB, at half a stage 54 stages; at 5 dB 64, at 4 dB 80
+  tau               300.9 dB, at half a stage 50 stages; at 5 dB 60, at 4 dB 74
+  top               261.2 dB, at half a stage 43 stages; at 5 dB 52, at 4 dB 64
+  first heavier copy of light on 80 stages: 7.7e+22 eV; no copy seen: depth under 5e-20 m = 5e+11 stages
+
+8 LEVEL: light's noise 0.755e6 J in s^3 = 7.55e+98 J/m3 against 5.25e-10: a trim to 108 digits
+
+9 AN ELASTIC SOLID with no resistance to even squeezing: push-pull wave runs 1.155 times as fast as the two sideways ones
+
+10 PUMPING A FIXED NUMBER OF ROWS instead of adding rows: each part's noise sinks by 5.2e-05 J a year
+
+11 A LEAN MADE BY PUMPING, near the Earth
+  lean 7.2e-16, swing about 2.7e-08, light made if unmatched 5.4e+121 W/m3, the Earth's own heat 4.3e-08 W/m3
+  so matched to 1 part in 4e+64, or a pump about 297 times faster than the fastest wave (heating falls as exp(-ratio))
+
+12 DEPTH: 74 stages at 5 dB: a loss per stage off by 3.0 parts in 1000 changes the weight by a quarter

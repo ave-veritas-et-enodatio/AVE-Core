@@ -1,0 +1,380 @@
+[
+{
+"case": "every galaxy (listed) and each gas cloud's halo kept with the galaxies, core 30",
+"big": 0.511,
+"small": 0.306,
+"small_gal_over_gas": 1.08,
+"big_gal_over_gas": 1.18,
+"weight_small": [
+2.04,
+1.9
+],
+"weight_big": [
+14.1,
+11.9
+],
+"small_within_250": 14.4,
+"big_within_250": 25.9,
+"humps": [
+1.16,
+1.23
+]
+},
+{
+"case": "every galaxy (with the faint tail) and each gas cloud's halo kept with the galaxies, core 30",
+"big": 0.696,
+"small": 0.376,
+"small_gal_over_gas": 1.0,
+"big_gal_over_gas": 1.19,
+"weight_small": [
+2.48,
+2.49
+],
+"weight_big": [
+19.4,
+16.3
+],
+"small_within_250": 18.8,
+"big_within_250": 36.0,
+"humps": [
+1.07,
+1.22
+]
+},
+{
+"case": "every galaxy (listed) and each gas cloud's halo kept with the galaxies, core 60",
+"big": 0.511,
+"small": 0.308,
+"small_gal_over_gas": 1.07,
+"big_gal_over_gas": 1.18,
+"weight_small": [
+2.05,
+1.91
+],
+"weight_big": [
+14.1,
+11.9
+],
+"small_within_250": 14.5,
+"big_within_250": 25.9,
+"humps": [
+1.17,
+1.23
+]
+},
+{
+"case": "every galaxy (with the faint tail) and each gas cloud's halo kept with the galaxies, core 60",
+"big": 0.696,
+"small": 0.378,
+"small_gal_over_gas": 0.99,
+"big_gal_over_gas": 1.19,
+"weight_small": [
+2.48,
+2.5
+],
+"weight_big": [
+19.4,
+16.3
+],
+"small_within_250": 18.9,
+"big_within_250": 36.0,
+"humps": [
+1.08,
+1.22
+]
+},
+{
+"case": "every galaxy (listed) and each gas cloud's halo kept with the galaxies, core 100",
+"big": 0.511,
+"small": 0.311,
+"small_gal_over_gas": 1.06,
+"big_gal_over_gas": 1.18,
+"weight_small": [
+2.05,
+1.94
+],
+"weight_big": [
+14.1,
+12.0
+],
+"small_within_250": 14.8,
+"big_within_250": 25.9,
+"humps": [
+1.13,
+1.23
+]
+},
+{
+"case": "every galaxy (with the faint tail) and each gas cloud's halo kept with the galaxies, core 100",
+"big": 0.696,
+"small": 0.382,
+"small_gal_over_gas": 0.98,
+"big_gal_over_gas": 1.19,
+"weight_small": [
+2.49,
+2.53
+],
+"weight_big": [
+19.4,
+16.3
+],
+"small_within_250": 19.2,
+"big_within_250": 36.0,
+"humps": [
+1.05,
+1.22
+]
+},
+{
+"case": "every galaxy (listed), none for gas, gas x0.9, core 30",
+"big": 0.343,
+"small": 0.184,
+"small_gal_over_gas": 0.91,
+"big_gal_over_gas": 1.17,
+"weight_small": [
+1.2,
+1.32
+],
+"weight_big": [
+9.5,
+8.2
+],
+"small_within_250": 9.1,
+"big_within_250": 17.5,
+"humps": [
+0.87,
+1.21
+]
+},
+{
+"case": "every galaxy (with the faint tail), none for gas, gas x0.9, core 30",
+"big": 0.528,
+"small": 0.254,
+"small_gal_over_gas": 0.86,
+"big_gal_over_gas": 1.19,
+"weight_small": [
+1.64,
+1.91
+],
+"weight_big": [
+14.9,
+12.5
+],
+"small_within_250": 13.5,
+"big_within_250": 27.6,
+"humps": [
+0.84,
+1.21
+]
+},
+{
+"case": "every galaxy (listed), none for gas, gas x1.0, core 30",
+"big": 0.349,
+"small": 0.186,
+"small_gal_over_gas": 0.89,
+"big_gal_over_gas": 1.16,
+"weight_small": [
+1.22,
+1.36
+],
+"weight_big": [
+9.7,
+8.4
+],
+"small_within_250": 9.3,
+"big_within_250": 17.8,
+"humps": [
+0.84,
+1.2
+]
+},
+{
+"case": "every galaxy (with the faint tail), none for gas, gas x1.0, core 30",
+"big": 0.533,
+"small": 0.256,
+"small_gal_over_gas": 0.85,
+"big_gal_over_gas": 1.18,
+"weight_small": [
+1.65,
+1.95
+],
+"weight_big": [
+15.0,
+12.7
+],
+"small_within_250": 13.7,
+"big_within_250": 27.9,
+"humps": [
+0.82,
+1.2
+]
+},
+{
+"case": "every galaxy (listed), none for gas, gas x0.9, core 60",
+"big": 0.343,
+"small": 0.184,
+"small_gal_over_gas": 0.92,
+"big_gal_over_gas": 1.17,
+"weight_small": [
+1.2,
+1.31
+],
+"weight_big": [
+9.5,
+8.1
+],
+"small_within_250": 9.1,
+"big_within_250": 17.5,
+"humps": [
+0.97,
+1.21
+]
+},
+{
+"case": "every galaxy (with the faint tail), none for gas, gas x0.9, core 60",
+"big": 0.527,
+"small": 0.254,
+"small_gal_over_gas": 0.87,
+"big_gal_over_gas": 1.19,
+"weight_small": [
+1.64,
+1.9
+],
+"weight_big": [
+14.8,
+12.5
+],
+"small_within_250": 13.5,
+"big_within_250": 27.6,
+"humps": [
+0.91,
+1.21
+]
+},
+{
+"case": "every galaxy (listed), none for gas, gas x1.0, core 60",
+"big": 0.348,
+"small": 0.187,
+"small_gal_over_gas": 0.91,
+"big_gal_over_gas": 1.16,
+"weight_small": [
+1.22,
+1.35
+],
+"weight_big": [
+9.7,
+8.3
+],
+"small_within_250": 9.3,
+"big_within_250": 17.8,
+"humps": [
+0.95,
+1.2
+]
+},
+{
+"case": "every galaxy (with the faint tail), none for gas, gas x1.0, core 60",
+"big": 0.533,
+"small": 0.257,
+"small_gal_over_gas": 0.85,
+"big_gal_over_gas": 1.18,
+"weight_small": [
+1.66,
+1.94
+],
+"weight_big": [
+15.0,
+12.7
+],
+"small_within_250": 13.7,
+"big_within_250": 27.9,
+"humps": [
+0.89,
+1.2
+]
+},
+{
+"case": "every galaxy (listed), none for gas, gas x0.9, core 100",
+"big": 0.342,
+"small": 0.185,
+"small_gal_over_gas": 0.94,
+"big_gal_over_gas": 1.17,
+"weight_small": [
+1.21,
+1.29
+],
+"weight_big": [
+9.5,
+8.1
+],
+"small_within_250": 9.2,
+"big_within_250": 17.5,
+"humps": [
+1.01,
+1.21
+]
+},
+{
+"case": "every galaxy (with the faint tail), none for gas, gas x0.9, core 100",
+"big": 0.526,
+"small": 0.255,
+"small_gal_over_gas": 0.88,
+"big_gal_over_gas": 1.19,
+"weight_small": [
+1.65,
+1.88
+],
+"weight_big": [
+14.8,
+12.4
+],
+"small_within_250": 13.5,
+"big_within_250": 27.5,
+"humps": [
+0.93,
+1.21
+]
+},
+{
+"case": "every galaxy (listed), none for gas, gas x1.0, core 100",
+"big": 0.347,
+"small": 0.188,
+"small_gal_over_gas": 0.92,
+"big_gal_over_gas": 1.16,
+"weight_small": [
+1.23,
+1.33
+],
+"weight_big": [
+9.7,
+8.3
+],
+"small_within_250": 9.3,
+"big_within_250": 17.8,
+"humps": [
+1.0,
+1.2
+]
+},
+{
+"case": "every galaxy (with the faint tail), none for gas, gas x1.0, core 100",
+"big": 0.532,
+"small": 0.258,
+"small_gal_over_gas": 0.87,
+"big_gal_over_gas": 1.19,
+"weight_small": [
+1.66,
+1.92
+],
+"weight_big": [
+15.0,
+12.6
+],
+"small_within_250": 13.7,
+"big_within_250": 27.8,
+"humps": [
+0.92,
+1.2
+]
+}
+]

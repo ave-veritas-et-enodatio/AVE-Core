@@ -1,0 +1,7 @@
+cK/W=0.00  largest growth 8.432e-16   formula (aW/4)(cK/W)^2 0.000e+00
+cK/W=0.20  largest growth 1.999e-04   formula (aW/4)(cK/W)^2 2.000e-04
+cK/W=0.50  largest growth 1.249e-03   formula (aW/4)(cK/W)^2 1.250e-03
+cK/W=0.80  largest growth 3.199e-03   formula (aW/4)(cK/W)^2 3.200e-03
+cK/W=0.95  largest growth 4.335e-03   formula (aW/4)(cK/W)^2 4.513e-03
+cK/W=1.05  largest growth 1.464e-15   formula (aW/4)(cK/W)^2 0.000e+00
+cK/W=1.30  largest growth 1.597e-14   formula (aW/4)(cK/W)^2 0.000e+00

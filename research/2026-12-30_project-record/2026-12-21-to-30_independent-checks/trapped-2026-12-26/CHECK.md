@@ -1,0 +1,52 @@
+# The electron trapped in a junction beside our two halves: one settled list
+
+26 December 2026, thread "Audit branch results independently". The check is the coordinator's pick, not Grant's. Texts: result note "trapped" (Q2244 to Q2256), section 9ZD, table row 273. Two blind readers with their own code (wall/ for walls in space, row/ for the row inside a port and the second place), a full rerun (reruns/), then for each reader a second one who tried to refute the first (challenge-wall/, challenge-row/). Where they differ, this page follows the second. No person has checked this. Nothing on the branch was changed. All saved outputs come back but for rounding noise.
+
+## What stands
+- **Between voxels it fails.** No wall in space holds one of our electron's halves. That verdict survived every attempt to refute it. The plain reason: a wave that a wall holds does not cross that wall, and each half of our electron has to run in all three directions.
+- **Inside a port the row does hold two true halves**, a right one at one end and a left one at the other, and each by itself can not be given a weight by anything that keeps charge. That is a known theorem met again on a net.
+- **Pairs would undo it:** a coat that makes and takes pairs gives the half a weight in 100 of 100 draws.
+- The flat walls in turn: a wave across them runs at x/sinh x of light's speed, and 2 billion walls a depth are enough to run as measured. The test note's slip on its hand was rightly corrected by the note itself.
+- The leak between the row's ends falls by 3.9 dB a wave; the two ends cost 0.0524 beats each a voxel (47 J at 3.5e-29 m), once.
+- A closed row always has an even number of flips.
+
+## The electron inside a port: what does not hold as written
+| No. | Weight | What the text says | What is true |
+|---|---|---|---|
+| T1 | high | Whole charge holds our half; it can not be detuned; 100 disturbances only move the wave number at which it rests | True of ONE half. They also move its level (up to 0.031 of the reach; the script works this out and the note leaves it out) and its top speed (0.87 to 1.11 of the plain one). The ELECTRON is both halves tied by 0.511 MeV, and that tie is lost once the two ends rest more than 1.8e-16 beats apart (voxels 3.5e-29 m wide); the same 100 disturbances move one end up to 0.054, 3e14 times too far. What saves it: if each end by itself treats charge, front and back, and the direction of time alike when all three are turned at once, place and level stay put (moved by 1e-23 in 20 of 20 draws). The row as put in does so, and a force that grips one end only does not break it. What is left open is that **the two top speeds stay equal**: that is put in |
+| T2 | high | Without partners: the zero sits exactly right and the count is odd | With 15 waves a piece and the partner in place, the tie of a wave on itself has to be nought to about 4e-12 beats; light's noise alone makes 0.04. So 15 + 15 with its partner is a fine balance and not isolation by ratio. There is a third case the note does not name: pieces of about 66 waves need neither an odd count nor an exact zero, though the weight still swings with that tie (1.26 MeV at 0, 0.57 at 0.01, 0.0095 at 0.02, 1.05 at 0.043, 0.24 at 0.1 beats; corrected 02:30Z, see the end). The partner stays at 145 GeV there, and the electron's weight then falls when the coat rises |
+| T3 | high | Two partners at 100 to 145 GeV that nobody has seen | If the coat gives them their weight they are RULED OUT, at any weight: one such partner takes the Higgs particle's decay into two lights down to 0.60 to 0.63 of the standard rate, measured 1.10 +- 0.06. The only ways round are a weight that does not come from the coat, or other new parts that happen to cancel it. "Never above the joint" is 174 GeV only for a coupling of one |
+| T4 | medium | Flips come in twos, so there always is a second place; that is why every picture here has two halves too many | True of rows: open, closed or cut. Not true in general: a sheet with ONE rim carries one half and no second (Kaplan, arXiv 2312.01494, which the test note cites for something else; own sheets of 553 places agree, 26 of 26 levels run one way). Price: one of our own three directions runs round the rim, so the sheet is as deep as the world is wide, both halves sit on that rim, and the row's leak no longer explains the small weight. Whether it works with forces on is disputed (2404.16372, 2402.09774, 2412.02024) |
+| T5 | medium | 110.6 dB in 28 waves is the electron's weight; the leak between the ends is the weight | Two zeros of the scale again (as R1 of the row check). The leak counts from one beat: 28 waves leak 1.1e7 GeV, a straight leak of 0.511 MeV takes 82 waves (the script's own 82.4 is not in the note). With 174 GeV in the middle joint 15 + 15 serve; 14 + 14 with the partner in place do not (5.6e9 GeV, no light electron) |
+| T6 | medium | 15 waves a piece: 121.3 dB under the joint | That is 0.15 MeV, 3.4 times too light, with 174 GeV as the SUM of the joint's two steps. With 174 GeV on each it is 0.517 MeV and the partner 145 GeV. The weak middle step alone sets the electron, the strong one alone the partner. Both have to be named |
+| T7 | low | 27 or 29 waves do | An odd row does not leak at rest at all, so its electron weighs nothing. 28 is the first that serves |
+| T8 | low | It costs the row nothing when an electron comes | Put in with a fixed row, not worked. A cut row has four ends: 0.21 beats a voxel, 189 J, not 0.105 |
+| T9 | low | 100 disturbances up to 0.3 of the reach; 300 ways | At the resting wave they were at most 0.18, mostly 0.08; alike in every voxel, which is not said. The 300 ways held no tie of a hand to itself; with it the row still opens, at another wave |
+| T10 | low | (needed to rebuild the row) | The wall tie of 0.703 beats, both hands in every wave and no tie of a wave on itself stand only in the script |
+
+## The walls: what does not hold as written
+| No. | Weight | What the text says | What is true |
+|---|---|---|---|
+| W1 | medium | In one line: held means nought for both speed and hand; nothing can be both held and purely left or right | False as a law, though the verdict stands. Half and half comes only from a tie that joins left with right and changes sign at the wall. In the junction's own coat of pairs what is held keeps a whole hand and loses its CHARGE; a trough of voltage holds a wave with whole hand and whole charge. None of them crosses the wall, and that is the reason to give |
+| W2 | medium | A whole turn holds one whole charge | On a single line with one spin. On a flat wall in space, or in a coat of pairs, the shares cancel and it holds none |
+| W3 | medium | Each wall may send back 9 parts in 1e17 and no more; in turn there is no weight | Only the average over the walls, counted with sign, has to be that small. And a second average has to vanish too, the one counted with the coat's sign at each wall: otherwise the electron's two spins get two energies. So sending back in turn is no free way round the 321 dB |
+| W4 | low | The junction's lone electron "is the same thing" as each half of ours (section 4A) | The same arithmetic, not the same thing: it is half electron and half hole and has no charge. 9ZD and the note say so, 4A does not |
+| W5 | low | Too wide by the measured size | Right arithmetic (8.0e-19 against 2.8e-19 m), but needless: such an electron could not leave its wall. It says nothing about a wave spread over many walls |
+| W6 | low | Hand and speed are one number | For walls in one direction, going across. With walls in all three the hand lags three times as much; 0.6 billion walls a depth are then enough |
+| W7 | low | Net of 800 places confirms r Delta coth x | after the electrons' level is moved by the bumps' own mean, which is not told |
+
+Taken back on the way (first readers wrong): that a mirror between the two ends is needed and the weak force breaks it, that longer pieces do not help, and that "held means nought" is a high fault (the note gives the right reason one bullet earlier).
+
+## What this means for the picture of the electron
+The row in a port is still the best picture there is, and three things are now named that it does not give: that both halves have one top speed, that the partner at the cut goes away (it is excluded, not just unseen), and that ports have such a row at all. The next step the author has already fixed (an ending without a partner, Q2261 to Q2276) goes at the right one.
+
+If question 273 is worked (do the filled levels choose the two steps by themselves): the row's steps differ by HAND, a carbon chain's from place to place. At rest the two have the same filled levels to all digits, but the chain's pattern holds no lone half. Over all waves the row's pattern lies 0.019 beats a wave deeper. So that is the comparison to make first.
+
+## Limits of this check
+The 66-wave case, the second average over the walls (W3) and the two patterns for question 273 come from second readers and were not challenged themselves. Whether real forces on a net keep the combined rule of T1 exactly is not known. The Higgs figure is our own sum of the usual loops, with nothing else new. Papers were read through a page-reading tool. Not checked: sections 9HE and 9DR, the bench ladder's figures beyond its paper, the picture.
+
+## Added 02:10Z
+The 66-wave case of T2 was worked again by the framings thread with its own code and another method (counting levels, 70 digits): 1.24, 0.57 and 1.21 MeV at ties of 0, 0.01 and 0.04 beats, partner at 145 GeV each time. It holds. The same thread confirms the 4e-12 beats of 15 + 15, 1.26 MeV for 13 + 15, and T1, T3 and T8. Its addition: with both partners taken out, 15 + 15 bears a tie of 0.04 (0.28 MeV, 0.52 without it) and 14 + 14 gives 0.52 MeV there and nothing without it. Files: `/mnt/project-files/key-framings/row-and-wires/`.
+
+## Corrected 02:30Z
+An earlier copy of T2 said "0.57 to 1.26 MeV for ties of 0 to 0.043 beats". That left out a dip that the second reader's own table shows (`challenge-row/b_tune.txt`): 0.0095 MeV at a tie of 0.02. The author found the swing by its own sum (0.01 to 1.2 MeV between 0.01 and 0.1 beats) and adds that so many waves would overfill the lines of the known forces. So a row of 66 needs no zero to twelve digits, but it does not give the electron's weight by itself either. It is no way out as it stands. The author has taken over all other points (commits 2a1f2acf and 45076b39).

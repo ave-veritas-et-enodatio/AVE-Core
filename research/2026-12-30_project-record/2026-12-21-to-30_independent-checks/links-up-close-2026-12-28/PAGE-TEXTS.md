@@ -1,0 +1,37 @@
+# Ready wording for the page "Space made of links, up close" (Claude Doc, revision 11)
+
+Take what you like. Each row replaces the text named on the left. P1 to P5, P6 and P10 matter most.
+
+| | where | new text |
+|---|---|---|
+| **P1** | What it gives our voxels, first sentence | It gives us something to count on a voxel's walls, but no second way to size a voxel yet. |
+| **P2** | same, "The count that's asked for." | If a horizon's entropy is all shared through walls, each voxel-sized square of it has to share a quarter of its area in Planck units. For the 7.3 to 12.2 Planck lengths of our second try that's 13 to 37 nats. So it's the same size in other words. |
+| **P3** | same, "What a wall gives." | On an even net of cubes, with light at 1/137, two neighbors share 2.5 nats through a wall. Nearly all of it is a list that both know, how many field lines cross, and only a few hundredths are links. If all 2.5 counted for a horizon, a cube would be 3.2 Planck lengths wide, or up to 4.1 if the cut runs at a slant. |
+| **P4** | same, "Why it helps." becomes "Why it doesn't fix the size." | The setting that spoiled the second try comes back: how a wall's law is tied to bending. It changes gravity's strength and not the count. The two fix a size only if we decree that the tie adds nothing. A test needs the tie from the wall's own law. A try on our foam still waits for Grant. |
+| **P5** | same, last paragraph, last sentence ("Counting by surface is also why …") | That there's no state of rest is put in here. A grid counts its links by surface, too, and it has one. |
+| **P6** | Datasheet, "Maximum rating" | A clean cut takes about 1 in 10²³ of the links through a square meter before the place closes up into a black hole. Thinning them takes up to 1 in 10¹⁷, if waves stay plain down to the Planck length and somebody can get hold of ones that short |
+| **P7** | Datasheet, "Least price of one more across a cut" becomes "What one more than empty space has across a cut needs" | On each side at least kT ln 2 of positive energy, kT = ħc/2πx, if it sits x meters away: 3.5 × 10⁻²⁷ J at 1 m. Negative energy at the cut can cancel most of it. Linking things that are there already can cost nothing. (How sure: The bound is proven for flat space) |
+| **P8** | Datasheet, "Light's share of them" and "Price of cutting light's links" | 0.28/w² for each square meter, for waves longer than w (worked out on a grid, good to a factor of ten for nature). 0.2 ħc/w³ for each square meter, 7 × 10⁻⁶ J at 0.1 µm. The first quarter of the links costs only 2 percent of that. (How sure, for the price: Sum on a grid. For nature far less sure) |
+| **P9** | The first table, "Put in", links on a board | Space, light and all other waves, one top speed, one count of links that's the same for everybody, and a balance: a small ball of empty space holds the most links its volume allows |
+| **P10** | What could strike it out, first paragraph | No reading we know of strikes this whole kind alone. If two small masses don't get linked by their own pull, smooth space and strings are out, and links without a board as far as they're worked out. Nothing read so far tells links on a board from smooth space. |
+| **P11** | same, first row, "When" and "What it would do" | More than ten years, one who works on it estimates (Physics 19, 18) / If they don't get linked where they must, gravity as an ordinary quantum law is out: smooth space, strings, and links without a board as worked out. If they do, gravity as the heat of hidden local parts is out |
+| **P12** | The bridge ("From inside, on paper"), from "By hand" on | In one case, by hand, its two mouths weigh around a kilogram each, are some 10⁻²⁷ m in radius and sit about 10⁻¹⁸ m apart. They're black holes with magnetic charge, and no such charge was ever seen. They circle each other and merge after some 10⁻¹⁰ s. The authors also sketch a wider bridge, up to 4 × 10⁻¹³ m. The trip through takes longer than the way around, and nobody knows how to form one. |
+| **P13** | Ledger, "The bridge", "Held open by 0.66 J" | The same. Closing it costs some 0.1 J |
+| **P14** | Ledger, the row "Energy handed through a link, smallest case" becomes "Energy unlocked by a message, smallest case"; its Out and Who pays | 0.115 at B. Its level plus its coupling to A end 0.115 below rest / A. B never gets more than A paid. With this way of reading A it's at most a quarter |
+| **P15** | Heading "The wrong sign of empty space belongs to one version" | The wrong sign of empty space belongs to the best-worked version |
+| **P16** | Way around 1, "What it costs" and "Where it stands" | It should drift, and in the end space pulls together after all / Fits better than a steady level, but only as long as the nearest supernovae are counted. The case for a drift has shrunk since (3.2 sigma, was 4.2) |
+| **P17** | Ledger, "The new links inside that cubic meter", Who pays | On a board they're put in. One toy links fresh parts that were there from the start, unlinked |
+| **P18** | "Does dark energy's level drift?", When | First results from DESI's whole map in 2027, then Rubin's supernovae. Neither settles it alone |
+| **P19** | "Do galaxies pull more than their matter?" | A version of 2016 made for our kind of empty space fits one sample of lone galaxies, misses in a larger, less clean one, and is up to 6 times off in clusters |
+| **P20** | "From inside, today", the end of the first sentence | and unlock energy at a link's far end with a message (paid at the near end) |
+| **P21** | "From inside, on paper", first sentence | From inside, on paper: a bridge in flat space like ours, held open by known particles alone. |
+| **P22** | "Does dark energy's level drift?", What it would do | A steady level speaks against the first way around in the table above |
+| **P23** | "Is there noise in space?", What it would do | No noise strikes out one version, a disputed one. Noise that's seen would strike out smooth space and strings, because ordinary gravity gives 10¹⁷ times less |
+| **P24** | Ledger, "The horizon grows, today", Stored | 6.75 × 10¹⁰⁴ new links a second, if each counts for kT ln 2 |
+| **P25** | The sentence before P5, "No part has a state of its own, and it's the surface that counts." | In a code worked out by hand no part has a state of its own, and across a cut it's the surface that counts. |
+| **P26** | The first table, links without a board, "For ours the edge wouldn't keep its probabilities" | For ours the edge isn't expected to keep its probabilities |
+| **P27** | "Another Claude is checking it now, and no person has." | Another Claude has checked it, and no person has. |
+
+**In `result.md` only.** Line 17, "The same price holds at the horizon": it's the same count. Line 18, "It doesn't need the setting that spoiled the second try": it does (W1). Line 41, "A count that goes by surface picks no state of rest": it allows either (W4). Line 82: the row is on new links out of empty space, for each side. Line 93, "hand energy through them": P20. Line 101, "strikes the level on its way down": P22. Line 109: P25.
+
+**For the map (your list at the end of `result.md`).** 1: "for our kind of empty space only where space and the balance are put in", and for 1705.03026 add its own hedge (W9). 2: "fails" can stay, with "only toys have our sign, and five ways around are open". 3 stays, with the wider bridge named. 4: two masses belong under "gravity is a quantum law", with smooth space and strings, and not under links alone. 5 stays.

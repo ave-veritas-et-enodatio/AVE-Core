@@ -1,0 +1,4 @@
+8 pi alpha = 0.183402473654, known to 1.5e-10 of itself
+three-port share 0.185120122423: 0.9365 percent above 8 pi alpha = 6.1e+07 times the error of the measurement
+4 pi^3 + pi^2 + pi = 137.0363038: off by 2.223e-06 of itself = 14505 times the error of the measurement
+52 neighbors: 1/alpha 138.92 as the record gives it, off by 1.37 percent

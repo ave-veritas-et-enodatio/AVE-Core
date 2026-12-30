@@ -1,0 +1,5 @@
+product of rates round 1000 random loops about the resting Earth differs from 1 by at most 6.661338147750939e-16
+one lap of the equator, turning Earth: count off by 207.37722321906065 ns
+frame dragging alone, same lap: 9.515935868814756e-17 s
+gyroscope in a 642 km orbit turns by 6.60315162300391 arcsec a year
+GPS: height + 45.6488618882827 us/day, speed - 7.213072072229388 us/day (ground spin left out)

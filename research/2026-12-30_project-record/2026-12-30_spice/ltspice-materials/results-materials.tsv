@@ -1,0 +1,729 @@
+sheet	material	reading	read off	mark	may be off by	on the mark
+M0	rows (drawn open)	along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M0	rows (drawn open)	along 100, 200 voxels long: pace over smooth	0.9999589	0.9999589	3e-05	yes
+M0	rows (drawn open)	along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M0	rows (drawn open)	along 110, 200 voxels long: pace over smooth	0.9999794	0.9999794	3e-05	yes
+M0	rows (drawn open)	along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M0	rows (drawn open)	along 111, 200 voxels long: pace over smooth	0.9999863	0.9999863	3e-05	yes
+M1	smooth	one sideways wave along 100, 20 voxels long: pace over smooth	1	1	3e-05	yes
+M1	smooth	the other sideways wave along 100, 20 voxels long: pace over smooth	1	1	3e-05	yes
+M1	smooth	push-pull wave along 100, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	smooth	one sideways wave along 110, 20 voxels long: pace over smooth	1	1	3e-05	yes
+M1	smooth	the other sideways wave along 110, 20 voxels long: pace over smooth	1	1	3e-05	yes
+M1	smooth	push-pull wave along 110, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	smooth	one sideways wave along 111, 20 voxels long: pace over smooth	1	1	3e-05	yes
+M1	smooth	the other sideways wave along 111, 20 voxels long: pace over smooth	1	1	3e-05	yes
+M1	smooth	push-pull wave along 111, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	rows	one sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	rows	the other sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	rows	push-pull wave along 100, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	rows	one sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	rows	the other sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	rows	push-pull wave along 110, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	rows	one sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	rows	the other sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	rows	push-pull wave along 111, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	flashes	one sideways wave along 100, 20 voxels long: pace over smooth	1	1	3e-05	yes
+M1	flashes	the other sideways wave along 100, 20 voxels long: pace over smooth	1	1	3e-05	yes
+M1	flashes	push-pull wave along 100, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	flashes	one sideways wave along 110, 20 voxels long: pace over smooth	1	1	3e-05	yes
+M1	flashes	the other sideways wave along 110, 20 voxels long: pace over smooth	1	1	3e-05	yes
+M1	flashes	push-pull wave along 110, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	flashes	one sideways wave along 111, 20 voxels long: pace over smooth	1	1	3e-05	yes
+M1	flashes	the other sideways wave along 111, 20 voxels long: pace over smooth	1	1	3e-05	yes
+M1	flashes	push-pull wave along 111, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	swinging	one sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	swinging	the other sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	swinging	push-pull wave along 100, 20 voxels long: beat over smooth, or none	1.724937	1.724937	3e-05	yes
+M1	swinging	one sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	swinging	the other sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	swinging	push-pull wave along 110, 20 voxels long: beat over smooth, or none	1.721398	1.721398	3e-05	yes
+M1	swinging	one sideways wave along 111, 20 voxels long: pace over smooth	0.9958958	0.9958957	3e-05	yes
+M1	swinging	the other sideways wave along 111, 20 voxels long: pace over smooth	0.9958958	0.9958957	3e-05	yes
+M1	swinging	push-pull wave along 111, 20 voxels long: beat over smooth, or none	1.723361	1.723361	3e-05	yes
+M1	stretch	one sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	stretch	the other sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	stretch	push-pull wave along 100, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	stretch	one sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	stretch	the other sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	stretch	push-pull wave along 110, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	stretch	one sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	stretch	the other sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	stretch	push-pull wave along 111, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t1-leaning	one sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t1-leaning	the other sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t1-leaning	push-pull wave along 100, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t1-leaning	one sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	t1-leaning	the other sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	t1-leaning	push-pull wave along 110, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t1-leaning	one sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	t1-leaning	the other sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	t1-leaning	push-pull wave along 111, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t2-pumped-ohms	one sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t2-pumped-ohms	the other sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t2-pumped-ohms	push-pull wave along 100, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t2-pumped-ohms	one sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	t2-pumped-ohms	the other sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	t2-pumped-ohms	push-pull wave along 110, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t2-pumped-ohms	one sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	t2-pumped-ohms	the other sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	t2-pumped-ohms	push-pull wave along 111, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t2-pumped-matched	one sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t2-pumped-matched	the other sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t2-pumped-matched	push-pull wave along 100, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t2-pumped-matched	one sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	t2-pumped-matched	the other sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	t2-pumped-matched	push-pull wave along 110, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t2-pumped-matched	one sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	t2-pumped-matched	the other sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	t2-pumped-matched	push-pull wave along 111, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t3-powered	one sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t3-powered	the other sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t3-powered	push-pull wave along 100, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t3-powered	one sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	t3-powered	the other sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	t3-powered	push-pull wave along 110, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t3-powered	one sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	t3-powered	the other sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	t3-powered	push-pull wave along 111, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t4-resonant	one sideways wave along 100, 20 voxels long: pace over smooth	1.664206	1.664206	3e-05	yes
+M1	t4-resonant	the other sideways wave along 100, 20 voxels long: pace over smooth	1.664206	1.664206	3e-05	yes
+M1	t4-resonant	push-pull wave along 100, 20 voxels long: beat over smooth, or none	1.333333	1.333333	3e-05	yes
+M1	t4-resonant	one sideways wave along 110, 20 voxels long: pace over smooth	1.665435	1.665435	3e-05	yes
+M1	t4-resonant	the other sideways wave along 110, 20 voxels long: pace over smooth	1.665435	1.665435	3e-05	yes
+M1	t4-resonant	push-pull wave along 110, 20 voxels long: beat over smooth, or none	1.333333	1.333333	3e-05	yes
+M1	t4-resonant	one sideways wave along 111, 20 voxels long: pace over smooth	1.665845	1.665845	3e-05	yes
+M1	t4-resonant	the other sideways wave along 111, 20 voxels long: pace over smooth	1.665845	1.665845	3e-05	yes
+M1	t4-resonant	push-pull wave along 111, 20 voxels long: beat over smooth, or none	1.333333	1.333333	3e-05	yes
+M1	t5-nonlinear	one sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t5-nonlinear	the other sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t5-nonlinear	push-pull wave along 100, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t5-nonlinear	one sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	t5-nonlinear	the other sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	t5-nonlinear	push-pull wave along 110, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t5-nonlinear	one sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	t5-nonlinear	the other sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	t5-nonlinear	push-pull wave along 111, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t6-hyperbolic	one sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t6-hyperbolic	the other sideways wave along 100, 20 voxels long: pace over smooth	1.664206	1.664206	3e-05	yes
+M1	t6-hyperbolic	push-pull wave along 100, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t6-hyperbolic	one sideways wave along 110, 20 voxels long: pace over smooth	1.665435	1.665435	3e-05	yes
+M1	t6-hyperbolic	the other sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	t6-hyperbolic	push-pull wave along 110, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t6-hyperbolic	one sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	t6-hyperbolic	the other sideways wave along 111, 20 voxels long: pace over smooth	0.4821058	0.4821059	3e-05	yes
+M1	t6-hyperbolic	push-pull wave along 111, 20 voxels long: beat over smooth, or none	0.482106	0.4821059	3e-05	yes
+M1	t7-handed	one sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t7-handed	the other sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t7-handed	push-pull wave along 100, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t7-handed	one sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	t7-handed	the other sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	t7-handed	push-pull wave along 110, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t7-handed	one sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	t7-handed	the other sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	t7-handed	push-pull wave along 111, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t8-long-links	one sideways wave along 100, 20 voxels long: pace over smooth	1	1	3e-05	yes
+M1	t8-long-links	the other sideways wave along 100, 20 voxels long: pace over smooth	1	1	3e-05	yes
+M1	t8-long-links	push-pull wave along 100, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t8-long-links	one sideways wave along 110, 20 voxels long: pace over smooth	1	1	3e-05	yes
+M1	t8-long-links	the other sideways wave along 110, 20 voxels long: pace over smooth	1	1	3e-05	yes
+M1	t8-long-links	push-pull wave along 110, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t8-long-links	one sideways wave along 111, 20 voxels long: pace over smooth	1	1	3e-05	yes
+M1	t8-long-links	the other sideways wave along 111, 20 voxels long: pace over smooth	1	1	3e-05	yes
+M1	t8-long-links	push-pull wave along 111, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t9-graded	one sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t9-graded	the other sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t9-graded	push-pull wave along 100, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t9-graded	one sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	t9-graded	the other sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	t9-graded	push-pull wave along 110, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t9-graded	one sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	t9-graded	the other sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	t9-graded	push-pull wave along 111, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t11b-four-ports	one sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t11b-four-ports	the other sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t11b-four-ports	push-pull wave along 100, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t11b-four-ports	one sideways wave along 110, 20 voxels long: pace over smooth	0.9948752	0.9948751	3e-05	yes
+M1	t11b-four-ports	the other sideways wave along 110, 20 voxels long: pace over smooth	0.9948752	0.9948751	3e-05	yes
+M1	t11b-four-ports	push-pull wave along 110, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t11b-four-ports	one sideways wave along 111, 20 voxels long: pace over smooth	0.994526	0.9945259	3e-05	yes
+M1	t11b-four-ports	the other sideways wave along 111, 20 voxels long: pace over smooth	0.994526	0.9945259	3e-05	yes
+M1	t11b-four-ports	push-pull wave along 111, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t12-leaky	one sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t12-leaky	the other sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	t12-leaky	push-pull wave along 100, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t12-leaky	one sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	t12-leaky	the other sideways wave along 110, 20 voxels long: pace over smooth	0.9979451	0.9979451	3e-05	yes
+M1	t12-leaky	push-pull wave along 110, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	t12-leaky	one sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	t12-leaky	the other sideways wave along 111, 20 voxels long: pace over smooth	0.9986299	0.9986298	3e-05	yes
+M1	t12-leaky	push-pull wave along 111, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	rows	one sideways wave along 100, 200 voxels long: pace over smooth	0.9999589	0.9999589	3e-05	yes
+M1	rows	the other sideways wave along 100, 200 voxels long: pace over smooth	0.9999589	0.9999589	3e-05	yes
+M1	rows	one sideways wave along 110, 200 voxels long: pace over smooth	0.9999794	0.9999794	3e-05	yes
+M1	rows	the other sideways wave along 110, 200 voxels long: pace over smooth	0.9999794	0.9999794	3e-05	yes
+M1	rows	one sideways wave along 111, 200 voxels long: pace over smooth	0.9999863	0.9999863	3e-05	yes
+M1	rows	the other sideways wave along 111, 200 voxels long: pace over smooth	0.9999863	0.9999863	3e-05	yes
+M1	t11b-four-ports	one sideways wave along 100, 200 voxels long: pace over smooth	0.9999589	0.9999589	3e-05	yes
+M1	t11b-four-ports	the other sideways wave along 100, 200 voxels long: pace over smooth	0.9999589	0.9999589	3e-05	yes
+M1	t11b-four-ports	one sideways wave along 110, 200 voxels long: pace over smooth	0.9999486	0.9999486	3e-05	yes
+M1	t11b-four-ports	the other sideways wave along 110, 200 voxels long: pace over smooth	0.9999486	0.9999486	3e-05	yes
+M1	t11b-four-ports	one sideways wave along 111, 200 voxels long: pace over smooth	0.9999452	0.9999452	3e-05	yes
+M1	t11b-four-ports	the other sideways wave along 111, 200 voxels long: pace over smooth	0.9999452	0.9999452	3e-05	yes
+M1	ours	one sideways wave along 100, 20 voxels long: pace over smooth	0.9989806	0.9989806	3e-05	yes
+M1	ours	the other sideways wave along 100, 20 voxels long: pace over smooth	0.9989806	0.9989806	3e-05	yes
+M1	ours	push-pull wave along 100, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	ours	one sideways wave along 100, 200 voxels long: pace over smooth	0.9999898	0.9999898	3e-05	yes
+M1	ours	the other sideways wave along 100, 200 voxels long: pace over smooth	0.9999898	0.9999898	3e-05	yes
+M1	ours	one sideways wave along 110, 20 voxels long: pace over smooth	0.9985691	0.998569	3e-05	yes
+M1	ours	the other sideways wave along 110, 20 voxels long: pace over smooth	0.998979	0.998979	3e-05	yes
+M1	ours	push-pull wave along 110, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	ours	one sideways wave along 110, 200 voxels long: pace over smooth	0.9999857	0.9999857	3e-05	yes
+M1	ours	the other sideways wave along 110, 200 voxels long: pace over smooth	0.9999898	0.9999898	3e-05	yes
+M1	ours	one sideways wave along 111, 20 voxels long: pace over smooth	0.9987078	0.9987077	3e-05	yes
+M1	ours	the other sideways wave along 111, 20 voxels long: pace over smooth	0.9987078	0.9987077	3e-05	yes
+M1	ours	push-pull wave along 111, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	ours	one sideways wave along 111, 200 voxels long: pace over smooth	0.9999871	0.9999871	3e-05	yes
+M1	ours	the other sideways wave along 111, 200 voxels long: pace over smooth	0.9999871	0.9999871	3e-05	yes
+M1	uneven	one sideways wave along 100, 20 voxels long: pace over smooth	0.9968175	0.9968175	3e-05	yes
+M1	uneven	the other sideways wave along 100, 20 voxels long: pace over smooth	0.9977479	0.9977479	3e-05	yes
+M1	uneven	push-pull wave along 100, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	uneven	one sideways wave along 100, 200 voxels long: pace over smooth	0.9999684	0.9999683	3e-05	yes
+M1	uneven	the other sideways wave along 100, 200 voxels long: pace over smooth	0.9999775	0.9999775	3e-05	yes
+M1	uneven	one sideways wave along 110, 20 voxels long: pace over smooth	0.9965969	0.9965981	3e-05	yes
+M1	uneven	the other sideways wave along 110, 20 voxels long: pace over smooth	0.9973617	0.9973605	3e-05	yes
+M1	uneven	push-pull wave along 110, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	uneven	one sideways wave along 110, 200 voxels long: pace over smooth	0.9999691	0.9999663	3e-05	yes
+M1	uneven	the other sideways wave along 110, 200 voxels long: pace over smooth	0.9999718	0.9999738	3e-05	yes
+M1	uneven	one sideways wave along 111, 20 voxels long: pace over smooth	0.9963122	0.9963123	3e-05	yes
+M1	uneven	the other sideways wave along 111, 20 voxels long: pace over smooth	0.9966989	0.9966777	3e-05	yes
+M1	uneven	push-pull wave along 111, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	uneven	one sideways wave along 111, 200 voxels long: pace over smooth	0.9999634	0.9999632	3e-05	yes
+M1	uneven	the other sideways wave along 111, 200 voxels long: pace over smooth	0.9999668	0.9999669	3e-05	yes
+M1	flywheels	one sideways wave along 100, 20 voxels long: pace over smooth	0.994526	0.9945259	3e-05	yes
+M1	flywheels	the other sideways wave along 100, 20 voxels long: pace over smooth	0.994526	0.9945259	3e-05	yes
+M1	flywheels	push-pull wave along 100, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	flywheels	one sideways wave along 100, 200 voxels long: pace over smooth	0.9999452	0.9999452	3e-05	yes
+M1	flywheels	the other sideways wave along 100, 200 voxels long: pace over smooth	0.9999452	0.9999452	3e-05	yes
+M1	flywheels	one sideways wave along 110, 20 voxels long: pace over smooth	0.9767921	0.976792	3e-05	yes
+M1	flywheels	the other sideways wave along 110, 20 voxels long: pace over smooth	0.9931738	0.9931737	3e-05	yes
+M1	flywheels	push-pull wave along 110, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	flywheels	one sideways wave along 110, 200 voxels long: pace over smooth	0.999767	0.999767	3e-05	yes
+M1	flywheels	the other sideways wave along 110, 200 voxels long: pace over smooth	0.9999315	0.9999315	3e-05	yes
+M1	flywheels	one sideways wave along 111, 20 voxels long: pace over smooth	0.9927053	0.9927052	3e-05	yes
+M1	flywheels	the other sideways wave along 111, 20 voxels long: pace over smooth	0.9927053	0.9927052	3e-05	yes
+M1	flywheels	push-pull wave along 111, 20 voxels long: beat over smooth, or none	none	none	3e-05	yes
+M1	flywheels	one sideways wave along 111, 200 voxels long: pace over smooth	0.9999269	0.9999269	3e-05	yes
+M1	flywheels	the other sideways wave along 111, 200 voxels long: pace over smooth	0.9999269	0.9999269	3e-05	yes
+M1	held	one sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	held	the other sideways wave along 100, 20 voxels long: pace over smooth	0.9958928	0.9958927	3e-05	yes
+M1	held	one sideways wave along 100, 200 voxels long: pace over smooth	0.9999589	0.9999589	3e-05	yes
+M1	held	the other sideways wave along 100, 200 voxels long: pace over smooth	0.9999589	0.9999589	3e-05	yes
+M1	held	one sideways wave along 110, 20 voxels long: pace over smooth	0.9948752	0.9948751	3e-05	yes
+M1	held	the other sideways wave along 110, 20 voxels long: pace over smooth	0.9948752	0.9948751	3e-05	yes
+M1	held	one sideways wave along 110, 200 voxels long: pace over smooth	0.9999486	0.9999486	3e-05	yes
+M1	held	the other sideways wave along 110, 200 voxels long: pace over smooth	0.9999486	0.9999486	3e-05	yes
+M1	held	one sideways wave along 111, 20 voxels long: pace over smooth	0.9958958	0.9958957	3e-05	yes
+M1	held	the other sideways wave along 111, 20 voxels long: pace over smooth	0.9958958	0.9958957	3e-05	yes
+M1	held	one sideways wave along 111, 200 voxels long: pace over smooth	0.9999589	0.9999589	3e-05	yes
+M1	held	the other sideways wave along 111, 200 voxels long: pace over smooth	0.9999589	0.9999589	3e-05	yes
+M1	held	push-pull wave along 100, 20 voxels long, sweep started near nought: beat over smooth, or none	none	none	3e-05	yes
+M1	held	push-pull wave along 100, 200 voxels long, sweep started near nought: beat over smooth, or none	none	none	3e-05	yes
+M1	held	push-pull wave along 110, 20 voxels long, sweep started near nought: beat over smooth, or none	0.07821737	0.07821737	3e-05	yes
+M1	held	push-pull wave along 110, 200 voxels long, sweep started near nought: beat over smooth, or none	0.007853673	0.007853659	3e-05	yes
+M1	held	push-pull wave along 111, 20 voxels long, sweep started near nought: beat over smooth, or none	0.0522165	0.05221649	3e-05	yes
+M1	held	push-pull wave along 111, 200 voxels long, sweep started near nought: beat over smooth, or none	0.005235863	0.005235844	3e-05	yes
+M2	smooth	upper line, to the right: share that gets through	0.9993991	1	0.002	yes
+M2	smooth	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	smooth	upper line, to the right: share that comes back	0.0006008486	0	0.002	yes
+M2	smooth	upper line, to the right: burnt (+) or pumped in (-)	8.483693e-08	0	0.002	yes
+M2	smooth	upper line, to the right: lateness, smooth line = 1	0.9999302	1	0.001	yes
+M2	smooth	upper line, to the left: share that gets through	0.9993991	1	0.002	yes
+M2	smooth	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	smooth	upper line, to the left: share that comes back	0.0006008486	0	0.002	yes
+M2	smooth	upper line, to the left: burnt (+) or pumped in (-)	8.483693e-08	0	0.002	yes
+M2	smooth	upper line, to the left: lateness, smooth line = 1	0.9999302	1	0.001	yes
+M2	smooth	lower line, to the right: share that gets through	0.9993991	1	0.002	yes
+M2	smooth	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	smooth	lower line, to the right: share that comes back	0.0006008486	0	0.002	yes
+M2	smooth	lower line, to the right: burnt (+) or pumped in (-)	8.483694e-08	0	0.002	yes
+M2	smooth	lower line, to the right: lateness, smooth line = 1	0.9999302	1	0.001	yes
+M2	rows	upper line, to the right: share that gets through	0.999485	0.9999299	0.002	yes
+M2	rows	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	rows	upper line, to the right: share that comes back	0.000511593	7.013352e-05	0.002	yes
+M2	rows	upper line, to the right: burnt (+) or pumped in (-)	3.388195e-06	2.589888e-17	0.002	yes
+M2	rows	upper line, to the right: lateness, smooth line = 1	1.012807	1.012659	0.001	yes
+M2	rows	upper line, to the left: share that gets through	0.999485	0.9999299	0.002	yes
+M2	rows	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	rows	upper line, to the left: share that comes back	0.000511593	7.013352e-05	0.002	yes
+M2	rows	upper line, to the left: burnt (+) or pumped in (-)	3.388195e-06	2.589888e-17	0.002	yes
+M2	rows	upper line, to the left: lateness, smooth line = 1	1.012807	1.012659	0.001	yes
+M2	rows	lower line, to the right: share that gets through	0.999485	0.9999299	0.002	yes
+M2	rows	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	rows	lower line, to the right: share that comes back	0.000511593	7.013352e-05	0.002	yes
+M2	rows	lower line, to the right: burnt (+) or pumped in (-)	3.388195e-06	2.589888e-17	0.002	yes
+M2	rows	lower line, to the right: lateness, smooth line = 1	1.012807	1.012659	0.001	yes
+M2	flashes	upper line, to the right: share that gets through	0.9993991	1	0.002	yes
+M2	flashes	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	flashes	upper line, to the right: share that comes back	0.0006008486	0	0.002	yes
+M2	flashes	upper line, to the right: burnt (+) or pumped in (-)	8.483693e-08	0	0.002	yes
+M2	flashes	upper line, to the right: lateness, smooth line = 1	0.9999302	1	0.001	yes
+M2	flashes	upper line, to the left: share that gets through	0.9993991	1	0.002	yes
+M2	flashes	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	flashes	upper line, to the left: share that comes back	0.0006008486	0	0.002	yes
+M2	flashes	upper line, to the left: burnt (+) or pumped in (-)	8.483693e-08	0	0.002	yes
+M2	flashes	upper line, to the left: lateness, smooth line = 1	0.9999302	1	0.001	yes
+M2	flashes	lower line, to the right: share that gets through	0.9993991	1	0.002	yes
+M2	flashes	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	flashes	lower line, to the right: share that comes back	0.0006008486	0	0.002	yes
+M2	flashes	lower line, to the right: burnt (+) or pumped in (-)	8.483694e-08	0	0.002	yes
+M2	flashes	lower line, to the right: lateness, smooth line = 1	0.9999302	1	0.001	yes
+M2	swinging	upper line, to the right: share that gets through	0.999485	0.9999299	0.002	yes
+M2	swinging	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	swinging	upper line, to the right: share that comes back	0.000511593	7.013352e-05	0.002	yes
+M2	swinging	upper line, to the right: burnt (+) or pumped in (-)	3.388195e-06	2.589888e-17	0.002	yes
+M2	swinging	upper line, to the right: lateness, smooth line = 1	1.012807	1.012659	0.001	yes
+M2	swinging	upper line, to the left: share that gets through	0.999485	0.9999299	0.002	yes
+M2	swinging	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	swinging	upper line, to the left: share that comes back	0.000511593	7.013352e-05	0.002	yes
+M2	swinging	upper line, to the left: burnt (+) or pumped in (-)	3.388195e-06	2.589888e-17	0.002	yes
+M2	swinging	upper line, to the left: lateness, smooth line = 1	1.012807	1.012659	0.001	yes
+M2	swinging	lower line, to the right: share that gets through	0.999485	0.9999299	0.002	yes
+M2	swinging	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	swinging	lower line, to the right: share that comes back	0.000511593	7.013352e-05	0.002	yes
+M2	swinging	lower line, to the right: burnt (+) or pumped in (-)	3.388195e-06	2.589888e-17	0.002	yes
+M2	swinging	lower line, to the right: lateness, smooth line = 1	1.012807	1.012659	0.001	yes
+M2	stretch	upper line, to the right: share that gets through	0.999485	0.9999299	0.002	yes
+M2	stretch	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	stretch	upper line, to the right: share that comes back	0.000511593	7.013352e-05	0.002	yes
+M2	stretch	upper line, to the right: burnt (+) or pumped in (-)	3.388195e-06	2.589888e-17	0.002	yes
+M2	stretch	upper line, to the right: lateness, smooth line = 1	1.012807	1.012659	0.001	yes
+M2	stretch	upper line, to the left: share that gets through	0.999485	0.9999299	0.002	yes
+M2	stretch	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	stretch	upper line, to the left: share that comes back	0.000511593	7.013352e-05	0.002	yes
+M2	stretch	upper line, to the left: burnt (+) or pumped in (-)	3.388195e-06	2.589888e-17	0.002	yes
+M2	stretch	upper line, to the left: lateness, smooth line = 1	1.012807	1.012659	0.001	yes
+M2	stretch	lower line, to the right: share that gets through	0.999485	0.9999299	0.002	yes
+M2	stretch	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	stretch	lower line, to the right: share that comes back	0.000511593	7.013352e-05	0.002	yes
+M2	stretch	lower line, to the right: burnt (+) or pumped in (-)	3.388195e-06	2.589888e-17	0.002	yes
+M2	stretch	lower line, to the right: lateness, smooth line = 1	1.012807	1.012659	0.001	yes
+M2	t3-powered	upper line, to the right: share that gets through	0.9995456	0.9999801	0.002	yes
+M2	t3-powered	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	t3-powered	upper line, to the right: share that comes back	0.0006676891	0.0002277984	0.002	yes
+M2	t3-powered	upper line, to the right: burnt (+) or pumped in (-)	-0.0002133139	-0.0002078875	0.002	yes
+M2	t3-powered	upper line, to the right: lateness, smooth line = 1	1.012747	1.012598	0.001	yes
+M2	t3-powered	upper line, to the left: share that gets through	0.9995456	0.9999801	0.002	yes
+M2	t3-powered	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	t3-powered	upper line, to the left: share that comes back	0.0004499989	0.0002277984	0.002	yes
+M2	t3-powered	upper line, to the left: burnt (+) or pumped in (-)	4.376222e-06	-0.0002078875	0.002	yes
+M2	t3-powered	upper line, to the left: lateness, smooth line = 1	1.012747	1.012598	0.001	yes
+M2	t3-powered	lower line, to the right: share that gets through	0.9995456	0.9999801	0.002	yes
+M2	t3-powered	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	t3-powered	lower line, to the right: share that comes back	0.0006676891	0.0002277984	0.002	yes
+M2	t3-powered	lower line, to the right: burnt (+) or pumped in (-)	-0.0002133139	-0.0002078875	0.002	yes
+M2	t3-powered	lower line, to the right: lateness, smooth line = 1	1.012747	1.012598	0.001	yes
+M2	t4-resonant	upper line, to the right: share that gets through	5.950661e-07	1.137991e-06	0.002	yes
+M2	t4-resonant	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	t4-resonant	upper line, to the right: share that comes back	0.9999816	0.9999989	0.002	yes
+M2	t4-resonant	upper line, to the right: burnt (+) or pumped in (-)	1.775853e-05	-1.110223e-16	0.002	yes
+M2	t4-resonant	upper line, to the left: share that gets through	5.950661e-07	1.137991e-06	0.002	yes
+M2	t4-resonant	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	t4-resonant	upper line, to the left: share that comes back	0.9999816	0.9999989	0.002	yes
+M2	t4-resonant	upper line, to the left: burnt (+) or pumped in (-)	1.775853e-05	-1.110223e-16	0.002	yes
+M2	t4-resonant	lower line, to the right: share that gets through	5.950661e-07	1.137991e-06	0.002	yes
+M2	t4-resonant	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	t4-resonant	lower line, to the right: share that comes back	0.9999816	0.9999989	0.002	yes
+M2	t4-resonant	lower line, to the right: burnt (+) or pumped in (-)	1.775853e-05	-1.110223e-16	0.002	yes
+M2	t6-hyperbolic	upper line, to the right: share that gets through	0.9995614	0.9999299	0.002	yes
+M2	t6-hyperbolic	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	t6-hyperbolic	upper line, to the right: share that comes back	0.0004560226	7.013352e-05	0.002	yes
+M2	t6-hyperbolic	upper line, to the right: burnt (+) or pumped in (-)	-1.744779e-05	2.589888e-17	0.002	yes
+M2	t6-hyperbolic	upper line, to the right: lateness, smooth line = 1	1.012782	1.012659	0.001	yes
+M2	t6-hyperbolic	upper line, to the left: share that gets through	0.9995614	0.9999299	0.002	yes
+M2	t6-hyperbolic	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	t6-hyperbolic	upper line, to the left: share that comes back	0.0004560226	7.013352e-05	0.002	yes
+M2	t6-hyperbolic	upper line, to the left: burnt (+) or pumped in (-)	-1.744779e-05	2.589888e-17	0.002	yes
+M2	t6-hyperbolic	upper line, to the left: lateness, smooth line = 1	1.012782	1.012659	0.001	yes
+M2	t6-hyperbolic	lower line, to the right: share that gets through	5.914149e-07	1.137991e-06	0.002	yes
+M2	t6-hyperbolic	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	t6-hyperbolic	lower line, to the right: share that comes back	1.00001	0.9999989	0.002	yes
+M2	t6-hyperbolic	lower line, to the right: burnt (+) or pumped in (-)	-1.108876e-05	-1.110223e-16	0.002	yes
+M2	t7-handed	upper line, to the right: share that gets through	0.8479058	0.8482939	0.002	yes
+M2	t7-handed	upper line, to the right: share that changes line	0.1515667	0.151636	0.002	yes
+M2	t7-handed	upper line, to the right: share that comes back	0.0005256567	7.013352e-05	0.002	yes
+M2	t7-handed	upper line, to the right: burnt (+) or pumped in (-)	1.847698e-06	2.589888e-17	0.002	yes
+M2	t7-handed	upper line, to the right: lateness, smooth line = 1	1.012813	1.012659	0.001	yes
+M2	t7-handed	upper line, to the left: share that gets through	0.8479058	0.8482939	0.002	yes
+M2	t7-handed	upper line, to the left: share that changes line	0.1515667	0.151636	0.002	yes
+M2	t7-handed	upper line, to the left: share that comes back	0.0005256567	7.013352e-05	0.002	yes
+M2	t7-handed	upper line, to the left: burnt (+) or pumped in (-)	1.847698e-06	2.589888e-17	0.002	yes
+M2	t7-handed	upper line, to the left: lateness, smooth line = 1	1.012813	1.012659	0.001	yes
+M2	t7-handed	lower line, to the right: share that gets through	0.8479058	0.8482939	0.002	yes
+M2	t7-handed	lower line, to the right: share that changes line	0.1515667	0.151636	0.002	yes
+M2	t7-handed	lower line, to the right: share that comes back	0.0005256567	7.013352e-05	0.002	yes
+M2	t7-handed	lower line, to the right: burnt (+) or pumped in (-)	1.847698e-06	2.589888e-17	0.002	yes
+M2	t7-handed	lower line, to the right: lateness, smooth line = 1	1.012813	1.012659	0.001	yes
+M2	t9-graded	upper line, to the right: share that gets through	0.9994974	0.9999105	0.002	yes
+M2	t9-graded	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	t9-graded	upper line, to the right: share that comes back	0.0005163678	8.953541e-05	0.002	yes
+M2	t9-graded	upper line, to the right: burnt (+) or pumped in (-)	-1.380485e-05	-1.644599e-16	0.002	yes
+M2	t9-graded	upper line, to the right: lateness, smooth line = 1	1.091272	1.09111	0.001	yes
+M2	t9-graded	upper line, to the left: share that gets through	0.9994974	0.9999105	0.002	yes
+M2	t9-graded	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	t9-graded	upper line, to the left: share that comes back	0.0005163678	8.953541e-05	0.002	yes
+M2	t9-graded	upper line, to the left: burnt (+) or pumped in (-)	-1.380485e-05	-1.644599e-16	0.002	yes
+M2	t9-graded	upper line, to the left: lateness, smooth line = 1	1.091272	1.09111	0.001	yes
+M2	t9-graded	lower line, to the right: share that gets through	0.9994974	0.9999105	0.002	yes
+M2	t9-graded	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	t9-graded	lower line, to the right: share that comes back	0.0005163678	8.953541e-05	0.002	yes
+M2	t9-graded	lower line, to the right: burnt (+) or pumped in (-)	-1.380485e-05	-1.644599e-16	0.002	yes
+M2	t9-graded	lower line, to the right: lateness, smooth line = 1	1.091272	1.09111	0.001	yes
+M2	t11b-four-ports	upper line, to the right: share that gets through	0.999485	0.9999299	0.002	yes
+M2	t11b-four-ports	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	t11b-four-ports	upper line, to the right: share that comes back	0.000511593	7.013352e-05	0.002	yes
+M2	t11b-four-ports	upper line, to the right: burnt (+) or pumped in (-)	3.388195e-06	2.589888e-17	0.002	yes
+M2	t11b-four-ports	upper line, to the right: lateness, smooth line = 1	1.012807	1.012659	0.001	yes
+M2	t11b-four-ports	upper line, to the left: share that gets through	0.999485	0.9999299	0.002	yes
+M2	t11b-four-ports	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	t11b-four-ports	upper line, to the left: share that comes back	0.000511593	7.013352e-05	0.002	yes
+M2	t11b-four-ports	upper line, to the left: burnt (+) or pumped in (-)	3.388195e-06	2.589888e-17	0.002	yes
+M2	t11b-four-ports	upper line, to the left: lateness, smooth line = 1	1.012807	1.012659	0.001	yes
+M2	t11b-four-ports	lower line, to the right: share that gets through	0.999485	0.9999299	0.002	yes
+M2	t11b-four-ports	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	t11b-four-ports	lower line, to the right: share that comes back	0.000511593	7.013352e-05	0.002	yes
+M2	t11b-four-ports	lower line, to the right: burnt (+) or pumped in (-)	3.388195e-06	2.589888e-17	0.002	yes
+M2	t11b-four-ports	lower line, to the right: lateness, smooth line = 1	1.012807	1.012659	0.001	yes
+M2	t12-leaky	upper line, to the right: share that gets through	0.6666913	0.6670087	0.002	yes
+M2	t12-leaky	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	t12-leaky	upper line, to the right: share that comes back	0.0005394307	9.358756e-05	0.002	yes
+M2	t12-leaky	upper line, to the right: burnt (+) or pumped in (-)	0.3327693	0.3328977	0.002	yes
+M2	t12-leaky	upper line, to the right: lateness, smooth line = 1	1.012668	1.012521	0.001	yes
+M2	t12-leaky	upper line, to the left: share that gets through	0.6666913	0.6670087	0.002	yes
+M2	t12-leaky	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	t12-leaky	upper line, to the left: share that comes back	0.000618415	9.358756e-05	0.002	yes
+M2	t12-leaky	upper line, to the left: burnt (+) or pumped in (-)	0.3326903	0.3328977	0.002	yes
+M2	t12-leaky	upper line, to the left: lateness, smooth line = 1	1.012668	1.012521	0.001	yes
+M2	t12-leaky	lower line, to the right: share that gets through	0.6666913	0.6670087	0.002	yes
+M2	t12-leaky	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	t12-leaky	lower line, to the right: share that comes back	0.0005394307	9.358756e-05	0.002	yes
+M2	t12-leaky	lower line, to the right: burnt (+) or pumped in (-)	0.3327693	0.3328977	0.002	yes
+M2	t12-leaky	lower line, to the right: lateness, smooth line = 1	1.012668	1.012521	0.001	yes
+M2	t13-never-repeats	upper line, to the right: share that gets through	0.9994632	0.9998914	0.002	yes
+M2	t13-never-repeats	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	t13-never-repeats	upper line, to the right: share that comes back	0.0005379929	0.0001085938	0.002	yes
+M2	t13-never-repeats	upper line, to the right: burnt (+) or pumped in (-)	-1.218332e-06	-2.041959e-16	0.002	yes
+M2	t13-never-repeats	upper line, to the right: lateness, smooth line = 1	1.014643	1.014505	0.001	yes
+M2	t13-never-repeats	upper line, to the left: share that gets through	0.9994632	0.9998914	0.002	yes
+M2	t13-never-repeats	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	t13-never-repeats	upper line, to the left: share that comes back	0.0005379926	0.0001085938	0.002	yes
+M2	t13-never-repeats	upper line, to the left: burnt (+) or pumped in (-)	-1.218011e-06	-2.041959e-16	0.002	yes
+M2	t13-never-repeats	upper line, to the left: lateness, smooth line = 1	1.014643	1.014505	0.001	yes
+M2	t13-never-repeats	lower line, to the right: share that gets through	0.9994632	0.9998914	0.002	yes
+M2	t13-never-repeats	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	t13-never-repeats	lower line, to the right: share that comes back	0.0005379929	0.0001085938	0.002	yes
+M2	t13-never-repeats	lower line, to the right: burnt (+) or pumped in (-)	-1.218332e-06	-2.041959e-16	0.002	yes
+M2	t13-never-repeats	lower line, to the right: lateness, smooth line = 1	1.014643	1.014505	0.001	yes
+M2	ours	upper line, to the right: share that gets through	0.9994943	0.9999957	0.002	yes
+M2	ours	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	ours	upper line, to the right: share that comes back	0.000509555	4.29475e-06	0.002	yes
+M2	ours	upper line, to the right: burnt (+) or pumped in (-)	-3.885486e-06	7.133466e-16	0.002	yes
+M2	ours	upper line, to the right: lateness, smooth line = 1	1.011177	1.011052	0.001	yes
+M2	ours	upper line, to the left: share that gets through	0.9994943	0.9999957	0.002	yes
+M2	ours	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	ours	upper line, to the left: share that comes back	0.000509556	4.29475e-06	0.002	yes
+M2	ours	upper line, to the left: burnt (+) or pumped in (-)	-3.857991e-06	7.133466e-16	0.002	yes
+M2	ours	upper line, to the left: lateness, smooth line = 1	1.011177	1.011052	0.001	yes
+M2	ours	lower line, to the right: share that gets through	0.9994943	0.9999957	0.002	yes
+M2	ours	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	ours	lower line, to the right: share that comes back	0.000509555	4.29475e-06	0.002	yes
+M2	ours	lower line, to the right: burnt (+) or pumped in (-)	-3.853968e-06	7.133466e-16	0.002	yes
+M2	ours	lower line, to the right: lateness, smooth line = 1	1.011177	1.011052	0.001	yes
+M2	uneven	upper line, to the right: share that gets through	0.9994322	0.9998776	0.002	yes
+M2	uneven	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	uneven	upper line, to the right: share that comes back	0.0005657503	0.0001223805	0.002	yes
+M2	uneven	upper line, to the right: burnt (+) or pumped in (-)	2.029405e-06	-1.694066e-17	0.002	yes
+M2	uneven	upper line, to the right: lateness, smooth line = 1	1.015439	1.015302	0.001	yes
+M2	uneven	upper line, to the left: share that gets through	0.9994322	0.9998776	0.002	yes
+M2	uneven	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	uneven	upper line, to the left: share that comes back	0.0005657531	0.0001223805	0.002	yes
+M2	uneven	upper line, to the left: burnt (+) or pumped in (-)	2.026595e-06	-1.694066e-17	0.002	yes
+M2	uneven	upper line, to the left: lateness, smooth line = 1	1.015439	1.015302	0.001	yes
+M2	uneven	lower line, to the right: share that gets through	0.9994322	0.9998776	0.002	yes
+M2	uneven	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	uneven	lower line, to the right: share that comes back	0.0005657503	0.0001223805	0.002	yes
+M2	uneven	lower line, to the right: burnt (+) or pumped in (-)	2.029405e-06	-1.694066e-17	0.002	yes
+M2	uneven	lower line, to the right: lateness, smooth line = 1	1.015439	1.015302	0.001	yes
+M2	t1-leaning	upper line, to the right: share that gets through	0.9994492	0.9999313	0.002	yes
+M2	t1-leaning	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	t1-leaning	upper line, to the right: share that comes back	0.0005300742	6.86783e-05	0.002	yes
+M2	t1-leaning	upper line, to the right: burnt (+) or pumped in (-)	2.076856e-05	5.538376e-16	0.002	yes
+M2	t1-leaning	upper line, to the right: lateness, smooth line = 1	1.112386	1.112254	0.001	yes
+M2	t1-leaning	upper line, to the left: share that gets through	0.9994687	0.9999313	0.002	yes
+M2	t1-leaning	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	t1-leaning	upper line, to the left: share that comes back	0.0005300742	6.86783e-05	0.002	yes
+M2	t1-leaning	upper line, to the left: burnt (+) or pumped in (-)	1.224362e-06	5.535801e-16	0.002	yes
+M2	t1-leaning	upper line, to the left: lateness, smooth line = 1	0.9124153	0.9123039	0.001	yes
+M2	t1-leaning	lower line, to the right: share that gets through	0.9994492	0.9999313	0.002	yes
+M2	t1-leaning	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	t1-leaning	lower line, to the right: share that comes back	0.0005300742	6.86783e-05	0.002	yes
+M2	t1-leaning	lower line, to the right: burnt (+) or pumped in (-)	2.07682e-05	5.538376e-16	0.002	yes
+M2	t1-leaning	lower line, to the right: lateness, smooth line = 1	1.112386	1.112254	0.001	yes
+M2	t2-pumped-ohms	upper line, to the right: share that gets through	1.391555	1.391925	0.002	yes
+M2	t2-pumped-ohms	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	t2-pumped-ohms	upper line, to the right: share that comes back	0.4015911	0.4013175	0.002	yes
+M2	t2-pumped-ohms	upper line, to the right: burnt (+) or pumped in (-)	-0.7931462	-0.7932425	0.002	yes
+M2	t2-pumped-ohms	upper line, to the right: lateness, smooth line = 1	1.110086	1.109946	0.001	yes
+M2	t2-pumped-ohms	upper line, to the left: share that gets through	1.391555	1.391925	0.002	yes
+M2	t2-pumped-ohms	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	t2-pumped-ohms	upper line, to the left: share that comes back	0.4015911	0.4013175	0.002	yes
+M2	t2-pumped-ohms	upper line, to the left: burnt (+) or pumped in (-)	-0.7931462	-0.7932425	0.002	yes
+M2	t2-pumped-ohms	upper line, to the left: lateness, smooth line = 1	1.110086	1.109946	0.001	yes
+M2	t2-pumped-ohms	lower line, to the right: share that gets through	1.391555	1.391925	0.002	yes
+M2	t2-pumped-ohms	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	t2-pumped-ohms	lower line, to the right: share that comes back	0.4015911	0.4013175	0.002	yes
+M2	t2-pumped-ohms	lower line, to the right: burnt (+) or pumped in (-)	-0.7931462	-0.7932425	0.002	yes
+M2	t2-pumped-ohms	lower line, to the right: lateness, smooth line = 1	1.110086	1.109946	0.001	yes
+M2	t2-pumped-matched	upper line, to the right: share that gets through	1.005472	1.005653	0.002	yes
+M2	t2-pumped-matched	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	t2-pumped-matched	upper line, to the right: share that comes back	0.000390166	0.0001164503	0.002	yes
+M2	t2-pumped-matched	upper line, to the right: burnt (+) or pumped in (-)	-0.005861709	-0.005769821	0.002	yes
+M2	t2-pumped-matched	upper line, to the right: lateness, smooth line = 1	1.008349	1.008255	0.001	yes
+M2	t2-pumped-matched	upper line, to the left: share that gets through	1.005472	1.005653	0.002	yes
+M2	t2-pumped-matched	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	t2-pumped-matched	upper line, to the left: share that comes back	0.000390166	0.0001164503	0.002	yes
+M2	t2-pumped-matched	upper line, to the left: burnt (+) or pumped in (-)	-0.005861709	-0.005769821	0.002	yes
+M2	t2-pumped-matched	upper line, to the left: lateness, smooth line = 1	1.008349	1.008255	0.001	yes
+M2	t2-pumped-matched	lower line, to the right: share that gets through	1.005472	1.005653	0.002	yes
+M2	t2-pumped-matched	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	t2-pumped-matched	lower line, to the right: share that comes back	0.000390166	0.0001164503	0.002	yes
+M2	t2-pumped-matched	lower line, to the right: burnt (+) or pumped in (-)	-0.005861709	-0.005769821	0.002	yes
+M2	t2-pumped-matched	lower line, to the right: lateness, smooth line = 1	1.008349	1.008255	0.001	yes
+M2	t5-nonlinear	upper line, to the right: share that gets through	0.9996334	0.9999299	0.002	yes
+M2	t5-nonlinear	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	t5-nonlinear	upper line, to the right: share that comes back	0.0003435885	7.013352e-05	0.002	yes
+M2	t5-nonlinear	upper line, to the right: burnt (+) or pumped in (-)	2.298899e-05	2.589888e-17	0.002	yes
+M2	t5-nonlinear	upper line, to the right: lateness, smooth line = 1	1.052797	1.052434	0.001	yes
+M2	t5-nonlinear	upper line, to the left: share that gets through	0.9996334	0.9999299	0.002	yes
+M2	t5-nonlinear	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	t5-nonlinear	upper line, to the left: share that comes back	0.0003435885	7.013352e-05	0.002	yes
+M2	t5-nonlinear	upper line, to the left: burnt (+) or pumped in (-)	2.298899e-05	2.589888e-17	0.002	yes
+M2	t5-nonlinear	upper line, to the left: lateness, smooth line = 1	1.052797	1.052434	0.001	yes
+M2	t5-nonlinear	lower line, to the right: share that gets through	0.9996334	0.9999299	0.002	yes
+M2	t5-nonlinear	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	t5-nonlinear	lower line, to the right: share that comes back	0.0003435885	7.013352e-05	0.002	yes
+M2	t5-nonlinear	lower line, to the right: burnt (+) or pumped in (-)	2.298899e-05	2.589888e-17	0.002	yes
+M2	t5-nonlinear	lower line, to the right: lateness, smooth line = 1	1.052797	1.052434	0.001	yes
+M2	held	upper line, to the right: share that gets through	0.999485	0.9999299	0.002	yes
+M2	held	upper line, to the right: share that changes line	0	0	0.002	yes
+M2	held	upper line, to the right: share that comes back	0.000511593	7.013352e-05	0.002	yes
+M2	held	upper line, to the right: burnt (+) or pumped in (-)	3.388195e-06	2.589888e-17	0.002	yes
+M2	held	upper line, to the right: lateness, smooth line = 1	1.012807	1.012659	0.001	yes
+M2	held	upper line, to the left: share that gets through	0.999485	0.9999299	0.002	yes
+M2	held	upper line, to the left: share that changes line	0	0	0.002	yes
+M2	held	upper line, to the left: share that comes back	0.000511593	7.013352e-05	0.002	yes
+M2	held	upper line, to the left: burnt (+) or pumped in (-)	3.388195e-06	2.589888e-17	0.002	yes
+M2	held	upper line, to the left: lateness, smooth line = 1	1.012807	1.012659	0.001	yes
+M2	held	lower line, to the right: share that gets through	0.999485	0.9999299	0.002	yes
+M2	held	lower line, to the right: share that changes line	0	0	0.002	yes
+M2	held	lower line, to the right: share that comes back	0.000511593	7.013352e-05	0.002	yes
+M2	held	lower line, to the right: burnt (+) or pumped in (-)	3.388195e-06	2.589888e-17	0.002	yes
+M2	held	lower line, to the right: lateness, smooth line = 1	1.012807	1.012659	0.001	yes
+M2b	rows	coils that don't feel each other: share that gets through	0.9994523	0.9999299	0.002	yes
+M2b	rows	coils that don't feel each other: share that comes back	0.0005668037	7.013352e-05	0.002	yes
+M2b	rows	coils that don't feel each other: lateness, smooth line = 1	1.012791	1.012659	0.001	yes
+M2b	rows	next coils tied, +0.1: share that gets through	0.9990914	0.9995694	0.002	yes
+M2b	rows	next coils tied, +0.1: share that comes back	0.0009270781	0.0004306378	0.002	yes
+M2b	rows	next coils tied, +0.1: lateness, smooth line = 1	0.998315	0.9981858	0.001	yes
+M2b	rows	next coils tied, -0.1: share that gets through	0.9983667	0.9988429	0.002	yes
+M2b	rows	next coils tied, -0.1: share that comes back	0.001653323	0.001157129	0.002	yes
+M2b	rows	next coils tied, -0.1: lateness, smooth line = 1	1.0348	1.034664	0.001	yes
+M3	smooth	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	smooth	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	smooth	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	rows	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	rows	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	rows	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	ours	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	ours	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	ours	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	flashes	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	flashes	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	flashes	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	swinging	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	swinging	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	swinging	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	uneven	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	uneven	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	uneven	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	stretch	light's beat over the atom's, after space grew by a tenth	1	1	0.0001	yes
+M3	stretch	what light keeps of its energy	0.9091208	0.9090909	0.0001	yes
+M3	stretch	what goes to whoever stretches	0.09091037	0.09090909	0.0001	yes
+M3	t1-leaning	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	t1-leaning	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	t1-leaning	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	t2-pumped-ohms	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	t2-pumped-ohms	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	t2-pumped-ohms	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	t2-pumped-matched	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	t2-pumped-matched	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	t2-pumped-matched	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	t3-powered	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	t3-powered	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	t3-powered	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	t4-resonant	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	t4-resonant	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	t4-resonant	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	t5-nonlinear	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	t5-nonlinear	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	t5-nonlinear	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	t6-hyperbolic	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	t6-hyperbolic	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	t6-hyperbolic	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	t7-handed	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	t7-handed	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	t7-handed	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	t8-long-links	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	t8-long-links	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	t8-long-links	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	t9-graded	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	t9-graded	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	t9-graded	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	t11b-four-ports	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	t11b-four-ports	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	t11b-four-ports	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	t12-leaky	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	t12-leaky	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	t12-leaky	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	t13-never-repeats	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	t13-never-repeats	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	t13-never-repeats	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M3	held	light's beat over the atom's, after space grew by a tenth	0.9091034	0.9090909	0.0001	yes
+M3	held	what light keeps of its energy	0.9091217	0.9090909	0.0001	yes
+M3	held	what goes to whoever stretches	0.09091033	0.09090909	0.0001	yes
+M4	smooth	watts that one electron gets out of nowhere	0	0	1e-40	yes
+M4	flashes	watts that one electron gets out of nowhere	6.417647e-28	6.4e-28	6.4e-30	yes
+M4	held	watts that one electron gets out of nowhere	0	0	1e-40	yes
+M5	one number (smooth)	weight over the right one, every part wrong by 0	1	1	1e-06	yes
+M5	sixty-one stages (rows)	weight over the right one, every part wrong by 0	1	1	1e-06	yes
+M5	two that buck, for a ratio of 1e-9 (ours)	weight over the right one, every part wrong by 0	1	1	1e-06	yes
+M5	one number (smooth)	weight over the right one, every part wrong by 1e-06	1.000001	1.000001	1e-06	yes
+M5	sixty-one stages (rows)	weight over the right one, every part wrong by 1e-06	1.000061	1.000061	1e-06	yes
+M5	two that buck, for a ratio of 1e-9 (ours)	weight over the right one, every part wrong by 1e-06	1001	1001	0.001	yes
+M6	rows	joules of a whole charge on voxel 1 of 8	4603.869	4603.869	0.92	yes
+M6	rows	joules of a whole charge on voxel 2 of 8	4603.869	4603.869	0.92	yes
+M6	rows	joules of a whole charge on voxel 3 of 8	4603.869	4603.869	0.92	yes
+M6	rows	joules of a whole charge on voxel 4 of 8	4603.869	4603.869	0.92	yes
+M6	rows	joules of a whole charge on voxel 5 of 8	4603.869	4603.869	0.92	yes
+M6	rows	joules of a whole charge on voxel 6 of 8	4603.869	4603.869	0.92	yes
+M6	rows	joules of a whole charge on voxel 7 of 8	4603.869	4603.869	0.92	yes
+M6	rows	joules of a whole charge on voxel 8 of 8	4603.869	4603.869	0.92	yes
+M6	ours	joules of a whole charge on voxel 1 of 8	5126.132	5126.132	1	yes
+M6	ours	joules of a whole charge on voxel 2 of 8	5126.132	5126.132	1	yes
+M6	ours	joules of a whole charge on voxel 3 of 8	5126.132	5126.132	1	yes
+M6	ours	joules of a whole charge on voxel 4 of 8	5126.132	5126.132	1	yes
+M6	ours	joules of a whole charge on voxel 5 of 8	5126.132	5126.132	1	yes
+M6	ours	joules of a whole charge on voxel 6 of 8	5126.132	5126.132	1	yes
+M6	ours	joules of a whole charge on voxel 7 of 8	5126.132	5126.132	1	yes
+M6	ours	joules of a whole charge on voxel 8 of 8	5126.132	5126.132	1	yes
+M6	uneven	joules of a whole charge on voxel 1 of 8	4106.075	4106.075	0.82	yes
+M6	uneven	joules of a whole charge on voxel 2 of 8	4200.193	4200.193	0.84	yes
+M6	uneven	joules of a whole charge on voxel 3 of 8	5171.715	5171.715	1	yes
+M6	uneven	joules of a whole charge on voxel 4 of 8	4339.676	4339.676	0.87	yes
+M6	uneven	joules of a whole charge on voxel 5 of 8	4220.369	4220.369	0.84	yes
+M6	uneven	joules of a whole charge on voxel 6 of 8	4970.354	4970.354	0.99	yes
+M6	uneven	joules of a whole charge on voxel 7 of 8	4128.272	4128.272	0.83	yes
+M6	uneven	joules of a whole charge on voxel 8 of 8	4583.826	4583.826	0.92	yes
+M6	stretch	joules of a whole charge on voxel 1 of 8	4603.869	4603.869	0.92	yes
+M6	stretch	joules of a whole charge on voxel 2 of 8	4603.869	4603.869	0.92	yes
+M6	stretch	joules of a whole charge on voxel 3 of 8	4603.869	4603.869	0.92	yes
+M6	stretch	joules of a whole charge on voxel 4 of 8	4603.869	4603.869	0.92	yes
+M6	stretch	joules of a whole charge on voxel 5 of 8	4603.869	4603.869	0.92	yes
+M6	stretch	joules of a whole charge on voxel 6 of 8	4603.869	4603.869	0.92	yes
+M6	stretch	joules of a whole charge on voxel 7 of 8	4603.869	4603.869	0.92	yes
+M6	stretch	joules of a whole charge on voxel 8 of 8	4603.869	4603.869	0.92	yes
+M6	t1-leaning	joules of a whole charge on voxel 1 of 8	4603.869	4603.869	0.92	yes
+M6	t1-leaning	joules of a whole charge on voxel 2 of 8	4603.869	4603.869	0.92	yes
+M6	t1-leaning	joules of a whole charge on voxel 3 of 8	4603.869	4603.869	0.92	yes
+M6	t1-leaning	joules of a whole charge on voxel 4 of 8	4603.869	4603.869	0.92	yes
+M6	t1-leaning	joules of a whole charge on voxel 5 of 8	4603.869	4603.869	0.92	yes
+M6	t1-leaning	joules of a whole charge on voxel 6 of 8	4603.869	4603.869	0.92	yes
+M6	t1-leaning	joules of a whole charge on voxel 7 of 8	4603.869	4603.869	0.92	yes
+M6	t1-leaning	joules of a whole charge on voxel 8 of 8	4603.869	4603.869	0.92	yes
+M6	t4-resonant	joules of a whole charge on voxel 1 of 8	0.002919474	0.002919474	5.8e-07	yes
+M6	t4-resonant	joules of a whole charge on voxel 2 of 8	0.002919474	0.002919474	5.8e-07	yes
+M6	t4-resonant	joules of a whole charge on voxel 3 of 8	0.002919474	0.002919474	5.8e-07	yes
+M6	t4-resonant	joules of a whole charge on voxel 4 of 8	0.002919474	0.002919474	5.8e-07	yes
+M6	t4-resonant	joules of a whole charge on voxel 5 of 8	0.002919474	0.002919474	5.8e-07	yes
+M6	t4-resonant	joules of a whole charge on voxel 6 of 8	0.002919474	0.002919474	5.8e-07	yes
+M6	t4-resonant	joules of a whole charge on voxel 7 of 8	0.002919474	0.002919474	5.8e-07	yes
+M6	t4-resonant	joules of a whole charge on voxel 8 of 8	0.002919474	0.002919474	5.8e-07	yes
+M6	t7-handed	joules of a whole charge on voxel 1 of 8	4603.869	4603.869	0.92	yes
+M6	t7-handed	joules of a whole charge on voxel 2 of 8	4603.869	4603.869	0.92	yes
+M6	t7-handed	joules of a whole charge on voxel 3 of 8	4603.869	4603.869	0.92	yes
+M6	t7-handed	joules of a whole charge on voxel 4 of 8	4603.869	4603.869	0.92	yes
+M6	t7-handed	joules of a whole charge on voxel 5 of 8	4603.869	4603.869	0.92	yes
+M6	t7-handed	joules of a whole charge on voxel 6 of 8	4603.869	4603.869	0.92	yes
+M6	t7-handed	joules of a whole charge on voxel 7 of 8	4603.869	4603.869	0.92	yes
+M6	t7-handed	joules of a whole charge on voxel 8 of 8	4603.869	4603.869	0.92	yes
+M6	t11b-four-ports	joules of a whole charge on voxel 1 of 8	4038.566	4038.566	0.81	yes
+M6	t11b-four-ports	joules of a whole charge on voxel 2 of 8	4038.566	4038.566	0.81	yes
+M6	t11b-four-ports	joules of a whole charge on voxel 3 of 8	4038.566	4038.566	0.81	yes
+M6	t11b-four-ports	joules of a whole charge on voxel 4 of 8	4038.566	4038.566	0.81	yes
+M6	t11b-four-ports	joules of a whole charge on voxel 5 of 8	4038.566	4038.566	0.81	yes
+M6	t11b-four-ports	joules of a whole charge on voxel 6 of 8	4038.566	4038.566	0.81	yes
+M6	t11b-four-ports	joules of a whole charge on voxel 7 of 8	4038.566	4038.566	0.81	yes
+M6	t11b-four-ports	joules of a whole charge on voxel 8 of 8	4038.566	4038.566	0.81	yes
+M6	t12-leaky	joules of a whole charge on voxel 1 of 8	153.4831	153.4832	0.031	yes
+M6	t12-leaky	joules of a whole charge on voxel 2 of 8	153.4831	153.4832	0.031	yes
+M6	t12-leaky	joules of a whole charge on voxel 3 of 8	153.4831	153.4832	0.031	yes
+M6	t12-leaky	joules of a whole charge on voxel 4 of 8	153.4831	153.4832	0.031	yes
+M6	t12-leaky	joules of a whole charge on voxel 5 of 8	153.4831	153.4832	0.031	yes
+M6	t12-leaky	joules of a whole charge on voxel 6 of 8	153.4831	153.4832	0.031	yes
+M6	t12-leaky	joules of a whole charge on voxel 7 of 8	153.4832	153.4832	0.031	yes
+M6	t12-leaky	joules of a whole charge on voxel 8 of 8	153.4832	153.4832	0.031	yes
+M6	t13-never-repeats	joules of a whole charge on voxel 1 of 8	3849.34	3849.34	0.77	yes
+M6	t13-never-repeats	joules of a whole charge on voxel 2 of 8	4527.113	4527.113	0.91	yes
+M6	t13-never-repeats	joules of a whole charge on voxel 3 of 8	4527.113	4527.113	0.91	yes
+M6	t13-never-repeats	joules of a whole charge on voxel 4 of 8	4602.838	4602.838	0.92	yes
+M6	t13-never-repeats	joules of a whole charge on voxel 5 of 8	4527.113	4527.113	0.91	yes
+M6	t13-never-repeats	joules of a whole charge on voxel 6 of 8	4602.838	4602.838	0.92	yes
+M6	t13-never-repeats	joules of a whole charge on voxel 7 of 8	4602.838	4602.838	0.92	yes
+M6	t13-never-repeats	joules of a whole charge on voxel 8 of 8	4036.313	4036.313	0.81	yes
+M7	flywheels	volts of a flywheel after the push, over those of a plain capacitor	1	1	0.0001	yes
+M7	flywheels	how far its gimbals have turned by then, for each unit that the ball turned	338.6959	338.7122	0.68	yes
+M7	flywheels	a flywheel that can tip: beats of the 20-bar wave until its push back is gone	0.3841563	0.3840712	0.001	yes
+M7	flywheels	joules left in both after the ball is turned back	8.450776e-05	0	0.0002	yes
+M7b	flywheels	pace over smooth, 20 bars along a cube's edge	0.9945264	0.9945259	3e-05	yes
+M7b	flywheels	third wave, bars 50 times as stiff as the flywheels: beat over light's	6.657532	6.657532	0.0003	yes
+M7b	flywheels	third wave, bars a million times as stiff: any under 20 times light's beat	none	none	0	yes
+M7b	flywheels	soft spot: pace over smooth, 2.8 bars along a face's diagonal	0.05874054	0.05873989	0.0003	yes
+M8	list A	the first clean tone, in beats of one link	0.1870904	0.1870979	0.0002	yes
+M8	list A	the second clean tone	0.264589	0.2645963	0.0003	yes
+M8	list A	how many clean tones, over the whole span	9	9	0	yes
+M8	list A	largest miss from the same list as a matrix, over the peak	5.415441e-13	0	1e-06	yes
+M8	list B	the lowest tone	0.03672479	0.03672479	0.0002	yes
+M8	list B	tones below list A's first	20	20	0	yes
+M8	list B	largest miss from the same list as a matrix, over the peak	2.162206e-13	0	1e-06	yes
+M8	A and B	the mean of both readings: largest miss from the matrices	3.042421e-13	0	1e-06	yes
+M9	water	share that goes straight through the middle	0.4736255	0.4736255	1e-05	yes
+M9	water	share along the rim	0.2631253	0.2631253	1e-05	yes
+M9	water	microjoules that the pump has paid by 1.9 s	0.1023147	0.1023162	1e-05	yes
+M9	water	and by 2.9 s, after letting go	0.1023147	0.1023162	1e-05	yes
+M9	a liquid without friction	share that goes straight through the middle	0.4736836	0.4736842	1e-05	yes
+M9	a liquid without friction	share along the rim	0.2631576	0.2631579	1e-05	yes
+M9	a liquid without friction	microjoules that the pump has paid by 1.9 s	0.0006868408	0.0006868421	6.9e-08	yes
+M9	a liquid without friction	and by 2.9 s, after letting go	4.595456e-10	0	6.9e-08	yes
+M9	jelly	share that goes straight through the middle	0.4736836	0.4736842	1e-05	yes
+M9	jelly	share along the rim	0.2631576	0.2631579	1e-05	yes
+M9	jelly	microjoules that the pump has paid by 1.9 s	0.0056842	0.005684211	5.7e-07	yes
+M9	jelly	and by 2.9 s, after letting go	3.803083e-09	0	5.7e-07	yes
+M9	water	share half a second after its pump stops	0.003206612	0.003207525	1e-05	yes
+M9b	spring	volts after 4 s	0.9999713	1	0.0001	yes
+M9b	two wheels	volts after 4 s	0.9999713	1	0.0001	yes
+M9b	two wheels	whole turns after 4 s	3.989385	3.9895	0.0005	yes
+M9b	gimbals	seconds until the push back is gone	1.581357	1.581312	0.0003	yes
+M9b	gripped stream, strong	least volts while it runs on	0.7003381	0.7003829	0.0003	yes
+M9b	gripped stream, strong	whole steps after 4 s	3.385496	3.38563	0.0005	yes
+M9b	gripped stream, weak	seconds until it is caught	0.8340193	0.8340297	0.0003	yes
+M9b	gripped stream, weak	volts at the end of its swing back	-0.4999427	-0.499958	0.0002	yes

@@ -1,0 +1,7 @@
+slope at the center 1.0038981477639026  reaches x = 59.95253371450555  angle there 5.697707787221999e-06
+weight in F/e_s 36.46070272869193  (published 36.5)   count 0.9999240695766388   size in 1/(e_s F) 2.115518071657201  (published 2.11)
+weight x size =  77.13327552786879 / e_s^2
+proton measured 3.9984032838891785  model at e_s=5.45: 2.596861393076973
+electron: e_s at least 10313.951926049143  = proton e_s times 1892.4682433117694  the holding term weaker by 3581436.051943534
+half a unit of spin at the size we see, rim at light speed: electrons 689570.1213571428
+sizes: 3.86e-13 over 1e-18 386159.26795999997  over 2.8e-19 1379140.2427142856

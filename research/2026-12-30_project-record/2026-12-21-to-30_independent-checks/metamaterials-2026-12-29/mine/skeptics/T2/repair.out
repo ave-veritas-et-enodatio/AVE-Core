@@ -1,0 +1,19 @@
+rank of J 18 of (21, 22)
+residual of the linear problem 6.939334361039801e-16
+ports          worst leftover skew/weight-unevenness 2.11e-01
+ports_second   worst leftover skew/weight-unevenness 2.11e-01
+ports_third    worst leftover skew/weight-unevenness 2.35e-01
+all            worst leftover skew/weight-unevenness 9.91e-13
+ports [ 0.031  0.031 -0.031 -0.031]
+third [((np.int64(-3), np.int64(-1), np.int64(-1)), np.float64(0.031)), ((np.int64(-3), np.int64(1), np.int64(1)), np.float64(0.031)), ((np.int64(-1), np.int64(-3), np.int64(-1)), np.float64(-0.094)), ((np.int64(-1), np.int64(-1), np.int64(-3)), np.float64(-0.094)), ((np.int64(-1), np.int64(1), np.int64(3)), np.float64(-0.094)), ((np.int64(-1), np.int64(3), np.int64(1)), np.float64(-0.094)), ((np.int64(1), np.int64(-3), np.int64(1)), np.float64(0.094)), ((np.int64(1), np.int64(-1), np.int64(3)), np.float64(0.094)), ((np.int64(1), np.int64(1), np.int64(-3)), np.float64(0.094)), ((np.int64(1), np.int64(3), np.int64(-1)), np.float64(0.094)), ((np.int64(3), np.int64(-1), np.int64(1)), np.float64(-0.031)), ((np.int64(3), np.int64(1), np.int64(-1)), np.float64(-0.031))]
+second [ 0.062  0.    -0.    -0.     0.    -0.062]
+after Newton: worst error 6.37500163769289e-08
+gap minima with the repair in place [np.float64(0.0001), np.float64(0.0003), np.float64(0.0007), np.float64(1.999663), np.float64(1.999813), np.float64(2.000113), np.float64(2.000413)]
+ratio off by 0 pace own/across-1 = 2.8199664825478976e-14
+ratio off by 0.001 pace own/across-1 = -0.0009990009989729876
+--- numbers, port length s=1e-31 m
+e m/sum t 1.495e-19  twice 2.990e-19
+mu m/sum t 3.091e-17  twice 6.183e-17
+tau m/sum t 5.199e-16  twice 1.040e-15
+limit 1e-21 light even: s<1.92e-37 m ; light skewed along: s<3.34e-34 m ; digits tau 5.7 mu 4.5 own 2.5
+limit 1e-20 light even: s<1.92e-36 m ; light skewed along: s<3.34e-33 m ; digits tau 4.7 mu 3.5 own 1.5

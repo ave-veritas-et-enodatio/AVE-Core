@@ -1,0 +1,28 @@
+foam of my own, as it fell: 4260 corners, 6.57 a voxel; room of all corners over the box 1.000000; shortest seam 0.0002
+pulls by the triangle: miss at most 7.9e-16 of a seam's pull; all alike: root mean square 0.328, at most 1.04
+angles between seams 110.9 +- 30.0 degrees
+triangles over their mean, 95 of 100: 0.59 to 1.59
+echo of what comes in by one seam: 0.2570 on the mean, at most 0.58; even corner 0.25
+sum of area x length x nn over the room (should be 1): [[1.0, -0.0, -0.0], [-0.0, 1.0, 0.0], [-0.0, 0.0, 1.0]] -> long waves run at a third of the speed along the seams
+straight through, every fifth corner: lossless to 6e-16, even wave passes to 5e-16; the same rule with all seams alike is off by 6.5e-04 at least
+the minus with clicks about a corner's own seams: 60 of 100 trades at -0.5 or below, 18 count a plus, 50 of 100 corners have all of theirs below -0.5
+  matched pulls: what is left of the even wave, box 0 2e-14
+  matched pulls: what is left of the even wave, box 1 2e-14
+  matched pulls: what is left of the even wave, box 2 8e-14
+  matched pulls: what is left of the even wave, box 3 6e-14
+all seams alike, 40 boxes of 40 voxels: push on the weight 0.0522 beats = 47 J (thread: 0.046 and 0.051, 42 and 46 J), uneven by 0.0252 a voxel = 23 J (thread 0.028 and 0.029)
+uneven by 0.0291: 2.3 PeV flies 1.56e-12 m at the widest voxel, 3.4 micrometers at the Planck length; 98 GeV 0.86 mm and 1.9 km; asked for 6.85e+14 m and 5.4e+12 m
+uneven by 0.0279: 2.3 PeV flies 1.70e-12 m at the widest voxel, 3.7 micrometers at the Planck length; 98 GeV 0.94 mm and 2.0 km; asked for 6.85e+14 m and 5.4e+12 m
+uneven by 0.0252: 2.3 PeV flies 2.09e-12 m at the widest voxel, 4.5 micrometers at the Planck length; 98 GeV 1.15 mm and 2.5 km; asked for 6.85e+14 m and 5.4e+12 m
+right to 1.39e-15 beats; pulls to 6.8e-08 of one seam's
+with a stop, evened: 5.42e+13 m at the widest voxel is 1 part in 13 of one radius; widest voxel by the fifth root 2.11e-29 m
+with a stop, as it fell: 4.66e+13 m at the widest voxel is 1 part in 15 of one radius; widest voxel by the fifth root 2.04e-29 m
+through, evened: 8.59e+12 m at the widest voxel is 1 part in 80 of one radius; widest voxel by the fifth root 1.46e-29 m
+through, as it fell: 2.03e+13 m at the widest voxel is 1 part in 34 of one radius; widest voxel by the fifth root 1.73e-29 m
+one tick for all seams: 0.0651 m, widest voxel by the cube root 1.6e-34 m
+one tick for all seams: 0.395 m, widest voxel by the cube root 2.9e-34 m
+pace, stop, evened: voxels up to 3.23e-32 or 3.03e-32 m, by the sign of the weight
+pace, stop, as it fell: voxels up to 3.15e-32 or 3.00e-32 m, by the sign of the weight
+pace, through, evened: voxels up to 1.05e-31 or 3.48e-32 m, by the sign of the weight
+pace, through, as it fell: voxels up to 9.84e-32 or 3.41e-32 m, by the sign of the weight
+the Crab shows 2.47e-20; stored: 8.19e-14 J; a beat 903 J; 5 s

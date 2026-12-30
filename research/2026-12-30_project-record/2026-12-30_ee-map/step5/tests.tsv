@@ -1,0 +1,121 @@
+id	group	what	reading	minus	plus	unit	kind	outside	knew_loaded	knew_closed	source
+li1	light	weight of light	1e-18	0	0	eV	limit	none	y	y	PDG 2026
+li2	light	charge of light	1e-35	0	0	e	limit	none	y	y	PDG 2026
+li3	light	light bounces off light, in lead on lead	120	21.8	21.8	nb	value	load	y	n	2008.05355
+li4	light	magnet splits light, 1e-23 at 2.5 T	12	17	17	1e-23	value	none	y	y	2005.12913
+li5	light	electron meets positron, two lights, eight rates up to 207 GeV: over the sum	eight	0	0	ratio	value	none	y	y	1302.3415 table 2.4
+li6	light	light's line gets heavier loaded between -1.81 and -6.07 GeV2	440	78.2	78.2	1e-5	value	load	y	y	hep-ex/0505072
+el1	electron	1/137 from rubidium, against the electron's magnet	137.035999206	0.000000011	0.000000011		value	load	y	y	Morel 2020, as in 2608.24677
+el2	electron	1/137 from cesium, against the electron's magnet	137.035999046	0.000000027	0.000000027		value	load	y	y	Parker 2018, as in 2608.24677
+el3	electron	positron's magnet against the electron's	-0.5	2.1	2.1	1e-12	value	none	y	y	PDG 2026
+el4	electron	positron's weight against the electron's	8e-9	0	0		limit	none	y	y	PDG 2026
+el5	electron	positron's charge against the electron's	4e-8	0	0		limit	none	y	y	PDG 2026
+el6	electron	electron lopsided in charge	-1.3	2.09	2.09	1e-30 e cm	value	none	y	y	2212.11841
+el7	electron	electron lasts (years, at least)	6.6e28	0	0	yr	floor	none	y	y	PDG 2026
+ps1	positronium	first tone, 1S to 2S	1233607218.1	2.8	2.8	MHz	value	none	y	y	2512.16018
+ps2	positronium	split of the ground state, older mean	203.38865	0.00067	0.00067	GHz	value	none	y	y	1310.6923
+ps3	positronium	split of the ground state, newer	203.3942	0.00206	0.00206	GHz	value	none	y	y	1310.6923
+ps4	positronium	2S to 2P0 (2020)	18501.02	0.61	0.61	MHz	value	none	y	y	PRL 125, 073002
+ps5	positronium	2S to 2P2 (2023)	8627.94	0.95	0.95	MHz	value	none	y	y	PRL 131, 043001
+ps6	positronium	2S to 2P2 (2026)	8626.39	1.42	1.42	MHz	value	none	y	y	PRL 136, 033001
+ps7	positronium	odd twin goes, three lights	7.0401	0.0007	0.0007	per us	value	none	y	y	Phys. Rep. 975
+ps8	positronium	even twin goes, two lights	7990.9	1.7	1.7	per us	value	none	y	y	Phys. Rep. 975
+mu1	muon	muonium's split, with the muon's weight from its own magnet	4463302776	51	51	Hz	value	load	y	y	2510.07281
+mu2	muon	muonium's first tone, 1S to 2S	2455528941.0	9.8	9.8	MHz	value	none	y	y	hep-ex/9907013
+mu3	muon	muonium's Lamb shift	1047.2	2.5	2.5	MHz	value	none	y	y	2603.04026
+mu4	muon	muon's magnet	116592071.5	14.5	14.5	1e-11	value	load	y	y	2505.21476
+mu5	muon	magnets of the two muons against each other	-0.11	0.12	0.12	1e-8	value	none	y	y	PDG 2026
+mu6	muon	lives of the two muons against each other	1.00002	0.00008	0.00008		value	none	y	y	PDG 2026
+mu7	muon	its electron: spread of energies, rho	0.74979	0.00026	0.00026		value	none	y	y	PDG 2026
+mu8	muon	its electron: which way it goes, delta	0.75047	0.00034	0.00034		value	none	y	y	PDG 2026
+mu9	muon	its electron: how one-sided, xi (the muon comes from a pion)	1.0009	0.0007	0.0016		value	none	y	y	PDG 2026
+mu10	muon	its electron: low end, eta	0.057	0.034	0.034		value	none	y	y	PDG 2026
+mu11	muon	its electron: turn along the way, xi'	1.00	0.04	0.04		value	none	y	y	PDG 2026
+mu12	muon	its electron: turn along the way, xi''	0.98	0.04	0.04		value	none	y	y	PDG 2026
+mu13	muon	goes with a hard light (electron over 45, light over 40 MeV)	6.03	0.55	0.55	1e-8	value	none	y	y	1312.3217
+mu14	muon	goes with a light over 10 MeV	1.4	0.4	0.4	1e-2	value	none	y	y	1506.03416
+mu15	muon	goes with a pair	3.4	0.4	0.4	1e-5	value	none	y	y	PDG 2026
+mu16	muon	ends in an electron and a light	1.5e-13	0	0		limit	none	y	y	PDG 2026
+mu17	muon	ends in three electrons	1.0e-12	0	0		limit	none	y	y	PDG 2026
+mu18	muon	muonium turns into its mirror	8.3e-11	0	0		limit	none	y	y	2601.15818
+mu19	muon	life of a fast muon (-)	64.368	0.029	0.029	us	value	none	y	y	Bailey 1977
+mu20	muon	life of a fast muon (+)	64.419	0.058	0.058	us	value	none	y	y	Bailey 1977
+ta1	tau	share of its electron door, at its life	17.85	0.04	0.04	%	value	none	y	y	PDG 2026
+ta2	tau	share of its muon door, at its life	17.37	0.04	0.04	%	value	none	y	y	PDG 2026
+ta3	tau	muon door over electron door, Belle II	0.9675	0.0037	0.0037		value	none	y	y	2405.14625
+ta4	tau	its lepton: spread of energies, rho	0.745	0.008	0.008		value	none	y	y	PDG 2026
+ta5	tau	its lepton: how one-sided, xi	0.985	0.030	0.030		value	none	y	y	PDG 2026
+ta6	tau	its lepton: low end, eta	0.013	0.020	0.020		value	none	y	y	PDG 2026
+ta7	tau	its lepton: which way it goes, delta xi	0.746	0.021	0.021		value	none	y	y	PDG 2026
+ta8	tau	electron door with a light over 10 MeV	1.847	0.054	0.054	%	value	none	y	y	1506.03416
+ta9	tau	muon door with a light over 10 MeV	3.69	0.10	0.10	1e-3	value	none	y	y	1506.03416
+ta10	tau	its magnet, first load	0.0009	0.0031	0.0032		value	load	y	y	2406.03975
+ta11	tau	ends in a muon and a light	4.2e-8	0	0		limit	none	y	y	PDG 2026
+ta12	tau	ends in an electron and a light	3.3e-8	0	0		limit	none	y	y	PDG 2026
+ta13	tau	ends in three muons	1.9e-8	0	0		limit	none	y	y	PDG 2026
+ta14	tau	ends in three electrons	2.5e-8	0	0		limit	none	y	y	PDG 2026
+ta15	tau	its life	290.3	0.5	0.5	fs	value	door	y	n	PDG 2026
+wz1	filter	W's weight, mean without CDF	80.3625	0.0077	0.0077	GeV	value	load	y	n	PDG 2026, 2607.09861
+wz2	filter	W's weight, CDF 2022	80.4335	0.0094	0.0094	GeV	value	load	y	n	2311.00021
+wz3	filter	W's loss through one lepton door	0.2324	0.0058	0.0058	GeV	value	none	y	y	PDG 2026: 2.14(5) GeV times 10.86(9) %
+wz4	filter	W's share to an electron, LEP	10.71	0.16	0.16	%	value	door	y	y	1302.3415
+wz5	filter	W's share to a muon, LEP	10.63	0.15	0.15	%	value	door	y	y	1302.3415
+wz6	filter	W's share to a tau, LEP	11.38	0.21	0.21	%	value	door	y	y	1302.3415
+wz7	filter	W's share to an electron, CMS	10.83	0.10	0.10	%	value	door	y	y	2201.07861
+wz8	filter	W's share to a muon, CMS	10.94	0.08	0.08	%	value	door	y	y	2201.07861
+wz9	filter	W's share to a tau, CMS	10.77	0.21	0.21	%	value	door	y	y	2201.07861
+wz10	filter	W: tau door over muon door, ATLAS	0.992	0.013	0.013		value	none	y	y	2007.14040
+wz11	filter	W: muon door over electron door, ATLAS	0.9995	0.0045	0.0045		value	none	y	y	2403.02133
+wz12	filter	Z's loss to electrons	83.92	0.12	0.12	MeV	value	load	y	n	hep-ex/0509008
+wz13	filter	Z's loss to muons	83.99	0.18	0.18	MeV	value	load	y	n	hep-ex/0509008
+wz14	filter	Z's loss to taus	84.08	0.22	0.22	MeV	value	load	y	n	hep-ex/0509008
+wz15	filter	kinds of light neutrino behind the Z	2.9963	0.0074	0.0074		value	none	y	y	1912.02067
+wz16	filter	Z's whole loss	2.4955	0.0023	0.0023	GeV	value	door	y	n	1912.02067
+wz17	filter	Z's lopsidedness on electrons, SLD beams	0.15138	0.00216	0.00216		value	load	y	n	hep-ex/0509008
+wz18	filter	the same, SLD leptons	0.1544	0.0060	0.0060		value	load	y	n	hep-ex/0509008
+wz19	filter	the same, LEP turning of taus	0.1498	0.0049	0.0049		value	load	y	n	hep-ex/0509008
+wz20	filter	Z's lopsidedness on muons, SLD	0.142	0.015	0.015		value	load	y	n	hep-ex/0509008
+wz21	filter	Z's lopsidedness on taus, LEP	0.1439	0.0043	0.0043		value	load	y	n	hep-ex/0509008
+wz22	filter	the same, SLD	0.136	0.015	0.015		value	load	y	n	hep-ex/0509008
+wz23	filter	forward against back, electrons	0.0145	0.0025	0.0025		value	load	y	n	hep-ex/0509008
+wz24	filter	forward against back, muons	0.0169	0.0013	0.0013		value	load	y	n	hep-ex/0509008
+wz25	filter	forward against back, taus	0.0188	0.0017	0.0017		value	load	y	n	hep-ex/0509008
+wz26	filter	W pair on the Z, g1Z	0.984	0.020	0.018		value	none	y	y	1302.3415
+wz27	filter	W pair on light, kappa	0.982	0.042	0.042		value	none	y	y	1302.3415
+wz28	filter	W pair on light, lambda	-0.022	0.019	0.019		value	none	y	y	1302.3415
+wz29	filter	electrons off electrons, the angle at a slow rate	0.2397	0.0013	0.0013		value	load	y	n	hep-ex/0504049
+wz30	filter	muon neutrinos off electrons, gV	-0.040	0.015	0.015		value	load	y	n	hep-ph/0404291
+wz31	filter	muon neutrinos off electrons, gA	-0.507	0.014	0.014		value	load	y	n	hep-ph/0404291
+wz32	filter	pairs above the Z, muons, over the sum	0.9936	0.0141	0.0141	ratio	value	load	y	n	1302.3415
+wz33	filter	pairs above the Z, taus, over the sum	1.0005	0.0203	0.0203	ratio	value	load	y	n	1302.3415
+wz34	filter	forward against back above the Z, muons, over the sum	0.9925	0.0212	0.0212	ratio	value	load	y	n	1302.3415
+wz35	filter	forward against back above the Z, taus, over the sum	1.0246	0.0274	0.0274	ratio	value	load	y	n	1302.3415
+wz36	filter	Z ends in an electron and a muon	1.9e-7	0	0		limit	none	y	y	PDG 2026
+wz37	filter	Z ends in an electron and a tau	5.0e-6	0	0		limit	none	y	y	PDG 2026
+wz38	filter	Z ends in a muon and a tau	6.5e-6	0	0		limit	none	y	y	PDG 2026
+hi1	Higgs	ends in two taus, over the sum	0.91	0.09	0.09	ratio	value	door	y	y	PDG 2026
+hi2	Higgs	ends in two muons, over the sum	1.31	0.29	0.29	ratio	value	door	y	y	PDG 2026
+hi3	Higgs	ends in two electrons	3.0e-4	0	0		limit	door	y	y	PDG 2026
+hi4	Higgs	ends in an electron and a muon	4.4e-5	0	0		limit	door	y	y	PDG 2026
+hi5	Higgs	ends in an electron and a tau	2.0e-3	0	0		limit	door	y	y	PDG 2026
+hi6	Higgs	ends in a muon and a tau	1.5e-3	0	0		limit	door	y	y	PDG 2026
+nu1	neutrinos	first split, KamLAND, against JUNO	7.54	0.18	0.19	1e-5 eV2	value	none	y	y	2312.12907
+nu2	neutrinos	first tie, the Sun, against JUNO	0.306	0.013	0.013		value	none	y	y	2312.12907
+nu3	neutrinos	first split, the Sun, against JUNO	6.10	0.81	0.95	1e-5 eV2	value	none	y	y	2312.12907
+nu4	neutrinos	share left, Sun's fast ones, SNO	0.317	0.018	0.018		value	none	y	y	1109.0763
+nu5	neutrinos	share left, Sun's slowest ones	0.57	0.09	0.09		value	none	y	y	Borexino 2018
+nu6	neutrinos	share left, Sun's beryllium ones	0.53	0.05	0.05		value	none	y	y	Borexino 2018
+nu7	neutrinos	share left, Sun's pep ones	0.43	0.11	0.11		value	none	y	y	Borexino 2018
+nu8	neutrinos	Sun by day against night, per cent	-2.74	0.89	0.89	%	value	none	y	y	2312.12907
+nu9	neutrinos	second split, Daya Bay, against JUNO	2.466	0.060	0.060	1e-3 eV2	value	none	y	y	2211.14988
+nu10	neutrinos	second split, T2K with NOvA, against JUNO	2.43	0.03	0.04	1e-3 eV2	value	none	y	y	2510.19888
+nu11	neutrinos	second split, IceCube, against JUNO	2.40	0.04	0.05	1e-3 eV2	value	none	y	y	2405.02163
+nu12	neutrinos	second tie, IceCube, against T2K with NOvA	0.54	0.03	0.04		value	none	y	y	2405.02163
+nu13	neutrinos	weight of the electron's neutrino	0.45	0	0	eV	limit	none	y	y	KATRIN 2025
+nu14	neutrinos	two decays at once without neutrinos, effective weight	0.122	0	0	eV	limit	none	y	y	KamLAND-Zen 2024
+nu15	neutrinos	a neutrino's magnet	6.4e-12	0	0	uB	limit	none	y	y	2207.11330
+nu16	neutrinos	LSND, extra electron ones	87.9	23.2	23.2	events	value	none	y	y	2610.23474
+nu17	neutrinos	MiniBooNE, extra electron ones	638	132	132	events	value	none	y	y	2610.23474
+nu18	neutrinos	gallium with a chromium source, inner tank	0.79	0.05	0.05	ratio	value	none	y	y	2610.23474
+nu19	neutrinos	gallium with a chromium source, outer tank	0.77	0.05	0.05	ratio	value	none	y	y	2610.23474
+nu20	neutrinos	JSNS2, events seen for 2.3 expected	2	1.5	1.5	events	value	none	y	y	2610.23474

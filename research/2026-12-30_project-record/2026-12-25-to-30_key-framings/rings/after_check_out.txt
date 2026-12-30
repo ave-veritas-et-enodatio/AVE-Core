@@ -1,0 +1,8 @@
+whole unit 903.3 J, hop 451.6 J
+the two sums cross at a hold of 0.256 (check, sampled: 0.252 to 0.256)
+lit walls there: 4 in 100 dark, 30 in 100 with rings, a jump (check: 4 and 27)
+hold of one seam 8236 J = 18.2 hops
+field energy never under nought: dark 98837 J a voxel, with rings 7176 J. Less is stored, nothing is paid out
+idle ripple of the strands' fifteen fields, 27.5 hops each: 186304 J a voxel, so the table above can't be the vacuum's ledger
+14 steps = 2710 J, matched to 1 part in 3.3e+16; at a tenth of the step 271 J
+a lone half unit on a voxel costs 339 J before it gains anything (check: some 310 J)

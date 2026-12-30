@@ -1,0 +1,42 @@
+1. Does the barrier's corner show in the slow decays?
+   Light's correction on quark decays holds 2 alpha/pi x ln(corner/proton weight).
+   corner at half its place: -0.322 % in leak; at ten times: +1.07 %; no corner: no limit
+   at half its place
+      kaon to a pion  -1.48 %, 2.3 uncertainties <- over the 1 % line
+      neutron         +0.37 %, 2.1 uncertainties 
+      14 nuclei       +0.21 %, 3.2 uncertainties 
+      pion's step     +0.05 %, 0.1 uncertainties 
+   at ten times its place
+      kaon to a pion  -2.87 %, 4.5 uncertainties <- over the 1 % line
+      neutron         -1.02 %, 5.7 uncertainties <- over the 1 % line
+      14 nuclei       -1.18 %, 18.0 uncertainties <- over the 1 % line
+      pion's step     -1.34 %, 2.3 uncertainties <- over the 1 % line
+2. The neutron with the angle between electron and neutrino as one group reads it (aSPECT):
+   888.6 s against 878.3 s measured: 1.17 % off
+3. The strange tap on grids with three and four kinds of quarks:
+   four  to a muon 0.2253 +- 0.0005, to a pion 0.2231 +- 0.0006: 1.00 % in turns, 3.1 uncertainties
+   four  to a muon 0.2253 +- 0.0005, to a pion 0.2233 +- 0.0005: 0.90 % in turns, 2.8 uncertainties
+   three to a muon 0.2256 +- 0.0007, to a pion 0.2236 +- 0.0007: 0.93 % in turns, 2.1 uncertainties
+   three to a muon 0.2256 +- 0.0007, to a pion 0.2238 +- 0.0007: 0.83 % in turns, 1.9 uncertainties
+4. A muon that leaves as an electron and light, by swapping neutrinos alone:
+   2.8 in 10^55
+   3.0 in 10^55
+5. Q of color's doors (weight over width, MeV):
+   Upsilon         175127.7
+   J/psi            33443.8
+   D*(2010)         24103.8
+   phi                239.9
+   Sigma(1385)+        38.2
+   K*                  18.9
+   Delta               10.5
+   f2                   6.8
+   rho                  5.2
+6. Swing and leak: 10 and 22 % in swing are 21 and 49 % in leak
+7. Measured leak over the circuit's, for the rough kinds (circuit's life over the measured one, turned round):
+   Lambda  1.081
+   Sigma   1.113
+   Xi      1.172
+   D0      0.656
+   Dplus   0.644
+   B0      0.891
+   Bplus   0.875

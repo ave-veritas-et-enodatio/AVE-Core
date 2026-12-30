@@ -1,0 +1,5 @@
+x 3, eta +1, spin carried without twist : all plus -1.32139 all minus -1.20488
+x 3, eta +1, spin carried left frames kept : all plus -1.30966 all minus -1.21042
+x 3, eta +1, spin carried twisted the other way : all plus -1.28387 all minus -1.22530
+one seam turned over (its three walls wrong): costs 0.3891 in all
+signs by lot: [np.float64(-1.2524), np.float64(-1.2557), np.float64(-1.25521)]

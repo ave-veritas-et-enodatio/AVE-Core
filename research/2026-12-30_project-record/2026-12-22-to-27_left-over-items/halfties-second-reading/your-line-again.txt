@@ -1,0 +1,46 @@
+5 voxels, make A, steps  0.3: states 3516, lowest level holds [np.int64(1)], gap over it 0.303 to 0.483; extra minus lifts by 5.7 to 11.0 in 100, its lowest level holds {1: 20} (same sign of steps only: {1: 20}); steps of the other sign, no extra minus: lowest holds {1: 20}, level -2.154 to -1.603 against -2.338 to -1.821
+5 voxels, make A, steps  1.0: states 3516, lowest level holds [np.int64(1)], gap over it 0.566 to 0.917; extra minus lifts by 12.7 to 18.6 in 100, its lowest level holds {1: 13, 2: 7} (same sign of steps only: {1: 8, 2: 12}); steps of the other sign, no extra minus: lowest holds {1: 20}, level -3.168 to -2.400 against -4.068 to -2.932
+5 voxels, make A, steps  3.0: states 3516, lowest level holds [np.int64(1)], gap over it 0.815 to 1.158; extra minus lifts by 5.6 to 9.4 in 100, its lowest level holds {2: 20} (same sign of steps only: {2: 20}); steps of the other sign, no extra minus: lowest holds {1: 19, 3: 1}, level -7.499 to -5.196 against -9.221 to -6.490
+  below 5 in 100: 0 of 60, least 5.57   (8 s)
+5 voxels, make B, steps  0.3: states 1280, lowest level holds [np.int64(1)], gap over it 0.258 to 0.448; extra minus lifts by 5.5 to 12.3 in 100, its lowest level holds {1: 20} (same sign of steps only: {1: 20}); steps of the other sign, no extra minus: lowest holds {1: 20}, level -1.801 to -1.344 against -1.978 to -1.532
+5 voxels, make B, steps  1.0: states 1280, lowest level holds [np.int64(1)], gap over it 0.636 to 0.876; extra minus lifts by 12.3 to 18.0 in 100, its lowest level holds {1: 8, 3: 12} (same sign of steps only: {1: 3, 3: 17}); steps of the other sign, no extra minus: lowest holds {1: 20}, level -2.922 to -2.205 against -3.698 to -2.668
+5 voxels, make B, steps  3.0: states 1280, lowest level holds [np.int64(1)], gap over it 0.888 to 1.381; extra minus lifts by 5.0 to 8.5 in 100, its lowest level holds {3: 20} (same sign of steps only: {3: 20}); steps of the other sign, no extra minus: lowest holds {1: 18, 3: 2}, level -7.238 to -4.956 against -8.743 to -6.083
+  below 5 in 100: 1 of 60, least 4.95   (33 s)
+5 voxels, make C, steps  0.3: states 1280, lowest level holds [np.int64(1)], gap over it 0.314 to 0.445; extra minus lifts by 8.7 to 15.3 in 100, its lowest level holds {1: 20} (same sign of steps only: {1: 20}); steps of the other sign, no extra minus: lowest holds {1: 20}, level -1.896 to -1.407 against -2.144 to -1.659
+5 voxels, make C, steps  1.0: states 1280, lowest level holds [np.int64(1)], gap over it 0.275 to 0.456; extra minus lifts by 14.5 to 20.9 in 100, its lowest level holds {1: 20} (same sign of steps only: {1: 20}); steps of the other sign, no extra minus: lowest holds {1: 20}, level -2.880 to -2.210 against -4.056 to -2.902
+5 voxels, make C, steps  3.0: states 1280, lowest level holds [np.int64(1)], gap over it 0.279 to 0.452; extra minus lifts by 7.6 to 10.7 in 100, its lowest level holds {1: 20} (same sign of steps only: {1: 20}); steps of the other sign, no extra minus: lowest holds {1: 20}, level -7.708 to -5.156 against -9.575 to -6.712
+  below 5 in 100: 0 of 60, least 7.56   (90 s)
+5 voxels, make B, steps 10.0: states 1280, lowest level holds [np.int64(1)], gap over it 1.976 to 2.804; extra minus lifts by 1.8 to 2.4 in 100, its lowest level holds {3: 6} (same sign of steps only: {3: 6}); steps of the other sign, no extra minus: lowest holds {1: 6}, level -25.166 to -18.359 against -26.997 to -19.872
+5 voxels, make B, steps 30.0: states 1280, lowest level holds [np.int64(1)], gap over it 4.546 to 7.095; extra minus lifts by 0.5 to 1.0 in 100, its lowest level holds {3: 6} (same sign of steps only: {3: 6}); steps of the other sign, no extra minus: lowest holds {1: 6}, level -79.508 to -55.734 against -80.939 to -57.550
+5 voxels, make B, steps 1000.0: states 1280, lowest level holds [np.int64(1)], gap over it 166.393 to 199.971; extra minus lifts by 0.0 to 0.0 in 100, its lowest level holds {3: 6} (same sign of steps only: {3: 6}); steps of the other sign, no extra minus: lowest holds {1: 6}, level -2679.131 to -2061.734 against -2680.766 to -2063.427
+  below 5 in 100: 18 of 18, least 0.02   (16 s)
+5 voxels, make C, steps 10.0: states 1280, lowest level holds [np.int64(1)], gap over it 0.298 to 0.408; extra minus lifts by 3.6 to 5.0 in 100, its lowest level holds {1: 6} (same sign of steps only: {1: 6}); steps of the other sign, no extra minus: lowest holds {1: 6}, level -28.119 to -20.660 against -29.971 to -22.629
+5 voxels, make C, steps 30.0: states 1280, lowest level holds [np.int64(1)], gap over it 0.272 to 0.472; extra minus lifts by 2.7 to 3.9 in 100, its lowest level holds {1: 6} (same sign of steps only: {1: 6}); steps of the other sign, no extra minus: lowest holds {1: 6}, level -84.830 to -54.608 against -86.744 to -56.394
+5 voxels, make C, steps 1000.0: states 1280, lowest level holds [np.int64(1)], gap over it 0.360 to 0.469; extra minus lifts by 1.9 to 3.1 in 100, its lowest level holds {1: 6} (same sign of steps only: {1: 6}); steps of the other sign, no extra minus: lowest holds {1: 6}, level -2458.497 to -2058.842 against -2460.281 to -2060.774
+  below 5 in 100: 17 of 18, least 1.92   (43 s)
+6 B states 15360 entries 252400 built in 15 s
+steps  0.30: lowest -2.3348 holds 1, next -2.0820; extra minus -2.1754 holds 1 (same sign -2.1258 holds 1, other -2.1754 holds 1), lift 6.83 in 100   15 s
+steps  0.30: lowest -2.3930 holds 1, next -2.1021; extra minus -2.1927 holds 1 (same sign -2.1834 holds 1, other -2.1927 holds 1), lift 8.37 in 100   16 s
+steps  0.30: lowest -2.3438 holds 1, next -2.0042; extra minus -2.0572 holds 1 (same sign -2.0559 holds 1, other -2.0572 holds 1), lift 12.23 in 100   16 s
+steps  0.30: lowest -2.5681 holds 1, next -2.2846; extra minus -2.3861 holds 1 (same sign -2.3630 holds 1, other -2.3861 holds 1), lift 7.08 in 100   16 s
+steps  1.00: lowest -4.3477 holds 1, next -3.5730; extra minus -3.9414 holds 2 (same sign -3.9414 holds 2, other -3.5687 holds 1), lift 9.34 in 100   17 s
+steps  1.00: lowest -4.3182 holds 1, next -3.5272; extra minus -3.8725 holds 2 (same sign -3.8725 holds 2, other -3.5157 holds 1), lift 10.32 in 100   17 s
+steps  1.00: lowest -4.3532 holds 1, next -3.5922; extra minus -3.9756 holds 2 (same sign -3.9756 holds 2, other -3.4679 holds 1), lift 8.67 in 100   18 s
+steps  1.00: lowest -3.7221 holds 1, next -3.0300; extra minus -3.3405 holds 2 (same sign -3.3405 holds 2, other -3.0011 holds 1), lift 10.25 in 100   18 s
+steps  3.00: lowest -10.1331 holds 1, next -8.8428; extra minus -9.6854 holds 2 (same sign -9.6854 holds 2, other -8.5775 holds 2), lift 4.42 in 100   19 s
+steps  3.00: lowest -9.2577 holds 1, next -8.1635; extra minus -8.8688 holds 2 (same sign -8.8688 holds 2, other -7.7177 holds 2), lift 4.20 in 100   19 s
+steps  3.00: lowest -9.6224 holds 1, next -8.3652; extra minus -9.1509 holds 3 (same sign -9.1509 holds 3, other -8.0055 holds 2), lift 4.90 in 100   20 s
+steps  3.00: lowest -8.7594 holds 1, next -7.6006; extra minus -8.3069 holds 3 (same sign -8.3069 holds 3, other -7.3456 holds 2), lift 5.16 in 100   20 s
+6 C states 15360 entries 615056 built in 16 s
+steps  0.30: lowest -2.5248 holds 1, next -2.2182; extra minus -2.2741 holds 1 (same sign -2.2741 holds 1, other -2.2405 holds 1), lift 9.93 in 100   17 s
+steps  0.30: lowest -2.6068 holds 1, next -2.2938; extra minus -2.3501 holds 1 (same sign -2.3501 holds 1, other -2.2439 holds 1), lift 9.85 in 100   18 s
+steps  0.30: lowest -2.6038 holds 1, next -2.2963; extra minus -2.2517 holds 1 (same sign -2.2517 holds 1, other -2.1977 holds 1), lift 13.52 in 100   19 s
+steps  0.30: lowest -2.7788 holds 1, next -2.4342; extra minus -2.5037 holds 1 (same sign -2.5037 holds 1, other -2.4627 holds 1), lift 9.90 in 100   19 s
+steps  1.00: lowest -4.8479 holds 1, next -4.5813; extra minus -4.2463 holds 1 (same sign -4.2463 holds 1, other -3.6187 holds 1), lift 12.41 in 100   20 s
+steps  1.00: lowest -4.8805 holds 1, next -4.6005; extra minus -4.2139 holds 1 (same sign -4.2139 holds 1, other -3.5680 holds 1), lift 13.66 in 100   22 s
+steps  1.00: lowest -4.8967 holds 1, next -4.6555; extra minus -4.3252 holds 1 (same sign -4.3252 holds 1, other -3.4914 holds 1), lift 11.67 in 100   23 s
+steps  1.00: lowest -4.2009 holds 1, next -3.9517; extra minus -3.6199 holds 1 (same sign -3.6199 holds 1, other -3.0789 holds 1), lift 13.83 in 100   24 s
+steps  3.00: lowest -11.4609 holds 1, next -11.1865; extra minus -10.5402 holds 1 (same sign -10.5402 holds 1, other -8.7497 holds 1), lift 8.03 in 100   25 s
+steps  3.00: lowest -10.3399 holds 1, next -10.0865; extra minus -9.6550 holds 1 (same sign -9.6550 holds 1, other -7.9178 holds 1), lift 6.62 in 100   27 s
+steps  3.00: lowest -10.7070 holds 1, next -10.4029; extra minus -9.9023 holds 1 (same sign -9.9023 holds 1, other -8.2290 holds 1), lift 7.52 in 100   28 s
+steps  3.00: lowest -9.9018 holds 1, next -9.6333; extra minus -9.0235 holds 1 (same sign -9.0235 holds 1, other -7.4362 holds 1), lift 8.87 in 100   30 s

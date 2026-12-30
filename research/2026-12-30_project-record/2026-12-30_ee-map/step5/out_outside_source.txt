@@ -1,0 +1,25 @@
+WHAT THE OUTSIDE SAYS ITSELF: load on light's line 0.02760 +- 0.00010, top 172.60 +- 0.27 GeV
+
+W: mean without CDF, 80.3625 +- 0.0077
+  read from 13 lepton rows: load 0.02615 +- 0.00081 (-1.8), top 169.3 +- 3.1 GeV (-1.1), the two hang together 0.89
+  the 13 rows fit: chi2 8.3 for 11 (odds of more 0.69); both numbers at once against the outside: chi2 4.4 for 2 (odds 0.112)
+  the 13 rows with the outside's own numbers put in: chi2 12.9 for 13 (odds 0.457), worst wz17 +2.1
+
+W: CDF alone, 80.4335 +- 0.0094
+  read from 13 lepton rows: load 0.02747 +- 0.00082 (-0.2), top 184.6 +- 3.2 GeV (+3.7), the two hang together 0.87
+  the 13 rows fit: chi2 9.3 for 11 (odds of more 0.59); both numbers at once against the outside: chi2 57.6 for 2 (odds 0.000)
+  the 13 rows with the outside's own numbers put in: chi2 69.6 for 13 (odds 0.000), worst wz1 +7.6
+
+W: both together, 80.3910 +- 0.0060 (they differ by 5.8 uncertainties)
+  read from 13 lepton rows: load 0.02668 +- 0.00080 (-1.1), top 175.6 +- 2.9 GeV (+1.0), the two hang together 0.91
+  the 13 rows fit: chi2 8.3 for 11 (odds of more 0.69); both numbers at once against the outside: chi2 24.3 for 2 (odds 0.000)
+  the 13 rows with the outside's own numbers put in: chi2 35.9 for 13 (odds 0.001), worst wz1 +4.9
+
+HOW BIG THE OUTSIDE IS, SEEN FROM THE LEPTON ROWS: with load and top both at nought the rows give
+  W 80.3365 instead of 80.3562 GeV, angle 0.22521 instead of 0.23154, lepton door 83.131 instead of 83.977 MeV (board.py, run A)
+
+WITHOUT the lepton rows' angle (only W and doors), and without W:
+  W and the three doors                    load 0.02874 +- 0.00922, top 177.1 +- 27.6, chi2 1.9 for 2
+  nine lopsidedness rows and the doors     load 0.02642 +- 0.00128, top 172.5 +- 12.1, chi2 8.2 for 10
+
+angle from the nine lepton rows alone: 0.23113 +- 0.00020, chi2 6.3 for 8; full sum 0.23154, off by -2.0

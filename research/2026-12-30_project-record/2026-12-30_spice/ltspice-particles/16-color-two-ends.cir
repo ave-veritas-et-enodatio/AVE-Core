@@ -1,0 +1,59 @@
+* 16-color-two-ends.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* 16-color-two-ends.asc
+XV11 NC_01 N001 NC_02 N002 VOX4
+XV12 N001 N003 NC_03 N004 VOX4
+XV13 N003 N005 NC_04 N006 bd VOX4M
+XV14 N005 N007 NC_05 N008 VOX4
+XV15 N007 N009 NC_06 N010 VOX4
+XV16 N009 N011 NC_07 N012 VOX4
+XV17 N011 NC_08 NC_09 N013 VOX4
+XV21 NC_10 N014 N002 N015 VOX4
+XV22 N014 N016 N004 N017 VOX4
+XV23 N016 N018 N006 N019 VOX4
+XV24 N018 N020 N008 N021 VOX4
+XV25 N020 N022 N010 N023 VOX4
+XV26 N022 N024 N012 N025 VOX4
+XV27 N024 NC_11 N013 N026 VOX4
+XV31 NC_12 t1 N015 N027 0 VOX4M
+XV32 t1 t2 N017 N028 VOX4
+XV33 t2 N029 N019 N030 b2 VOX4M
+VM N029 N031 0
+XV34 N031 t4 N021 N032 VOX4
+XV35 t4 t5 N023 N033 b4 VOX4M
+XV36 t5 t6 N025 N034 VOX4
+XV37 t6 NC_13 N026 N035 b6 VOX4M
+XV41 NC_14 N036 N027 N037 VOX4
+XV42 N036 N038 N028 N039 VOX4
+XV43 N038 N040 N030 N041 VOX4
+XV44 N040 N042 N032 N043 VOX4
+XV45 N042 N044 N033 N045 VOX4
+XV46 N044 N046 N034 N047 VOX4
+XV47 N046 NC_15 N035 N048 VOX4
+XV51 NC_16 N049 N037 NC_17 VOX4
+XV52 N049 N050 N039 NC_18 VOX4
+XV53 N050 N051 N041 NC_19 VOX4
+XV54 N051 N052 N043 NC_20 VOX4
+XV55 N052 N053 N045 NC_21 VOX4
+XV56 N053 N054 N047 NC_22 VOX4
+XV57 N054 NC_23 N048 NC_24 VOX4
+VP push 0 PWL(0 0 1m 1 1 1 1.001 0 2 0 2.001 -1 3 -1 3.001 0)
+BI1 0 b2 I={at2}*V(push)
+BI2 0 b4 I={at4}*V(push)
+BI3 0 b6 I={at6}*V(push)
+BI4 0 bd I={atd}*V(push)
+BJ 0 joules I=V(push)*({at2}*V(b2)+{at4}*V(b4)+{at6}*V(b6)+{atd}*V(bd))
+CJ joules 0 1
+RJ joules 0 1e12
+BQ 0 row I=-I(VM)
+CQ row 0 1
+RQ row 0 1e12
+.include color.lib
+.param price=180                  ; MeV a step for one unit of flux. Told: 0.9 GeV a femtometer, a step is 0.2 fm. 0 = ordinary walls
+.param alone=0                    ; 1: every wall asks for itself (the counter-case)
+.param Cw=1 soft=0.001 drag=0.02  ; a small ordinary part, how little flux still counts as none, and a little resistance to help the program
+.param ends=6                      ; where the second end sits: 2, 4 or 6 steps along the row, 22 = two along and two up
+.step param ends list 2 4 6 22
+.param at2={max(0,1-abs(ends-2))} at4={max(0,1-abs(ends-4))} at6={max(0,1-abs(ends-6))} atd={max(0,1-abs(ends-22))}
+.options method=gear reltol=1e-4 abstol=1e-7 vntol=1e-5 chgtol=1e-7 plotwinsize=0
+.tran 0 3.2 0 5m
+.end

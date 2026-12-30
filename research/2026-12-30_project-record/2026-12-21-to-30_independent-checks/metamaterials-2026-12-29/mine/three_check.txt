@@ -1,0 +1,6 @@
+wall waves farther than 0.3 from all three copies: least |d| = 0.3090169943749473
+wall waves farther than 0.6 from all three copies: least |d| = 0.5566052919967622
+wall waves farther than 1.0 from all three copies: least |d| = none
+share of zone with wall waves 0.008466000731798314
+least gap inside: min over k of sqrt(d^2+(|M|-1)^2)=0.350
+largest reach of wall region from a copy: 0.75  M at copies [0.56, 0.65, 0.53]

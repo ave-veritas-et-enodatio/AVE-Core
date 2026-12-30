@@ -1,0 +1,26 @@
+per cent of weight for 1 % of bias                       tau          bottom      muon (CMS)    muon (ATLAS)     muon (both)
+read                                            0.93 +- 0.08    1.06 +- 0.14    1.11 +- 0.21    1.18 +- 0.17    1.15 +- 0.13
+1 the bias itself                        1.00             0.9             0.4             0.5             1.1             1.2   uncertainties off
+2 its own self-loading line              0.00            11.6             7.6             5.3             7.0             8.8   uncertainties off
+   as the proton follows (0.308 +- 0.018) 0.31             7.8             5.4             3.8             5.2             6.4   uncertainties off
+3 a row, one link on the bias            1.00             0.9             0.4             0.5             1.1             1.2   uncertainties off
+   a row, two links on it, stages not    2.00            13.4             6.7             4.2             4.8             6.4   uncertainties off
+4 a cutoff                               0.00            11.6             7.6             5.3             7.0             8.8   uncertainties off
+5 unlike halves, difference on the bias  1.00             0.9             0.4             0.5             1.1             1.2   uncertainties off
+   far end, both ties on the bias        2.00            13.4             6.7             4.2             4.8             6.4   uncertainties off
+   far end, one tie on the bias          1.00             0.9             0.4             0.5             1.1             1.2   uncertainties off
+6 a lump of a line of its own            0.00            11.6             7.6             5.3             7.0             8.8   uncertainties off
+
+THE FLASHES. A heavy charged partner with x units of pull on the bias changes the Higgs's double flash:
+   W -8.332, top 1.835, together -6.496; one unit from a heavy partner of charge one adds 1.333, so the rate goes to 0.632 of what it was
+   rate 1.04 (low): x = -0.10
+   rate 1.10 (middle): x = -0.24
+   rate 1.16 (high): x = -0.38
+   one whole unit misses by 7.8 uncertainties; at two uncertainties x is at most +0.05
+   so: links on the bias minus stage weights on the bias must leave one for the light one, and nought for the heavy ones
+
+THE ELECTRON: read, at most 240 times the expected pull (2208.00265). In sight: 1.35 at 95 % with 10 inverse attobarn at a ring for electrons (2604.24152, a simulation).
+   pull 0.00: rate 0.00 of the expected one
+   pull 0.31: rate 0.10 of the expected one
+   pull 1.00: rate 1.00 of the expected one
+   pull 2.00: rate 4.00 of the expected one

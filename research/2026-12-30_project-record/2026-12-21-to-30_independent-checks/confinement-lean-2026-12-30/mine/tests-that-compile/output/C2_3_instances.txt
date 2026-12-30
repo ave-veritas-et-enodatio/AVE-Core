@@ -1,0 +1,4 @@
+'Confine.SU_pair_confines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Confine.count_lone_share' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Confine.count_no_box_passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Confine.linear_circuit_spreads' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,20 @@
+HELIUM-3 near absolute zero, no outside pressure (speeds from cond-mat/9801308: 55 m/s and 3 cm/s)
+  along the axis / across it: 1833 times
+  gap = p_F x 3 cm/s = 2.48e-26 J = 1.80 mK ; m* = 3.01 atoms
+  where its waves stop being like light, m* c_t^2 = 1.35e-29 J, is 1833 times UNDER the gap (Einstein-like law asks for far ABOVE)
+  binding: 3.41e-23 J an atom, 5.58e+05 J in a cubic meter, and the drop pushes on nothing: pressure 0 (2 sigma / R)
+  what an observer inside would add up for the noise of its waves, up to the gap: gap^4/(hbar^3 c_l c_t^2) = 6.6 J/m^3 (/(6 pi^2): 0.11)
+  a drop of radius 0.001 m: pressure 2 sigma/R = 3.0e-01 Pa
+  a drop of radius 0.01 m: pressure 2 sigma/R = 3.0e-02 Pa
+  a drop of radius 1 m: pressure 2 sigma/R = 3.0e-04 Pa
+  its own 1/137: 1/alpha = (1/(3 pi)) ln(gap^2/T^2): T = gap/10 gives 0.49, gap/100 gives 0.98
+
+A VACUUM OF THAT KIND
+  terms in light's law that show a state of rest: under 1e-18 (0801.0724, from the hardest cosmic rays), and they go as (E_Planck/E_L)^2
+  so E_L > 1e+09 E_Planck, and parts finer than 1.6e-44 m, 1e-09 Planck lengths
+  our voxels at 1e-31 m are 6187 Planck lengths wide
+  a level that keeps step with matter would have been 3.4 times as high at redshift 0.5
+  a level that keeps step with matter would have been 8.0 times as high at redshift 1.0
+  a level that keeps step with matter would have been 27.0 times as high at redshift 2.0
+  matter today 2.41e-10 J/m^3, dark energy 5.25e-10
+  ratio today, kappa = 2.2

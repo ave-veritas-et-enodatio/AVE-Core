@@ -1,0 +1,6 @@
+from step  40 to 760: average miss (rms) 6.2e-07, largest 7.3e-06 = one part in 137437, at step 41. Mean ohms 376.7303
+from step  60 to 760: average miss (rms) 3.1e-07, largest 2.5e-06 = one part in 403544, at step 61. Mean ohms 376.7303
+from step  80 to 760: average miss (rms) 2.1e-07, largest 1.3e-06 = one part in 743736, at step 81. Mean ohms 376.7303
+from step 100 to 760: average miss (rms) 1.6e-07, largest 9.0e-07 = one part in 1106078, at step 100. Mean ohms 376.7303
+from step 180 to 760: average miss (rms) 8.6e-08, largest 3.3e-07 = one part in 3042527, at step 180. Mean ohms 376.7303
+from step 300 to 760: average miss (rms) 5.3e-08, largest 1.4e-07 = one part in 6915270, at step 301. Mean ohms 376.7303

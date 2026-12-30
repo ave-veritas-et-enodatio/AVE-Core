@@ -1,0 +1,6 @@
+alpha_s 0.1171: sin2 = 0.2311, measured 0.2312, off -0.03 percent
+alpha_s 0.1180: sin2 = 0.2309, measured 0.2312, off -0.13 percent
+alpha_s 0.1189: sin2 = 0.2307, measured 0.2312, off -0.24 percent
+without partners: sin2 = 0.2076
+with partners, same way: 0.2309
+Koide: tau = 1776.969 MeV against 1776.93 +- 0.09 (1 part in 19744)

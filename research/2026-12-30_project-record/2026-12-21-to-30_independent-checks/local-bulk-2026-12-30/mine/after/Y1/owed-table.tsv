@@ -1,0 +1,60 @@
+count	kind	line	owed	mark	runs	nearest of the 17	that very job	author	even yardstick
+first	strings	6	whether empty space can push apart is disputed	open	no	j gravity reads only changes	partly	on	on
+first	strings	7	what holds the settings, and with them the weights	open	no	none, the weights are numbers	no	on	on
+first	links_on	1	where new links come from as space grows	in	yes	d in is stored plus out	no: where links come from is not in d	on	on
+first	rows	1	how new rows come in as space grows (the line is by hand, but nobody has a rule for it)	hand	yes	d in is stored plus out	no: d may cover "who pays", never "where from"	on	on
+first	rows	9	links have to lean, and three bills are open	open	no	m gravity's own law	yes	on	on
+first	rows	11	a recipe in print is an estimate and lacks the 174 GeV	open	no	h left half only, f 174 GeV	yes	on	on
+first	readings	1	whether waves get from cell to cell at all is shown in a simplified version only	open	no	none says how cells hand waves on	no	on	on
+first	readings	2	light's pace may hang on its color	open	no	none (one pace for light is close to c)	partly	on	on
+first	readings	3	disputed	open	no	c one top speed	yes	on	on
+first	readings	11	nobody has shown it	open	no	h left half only	yes	on	on
+first	readings	12	on paper only	open	no	o color has eight waves	yes	on	on
+first	flashes	2	light has only been written down	open	no	none in razor.py, a by the readers	partly	on	on
+first	flashes	4	nobody has shown it	open	no	b full turn is no turn	yes	on	on
+first	flashes	5	not at a single flash, and nobody has tried it on the steps between them	open	no	p an electron is two halves	yes	on	on
+first	flashes	7	a wave without spin has weight, an electron doesn't yet	open	no	none, the weight is a number	no	on	on
+first	flashes	9	what makes flashes look like space	open	no	none	no	on	on
+first	flashes	10	the rule for chances with links isn't found yet	open	no	k states add like waves	yes	on	on
+first	flashes	11	nobody has shown it	open	no	h left half only	yes	on	on
+first	flashes	12	only written down	open	no	o color has eight waves	yes	on	on
+first	ours	11	an unseen twin is left over	fails	no	h left half only	yes	on	on
+R1	strings	6	what makes empty space push apart; whether it can is disputed	open	no	j gravity reads only changes	partly	on	on
+R1	strings	7	what holds the settings still and makes the particles as light as they are	open	no	none, the weights are numbers	no	on	on
+R1	readings	1	how cells hand waves on, so that smooth space comes back for long ones	open	no	none says how cells hand waves on	no	on	on
+R1	readings	3	a sum over nets that looks the same to every observer; disputed	open	no	c one top speed	yes	on	on
+R1	readings	11	what keeps the right-handed twin away once light is on	open	no	h left half only	yes	on	on
+R1	rows	1	how new rows come in as space grows, and who pays	hand	yes	d in is stored plus out	no: d may cover "who pays", never "where from"	on	on
+R1	rows	9	gravity isn't there; links that lean have three bills open	open	no	m gravity's own law	yes	on	on
+R1	rows	11	the recipe is an estimate and lacks the 174 GeV	open	no	h left half only, f 174 GeV	yes	on	on
+R1	flashes	1	what keeps flashes from jolting whatever crosses them	hand	yes	d in is stored plus out	yes, as much as c is for ours line 3	on	off
+R1	flashes	2	a law for light that has been shown to run, not only written down	open	no	none in razor.py, a by the readers	partly	on	on
+R1	flashes	5	what carries half a turn, since a single flash can't	open	no	p an electron is two halves	yes	on	on
+R1	flashes	9	a throw that looks like space by itself; no known one is shown to	open	no	none	no	on	on
+R1	flashes	10	the rule for chances with links	open	no	k states add like waves	yes	on	on
+R1	flashes	11	left halves only; nobody has it	open	no	h left half only	yes	on	on
+R1	ours	1	who pays for the noise of new voxels as space grows	hand	yes	d in is stored plus out	close call	on	off or on
+R1	ours	11	what removes the twin; the design fails here	fails	no	h left half only	yes	on	on
+R2	readings	1	whether waves get from cell to cell at all	open	no	none says how cells hand waves on	no	on	on
+R2	rows	1	where new rows come from as space grows, and who pays	hand	yes	d in is stored plus out	no: d may cover "who pays", never "where from"	on	on
+R2	flashes	1	what stops flashes from jolting matter	hand	yes	d in is stored plus out	yes, as much as c is for ours line 3	on	off
+R2	ours	1	who pays for the noise of new voxels as space grows	hand	yes	d in is stored plus out	close call	on	off or on
+R2	readings	2	whether light's pace hangs on its color	open	no	none (one pace for light is close to c)	partly	on	on
+R2	flashes	2	light on flashes is only written down	open	no	none in razor.py, a by the readers	partly	on	on
+R2	readings	3	whether a state of rest shows is disputed	open	no	c one top speed	yes	on	on
+R2	ours	3	what keeps the top speeds of light and electrons equal on a foam once they act on each other; size alone does not	hand	yes	c one top speed for everything	yes, if "what keeps it" counts as the rule itself	off	off
+R2	flashes	4	no force on an electron yet	open	no	b full turn is no turn	yes	on	on
+R2	flashes	5	no half spin on flashes	open	no	p an electron is two halves	yes	on	on
+R2	strings	6	whether empty space can push apart is disputed	open	no	j gravity reads only changes	partly	on	on
+R2	strings	7	what holds the settings, and with them the weights	open	no	none, the weights are numbers	no	on	on
+R2	flashes	7	only a wave without spin has weight so far	open	no	none, the weight is a number	no	on	on
+R2	readings	9	the law back at long waves, beyond weak fields in one model	hand	yes	m gravity's own law	yes, as much as c is for ours line 3	on	off
+R2	rows	9	no gravity on rows yet	open	no	m gravity's own law	yes	on	on
+R2	flashes	9	that the flashes look like space by themselves	open	no	none	no	on	on
+R2	flashes	10	the rule for chances is not found	open	no	k states add like waves	yes	on	on
+R2	readings	11	the twin comes back once light is on	open	no	h left half only	yes	on	on
+R2	rows	11	a recipe on paper, without the 174 GeV	open	no	h left half only, f 174 GeV	yes	on	on
+R2	flashes	11	not shown	open	no	h left half only	yes	on	on
+R2	ours	11	an unseen twin is left over	fails	no	h left half only	yes	on	on
+R2	readings	12	color can be written in; nobody has shown it run	open	no	o color has eight waves	yes	on	on
+R2	flashes	12	only written down	open	no	o color has eight waves	yes	on	on

@@ -1,0 +1,10 @@
+smooth    {'everywhere': 15, 'follows': 1, 'whole': 1} | bulk only:  | out: 
+links_on  {'everywhere': 14, 'follows': 1, 'whole': 1, 'out': 1} | bulk only:  | out: m
+strings   {'everywhere': 13, 'follows': 1, 'out': 2, 'whole': 1} | bulk only:  | out: im
+readings  {'part': 7, 'bulk': 2, 'whole': 2, 'open': 6} | bulk only: cj | out: 
+rows      {'part': 9, 'out': 1, 'whole': 2, 'follows': 1, 'bulk': 4} | bulk only: hijm | out: c
+flashes   {'open': 11, 'out': 2, 'part': 1, 'whole': 1, 'bulk': 2} | bulk only: jm | out: cl
+ours      {'part': 3, 'bulk': 7, 'everywhere': 6, 'whole': 1} | bulk only: cfgjmno | out: 
+ours in full: told to a voxel, wall, seam or corner 23 | at every size 6 | to the bulk only 11 | together 40
+rows (first count): told to a part 13 | to the whole 2 | to the bulk only 4 | follows 1 | together 20
+ours at the depth of rows: told to a part 9 | at every size 6 | to the whole 1 | to the bulk only 9 | together 25

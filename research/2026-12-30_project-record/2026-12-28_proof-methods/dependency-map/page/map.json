@@ -1,0 +1,1966 @@
+{
+"items": [
+{
+"id": ".3011",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "One potential all through a voxel",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".3099",
+"kind": "in",
+"needs_voxels": "No",
+"name": "Only the whole has a state. States add up like waves, and the odds go by the square",
+"leans_on": "",
+"said_by": "",
+"note": "The row on links needs the whole line for its 85 in 100"
+},
+{
+"id": ".60474",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "The two halves are kept apart at every voxel",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".60628",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "An electron owes nothing for the field on its own voxel",
+"leans_on": ".3099 .60474 .41064",
+"said_by": "T F89",
+"note": ""
+},
+{
+"id": ".3173",
+"kind": "out",
+"needs_voxels": "No",
+"name": "What flows in flows out or stays as charge",
+"leans_on": "",
+"said_by": "textbook",
+"note": "Holds on any net"
+},
+{
+"id": ".3260",
+"kind": "half",
+"needs_voxels": "No",
+"name": "Charge comes in whole units",
+"leans_on": ".3587 .5722",
+"said_by": "scorecard F18",
+"note": "Number put in: the size of one charge. It only sets a unit"
+},
+{
+"id": ".3377",
+"kind": "shelf",
+"needs_voxels": "No",
+"name": "Every piece of matter ends a second line, counted odd or even",
+"leans_on": "",
+"said_by": "framing 34",
+"note": "It's for what has spin and no charge, neutrons and neutrinos, and those aren't in the picture yet"
+},
+{
+"id": ".38198",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A voxel that turns like a flywheel pays at most 2.8 beats for its first whole unit",
+"leans_on": ".24807 .4806",
+"said_by": "T",
+"note": "Side result, nothing has to be a flywheel"
+},
+{
+"id": ".3457",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "53 to 71 charges on one voxel make a pair pop out",
+"leans_on": ".3011 .3641 .4750 n:net",
+"said_by": "F7",
+"note": ""
+},
+{
+"id": ".11337",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A voxel without charge sits at the average of its neighbors",
+"leans_on": ".3011 .3641 .3173",
+"said_by": "F56",
+"note": ""
+},
+{
+"id": ".22092",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A voxel that lasts can tell its own next beat from a neighbor's",
+"leans_on": ".9448",
+"said_by": "T F71",
+"note": ""
+},
+{
+"id": ".48404",
+"kind": "in",
+"needs_voxels": "No",
+"name": "One pace runs everything at a place",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".52856",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Four ports give a voxel a hand only if all four differ",
+"leans_on": "",
+"said_by": "geometry",
+"note": ""
+},
+{
+"id": ".58964",
+"kind": "shelf",
+"needs_voxels": "Yes",
+"name": "All ports of a voxel are alike",
+"leans_on": "",
+"said_by": "framing 82",
+"note": "Only the lead on the weak force uses it, minus voxels wound as mirror images"
+},
+{
+"id": ".3529",
+"kind": "in",
+"needs_voxels": "No",
+"name": "Only differences count",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".3587",
+"kind": "in",
+"needs_voxels": "No",
+"name": "A full turn of the phase is no turn",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".3641",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "The wall is the capacitor, area over gap",
+"leans_on": "",
+"said_by": "",
+"note": "Still waits for Grant's yes (framing 14)"
+},
+{
+"id": ".10571",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "A wall is as thick as one fixed share of the way, here the whole way",
+"leans_on": "",
+"said_by": "",
+"note": "Its second half names two ways to an even pace of light: walls stand square, or none pulls harder because of where it looks"
+},
+{
+"id": ".48050",
+"kind": "shelf",
+"needs_voxels": "Yes",
+"name": "If a gap is a thing of its own, a stiff push holds it open",
+"leans_on": "",
+"said_by": "framings 86 and 91",
+"note": "We use the other case, a gap that is the whole way between two voxels"
+},
+{
+"id": ".48175",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Light's noise makes neighboring walls trade thickness",
+"leans_on": ".3641 .5074 c:gapown",
+"said_by": "T F51",
+"note": ""
+},
+{
+"id": ".3713",
+"kind": "shelf",
+"needs_voxels": "Yes",
+"name": "Neighbors prefer to be opposite, plus next to minus",
+"leans_on": "",
+"said_by": "framings 37, 62 and 75",
+"note": "One of two ways to keep an electron's halves apart. What we use is that they are kept apart, by whatever does it. It wants a pattern that lasts, and a foam that flows has none"
+},
+{
+"id": ".3763",
+"kind": "out",
+"needs_voxels": "No",
+"name": "An electron crosses a wall by matching its phase",
+"leans_on": ".3529 .5722",
+"said_by": "the check of the count, P4",
+"note": "It follows from two others: only differences count, and charge is tied to phase. Both blind readers dropped it for that"
+},
+{
+"id": ".3830",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Driven hard, a port's coil bends along AVE's curve",
+"leans_on": ".3587 .4002",
+"said_by": "F7",
+"note": "Any wall that repeats after a full turn does nearly the same"
+},
+{
+"id": ".11536",
+"kind": "out",
+"needs_voxels": "No",
+"name": "On three alike phases the shared part is charge, the differences are color",
+"leans_on": "",
+"said_by": "textbook",
+"note": ""
+},
+{
+"id": ".11703",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Opening a wall is cogging, not inertia",
+"leans_on": ".3641 .5074",
+"said_by": "F35 R",
+"note": ""
+},
+{
+"id": ".19679",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Full shells of charge push two voxels apart",
+"leans_on": ".41064",
+"said_by": "T F51",
+"note": ""
+},
+{
+"id": ".26485",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "A voxel's walls carry light and very little else",
+"leans_on": "",
+"said_by": "",
+"note": "Still waits for Grant's yes (asked at 18:52 on December 25)"
+},
+{
+"id": ".23336",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A line's end that changes wires at a wall turns by half a turn",
+"leans_on": "d:twowires",
+"said_by": "F34",
+"note": ""
+},
+{
+"id": ".58379",
+"kind": "shelf",
+"needs_voxels": "Yes",
+"name": "Every wall turns an electron's wave by half a turn, the same way round",
+"leans_on": "",
+"said_by": "framing 82",
+"note": "Only the lead on the weak force uses it, minus voxels wound as mirror images. The unseen twin stays all the same"
+},
+{
+"id": ".58508",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Plus and minus voxels wind up as mirror images, for free",
+"leans_on": ".58379 .58964",
+"said_by": "F82",
+"note": "This plus and minus is a voltage. The one that keeps an electron's halves apart is the sign of a bias, so 'neighbors prefer to be opposite' isn't needed here (framing 82)"
+},
+{
+"id": ".3898",
+"kind": "out",
+"needs_voxels": "No",
+"name": "Around a loop, voltages add up to the change of flux inside",
+"leans_on": "",
+"said_by": "textbook",
+"note": "Holds on any net"
+},
+{
+"id": ".4002",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "The coil sits around a seam, sized by its triangle over the seam's length",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".4091",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A field that turns around a seam drives its three walls in three-phase",
+"leans_on": ".4544 .4002",
+"said_by": "F32",
+"note": ""
+},
+{
+"id": ".83481",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "Whole charges sit on the seams, a third on each of the three voxels",
+"leans_on": "",
+"said_by": "",
+"note": "It goes against 'one potential all through a voxel', and the quark thread says that both can hold (12:10 on December 25, not checked)"
+},
+{
+"id": ".8845",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Each of the three voxels at a seam holds exactly a third",
+"leans_on": ".4544 .83481",
+"said_by": "T F32",
+"note": ""
+},
+{
+"id": ".4180",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "The sheet between plus and minus never ends and never forks",
+"leans_on": ".4544 .3713",
+"said_by": "F37",
+"note": ""
+},
+{
+"id": ".4258",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "The lines through odd rings never end",
+"leans_on": ".4544",
+"said_by": "F37 textbook",
+"note": ""
+},
+{
+"id": ".4314",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "When voxels trade neighbors, counts are handed over through a third voxel",
+"leans_on": ".4544 .3011 .9448",
+"said_by": "F35",
+"note": ""
+},
+{
+"id": ".20247",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A swap of neighbors hands light's lines on",
+"leans_on": ".61447 .4314",
+"said_by": "F68 F42",
+"note": ""
+},
+{
+"id": ".9898",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A new wall starts with no line and no phase, its rings pull it into step",
+"leans_on": ".4544 .3641 .9448",
+"said_by": "F35",
+"note": ""
+},
+{
+"id": ".19224",
+"kind": "out",
+"needs_voxels": "No",
+"name": "Run backwards, only no turn and half a turn stay as they are",
+"leans_on": "",
+"said_by": "textbook",
+"note": ""
+},
+{
+"id": ".4406",
+"kind": "out",
+"needs_voxels": "No",
+"name": "One full turn flips an electron's sign",
+"leans_on": ".68908",
+"said_by": "T",
+"note": ""
+},
+{
+"id": ".4482",
+"kind": "out",
+"needs_voxels": "No",
+"name": "Two electrons that trade places count minus",
+"leans_on": ".41407",
+"said_by": "T",
+"note": ""
+},
+{
+"id": ".30957",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Where three voxels meet, half a unit asks for never sharing",
+"leans_on": ".4544 u:bothsides",
+"said_by": "T F34",
+"note": ""
+},
+{
+"id": ".32668",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "What every wall turns over can't run freely through a foam",
+"leans_on": ".4544",
+"said_by": "T",
+"note": ""
+},
+{
+"id": ".42267",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "An electron leaves a footprint on every seam it passes",
+"leans_on": ".41590 .41807",
+"said_by": "T",
+"note": ""
+},
+{
+"id": ".42501",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "A step and a pair leave the same footprint",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".83567",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "An electron steps only along a seam, and no pull reaches farther",
+"leans_on": "",
+"said_by": "",
+"note": "The half unit follows only for pulls that stay short. Half of it is software: that no pull reaches farther goes for any vacuum, because nothing acts at a distance"
+},
+{
+"id": ".49347",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "An electron and its positron step with the same sign",
+"leans_on": ".41590 .42501",
+"said_by": "F34 F78",
+"note": ""
+},
+{
+"id": ".42604",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "An electron's step is at most 0.75 times as strong as the making of a pair",
+"leans_on": ".38382",
+"said_by": "T F34",
+"note": ""
+},
+{
+"id": ".33124",
+"kind": "out",
+"needs_voxels": "No",
+"name": "A mirror-alike electron takes one number set by hand to be light",
+"leans_on": "",
+"said_by": "math",
+"note": ""
+},
+{
+"id": ".4544",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "Three voxels at a seam, four at a corner",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".41064",
+"kind": "out",
+"needs_voxels": "No",
+"name": "Two alike electrons can't share a place, not even one corner",
+"leans_on": ".41253",
+"said_by": "T F78",
+"note": ""
+},
+{
+"id": ".41253",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "Grant's flip rule at each corner, with half a unit of turning that sits there",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".75776",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "A port hands an electron and a positron on straight and alike",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".83675",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "A corner's ports turn for free, and let an electron across at any turn",
+"leans_on": "",
+"said_by": "",
+"note": "The flip rule is exact only then (checked at 08:14 on December 27)"
+},
+{
+"id": ".41407",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Any number of electrons keep apart, exactly",
+"leans_on": ".41253 .42267 .4544",
+"said_by": "T F34",
+"note": "The part at a corner and the footprints need each other"
+},
+{
+"id": ".58133",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "That holds at a crooked corner, too",
+"leans_on": ".41407 .83675",
+"said_by": "T F78",
+"note": ""
+},
+{
+"id": ".49475",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "The vacuum picks Grant's flip rule, because it costs the least",
+"leans_on": ".75776 .42501 .84026",
+"said_by": "T F78",
+"note": "A third of its lead hangs on the quarter of a cycle for each crossing"
+},
+{
+"id": ".73162",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Four plain switches a corner turn into the flip rule",
+"leans_on": ".75776 .41253|.70674",
+"said_by": "T F78",
+"note": ""
+},
+{
+"id": ".73518",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "With one switch for all kinds an electron would be far too heavy",
+"leans_on": ".42501 n:step",
+"said_by": "T",
+"note": ""
+},
+{
+"id": ".49702",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Two unlike ends at one corner count minus",
+"leans_on": ".41253 m:kinds",
+"said_by": "T",
+"note": ""
+},
+{
+"id": ".49860",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A corner winds itself up until every port is different",
+"leans_on": ".83675 .75776",
+"said_by": "T F82",
+"note": ""
+},
+{
+"id": ".70674",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A plain small part winds up to half a unit by itself",
+"leans_on": ".49702|.73162 u:quarter",
+"said_by": "T",
+"note": "It needs a minus between unlike ends that is there already"
+},
+{
+"id": ".75373",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A new corner takes both halves of the flip rule on from its neighbors",
+"leans_on": ".41253 .70674 .73162 .75776",
+"said_by": "T",
+"note": ""
+},
+{
+"id": ".50039",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A new corner takes the flip rule on",
+"leans_on": ".41253 .57413 .46329 n:turn",
+"said_by": "T F78",
+"note": ""
+},
+{
+"id": ".57413",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A new corner needs a ground, or a wrong one stays behind",
+"leans_on": ".41253 u:ground",
+"said_by": "T F78",
+"note": ""
+},
+{
+"id": ".64599",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A new corner's seams get the right signs only if a footprint costs a little",
+"leans_on": ".41253 .42267 .46329",
+"said_by": "T F78",
+"note": ""
+},
+{
+"id": ".66835",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "New voxels and swaps ask for the flip rule",
+"leans_on": ".42267 u:finercut",
+"said_by": "T F78",
+"note": ""
+},
+{
+"id": ".67274",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "A very short seam acts like a wire",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".54434",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "The states along a port form a trefoil on the map of all states",
+"leans_on": ".41253",
+"said_by": "F89",
+"note": ""
+},
+{
+"id": ".57616",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "An uneven corner hands an electron on with nothing lost",
+"leans_on": ".57929",
+"said_by": "T F89",
+"note": ""
+},
+{
+"id": ".57929",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "Each seam pulls as strongly as its triangle",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".41590",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "Half units fit at a corner only in twos",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".46329",
+"kind": "half",
+"needs_voxels": "Yes",
+"name": "Two more half units cost a corner next to nothing",
+"leans_on": ".41590 n:footprint",
+"said_by": "tracker, parameter list",
+"note": "That a corner can take two more half units follows from only in twos. What they cost follows from nothing. It's a number that is owed, one of the nine, with a ceiling, next to nothing, and the row on half spin rests on that ceiling"
+},
+{
+"id": ".41807",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "An electron takes a half unit of its own along when it steps",
+"leans_on": ".41934 .68908",
+"said_by": "T",
+"note": ""
+},
+{
+"id": ".41934",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "An electron's charge and its turning are one thing",
+"leans_on": "",
+"said_by": "",
+"note": "It says as well that an electron has one unit of its own, and that a positron has the same"
+},
+{
+"id": ".42068",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A charge that stays in one voxel could never be light",
+"leans_on": ".4544 .42501",
+"said_by": "T R",
+"note": ""
+},
+{
+"id": ".11840",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "In foam a voxel can't be opposite to all its neighbors",
+"leans_on": ".4544",
+"said_by": "T F37",
+"note": ""
+},
+{
+"id": ".14382",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Two line ends side by side would split a spin's two states",
+"leans_on": "d:doubleend",
+"said_by": "T",
+"note": ""
+},
+{
+"id": ".21064",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Two alike wires keep a spin's two states together",
+"leans_on": "d:twowires",
+"said_by": "T",
+"note": ""
+},
+{
+"id": ".28594",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A swap of two wires can't turn spin up into spin down",
+"leans_on": "d:twowires",
+"said_by": "T",
+"note": ""
+},
+{
+"id": ".4625",
+"kind": "out",
+"needs_voxels": "No",
+"name": "Magnetic lines never end",
+"leans_on": "",
+"said_by": "textbook",
+"note": "Holds on any net"
+},
+{
+"id": ".4668",
+"kind": "half",
+"needs_voxels": "No",
+"name": "Light is two sideways waves at one speed",
+"leans_on": ".3011 .4544 .3641 u:square|.84026 .10571 .4002",
+"said_by": "F38 F40 scorecard",
+"note": "Numbers put in: light's speed and 377 ohms. Both only set units. An even pace takes walls that stand square, or none that pulls harder because of where it looks. The second way was worked for long waves only"
+},
+{
+"id": ".4750",
+"kind": "half",
+"needs_voxels": "No",
+"name": "One charge loads light's line by 1/137",
+"leans_on": ".3529 .5722 n:alpha",
+"said_by": "parameter list",
+"note": "That a charge loads the line at all follows from two others: only differences count, and charge is tied to phase. How much is a number, and it's one of the 27"
+},
+{
+"id": ".8953",
+"kind": "in",
+"needs_voxels": "No",
+"name": "Only the same count on all three phases can be alone",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".83781",
+"kind": "in",
+"needs_voxels": "No",
+"name": "Color has eight waves",
+"leans_on": "",
+"said_by": "",
+"note": "Known physics. Two of the eight come out at a seam"
+},
+{
+"id": ".4806",
+"kind": "in",
+"needs_voxels": "No",
+"name": "Light, the electron, gravity's waves and everything else share one top speed",
+"leans_on": "",
+"said_by": "",
+"note": "Takes in the line on gravity's waves since the cleanup"
+},
+{
+"id": ".38382",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "No electron wave outruns light, down to waves about as short as a voxel",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".4866",
+"kind": "in",
+"needs_voxels": "No",
+"name": "The steady bias of 174 GeV",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".83825",
+"kind": "in",
+"needs_voxels": "No",
+"name": "The weak force has waves of its own",
+"leans_on": "",
+"said_by": "",
+"note": "Known physics"
+},
+{
+"id": ".4925",
+"kind": "half",
+"needs_voxels": "No",
+"name": "A weak tie between its two halves gives an electron weight and inertia",
+"leans_on": ".4806 .60474 .84204 n:me",
+"said_by": "scorecard F27",
+"note": ""
+},
+{
+"id": ".12030",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Plus and minus voxels that mirror each other hold one weightless electron",
+"leans_on": ".3713 u:mirror",
+"said_by": "T F54",
+"note": ""
+},
+{
+"id": ".14277",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Levels that only count against neighbors add up to zero",
+"leans_on": ".3529 .3641",
+"said_by": "T F59",
+"note": ""
+},
+{
+"id": ".12155",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "The electron's own noise tips plus and minus out of balance",
+"leans_on": ".3713 .5074",
+"said_by": "T F55",
+"note": ""
+},
+{
+"id": ".5014",
+"kind": "out",
+"needs_voxels": "No",
+"name": "Near 1.3e18 V/m the field makes pairs",
+"leans_on": ".4750 n:me",
+"said_by": "textbook",
+"note": ""
+},
+{
+"id": ".57107",
+"kind": "out",
+"needs_voxels": "No",
+"name": "A spot of charge trips the vacuum by its whole net charge",
+"leans_on": ".4750 n:me",
+"said_by": "F7",
+"note": ""
+},
+{
+"id": ".12289",
+"kind": "out",
+"needs_voxels": "No",
+"name": "In a strong field light slows a little and flux crowds inward",
+"leans_on": ".4750 n:me",
+"said_by": "textbook",
+"note": ""
+},
+{
+"id": ".5074",
+"kind": "out",
+"needs_voxels": "No",
+"name": "The line hums with half a quantum for each wave",
+"leans_on": ".5722",
+"said_by": "textbook",
+"note": ""
+},
+{
+"id": ".5139",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Light has a hard edge far up, and a tiny delay below it",
+"leans_on": ".4668 n:size",
+"said_by": "F8",
+"note": ""
+},
+{
+"id": ".10694",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Voxels lock in step and mirror light once their walls couple strongly enough",
+"leans_on": ".3641 .3587",
+"said_by": "F38",
+"note": ""
+},
+{
+"id": ".16450",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Light stops where a voxel's line has 9 to 17 times its 377 ohms",
+"leans_on": ".4668 .3587 .4750",
+"said_by": "F70",
+"note": ""
+},
+{
+"id": ".19393",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Filled levels choose half a turn on squares, no special turn in a foam",
+"leans_on": ".3763 .4544",
+"said_by": "F70",
+"note": ""
+},
+{
+"id": ".23537",
+"kind": "half",
+"needs_voxels": "Yes",
+"name": "A row of waves at a port settles into strong and weak steps by itself",
+"leans_on": ".23685 n:pull",
+"said_by": "T F72",
+"note": ""
+},
+{
+"id": ".23685",
+"kind": "shelf",
+"needs_voxels": "Yes",
+"name": "Every voxel has the same number of waves at a port",
+"leans_on": "",
+"said_by": "framings 72 and 75, first tab",
+"note": "The other way to do the same. It brings 28 kinds of waves, too many for a foam that flows. Whether it rests is a question that waits for Grant"
+},
+{
+"id": ".10837",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "By our own hop rules voxels are 1.4 to 24e-32 m wide at most",
+"leans_on": "c:still n:step",
+"said_by": "T F12",
+"note": "Judge: the Crab's electrons"
+},
+{
+"id": ".64016",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Voxels that stand still are 3.7e-31 m wide at most",
+"leans_on": ".4668 c:still",
+"said_by": "T F12",
+"note": "Judge: the Crab's electrons"
+},
+{
+"id": ".23785",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A foam without order that stands still throws a fast electron off",
+"leans_on": "c:still",
+"said_by": "T F66",
+"note": ""
+},
+{
+"id": ".56648",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "An electron's own field throws it off its way on uneven voxels that stand still",
+"leans_on": ".4750 c:still",
+"said_by": "T F89",
+"note": ""
+},
+{
+"id": ".12480",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Light and electrons share one top speed, if a voxel holds its last beat like a neighbor",
+"leans_on": "u:square|.84026 u:ownbeat",
+"said_by": "T F65",
+"note": "Square walls, or none that pulls harder because of where it looks"
+},
+{
+"id": ".12626",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Voxels in good order give the vacuum a state of rest",
+"leans_on": ".9448",
+"said_by": "T F65",
+"note": ""
+},
+{
+"id": ".5231",
+"kind": "half",
+"needs_voxels": "No",
+"name": "Near a mass, L and C rise together (gravity as a sag)",
+"leans_on": ".48404",
+"said_by": "F4",
+"note": "Number put in: gravity's strength. It only sets a unit"
+},
+{
+"id": ".83879",
+"kind": "in",
+"needs_voxels": "No",
+"name": "Gravity's own law: near a mass light slows by twice the offset, and an uneven beat has no price",
+"leans_on": "",
+"said_by": "",
+"note": "Known physics. With a price on an uneven beat gravity would show the vacuum's state of rest. If a voxel's swelling ever gets a price, that's one number more"
+},
+{
+"id": ".17952",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Light's noise slows gravity's waves",
+"leans_on": ".9448 .5074",
+"said_by": "T F42",
+"note": ""
+},
+{
+"id": ".20416",
+"kind": "out",
+"needs_voxels": "No",
+"name": "The vacuum runs into a black hole and stays still around a star",
+"leans_on": ".21750 .9448 .5231",
+"said_by": "F73",
+"note": ""
+},
+{
+"id": ".21750",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "As many voxels go out of a place as come in",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".24807",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "One favorite size",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".53834",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A fixed price for walls, seams or room can't hold a foam",
+"leans_on": ".5074",
+"said_by": "F86",
+"note": ""
+},
+{
+"id": ".54042",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Film and vapor hold a voxel only if the vapor is sealed in",
+"leans_on": "c:vapor",
+"said_by": "F86",
+"note": "A result about one candidate wall law"
+},
+{
+"id": ".59116",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Walls with a favorite size hold while a voxel is charged up",
+"leans_on": ".24807 .4750",
+"said_by": "T",
+"note": ""
+},
+{
+"id": ".29852",
+"kind": "shelf",
+"needs_voxels": "Yes",
+"name": "A voxel carries a full set of electron-like waves, however tiny",
+"leans_on": "",
+"said_by": "framings 74 and 75",
+"note": "It goes against walls that carry light and very little else, and that's the one we use. It also counts against the picture, because a voxel shrinks under it (framing 74)"
+},
+{
+"id": ".24908",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Known particles' flicker makes a voxel shrink",
+"leans_on": ".29852 .5074 u:slide m:kinds",
+"said_by": "T F74",
+"note": ""
+},
+{
+"id": ".61447",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "A moving voxel hands its light on",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".26258",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "How many kinds of waves run on its walls decides whether a foam flows",
+"leans_on": ".3641 .5074 u:halfway",
+"said_by": "T F75",
+"note": ""
+},
+{
+"id": ".27564",
+"kind": "out",
+"needs_voxels": "No",
+"name": "No part that only pulls can tie an electron's wires with the right sign",
+"leans_on": "d:twowires",
+"said_by": "math",
+"note": ""
+},
+{
+"id": ".27746",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "No rule for how voxels are arranged can hold one electron that light",
+"leans_on": ".3260 c:backward",
+"said_by": "textbook",
+"note": ""
+},
+{
+"id": ".52991",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A push that each voxel makes by itself leaves as many left as right halves",
+"leans_on": "",
+"said_by": "math",
+"note": ""
+},
+{
+"id": ".53153",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Mirror-wound voxels run left and right waves at two speeds",
+"leans_on": ".58508",
+"said_by": "T F82",
+"note": ""
+},
+{
+"id": ".58781",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "In a foam every voxel winds up by itself, all the same way round",
+"leans_on": ".58379 .58964 .4544",
+"said_by": "F82",
+"note": ""
+},
+{
+"id": ".31146",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "An electron has two spin states, and they travel with it",
+"leans_on": ".68908 .42267",
+"said_by": "T F34",
+"note": ""
+},
+{
+"id": ".33962",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "The second line costs an electron nothing for its length",
+"leans_on": ".3377 n:color",
+"said_by": "F34",
+"note": ""
+},
+{
+"id": ".38500",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "An electron runs free, because the vacuum is full of footprints",
+"leans_on": ".41590 .42501 .46329",
+"said_by": "T F34",
+"note": ""
+},
+{
+"id": ".21920",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "Voxels in no order give a state of rest, too",
+"leans_on": ".9448",
+"said_by": "T F58",
+"note": ""
+},
+{
+"id": ".20511",
+"kind": "out",
+"needs_voxels": "No",
+"name": "A vacuum that stands still can't make a black hole black",
+"leans_on": "c:still",
+"said_by": "T F68",
+"note": ""
+},
+{
+"id": ".20708",
+"kind": "out",
+"needs_voxels": "No",
+"name": "A black hole's edge keeps only charge, mass, momentum and turn",
+"leans_on": "",
+"said_by": "textbook",
+"note": ""
+},
+{
+"id": ".5302",
+"kind": "half",
+"needs_voxels": "No",
+"name": "Empty space holds 5e-10 J in each cubic meter, also while it grows",
+"leans_on": ".5394 .24807 .54245 n:dark",
+"said_by": "tracker, parameter list",
+"note": "The tracker says why the level never moves: new voxels all come in at one size. How high it is is a number, one of the 27, and the line on gravity's zero names it a second time"
+},
+{
+"id": ".5394",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "Space grows by new voxels",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".54245",
+"kind": "in",
+"needs_voxels": "No",
+"name": "Gravity reads only changes",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".76142",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "A foam settles by itself at no pressure",
+"leans_on": "u:fixed|.54245",
+"said_by": "T F91",
+"note": "At one price for all voxels it holds as well, but the tracker counts that price as one with 'gravity reads only changes', and that's put in"
+},
+{
+"id": ".76412",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "377 ohms stay, for soft walls as for stiff ones",
+"leans_on": ".3641 .10571 u:square|.84026",
+"said_by": "the rules tracker, F91 and the check of test 17",
+"note": "Two conditions since the check of December 27: a gap is the whole way between two voxels, and walls stand square or none pulls harder because of where it looks"
+},
+{
+"id": ".9448",
+"kind": "in",
+"needs_voxels": "Yes",
+"name": "Voxels last, and flow like a quiet liquid",
+"leans_on": "",
+"said_by": "",
+"note": "It says as well that voxels last, and that their walls open and shut slowly"
+},
+{
+"id": ".5458",
+"kind": "out",
+"needs_voxels": "No",
+"name": "A closed universe has as much plus as minus",
+"leans_on": ".3173",
+"said_by": "textbook",
+"note": ""
+},
+{
+"id": ".5548",
+"kind": "half",
+"needs_voxels": "No",
+"name": "The edge sets how strong gravity is",
+"leans_on": "n:G",
+"said_by": "F85",
+"note": "A guess on the list, not a result"
+},
+{
+"id": ".10255",
+"kind": "in",
+"needs_voxels": "No",
+"name": "In is stored plus out, and nothing turns into heat",
+"leans_on": "",
+"said_by": "",
+"note": "Takes in the line on energy in, stored and out since the cleanup"
+},
+{
+"id": ".10430",
+"kind": "out",
+"needs_voxels": "No",
+"name": "Nothing settles by itself, what is let go leaves as a wave",
+"leans_on": ".10255",
+"said_by": "textbook",
+"note": ""
+},
+{
+"id": ".84026",
+"kind": "in",
+"needs_voxels": "No",
+"name": "Nothing in the vacuum favors a direction in space",
+"leans_on": "",
+"said_by": "",
+"note": "It does real work: on Kelvin's neat foam even one and a half units get through if a pull may favor a direction (check of 08:29 on December 27)"
+},
+{
+"id": ".14500",
+"kind": "in",
+"needs_voxels": "No",
+"name": "The weak force grips only the left half",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".53314",
+"kind": "out",
+"needs_voxels": "No",
+"name": "What hides an electron's twin has to turn over in a mirror",
+"leans_on": ".14500",
+"said_by": "T F61",
+"note": ""
+},
+{
+"id": ".5722",
+"kind": "in",
+"needs_voxels": "No",
+"name": "Planck's constant ties energy to rate, and charge to phase",
+"leans_on": "",
+"said_by": "",
+"note": ""
+},
+{
+"id": ".84204",
+"kind": "in",
+"needs_voxels": "No",
+"name": "Which particles there are, and that an electron is a wave of two halves",
+"leans_on": "",
+"said_by": "",
+"note": "Known physics"
+},
+{
+"id": ".84355",
+"kind": "in",
+"needs_voxels": "No",
+"name": "Matter's particles come three times over",
+"leans_on": "",
+"said_by": "",
+"note": "Known physics. Nothing in the picture asks for it"
+},
+{
+"id": ".12724",
+"kind": "out",
+"needs_voxels": "No",
+"name": "Gravity can't tell plus from minus",
+"leans_on": "",
+"said_by": "textbook",
+"note": ""
+},
+{
+"id": ".22227",
+"kind": "out",
+"needs_voxels": "No",
+"name": "What holds one half of an electron isn't a direction in space",
+"leans_on": "",
+"said_by": "math",
+"note": ""
+},
+{
+"id": ".26664",
+"kind": "out",
+"needs_voxels": "No",
+"name": "Any light wave of two halves has a magnet twice as strong",
+"leans_on": ".84204",
+"said_by": "textbook",
+"note": ""
+},
+{
+"id": ".34166",
+"kind": "out",
+"needs_voxels": "No",
+"name": "A light electron can't do without never sharing a place",
+"leans_on": "",
+"said_by": "textbook",
+"note": ""
+},
+{
+"id": ".68908",
+"kind": "out",
+"needs_voxels": "No",
+"name": "A light end that keeps its like away has just half a unit of turning",
+"leans_on": ".41407 .4806 .84026 .83567 .41934",
+"said_by": "T scorecard",
+"note": "All its states at light's speed is meant for long waves, so it's one top speed that does it (check of 08:29 on December 27)"
+},
+{
+"id": ".71035",
+"kind": "out",
+"needs_voxels": "Yes",
+"name": "One price for every corner keeps an electron light in a crooked foam",
+"leans_on": ".57929 .41407",
+"said_by": "T F34",
+"note": ""
+},
+{
+"id": "u:bothsides",
+"kind": "unlisted",
+"needs_voxels": "",
+"name": "What sits on a wall looks the same from both sides",
+"leans_on": "",
+"said_by": "T F34",
+"note": "Named in the line that it helps, and nothing else rests on it"
+},
+{
+"id": "u:finercut",
+"kind": "unlisted",
+"needs_voxels": "",
+"name": "How finely space is cut mustn't show",
+"leans_on": "",
+"said_by": "T F78",
+"note": "Named in the line that it helps, as put in"
+},
+{
+"id": "u:quarter",
+"kind": "unlisted",
+"needs_voxels": "",
+"name": "Each crossing counts a quarter of a cycle",
+"leans_on": "",
+"said_by": "T F34 F78",
+"note": "Named in the line on the small part at a corner, as put in"
+},
+{
+"id": "u:ground",
+"kind": "unlisted",
+"needs_voxels": "",
+"name": "New corners have a ground, something that doesn't turn with them",
+"leans_on": "",
+"said_by": "T F78",
+"note": "Named in the line that it helps. The newer way, a corner that learns from its neighbors, does without it"
+},
+{
+"id": "u:mirror",
+"kind": "unlisted",
+"needs_voxels": "",
+"name": "Plus and minus voxels are exact mirror images",
+"leans_on": "",
+"said_by": "T F59",
+"note": "Named in the line that it helps. It belongs to the balanced mix, and that isn't in use yet"
+},
+{
+"id": "u:fixed",
+"kind": "unlisted",
+"needs_voxels": "",
+"name": "The number of voxels is given",
+"leans_on": "",
+"said_by": "T F91",
+"note": "Named in the line on settling. We assume the opposite, that new voxels form"
+},
+{
+"id": "u:ownbeat",
+"kind": "unlisted",
+"needs_voxels": "",
+"name": "A voxel holds on to its own last beat as firmly as to a neighbor",
+"leans_on": "",
+"said_by": "T F65",
+"note": "Named in the line that it helps. It's one way to one top speed, and that line stands for it. Voxels that last can't do it to the letter (framing 71)"
+},
+{
+"id": "u:slide",
+"kind": "unlisted",
+"needs_voxels": "",
+"name": "A wall may slide toward either of its two voxels",
+"leans_on": "",
+"said_by": "F74",
+"note": "Named in framing 74 only. Framing 75 takes the opposite"
+},
+{
+"id": "u:halfway",
+"kind": "unlisted",
+"needs_voxels": "",
+"name": "A wall always stands halfway between its two voxels",
+"leans_on": "",
+"said_by": "T F75",
+"note": "Named in the line on which foam flows. Framing 74 takes the opposite"
+},
+{
+"id": "u:square",
+"kind": "unlisted",
+"needs_voxels": "",
+"name": "Every wall stands square on the way between its two voxels",
+"leans_on": "",
+"said_by": "T",
+"note": "Named in the line on how thick a wall is, as one of two ways to an even pace of light"
+},
+{
+"id": "n:me",
+"kind": "number",
+"needs_voxels": "",
+"name": "The electron's weight",
+"leans_on": "",
+"said_by": "parameter list, to characterize",
+"note": ""
+},
+{
+"id": "n:size",
+"kind": "number",
+"needs_voxels": "",
+"name": "A voxel's width",
+"leans_on": "",
+"said_by": "parameter list, to characterize",
+"note": ""
+},
+{
+"id": "n:color",
+"kind": "number",
+"needs_voxels": "",
+"name": "Color's strength",
+"leans_on": "",
+"said_by": "parameter list, to characterize",
+"note": ""
+},
+{
+"id": "n:net",
+"kind": "number",
+"needs_voxels": "",
+"name": "Which net",
+"leans_on": "",
+"said_by": "parameter list, owed",
+"note": ""
+},
+{
+"id": "n:step",
+"kind": "number",
+"needs_voxels": "",
+"name": "How strongly an electron steps",
+"leans_on": "",
+"said_by": "parameter list, owed",
+"note": ""
+},
+{
+"id": "n:turn",
+"kind": "number",
+"needs_voxels": "",
+"name": "What a full turn costs a new corner",
+"leans_on": "",
+"said_by": "parameter list, owed",
+"note": ""
+},
+{
+"id": "n:pull",
+"kind": "number",
+"needs_voxels": "",
+"name": "What pulls a port's steps into strong and weak",
+"leans_on": "",
+"said_by": "F72",
+"note": "Not on the parameter list by name"
+},
+{
+"id": "n:G",
+"kind": "number",
+"needs_voxels": "",
+"name": "Gravity's strength",
+"leans_on": "",
+"said_by": "parameter list, sets a unit",
+"note": ""
+},
+{
+"id": "n:alpha",
+"kind": "number",
+"needs_voxels": "",
+"name": "1/137",
+"leans_on": "",
+"said_by": "parameter list",
+"note": ""
+},
+{
+"id": "n:dark",
+"kind": "number",
+"needs_voxels": "",
+"name": "Dark energy's level",
+"leans_on": "",
+"said_by": "parameter list",
+"note": ""
+},
+{
+"id": "n:footprint",
+"kind": "number",
+"needs_voxels": "",
+"name": "What a footprint costs a corner",
+"leans_on": "",
+"said_by": "parameter list",
+"note": ""
+},
+{
+"id": "m:kinds",
+"kind": "measured",
+"needs_voxels": "",
+"name": "Many kinds of particle, 24 known",
+"leans_on": "",
+"said_by": "measured",
+"note": ""
+},
+{
+"id": "c:still",
+"kind": "case",
+"needs_voxels": "",
+"name": "If voxels stand still",
+"leans_on": "",
+"said_by": "T",
+"note": "A case that gives a limit, not a thing we assume"
+},
+{
+"id": "c:gapown",
+"kind": "case",
+"needs_voxels": "",
+"name": "If a gap is a thing of its own",
+"leans_on": "",
+"said_by": "T",
+"note": "We use the other case, a gap that is the whole way between two voxels"
+},
+{
+"id": "c:vapor",
+"kind": "case",
+"needs_voxels": "",
+"name": "If a wall is a film with vapor sealed in",
+"leans_on": "",
+"said_by": "F86",
+"note": "One candidate law for a wall"
+},
+{
+"id": "c:backward",
+"kind": "case",
+"needs_voxels": "",
+"name": "If a film of the vacuum can run backward",
+"leans_on": "",
+"said_by": "T",
+"note": "A condition of the proof. Named in the line that it helps"
+},
+{
+"id": "d:twowires",
+"kind": "dropped",
+"needs_voxels": "",
+"name": "Every line has two alike wires",
+"leans_on": "",
+"said_by": "F34",
+"note": "Dropped picture"
+},
+{
+"id": "d:doubleend",
+"kind": "dropped",
+"needs_voxels": "",
+"name": "An electron is two line ends side by side",
+"leans_on": "",
+"said_by": "F34",
+"note": "Dropped picture"
+},
+{
+"id": "r01",
+"kind": "row",
+"needs_voxels": "",
+"name": "The weak force grips only the left half [conflict]",
+"leans_on": ".14500 .4866 .83825 .84204",
+"said_by": "scorecard",
+"note": ""
+},
+{
+"id": "r02",
+"kind": "row",
+"needs_voxels": "",
+"name": "The vacuum's own noise doesn't weigh [set by hand]",
+"leans_on": ".54245 .5302",
+"said_by": "scorecard",
+"note": ""
+},
+{
+"id": "r03",
+"kind": "row",
+"needs_voxels": "",
+"name": "Electrons stay linked [set by hand]",
+"leans_on": ".3099",
+"said_by": "scorecard",
+"note": ""
+},
+{
+"id": "r04",
+"kind": "row",
+"needs_voxels": "",
+"name": "Light and electrons share one top speed [set by hand]",
+"leans_on": ".4806 u:square|.84026",
+"said_by": "scorecard",
+"note": "For light the pace is the same in every direction only if walls stand square or none pulls harder because of where it looks (check of test 17)"
+},
+{
+"id": "r05",
+"kind": "row",
+"needs_voxels": "",
+"name": "Three families, and neutrinos [missing]",
+"leans_on": ".84355 .84204",
+"said_by": "scorecard",
+"note": "Nothing in the picture asks for either. So both are put in, as in known physics"
+},
+{
+"id": "r06",
+"kind": "row",
+"needs_voxels": "",
+"name": "Light [partly]",
+"leans_on": ".4668 .61447",
+"said_by": "scorecard",
+"note": "The second one is needed because voxels flow. If light stayed where it was when a voxel moves, its top speed would double (framing 75)"
+},
+{
+"id": "r07",
+"kind": "row",
+"needs_voxels": "",
+"name": "Gravity [partly]",
+"leans_on": ".5231 .4806 .20416 .26485 .24807 .67274 .83879",
+"said_by": "scorecard",
+"note": "Voxels that flow need a favorite size to hold them (framing 73) and very short seams that act like wires, or every swap would throw energy off (framing 78)"
+},
+{
+"id": "r08",
+"kind": "row",
+"needs_voxels": "",
+"name": "Color and quarks [partly]",
+"leans_on": ".8845 .8953 .83781",
+"said_by": "scorecard",
+"note": "Two of color's eight waves come out of the three voxels at a seam, and the row says that the other six are put in"
+},
+{
+"id": "r09",
+"kind": "row",
+"needs_voxels": "",
+"name": "Two electrons never share a place [set by hand]",
+"leans_on": ".41407 .58133 .75776 .42501",
+"said_by": "scorecard",
+"note": ""
+},
+{
+"id": "r10",
+"kind": "row",
+"needs_voxels": "",
+"name": "An electron's half spin and its magnet [passes]",
+"leans_on": ".31146 .4406 .26664 .38500 .38382",
+"said_by": "scorecard",
+"note": "The row itself names one rule that's put in here, that nothing outruns light"
+},
+{
+"id": "r11",
+"kind": "row",
+"needs_voxels": "",
+"name": "Hydrogen's light and the magnet's last bit [partly]",
+"leans_on": ".4750 .4925 .4806",
+"said_by": "scorecard",
+"note": ""
+},
+{
+"id": "r12",
+"kind": "row",
+"needs_voxels": "",
+"name": "An electron's charge [passes]",
+"leans_on": ".3260 .3529 .4750",
+"said_by": "scorecard",
+"note": ""
+},
+{
+"id": "r13",
+"kind": "row",
+"needs_voxels": "",
+"name": "An electron's weight and speed [passes]",
+"leans_on": ".4925 .60628 .9448 .57616 .67274",
+"said_by": "scorecard",
+"note": "Uneven voxels mustn't stand still, and then they swap. Without very short seams that act like wires each swap would jolt the electron's flicker (framing 78)"
+}
+],
+"would_bring": [
+{
+"put_in": ".41253",
+"brought_by": ".49475 .73162 .70674",
+"said_by": "F78",
+"note": "Plain parts at a corner: the small part brings the half unit, the switches bring the rest, and the vacuum picks it because it costs the least"
+},
+{
+"put_in": ".41253",
+"brought_by": ".75373",
+"said_by": "F78",
+"note": "A new corner takes it on from its neighbors. That moves it back to a first patch"
+},
+{
+"put_in": ".41253",
+"brought_by": ".66835",
+"said_by": "F78",
+"note": "New voxels and swaps leave no other rule, if a finer cut mustn't show"
+},
+{
+"put_in": ".4806",
+"brought_by": ".12480",
+"said_by": "F65 F42 F71",
+"note": "A voxel that holds its last beat like a neighbor. Then nothing at a voxel tells time from space, and gravity's waves keep pace, too"
+},
+{
+"put_in": ".54245",
+"brought_by": ".76142",
+"said_by": "F91",
+"note": "A vacuum that settles by itself. Needs a given number of voxels, or one price for all, and that price is this rule in other words"
+},
+{
+"put_in": ".60474",
+"brought_by": ".23537",
+"said_by": "F27 F72",
+"note": "A row of waves at each port"
+},
+{
+"put_in": ".60474",
+"brought_by": ".12030",
+"said_by": "F37",
+"note": "The balanced mix of plus and minus"
+},
+{
+"put_in": ".24807",
+"brought_by": ".54042",
+"said_by": "F86",
+"note": "Film and vapor for a wall"
+},
+{
+"put_in": ".21750",
+"brought_by": ".3099",
+"said_by": "F73",
+"note": "Only half of it: the law for beats follows if only the whole has a state. As many out as in stays put in"
+},
+{
+"put_in": ".8953",
+"brought_by": ".83781",
+"said_by": "independent check, 20:02 on December 27",
+"note": "Computed, not proven: color's own law keeps in whatever doesn't have the same count on all three phases"
+},
+{
+"put_in": ".26485",
+"brought_by": ".9448",
+"said_by": "independent check, 20:02 on December 27",
+"note": "Not worked: a foam that flows without friction may take walls that carry little but light, or the other way round. Then the two are one demand"
+},
+{
+"put_in": ".5394",
+"brought_by": ".24807",
+"said_by": "independent check, 20:02 on December 27",
+"note": "Not worked: if every voxel keeps one favorite size, space can only grow by new ones"
+},
+{
+"put_in": ".42501",
+"brought_by": ".41590 .41934",
+"said_by": "independent check, 20:02 on December 27",
+"note": "Not worked: one footprint for a step and a pair may follow from these two"
+}
+],
+"clashes": [
+{
+"a": ".4806",
+"b": ".9448",
+"why": "Voxels that last can tell their own next beat from a neighbor's, so one top speed can't be exact on them",
+"said_by": "F71, gr-qc/0605006",
+"open": "Grant's pass mark (19:01 on December 27) excuses waves as short as a voxel. But the hardest cosmic rays would show it at longer waves, too, unless voxels are 3 Planck lengths wide or less, or a number is set by hand"
+},
+{
+"a": ".4806",
+"b": ".21750",
+"why": "One shared now for the whole vacuum is a state of rest, and one top speed says there is none",
+"said_by": "F73",
+"open": "Same way out"
+},
+{
+"a": ".14500",
+"b": ".52991",
+"why": "The weak force grips only left halves, and on any net a push that each voxel makes by itself leaves as many left as right",
+"said_by": "F61, scorecard",
+"open": "The conflict on the scorecard"
+},
+{
+"a": ".26485",
+"b": ".23685",
+"why": "A foam flows only with light and one or two kinds on its walls, and the row of waves brings 28 kinds",
+"said_by": "F75",
+"open": "One of the two ways to keep the halves apart"
+},
+{
+"a": ".9448",
+"b": ".3713",
+"why": "A foam that flows swaps neighbors every few beats, and the balanced mix wants a pattern that lasts",
+"said_by": "F37 F75",
+"open": "The other way to keep the halves apart"
+},
+{
+"a": ".5394",
+"b": "u:fixed",
+"why": "A vacuum settles by itself only with a given number of voxels, and we let new ones form",
+"said_by": "F91",
+"open": "It also settles if every new voxel comes at one shared price, but how small the pull is then is one more number put in (check of test 17)"
+},
+{
+"a": ".54245",
+"b": ".5302",
+"why": "If gravity reads only changes, an even level shows nothing, and dark energy is an even level",
+"said_by": "F5",
+"open": "Mended by a second zero set by hand, Claude's suggestion"
+},
+{
+"a": ".9448",
+"b": ".4806",
+"why": "A foam that lasts and flows slows gravity's waves, at least 1,400 times too much",
+"said_by": "F42",
+"open": "Pace set by hand"
+},
+{
+"a": ".3011",
+"b": ".83481",
+"why": "One potential for each voxel puts charge in the voxel, the thirds put it on the seams",
+"said_by": "F32",
+"open": "Said to go together (12:10 on December 25), not checked"
+},
+{
+"a": ".60628",
+"b": ".42068",
+"why": "Test 9 has the whole count on one voxel, and the spin work says a charge that stays in one voxel can't be light, so four share it",
+"said_by": "F89, F34",
+"open": "Claude's reading. Both may hold if each look finds the whole charge on one of the four voxels, at even odds (the framings thread, 19:08 on December 27). Nobody has worked it"
+},
+{
+"a": ".29852",
+"b": ".26485",
+"why": "One line puts a full set of electron-like waves on every voxel, and the other lets its walls carry light and very little else",
+"said_by": "F74 F75",
+"open": "Today's picture takes the second one, because a foam only flows that way"
+},
+{
+"a": ".57929",
+"b": ".67274",
+"why": "By the triangle rule a very short seam still pulls by its triangle, and by the wire rule it passes an electron on ever more freely",
+"said_by": "T F78 F89",
+"open": "The tracker says it itself: if short seams acted like wires all along, an electron would need a price of its own at each corner. So the wire rule may only hold in the moment of a swap"
+},
+{
+"a": "u:slide",
+"b": "u:halfway",
+"why": "Framing 74 lets a wall slide toward either voxel, and framing 75 has it always stand halfway",
+"said_by": "F74 F75",
+"open": "Framing 75 says that it's open which of the two is right. Two results on the list rest on opposite answers"
+},
+{
+"a": ".10255",
+"b": ".5394",
+"why": "Each new voxel comes in with light's own noise, 3.7 million J at 1 × 10⁻³¹ m, and nobody has found what pays for it",
+"said_by": "F90, energy table, independent check",
+"open": "Mended by hand: gravity reads only changes, so this noise isn't on gravity's books. Each kind of particle that flickers takes 4.9 to 6.5 million J off it, so even its sign is open"
+}
+]
+}

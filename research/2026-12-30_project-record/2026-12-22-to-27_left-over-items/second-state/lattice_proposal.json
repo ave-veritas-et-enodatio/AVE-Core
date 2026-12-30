@@ -1,0 +1,169 @@
+{
+ "kinds": [
+  {
+   "name": "Level plus and minus a circulation (the dial on the half-turn nets, made exact)",
+   "sort": "a second copy with its own link",
+   "mechanism": "On the half-turn nets the two copies are carried into each other by running the motion backwards. Any pattern that reads the same run backwards then gives both copies one rest rate: computed here on simple cubic and face-centred, and the parallel lane's result on simple cubic and diamond. A second, different rest rate needs a second pattern that is odd under running backwards. On simple cubic it is a current circulating round the half-squares of one family of planes and reversing from plane to plane: an imaginary hop h across each diagonal of those squares. With the two-colour level m0 the copies rest at |m0 + 4h| and |m0 - 4h| (computed, 8x8 matrices). Both patterns are static, at the grain's scale, small signal. Nothing sets their proportion.",
+   "what_the_medium_must_have": "A static zone-corner pattern of circulation (a magnet-like order with no net moment), which on simple cubic means hops between spheres that do not touch; and a reason for its size against the two-colour level.",
+   "has_the_medium_got_it": "No. Computed: on simple cubic the three copy-splitting rest-rate parts are reached only by imaginary second-neighbour hops; static angles of the medium's own light on the contacts have no rest-rate part at all, and with a two-colour level any static contact angles leave |E| = sqrt(E_hop^2 + m^2) exactly (miss 7e-15). On face-centred, static contact angles have four rest-rate parts but give no clean link even when a shift of the meeting place is allowed; a clean link there needs sphere levels and contact strengths together in a fixed proportion (4 clean links, copies equal to 2e-15).",
+   "new_continuous_numbers_needed": 1,
+   "ratio_form": "(m0 + 4h)/|m0 - 4h|. No form follows for the number; it is the dial itself.",
+   "value_for_muon": "not fixed. Needs 4h/m0 = 0.99037 (for the weights) or 0.99055 (for links at the grain, see the kind on light's dressing). Missing: anything that ties a circulation's size to a level's.",
+   "value_for_tau": "none: two copies only.",
+   "what_keeps_the_muon_from_decaying_by_light": "The copy label is the eigenvalue of a shift by one sphere along two axes at once, which the level and the circulation both keep. Long-wave light cannot change it. Exact, so the muon is then stable unless a neutral carrier of the label exists.",
+   "measurements_that_count_against": [
+    "The tau exists: a two-copy home has no third state",
+    "If the circulation is absent the second copy is a second electron of equal weight, excluded by atomic shell structure and by every pair-production rate",
+    "The muon decays: an exactly kept label with no neutral carrier makes it stable"
+   ],
+   "cheap_decisive_check": "Done here for simple cubic and face-centred (scripts a_sc_staggered.py, a2, a3, d_fcc.py, d2, d3 in /tmp/claude-0/-home-user/624d6bd3-4688-5f98-aa66-cdc3e4ff1368/scratchpad/second-state/lattice/). Still open and cheap (fixed 16x16 and 8x8 matrices): on diamond with half a turn through the six-rings, and at P and minus P of the doubled srs, list the rest-rate parts that are odd under running backwards and ask whether static contact angles, or two-step hops whose phase the half turn forces, reach one that is clean up to a shift of the meeting place. I do not know the outcome for diamond or srs.",
+   "knowledge_status": "my own reasoning",
+   "my_estimate": "About 1 per cent. It is a dial by construction, it needs hardware the medium lacks on every net computed, and it has no tau."
+  },
+  {
+   "name": "One copy linkless at first order, its link carried across by the medium's light (a geometric number over alpha)",
+   "sort": "a second copy with its own link",
+   "mechanism": "Suppose one object gives a link that acts on one copy only (rank one in the copy space). That copy is the muon; the electron rests at nought to first order. The medium's light then dresses the parts of the object unequally: a level on a sphere and a two-step hop are the same operator at long waves, so their logarithms cancel, but differ at the zone edge, so a finite difference is left. The linkless copy gets G times alpha times the muon's link, G a fixed integral over the zone with coupling 4 pi alpha. Bulk, small signal, at rates up to the grain's. In outline this was published for the electron and muon (Weinberg 1972; Georgi and Glashow 1973: from memory, not retrieved) and never accepted. The lattice form is my reasoning.",
+   "what_the_medium_must_have": "An object whose link is exactly rank one in the copy space, for a geometric reason; and light's one-loop dressing, which the medium has.",
+   "has_the_medium_got_it": "In part. Light: yes. The rank-one object: not found. Computed: on simple cubic it needs the two-colour level and the circulating diagonal hop in the proportion 4 to 1 exactly (rates 0 and 2), and these are two different objects (the level alternates along all three axes, the circulation along one). Nothing made of sphere levels, contact strengths and static contact angles is rank one on simple cubic or face-centred. With a two-state unit on simple cubic rank-one objects do exist (a two-colour level seated on the cubes gives 0, 0, 0, 8; computed) but they leave three equal copies.",
+   "new_continuous_numbers_needed": 0,
+   "ratio_form": "1/(G alpha), G a pure number from a zone integral: half the difference of light's one-loop dressings of the two parts of the object.",
+   "value_for_muon": "not fixed until the integral is worked. It needs G between 0.651 and 0.663 (0.6628 against the weights, 0.6506 against links at the grain); the next order, alpha squared times a logarithm, is about 1.9 per cent and has to be worked before the charter's 0.23 per cent can be claimed. G = 2/3 is the old near-miss 3/(2 alpha); that is not support.",
+   "value_for_tau": "none in a two-copy home. In a three-copy cascade (one order of alpha per state) it would need m_mu/m_tau = 8.15 alpha and m_e/m_mu = 0.663 alpha; but by head one wave of light hands a link on within a copy only (the wave must be taken back), so two linkless copies come out equal.",
+   "what_keeps_the_muon_from_decaying_by_light": "The copy label, as in the first kind: kept exactly by the shifts of the net; long-wave light cannot change it.",
+   "measurements_that_count_against": [
+    "The tau exists and this gives two states",
+    "The muon decays: the label is kept exactly",
+    "Three-copy forms give two equal light states by symmetry (by head)"
+   ],
+   "cheap_decisive_check": "Two steps. (a) Small matrices: on diamond with half a turn and on the doubled srs, search for any single object whose first-order link is exactly rank one in the copy space (simple cubic and face-centred are done here: none from the medium's own hardware). (b) One ordinary integral over the zone: the difference between light's one-loop dressing of a level on a sphere and of the circulating two-step hop on simple cubic, in the Hamiltonian form with coupling 4 pi alpha. I do not know its value. The kind lives only if (a) finds an object and (b) gives G in 0.651 to 0.663.",
+   "knowledge_status": "published but not accepted",
+   "my_estimate": "About 2 per cent. It is the only form in this lens that lands at the right size without tuning (206.77 is 1.509/alpha), but the rank-one premise has no hardware reason on any net computed, and it has no tau."
+  },
+  {
+   "name": "Three valleys on diamond with a unit that turns at each corner (exactly three copies, links even under running backwards)",
+   "sort": "a second copy with its own link",
+   "mechanism": "Diamond, a plain hop on each contact, plus a two-step hop through a shared neighbour in which a two-state unit makes half a turn about the normal of the corner it goes round (the Fu, Kane and Mele form, from memory). No half turn through any ring. Computed here: at half filling the levels meet at the three X points and nowhere else, four levels at each, linear, both hands. Each copy sits at a wave vector that is its own reverse, so patterns even under running backwards part them. The three rest rates are the three contrasts among the four kinds of contact, |d0+d1-d2-d3|, |d0-d1+d2-d3|, |d0-d1-d2+d3|: equally, 4|u_x|, 4|u_y|, 4|u_z| for the two colours of sphere displaced against each other by one vector u. Bulk, small signal.",
+   "what_the_medium_must_have": "A two-state unit; a two-step hop with a turn about the corner's normal, of size 1/(2 root-2) of the plain hop for one speed (computed: 0.3536); four kinds of contact that differ slightly.",
+   "has_the_medium_got_it": "In part. Diamond with light as two waves at one speed is on the branch, and so is a two-state unit, but its rule turns about the contact, not about the corner. The two-step hop joins spheres that do not touch. Not in the search of section 9H.",
+   "new_continuous_numbers_needed": 2,
+   "ratio_form": "|u_y|/|u_x| and |u_z|/|u_x|: the direction of one vector against the cube's axes. No form follows. Symmetric directions give only (1,1,1), (0,1,1) and (0,0,1) (computed; the zeros are exact at finite size).",
+   "value_for_muon": "not fixed. Missing: a reason for the direction of u (two angles). With u along a cube axis the other two copies are exactly linkless and stay equal under the mirror that swaps them.",
+   "value_for_tau": "not fixed; but the count is right: exactly three, none further.",
+   "what_keeps_the_muon_from_decaying_by_light": "The valley is crystal momentum. The three X vectors add to nought and each doubled is nought, so the kept number is a pair of signs. Muon to electron and photon, and muon to three electrons, are forbidden exactly; two muons to two electrons is allowed, at the grain's strength.",
+   "measurements_that_count_against": [
+    "Three numbers in, none out: it does not give the ratio",
+    "The muon is stable without a neutral carrier of the valley number",
+    "A level alternating between the two colours of sphere is not clean here: it parts the two-part pairs away from X (computed), so that pattern must be absent to the electron's fineness",
+    "No clean link between valleys exists among sphere levels and contact strengths in the cube cell (computed: 3 clean links, all within a valley)"
+   ],
+   "cheap_decisive_check": "Computed here (b_diamond_three_valleys.py, b2, b3, same folder): the three meetings, the one-speed condition, the three contrasts, the vector reading, the symmetric cases. Still open and cheap: put this hop rule through the branch's own pass lines P1 to P6 (nothing of the unit faster, the sea's top, light on the same net), and ask whether a period-doubling change of the two-step hops gives a clean link between valleys. I do not know either outcome. If no link between valleys exists the three rates are three free numbers and the home cannot meet the charter alone.",
+   "knowledge_status": "my own reasoning",
+   "my_estimate": "About 15 per cent that it survives the branch's own tests as a home for exactly three; under 1 per cent that it fixes the ratio, because every geometric direction gives equal or zero links."
+  },
+  {
+   "name": "Four copies at the eight zone corners (two-state unit on simple cubic): one plus three, with a four-by-four sign table",
+   "sort": "a second copy with its own link",
+   "mechanism": "Simple cubic with a two-state unit making half a turn about each contact (the branch's line H8a) has eight two-part meetings at the zone corners. A link pairs them into four copies: one from the centre and the far corner, and three from the face-centre and edge-centre corners along x, y, z. Here patterns even under running backwards do part the copies. Computed: the two-colour level acts as (1,1,1,1); the two-colour sign on second-neighbour hops in the xy, yz and zx squares acts as (2,2,2), (2,-2,-2), (-2,2,-2), (-2,-2,2). All four are clean and commute, so the four rest rates are any four numbers. Single objects give only equal or zero values.",
+   "what_the_medium_must_have": "A two-state unit, and link patterns that reach second neighbours, or levels seated on squares and cubes (in the cells) and felt through their same-colour corners.",
+   "has_the_medium_got_it": "In part. The hop rule passed on the branch (H8a). Levels seated in the cells are not in the medium, and exclusion is assumed.",
+   "new_continuous_numbers_needed": 3,
+   "ratio_form": "Sums and differences of four amplitudes by the sign table. For two-colour levels seated on the squares of the three orientations: 4w_1, 4w_2, 4w_3 and 4(w_1+w_2+w_3). No form follows for the numbers.",
+   "value_for_muon": "not fixed. Symmetric objects (computed): level seated on the cubes 0,0,0,8; sphere level minus the cube mean 0,1,1,1; squares of one orientation 0,0,4,4.",
+   "value_for_tau": "not fixed. In the square-seated reading the fourth copy rests at the sum of the other three, 3685 electron weights (1.88 GeV), which is excluded.",
+   "what_keeps_the_muon_from_decaying_by_light": "The corner wave vector of the copy, kept by the net's translations.",
+   "measurements_that_count_against": [
+    "A fourth charged copy, which must be put above 100.8 GeV by a third number",
+    "Every cubic object gives three equal copies",
+    "The square-seated reading puts a fourth lepton at 1.88 GeV"
+   ],
+   "cheap_decisive_check": "Done here (f_sc_two_state.py, f2, same folder; 16x16 matrices): the count, the sign table, the objects. The result decides it against: no symmetric object gives three unequal rates. What is left is whether any object of lower symmetry is geometric rather than a dial; I know of none.",
+   "knowledge_status": "my own reasoning",
+   "my_estimate": "Under 1 per cent. Useful as the plainest case showing that a two-state unit frees the copies from equality, and that three numbers then go in."
+  },
+  {
+   "name": "A third of a turn through every square: three copies forced by the translations themselves",
+   "sort": "a second copy with its own link",
+   "mechanism": "With half a turn through every square the one-sphere shifts along two axes close only up to a sign, and that is what forces two copies. With a third of a turn (flux along the body diagonal) they close up to a cube root of one, and every level comes in threes. Computed here, not known beforehand: on simple cubic at one-third filling the sea's top touches the empty levels at six points of the nine-sphere cell's zone, all at level minus root-3, three of each hand. So three copies exist with both hands at one level. But the unit has two speeds, root-3 along the diagonal and root-(3/2) across (computed), and a third of a turn does not read the same run backwards: the medium would be a magnet. The links were not worked.",
+   "what_the_medium_must_have": "A background of a third of a turn through every square, a sea filled to one third, something to make the two speeds one, and links between the hands.",
+   "has_the_medium_got_it": "No. Half a turn is the one value besides rest that reads the same run backwards (section 9H); a third is not.",
+   "new_continuous_numbers_needed": 3,
+   "ratio_form": "No form follows.",
+   "value_for_muon": "not fixed; the links were not worked.",
+   "value_for_tau": "not fixed; the count of three is right.",
+   "what_keeps_the_muon_from_decaying_by_light": "The copy label is the eigenvalue of the shifts that close up to a cube root of one; kept exactly.",
+   "measurements_that_count_against": [
+    "Two speeds for the unit in a ratio of root-2 with direction (computed), against the measured sameness of the electron's limiting speed in every direction",
+    "A medium that is not the same run backwards, against the measured absence of any turning of light's polarisation in empty space"
+   ],
+   "cheap_decisive_check": "Done here (c_third_turn.py, c2, c3, same folder; 9x9 matrices): three pairs exist, and the one-speed test fails with the plain hop. A further cheap check with unknown outcome: whether any second hop of geometric size restores one speed. I would not spend it.",
+   "knowledge_status": "my own reasoning",
+   "my_estimate": "Under 0.5 per cent. It shows where a count of three can come from in the translations' own algebra, and what it costs."
+  },
+  {
+   "name": "A three-fold circulant link (the form behind Koide's relation)",
+   "sort": "a second copy with its own link",
+   "mechanism": "Three copies carried into each other by a turn of a third, with a link that also joins neighbouring copies with one amplitude and one phase, have rest rates (or their square roots) a(1 + rho cos(theta + 2 pi k/3)): exactly three states. Koide's relation is this form for the square roots with rho = root-2; the measured ratios then need theta = 0.22223 radian (computed here from the measured ratios, as illustration only; rho comes out 1.41420). In lattice terms theta is a third of the turn gathered round the triangle of copies. With running-backwards symmetry and the three-fold axis both kept, two of the three states coincide (standard group theory), so theta needs a pattern odd under running backwards or a broken axis. Square roots need the link to be second order in the pattern.",
+   "what_the_medium_must_have": "Three copies related by a three-fold axis; clean links between copies; a reason for rho = root-2; a reason for theta.",
+   "has_the_medium_got_it": "No. Computed on the one three-copy home found (diamond with the corner-turning unit): among sphere levels and contact strengths of the cube cell there are 9 rest-rate parts but only 3 clean links, all within a copy; patterns that keep the three-fold axis give (1,1,1).",
+   "new_continuous_numbers_needed": 2,
+   "ratio_form": "a(1 + rho cos(theta + 2 pi k/3)) for the rates or their roots. One relation among three weights if rho is derived; none if not.",
+   "value_for_muon": "not fixed. Missing: theta, and rho unless derived. With rho = root-2 and theta = 0 the form gives 67.9 : 1 : 1.",
+   "value_for_tau": "not fixed. If rho = root-2 were derived, the tau would follow from the muon (Koide's relation holds to about 1 part in 100,000 as measured), but the muon would still be put in.",
+   "what_keeps_the_muon_from_decaying_by_light": "Nothing obvious: the three states are mixtures of the valleys, so the valley number no longer labels them; a new kept number would be needed.",
+   "measurements_that_count_against": [
+    "With no magnet and a three-fold axis two states coincide; the three leptons do not",
+    "The states mix valleys, so the limit on muon to electron and photon is no longer met by crystal momentum"
+   ],
+   "cheap_decisive_check": "Done for diamond (b3_diamond_cube_clean.py): no clean link between copies. One check left with unknown outcome: on the third-of-a-turn net, whether the link between its three copies is a circulant whose phase the third of a turn fixes (a fixed 9x9 or 27x27 matrix). If theta comes out as a third of 2 pi/3 or any other value not 0.2222, the kind is closed there too.",
+   "knowledge_status": "published but not accepted",
+   "my_estimate": "Under 1 per cent as a route to the muon. It cannot give the muon without a new number even if all else held."
+  },
+  {
+   "name": "Light's own dressing of two unequal links (running from the grain)",
+   "sort": "other",
+   "mechanism": "The medium's light dresses a link by the textbook one-loop amount, (3 alpha/4 pi) ln(grain energy squared over rest energy squared): 0.12 to 0.16 for a grain between 7.7e14 and 1e20 times finer than the electron's length (computed arithmetic). It multiplies the link, so it cannot make a link from nothing and cannot turn 1 into 207. But the heavier copy is dressed less, so the ratio of weights is the ratio of links to the power 1 - 3 alpha/(2 pi). A law that fixes the links at the grain must therefore give 210.65 for the muon and 3577.4 for the tau (leading logarithm). Besides this, copies that sit differently on the net get different finite dressings of order alpha (from memory: tabulated for staggered forms in lattice QCD). Bulk, small signal, all rates up to the zone edge.",
+   "what_the_medium_must_have": "Only what the brief says it has: the compact lattice form of electrodynamics with coupling 4 pi alpha and a charged unit with a link.",
+   "has_the_medium_got_it": "Yes, if the brief's statement of the medium holds.",
+   "new_continuous_numbers_needed": 0,
+   "ratio_form": "weights' ratio = (links' ratio)^(1 - 3 alpha/2 pi), times 1 + (a pure number) alpha from the zone edge. It does not set the links' ratio.",
+   "value_for_muon": "not fixed: it converts, it does not create. Links' ratio 210.65 gives weights' ratio 206.768; a law giving 206.768 for the links gives 202.93 for the weights.",
+   "value_for_tau": "not fixed: links' ratio 3577.4 gives 3477.2.",
+   "what_keeps_the_muon_from_decaying_by_light": "Not addressed by this kind.",
+   "measurements_that_count_against": [
+    "None against the correction itself; it is the measured behaviour of electrodynamics",
+    "As a source of the ratio it fails by a factor of over a thousand: at most 16 per cent"
+   ],
+   "cheap_decisive_check": "A closed form, worked here (e_numbers.py). The part whose outcome I do not know is the finite zone-edge term: one ordinary integral for each kind of link on each net, giving the pure number that multiplies alpha. Until it is worked, any law for the links carries an error of order alpha times that number, likely above the charter's 0.23 per cent.",
+   "knowledge_status": "standard textbook",
+   "my_estimate": "Nought as a way to make the ratio. Near certain as a correction that every other kind must carry, given the brief's medium."
+  },
+  {
+   "name": "The two mirror forms of srs threaded together: copies at P and at minus P",
+   "sort": "a second copy with its own link",
+   "mechanism": "A single srs net is handed, and in a handed crystal nothing ties the levels of the two hands together (standard for handed crystals; the branch found 0.029 hops between them). So the single net cannot hold the electron's kind of link by symmetry, under any rule. The net with its mirror image holds one four-part meeting at P and another at minus P. Running backwards carries P to minus P, so these are two copies tied by it, and the lane finds equal rest rates for every real link (4.4e-16). A second rest rate needs a pattern odd under running backwards that tells P from minus P. Bulk, small signal.",
+   "what_the_medium_must_have": "The gaps seating the same count as the spheres; a link that tells the two nets apart; a static pattern odd under running backwards; the level at P as the top of a filled sea.",
+   "has_the_medium_got_it": "No. The lane reports the level at P is not the sea's top (overlap 0.73 hops), light is doubled, and nothing carries the charge from one net to the other.",
+   "new_continuous_numbers_needed": 1,
+   "ratio_form": "As in the first kind: a sum over a difference of an even and an odd pattern. No form follows.",
+   "value_for_muon": "not fixed.",
+   "value_for_tau": "none: two copies.",
+   "what_keeps_the_muon_from_decaying_by_light": "Crystal momentum: P and minus P differ by a zone-sized wave vector.",
+   "measurements_that_count_against": [
+    "Light doubled on the two nets",
+    "No tau",
+    "The level at P is inside the filled sea"
+   ],
+   "cheap_decisive_check": "On the 8x8 matrices of the lane's own script: for static angles on the twelve contacts and phases on the eight nearest joins, compare the rest rates at P and at minus P. If none parts them cleanly the effort's own net has no second state of this sort at all. I do not know the outcome.",
+   "knowledge_status": "my own reasoning",
+   "my_estimate": "Under 1 per cent."
+  }
+ ],
+ "best_three": [
+  "Three valleys on diamond with a unit that turns at each corner (exactly three copies, links even under running backwards)",
+  "One copy linkless at first order, its link carried across by the medium's light (a geometric number over alpha)",
+  "Light's own dressing of two unequal links (running from the grain)"
+ ],
+ "what_is_being_overlooked": "No kind here fixes the value.\n\n1. Why the copies come out equal. A one-state unit gets its two-part label from the net. Running backwards squares to plus one on the unit and must square to minus one on that label, so it squares to minus one on the copy label too. Copies then come in equal pairs under every pattern that reads the same run backwards (my reasoning; it agrees with simple cubic, diamond, face-centred and P with minus P). An equal second electron is excluded, so those homes fail as they stand.\n\n2. A two-state unit carries the minus one itself, and its copies can be single and unequal: diamond gives exactly three, simple cubic four (both computed here).\n\n3. Symmetric objects give only equal or zero links: (1,1,1), (0,0,1), (0,1,1), (0,0,0,8), (0,1,1,1), all computed. Three unequal links need a pattern with three unequal axes, which means numbers put in. Light hands a link on within a copy only, so linkless copies come out equal (by head).\n\n4. 206.77 is 1.509/alpha, the natural size of \"linkless, then alpha\". That is a pointer, not support.\n\nScripts: /tmp/claude-0/-home-user/624d6bd3-4688-5f98-aa66-cdc3e4ff1368/scratchpad/second-state/lattice/",
+ "errors_or_doubts_in_the_brief": "1. \"The copies can differ by a dial\" is out of date. The lane's note of 23:20Z finds every real link holds them equal. Computed here: the dial exists only for patterns odd under running backwards, and never from contacts alone (simple cubic, face-centred).\n\n2. 206.768 is a ratio of weights. In the brief's medium light dresses the lighter copy more (textbook, one loop), so a law for links at the grain must give about 210.65 (tau 3577.4). The 1.86 per cent exceeds the 1 per cent limit. This moves the target relative to the register's near-misses; it is not support for any of them.\n\n3. \"Not stable\" cannot be met by a link law. The copy label is kept exactly, decay needs neutral carriers, and zone-edge light gives 5e-20 of Fermi's constant at the grain's bound (computed).\n\n4. The half-turn homes hold two copies; the charter needs three.\n\nNothing unsafe seen."
+}

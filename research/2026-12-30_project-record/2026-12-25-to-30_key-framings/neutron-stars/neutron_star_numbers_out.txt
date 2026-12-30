@@ -1,0 +1,33 @@
+1. A deep offset, 0.17 (gravity's strength times mass over radius and c squared), seen from far away
+   clocks, light's pace, how much closer voxels lie, how many more a cubic meter: 0.812, 0.667, 1.218, 1.81   (thread: 0.81, 0.67, 1.22, 1.8)
+   a kilogram let down gives off, as a share, and J: 0.188, 1.69e+16   (thread: 0.188, 1.69e16)
+   light on the spot: pace times how much closer over clocks: 1.000000   (thread: 1)
+2. Things that fall
+   electric share of titanium, of platinum with a tenth of rhodium, what they differ by: 0.00203, 0.00396, 0.00193
+   slope of 1/137 for each unit of offset, at most: 3.6e-12   (thread: 3.5e-12)
+   clocks leave 3.6e-8, so the metals are stricter by: 9,942   (thread: 10,200)
+   carried to 0.17 as power 1: 6.2e-13   (thread: 6e-13)
+   carried to 0.17 as power 2: 3.1e-08   (thread: 3e-8)
+   carried to 0.17 as power 3: 0.0021   (thread: 2e-3)
+   an electric share of 1e-4 in close-packed neutrons and 2.3e-6 in how the star falls: slope 0.023   (thread: 0.023)
+   the falling neutron star, carried to the ground as power 1: 0.0039   (thread: 4e-3)
+   the falling neutron star, carried to the ground as power 2: 0.002   (thread: 2e-3)
+   the falling neutron star, carried to the ground as power 3: 0.0013   (thread: 1.3e-3)
+   the falling neutron star, carried to the ground as power 4: 0.00098   (thread: 1e-3)
+   a wall law with its own pace: 39 times by clocks (4e-8) becomes, by the metals: 430,841   (thread: 450,000)
+   a wall law with its own pace: 24,000 times by clocks (4e-8) becomes, by the metals: 265,132,805   (thread: 270 million)
+   lifting and lowering platinum and titanium round and round, J a kilogram, with the clocks' slope and with the metals': 1.1e+06, 107   (thread: 1.1e6, 107)
+3. Light in a strong magnet, one loop, from the whole strength of the field (b = magnet over 4.41e9 T)
+   pair level m^2c^2/(e hbar), T: 4.41e+09   (thread: 4.41e9)
+   weak end over its textbook law 7 and 4 a b^2/(90 pi): 0.999, 0.996   (thread: 1)
+   b = 1, parts in 10,000, along and across: 1.39, 0.52   (thread: 1.4, 0.5)
+   b = 5, parts in 10,000, along and across: 14.35, 1.96   (thread: 14, 2.0)
+   b = 10, parts in 10,000, along and across: 32.88, 2.56   (thread: 33, 2.6)
+   the Crab pulsar, b = 0.09, parts in a million: 1.46   (thread: datasheet: 1)
+4. Helium flashes
+   1 per cent more in 1/137 lifts the resonance by 40 keV; at 1.5e8 K helium burns slower by: 22 times   (thread: 7 to 22)
+   1 per cent more in 1/137 lifts the resonance by 40 keV; at 2.4e8 K helium burns slower by: 7 times   (thread: 7 to 22)
+   shine of falling matter between flashes over the flash, 1.6 MeV a nucleon: 136   (thread: 136)
+5. The magnetar's books
+   magnet of 5 at its pole: outside, inside, J; years at 2.2e27 W: 7e+38, 1.4e+39; 30,306   (thread: 2.8e39, 5.6e39; 120,000)
+   magnet of 10 at its pole, so 5 at its equator: outside, inside, J; years at 2.2e27 W: 2.8e+39, 5.6e+39; 121,224   (thread: 2.8e39, 5.6e39; 120,000)

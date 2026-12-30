@@ -1,0 +1,5 @@
+contacts per primitive cell 6  rings per primitive cell 6
+point inversion sends the 6 contact middles onto the 6 ring middles: True
+entries of M: 60 (6 rings x 10 contacts)
+M(e',e) = -M(e,e') for every pair, in whole numbers: True    (with + instead: False )
+5000 random wave vectors: largest difference between the two waves (relative) 2.7e-15; against the project's formula 1.4e-15

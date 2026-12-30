@@ -1,0 +1,325 @@
+[
+{
+"case": "plain gravity",
+"small": [
+0.21,
+0.31,
+0.67,
+1.87
+],
+"big": [
+0.38,
+0.59,
+1.28,
+3.27
+],
+"k_big": 0.061,
+"k_small": 0.032
+},
+{
+"case": "rule, all visible matter",
+"small": [
+0.73,
+1.12,
+2.45,
+6.74
+],
+"big": [
+1.15,
+1.78,
+3.92,
+10.25
+],
+"k_big": 0.183,
+"k_small": 0.115
+},
+{
+"case": "rule, July's way",
+"small": [
+1.08,
+1.62,
+3.47,
+9.21
+],
+"big": [
+1.45,
+2.23,
+4.83,
+12.38
+],
+"k_big": 0.229,
+"k_small": 0.167
+},
+{
+"case": "rule, stars only",
+"small": [
+0.47,
+0.67,
+1.3,
+3.07
+],
+"big": [
+0.66,
+0.99,
+2.06,
+4.89
+],
+"k_big": 0.102,
+"k_small": 0.069
+},
+{
+"case": "every galaxy (listed), none for the gas",
+"small": [
+1.22,
+1.82,
+3.74,
+9.32
+],
+"big": [
+2.25,
+3.39,
+7.23,
+17.8
+],
+"k_big": 0.348,
+"k_small": 0.187
+},
+{
+"case": "every galaxy (listed) and each gas cloud",
+"small": [
+1.79,
+2.71,
+5.79,
+15.1
+],
+"big": [
+3.02,
+4.59,
+9.91,
+25.06
+],
+"k_big": 0.471,
+"k_small": 0.279
+},
+{
+"case": "every galaxy (with the faint tail), none for the gas",
+"small": [
+1.66,
+2.5,
+5.29,
+13.69
+],
+"big": [
+3.41,
+5.19,
+11.15,
+27.86
+],
+"k_big": 0.533,
+"k_small": 0.257
+},
+{
+"case": "every galaxy (with the faint tail) and each gas cloud",
+"small": [
+2.23,
+3.4,
+7.34,
+19.47
+],
+"big": [
+4.18,
+6.38,
+13.83,
+35.11
+],
+"k_big": 0.655,
+"k_small": 0.349
+},
+{
+"case": "ceiling round both centers, edges 1500 and 800",
+"small": [
+1.68,
+2.51,
+5.18,
+12.86
+],
+"big": [
+1.77,
+2.65,
+5.46,
+13.33
+],
+"k_big": 0.272,
+"k_small": 0.258
+},
+{
+"case": "ceiling round both centers, edges 3000 and 2000",
+"small": [
+2.18,
+3.28,
+6.93,
+17.75
+],
+"big": [
+2.35,
+3.56,
+7.53,
+19.09
+],
+"k_big": 0.365,
+"k_small": 0.337
+},
+{
+"case": "all visible matter, stars x8 big, x8 small",
+"small": [
+1.3,
+1.84,
+3.56,
+8.46
+],
+"big": [
+1.67,
+2.54,
+5.3,
+12.6
+],
+"k_big": 0.261,
+"k_small": 0.189
+},
+{
+"case": "all visible matter, stars x20 big, x20 small",
+"small": [
+1.74,
+2.43,
+4.61,
+10.7
+],
+"big": [
+2.03,
+3.0,
+6.15,
+14.86
+],
+"k_big": 0.308,
+"k_small": 0.249
+},
+{
+"case": "all visible matter, stars x30 big, x30 small",
+"small": [
+2.11,
+2.86,
+5.14,
+11.62
+],
+"big": [
+2.22,
+3.31,
+6.65,
+15.18
+],
+"k_big": 0.34,
+"k_small": 0.294
+},
+{
+"case": "all visible matter, stars x30 big, x20 small",
+"small": [
+1.7,
+2.36,
+4.46,
+10.55
+],
+"big": [
+2.23,
+3.32,
+6.66,
+15.23
+],
+"k_big": 0.341,
+"k_small": 0.242
+},
+{
+"case": "all visible matter, stars x46 big, x30 small",
+"small": [
+2.1,
+2.84,
+5.03,
+11.09
+],
+"big": [
+2.78,
+4.16,
+8.23,
+17.56
+],
+"k_big": 0.427,
+"k_small": 0.292
+},
+{
+"case": "all visible matter, stars x46 big, x46 small",
+"small": [
+2.83,
+3.71,
+6.3,
+12.69
+],
+"big": [
+2.78,
+4.15,
+8.21,
+17.5
+],
+"k_big": 0.426,
+"k_small": 0.381
+},
+{
+"case": "all visible matter, stars x55 big, x55 small",
+"small": [
+3.24,
+4.21,
+7.01,
+13.62
+],
+"big": [
+3.13,
+4.67,
+9.17,
+19.12
+],
+"k_big": 0.48,
+"k_small": 0.432
+},
+{
+"case": "all visible matter, stars x60 big, x60 small",
+"small": [
+3.47,
+4.49,
+7.4,
+14.15
+],
+"big": [
+3.34,
+4.97,
+9.7,
+20.04
+],
+"k_big": 0.51,
+"k_small": 0.461
+},
+{
+"case": "all visible matter, stars x70 big, x70 small",
+"small": [
+3.93,
+5.05,
+8.2,
+15.25
+],
+"big": [
+3.74,
+5.56,
+10.8,
+21.93
+],
+"k_big": 0.571,
+"k_small": 0.519
+}
+]

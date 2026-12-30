@@ -1,0 +1,15 @@
+* 4-whole-charge.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* 4-whole-charge.asc
+R1 N001 N002 {leak*Zown}
+V1 N002 ring AC -1
+I1 ring 0 AC {-1/Zown}
+T1 ring 0 N001 0 Td={lap/hold*slow4} Z0={Zown}
+R2 N001 0 {Zown/leak}
+.include vacuum.lib
+.include particle-electron.txt
+.param lap={Pl/Qe}     ; volt-seconds once round: 4.1357e-15 V s
+.param hold=1          ; volts that push the phase round
+.param slow4={hold*Qe/Pl}     ; hertz on this sheet read as whole charges
+.param leak=0.02       ; share of the swing lost on each lap, so that the peaks end somewhere
+.ac lin 1281 0.02 3.22
+.end

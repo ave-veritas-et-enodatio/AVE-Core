@@ -1,0 +1,42 @@
+line     smooth       ours       rows    flashes   readings      links    strings
+   1     put in       open    by hand       open       open       open     put in
+   2     put in     put in    by hand       open       open    by hand    by hand
+   3     put in    by hand    by hand       open       open    by hand     put in
+   4     put in    by hand     put in       open       open       open    by hand
+   5     put in     put in     put in       open     put in    by hand    by hand
+   6    by hand    by hand    by hand       open       open      FAILS       open
+   7     put in    by hand     put in       open       open       open    by hand
+   8  BY ITSELF       open  BY ITSELF       open       open       open       open
+   9     put in    by hand       open       open    by hand    by hand    by hand
+  10     put in     put in     put in     put in     put in     put in     put in
+  11     put in      FAILS       open       open       open       open    by hand
+  12     put in    by hand     put in       open       open       open    by hand
+  13     put in    by hand    by hand       open       open       open       open
+  14     put in       open    by hand       open       open      FAILS     put in
+  15       open       open       open       open       open       open       open
+  16       open       open       open       open       open       open       open
+
+   smooth: BY ITSELF 1, put in 12, by hand 1, open 2 | runs (by itself or put in): 13
+     ours: put in 3, by hand 7, FAILS 1, open 5 | runs (by itself or put in): 3
+     rows: BY ITSELF 1, put in 5, by hand 6, open 4 | runs (by itself or put in): 6
+  flashes: put in 1, open 15 | runs (by itself or put in): 1
+ readings: put in 2, by hand 1, open 13 | runs (by itself or put in): 2
+    links: put in 1, by hand 4, FAILS 2, open 9 | runs (by itself or put in): 1
+  strings: put in 4, by hand 7, open 5 | runs (by itself or put in): 4
+
+1 {'in': 2, 'open': 4, 'hand': 1}
+2 {'in': 2, 'hand': 3, 'open': 2}
+3 {'in': 2, 'hand': 3, 'open': 2}
+4 {'in': 2, 'hand': 2, 'open': 3}
+5 {'in': 4, 'open': 1, 'hand': 2}
+6 {'hand': 3, 'open': 3, 'fails': 1}
+7 {'in': 2, 'hand': 2, 'open': 3}
+8 {'itself': 2, 'open': 5}
+9 {'in': 1, 'hand': 4, 'open': 2}
+10 {'in': 7}
+11 {'in': 1, 'fails': 1, 'open': 4, 'hand': 1}
+12 {'in': 2, 'hand': 2, 'open': 3}
+13 {'in': 1, 'hand': 2, 'open': 4}
+14 {'in': 2, 'open': 3, 'hand': 1, 'fails': 1}
+15 {'open': 7}
+16 {'open': 7}

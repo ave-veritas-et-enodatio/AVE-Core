@@ -1,0 +1,34 @@
+1. A linear tank: L = (hbar/q^2)/omega, C = 1/((hbar/q^2) omega): the weight goes in twice, nothing comes out.
+
+2. A linear structure with a SIZE: a line of length l, open at both ends, f = c/2l
+   electron: l = 1.2132e-12 m, that is half of h/(m c) = 1.2132e-12 m: the length is the weight in other words
+   its overtones are 1:2:3..., so 206.768 is no overtone, and 205 others would sit below the muon
+
+3. A linear ROW OF STAGES (isolation transformer): the tie fades by a fixed factor a stage
+   from the bias 174 GeV down to the electron: 110.6 dB
+   at 3 dB a stage: 36.9 stages
+   at 4 dB a stage: 27.7 stages
+   at 5 dB a stage: 22.1 stages
+   at 6 dB a stage: 18.4 stages
+   from a voxel of 1.0e-31 m (1.97e+15 GeV): 372 dB, 74 to 93 stages at 5 to 4 dB
+   from a voxel of 3.5e-29 m (5.64e+12 GeV): 321 dB, 64 to 80 stages at 5 to 4 dB
+   one dB off on the whole row moves the weight by 12 %: a row gives the size, not the digits, unless the step is exact
+
+4. Light's strength at a voxel's own rate, if the known charged waves are all there are (one loop)
+   1.0e-31 m = 1.97e+15 GeV: 1/110.0, still 110 times below 1
+   3.5e-29 m = 5.64e+12 GeV: 1/113.4, still 113 times below 1
+
+5. Charge passed once or twice a beat
+   once: 25812.8 ohm; twice (the trembling at twice the beat): 12906.4 ohm. The figure is a way of counting.
+
+6. The top quark through a plain filter hit by one tone, against the spread of pairs
+   fifth-power law alone: 32.3 MeV; one tone through the filter: 2.47 MeV; spread over all pair weights: 1460 MeV; measured 1420
+   one tone misses by a factor of 574, the spread by 2.8 %
+
+7. A mirror with -1 near or at a horizon: how late is the echo? (Schwarzschild, black hole of 63 suns)
+   a tenth of M         echo after 0.009 s
+   one meter            echo after 0.032 s
+   a voxel, 1e-31 m     echo after 0.209 s
+   a Planck length      echo after 0.230 s
+   1e-100 m             echo after 0.603 s
+   each factor of ten closer adds 5.72 ms, so exactly at the edge the echo never comes.

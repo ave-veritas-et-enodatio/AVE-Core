@@ -1,0 +1,19 @@
+  owed although the mark is "in": line 1, links_on: where new links come from as space grows
+  owed although the mark is "hand": line 1, rows: how new rows come in as space grows. The rows that are judged don't grow, and nobody has a rule for new ones
+  owed although the mark is "in": line 7, strings: what holds the settings, and with them the weights and the heavier partners' weights
+
+lines: met / in part / trimmed / missed / open, of 16
+kind      lines          numbers   own  owed   out  calc | count
+smooth    12 / 0 / 2 / 0 / 2      26     1     2     0     0 | 46   (rules put in or owed: 20) out: -
+links_on  12 / 0 / 2 / 0 / 2      26     3     3     1     0 | 48   (rules put in or owed: 22) out: gravity's own law
+strings   5 / 7 / 0 / 0 / 4      27     2     4     1     0 | 49   (rules put in or owed: 22) out: gravity's own law
+readings  2 / 3 / 0 / 0 / 11      28     1     9     0     0 | 55   (rules put in or owed: 27) out: -
+rows      6 / 6 / 0 / 0 / 4      30     5     5     2     0 | 55   (rules put in or owed: 25) out: only differences count, one top speed for everything
+flashes   0 / 0 / 0 / 0 / 16      29     0    11     0     0 | 57   (rules put in or owed: 28) out: -
+ours      3 / 3 / 4 / 1 / 5      30     7     5     1     0 | 58   (rules put in or owed: 28) out: only differences count
+
+to draw level with smooth space: {'smooth': 0, 'links_on': 2, 'strings': 3, 'readings': 9, 'rows': 9, 'flashes': 11, 'ours': 12}
+ours in full: numbers 36, rules put in 40, lines nobody has 5
+strings if somebody found the shape: 23 entries (all 26 numbers would follow)
+with blind reader 1 on the numbers: {'smooth': 48, 'strings': 50, 'readings': 57, 'rows': 56, 'flashes': 58, 'ours': 58}
+with blind reader 2 on the numbers: {'smooth': 48, 'strings': 52, 'readings': 57, 'rows': 58, 'flashes': 60, 'ours': 59}

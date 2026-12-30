@@ -1,0 +1,20 @@
+states 116930 most 4 gears up to 2.0 eta 1 T 0.05 k 0.005
+J 0.030 no turn -2.17144 thirds -2.42546 (gears [0. 1. 0. 0. 0.]) | from nearly none: -2.33461, 23 rounds, pull 0.0002, turns [51 55 49 53], largest overlap 0.808, gears [0.   0.01 0.98 0.   0.  ] | 145 s
+J 0.070 no turn -2.16887 thirds -2.38548 (gears [0. 1. 0. 0. 0.]) | from nearly none: -2.38567, 63 rounds, pull 0.0001, turns [118 118 118 116], largest overlap 0.025, gears [0. 1. 0. 0. 0.] | 294 s
+J 0.130 no turn -2.16788 thirds -2.32561 (gears [0. 1. 0. 0. 0.]) | from nearly none: -2.16788, 9 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [0.99 0.01 0.   0.   0.  ] | 310 s
+J 0.150 no turn -2.16772 thirds -2.30568 (gears [0.01 0.99 0.   0.   0.  ]) | from nearly none: -2.16772, 4 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [0.99 0.01 0.   0.   0.  ] | 321 s
+J 0.170 no turn -2.16760 thirds -2.28579 (gears [0.01 0.99 0.   0.   0.  ]) | from nearly none: -2.16760, 4 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [0.99 0.01 0.   0.   0.  ] | 335 s
+states 116930 most 4 gears up to 2.0 eta -1 T 0.05 k 0.005
+J 0.030 no turn -2.10145 thirds -2.42532 (gears [0. 1. 0. 0. 0.]) | from nearly none: -2.31568, 23 rounds, pull 0.0005, turns [51 55 49 54], largest overlap 0.806, gears [0.   0.01 0.99 0.   0.  ] | 112 s
+J 0.070 no turn -2.09889 thirds -2.38533 (gears [0. 1. 0. 0. 0.]) | from nearly none: -2.38547, 85 rounds, pull 0.0001, turns [119 119 119 116], largest overlap 0.019, gears [0. 1. 0. 0. 0.] | 314 s
+J 0.100 no turn -2.09825 thirds -2.35535 (gears [0. 1. 0. 0. 0.]) | from nearly none: -2.35549, 72 rounds, pull 0.0001, turns [119 118 116 119], largest overlap 0.019, gears [0. 1. 0. 0. 0.] | 546 s
+J 0.130 no turn -2.09789 thirds -2.32538 (gears [0. 1. 0. 0. 0.]) | from nearly none: -2.09789, 11 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [0.99 0.01 0.   0.   0.  ] | 582 s
+J 0.150 no turn -2.09774 thirds -2.30542 (gears [0. 1. 0. 0. 0.]) | from nearly none: -2.09774, 7 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [0.99 0.01 0.   0.   0.  ] | 611 s
+J 0.170 no turn -2.09762 thirds -2.28546 (gears [0. 1. 0. 0. 0.]) | from nearly none: -2.09762, 4 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [0.99 0.01 0.   0.   0.  ] | 632 s
+J 0.200 no turn -2.09748 thirds -2.25555 (gears [0. 1. 0. 0. 0.]) | from nearly none: -2.09748, 4 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [1. 0. 0. 0. 0.] | 659 s
+states 116930 most 4 gears up to 2.0 eta 1 T 0.05 k 0.005
+J 0.050 no turn -2.16970 thirds -2.40547 (gears [0. 1. 0. 0. 0.]) | from nearly none: -2.28191, 18 rounds, pull 0.0002, turns [55 50 52 53], largest overlap 0.805, gears [0.   0.05 0.95 0.   0.  ] | 189 s
+J 0.100 no turn -2.16823 thirds -2.35553 (gears [0. 1. 0. 0. 0.]) | from nearly none: -2.35572, 49 rounds, pull 0.0001, turns [118 119 117 116], largest overlap 0.025, gears [0. 1. 0. 0. 0.] | 435 s
+J 0.130 no turn -2.16788 thirds -2.32561 (gears [0. 1. 0. 0. 0.]) | from nearly none: -2.16788, 7 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [0.99 0.01 0.   0.   0.  ] | 485 s
+J 0.150 no turn -2.16772 thirds -2.30568 (gears [0.01 0.99 0.   0.   0.  ]) | from nearly none: -2.16772, 7 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [0.99 0.01 0.   0.   0.  ] | 532 s
+J 0.170 no turn -2.16760 thirds -2.28579 (gears [0.01 0.99 0.   0.   0.  ]) | from nearly none: -2.16760, 6 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [0.99 0.01 0.   0.   0.  ] | 561 s

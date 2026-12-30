@@ -1,0 +1,10 @@
+chance to end in the other level; rule exp(-pi/e)
+ e=0.5 rule 0.00187 | full run -40..40 0.00187 | switched on at rest 0..40 0.01975 | from 0.6c against to far 0.00591 | from rest to 0.6c only 0.03990
+ e=1.0 rule 0.04321 | full run -40..40 0.04321 | switched on at rest 0..40 0.06423 | from 0.6c against to far 0.09451 | from rest to 0.6c only 0.08064
+ e=2.0 rule 0.20788 | full run -40..40 0.20787 | switched on at rest 0..40 0.13695 | from 0.6c against to far 0.27506 | from rest to 0.6c only 0.09484
+ sideways momentum p_perp=mc (tie becomes sqrt2): e=1: full run 0.001868, exp(-2pi)=0.001867 ; e=2: 0.04322, 0.04321
+load angle: feed of forward half / (tie seen along the push) ; rule e/(2 gamma^2)
+  push at  0 deg to travel: [0.003208 0.003208 0.003208 0.003208]   rule 0.003200
+  push at 30 deg to travel: [0.003203 0.003203 0.003203 0.003203]   rule 0.003200
+  push at 60 deg to travel: [0.003194 0.003194 0.003194 0.003194]   rule 0.003200
+  push at 90 deg to travel: [0.00319 0.00319 0.00319 0.00319]   rule 0.003200

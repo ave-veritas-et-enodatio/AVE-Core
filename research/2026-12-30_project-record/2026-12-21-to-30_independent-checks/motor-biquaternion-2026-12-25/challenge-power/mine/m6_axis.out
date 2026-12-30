@@ -1,0 +1,12 @@
+one axis, closed real pair f=a cos(p), B=-g sin(p); p=wt-kx; at one place
+  v/c 0.0: flow swing 0.500 lowest -0.500 ; forward 0.50->0 while backward 0->0.50 ; strength at the place 0.50..0.50 ; handed over per quarter beat 0.5000 of the axis's own 0.5 = 1.000 (1-v^2/c^2=1.000)
+  v/c 0.6: flow swing 0.500 lowest -0.200 ; forward 0.80->0 while backward 0->0.20 ; strength at the place 0.20..0.80 ; handed over per quarter beat 0.3200 of the axis's own 0.5 = 0.640 (1-v^2/c^2=0.640)
+  v/c 0.9: flow swing 0.500 lowest -0.050 ; forward 0.95->0 while backward 0->0.05 ; strength at the place 0.05..0.95 ; handed over per quarter beat 0.0950 of the axis's own 0.5 = 0.190 (1-v^2/c^2=0.190)
+  v/c 1.0: flow swing 0.500 lowest 0.000 ; forward 1.00->0 while backward 0->0.00 ; strength at the place 0.00..1.00 ; handed over per quarter beat 0.0000 of the axis's own 0.5 = 0.000 (1-v^2/c^2=0.000)
+wave down the slope of a tapered line, v/c=.6
+  P/|VI| -0.600 Q/|VI| -0.800 ; up: 0.600 -0.800
+below cut-off w=.8 w0: V falls as exp((a-kap)x)
+  P/|VI| 0.000
+electron: impedance climbs e^2 times per 386.2 fm
+bench: cut-off 100 kHz with c'=2e8 m/s: a=w0/c' = 0.00314 per m -> Z x e^2 every 318 m ; as a ladder of LC sections at 1/20 cut-off per section, step 10.5 %
+transformer: f=b=1/r2, V->NV,I->I/N, N=1.414: P before/after 0.0 0.0 ; 0.6c wave: (np.float64(1.1067971810589328), np.float64(0.790569415042095))

@@ -1,0 +1,7 @@
+c_theta =    -1: {'the slice at the first test runs into r = 0': 92, 'loses the far away': 97, 'flies apart': 71}; largest K M among those that lose the far away: (0.75, 2.489)
+c_theta =  -0.3: {'loses the far away': 108, 'flies apart': 66, 'the slice at the first test runs into r = 0': 86}; largest K M among those that lose the far away: (1.0, 2.043)
+c_theta =     0: {'the slice at the first test runs into r = 0': 69, 'loses the far away': 134, 'flies apart': 57}; largest K M among those that lose the far away: (1.1, 2.05)
+c_theta = 0.012: {'the slice at the first test runs into r = 0': 74, 'flies apart': 66, 'loses the far away': 120}; largest K M among those that lose the far away: (0.94, 1.783)
+c_theta =   0.3: {'loses the far away': 120, 'flies apart': 62, 'the slice at the first test runs into r = 0': 78}; largest K M among those that lose the far away: (0.71, 1.707)
+c_theta =     2: {'the slice at the first test runs into r = 0': 73, 'loses the far away': 127, 'flies apart': 60}; largest K M among those that lose the far away: (2.8, 0.967)
+c_theta =    10: {'the slice at the first test runs into r = 0': 53, 'loses the far away': 149, 'flies apart': 58}; largest K M among those that lose the far away: (34.0, 0.117)

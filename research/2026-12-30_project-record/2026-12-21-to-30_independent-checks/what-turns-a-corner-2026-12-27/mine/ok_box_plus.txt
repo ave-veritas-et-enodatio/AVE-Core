@@ -1,0 +1,48 @@
+box x 3.0 plus dim 13584 ring classes 32
+no turn at all, best rings: -5.583945
+120 degrees about the seams, best rings: -4.905698
+  follows to -4.905698 after 0; products of dials [0. 0. 0. 0.]
+nearly none: start -5.57601, end -5.583943 after 79 (pull 0.00010), rings searched anew -5.583910, next level +0.0000; largest product of two dials at each corner [1. 1. 1. 1.]
+[[[1. 1. 1. 1.]
+  [1. 1. 1. 1.]
+  [1. 1. 1. 1.]
+  [1. 1. 1. 1.]]
+
+ [[1. 1. 1. 1.]
+  [1. 1. 1. 1.]
+  [1. 1. 1. 1.]
+  [1. 1. 1. 1.]]
+
+ [[1. 1. 1. 1.]
+  [1. 1. 1. 1.]
+  [1. 1. 1. 1.]
+  [1. 1. 1. 1.]]
+
+ [[1. 1. 1. 1.]
+  [1. 1. 1. 1.]
+  [1. 1. 1. 1.]
+  [1. 1. 1. 1.]]]
+nearly none: start -5.56833, end -5.583943 after 78 (pull 0.00010), rings searched anew -5.583906, next level +0.0000; largest product of two dials at each corner [1. 1. 1. 1.]
+nearly none: start -5.57177, end -5.583943 after 67 (pull 0.00010), rings searched anew -5.583901, next level +0.0000; largest product of two dials at each corner [1. 1. 1. 1.]
+by lot: start -4.75769, end -5.583942 after 214 (pull 0.00010), rings searched anew -5.583891, next level +0.0001; largest product of two dials at each corner [1. 1. 1. 1.]
+[[[ 1.  1. -1.  1.]
+  [ 1.  1. -1.  1.]
+  [-1. -1.  1. -1.]
+  [ 1.  1. -1.  1.]]
+
+ [[ 1.  1. -1. -1.]
+  [ 1.  1. -1. -1.]
+  [-1. -1.  1.  1.]
+  [-1. -1.  1.  1.]]
+
+ [[ 1. -1. -1. -1.]
+  [-1.  1.  1.  1.]
+  [-1.  1.  1.  1.]
+  [-1.  1.  1.  1.]]
+
+ [[ 1.  1.  1.  1.]
+  [ 1.  1.  1.  1.]
+  [ 1.  1.  1.  1.]
+  [ 1.  1.  1.  1.]]]
+by lot: start -4.76785, end -5.583940 after 299 (pull 0.00014), rings searched anew -5.583890, next level +0.0001; largest product of two dials at each corner [1. 1. 1. 1.]
+by lot: start -4.71459, end -5.583942 after 232 (pull 0.00010), rings searched anew -5.583882, next level +0.0001; largest product of two dials at each corner [1. 1. 1. 1.]

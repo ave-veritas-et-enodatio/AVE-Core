@@ -1,0 +1,32 @@
+hbar c / a at 1e-31 m: 316152.7 J
+grid 40: <sqrt> = 1.193801, noise per cube = 2.38760 hbar c/a = 7.5485e+05 J at 1e-31 m
+grid 80: <sqrt> = 1.193801, noise per cube = 2.38760 hbar c/a = 7.5485e+05 J at 1e-31 m
+grid 160: <sqrt> = 1.193801, noise per cube = 2.38760 hbar c/a = 7.5485e+05 J at 1e-31 m
+grid 240: <sqrt> = 1.193801, noise per cube = 2.38760 hbar c/a = 7.5485e+05 J at 1e-31 m
+dice: 2.3879 +- 0.0004
+a wave one part long: 1.986e+06 J; hbar c/a: 3.162e+05 J; hardest ray 51 J: factors 38950 and 6199
+width 3.700e-31 m: hbar c/a 8.545e+04 J
+width 1.616e-35 m: hbar c/a 1.956e+09 J
+noise of order (1.0 TeV)^4: 2.09e+49 J/m3, over the level by 10^58.6
+noise of order (2.3 TeV)^4: 5.84e+50 J/m3, over the level by 10^60.0
+dark energy's level as an energy: 2.24 meV
+color melts at 1.565e+08 eV = 1.82e+12 K
+bias melts at 1.595e+11 eV = 1.85e+15 K
+heat at the bias' melting point: 4.7e+47 J/m3 (g=106.75)
+said 129.6 +- 1.5, measured 125.2: 2.9 of its own errors
+said 126.0 +- 2.2, measured 125.2: 0.4 of its own errors
+plates 1e-06 m apart pull with 1.30e-03 Pa
+plates 1e-07 m apart pull with 1.30e+01 Pa
+ours 3.7e6 J a voxel, rows 7.55e+05 J a cube for light alone
+leak: Lambda/(alpha eps) = 6.58e-80 GeV^2, measured Lambda = 4.25e-84 GeV^2, so alpha*eps = 6.46e-05
+   eps=1.0e-04 -> Lambda = 1.5 alpha Lambda_measured, alpha needed 0.65
+   eps=2.7e-04 -> Lambda = 4.2 alpha Lambda_measured, alpha needed 0.24
+   eps=1.0e-03 -> Lambda = 15.5 alpha Lambda_measured, alpha needed 0.06
+   the same at T=159.5 GeV and equal eps: alpha smaller by 4.1
+   water loses 2.2e-51 J a second and cubic meter
+runs: {'smooth': 12, 'strings': 9, 'links': 8, 'rows': 7, 'ours': 4, 'readings': 3, 'flashes': 1}
+by hand: {'smooth': 1, 'strings': 2, 'links': 0, 'rows': 3, 'ours': 7, 'readings': 3, 'flashes': 2}
+open: {'smooth': 0, 'strings': 2, 'links': 4, 'rows': 3, 'ours': 1, 'readings': 7, 'flashes': 10}
+itself: {'smooth': 1, 'strings': 1, 'links': 3, 'rows': 1, 'ours': 0, 'readings': 0, 'flashes': 1}
+pairs told apart: {1: 15, 2: 10, 3: 17, 4: 11, 5: 6, 6: 14, 7: 16, 8: 16, 9: 18, 10: 11, 11: 14, 12: 15, 13: 16}
+digits in the 26 numbers as measured: 79 (one neutrino weight unknown)

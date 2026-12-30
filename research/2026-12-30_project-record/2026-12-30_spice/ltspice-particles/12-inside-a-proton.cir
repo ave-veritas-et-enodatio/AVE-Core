@@ -1,0 +1,16 @@
+* 12-inside-a-proton.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* 12-inside-a-proton.asc
+X0 N001 0 N002 N003 BAG10 from=0
+XK N002 N003 ring N004 KICK turn=1
+X1 ring N004 N005 N006 BAG10 from=10
+X2 N005 N006 N007 N008 BAG10 from=20
+X3 N007 N008 N009 N010 BAG10 from=30
+X4 N009 N010 0 N011 BAG10 from=40
+R1 N001 0 1e15
+R2 N011 0 1e15
+.include vacuum.lib
+.include particle-proton.txt
+.param ball=1.7185e-15          ; m, the radius. The one setting, chosen so that the sum is a proton's weight
+.param cells=20 wall=100        ; twenty stretches inside, then wall
+.ac lin 4000 {0.5*Cl/(TwoPi*ball)/SLOW} {9*Cl/(TwoPi*ball)/SLOW}
+.end

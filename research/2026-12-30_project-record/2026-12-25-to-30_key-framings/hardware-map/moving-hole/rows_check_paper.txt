@@ -1,0 +1,19 @@
+one short wave on the spot, hbar c/s = 3.16e+05 J
+68 suns = 1.35e+32 kg, that many short waves 3.8e+43, as protons 6.4e+16 kg
+hole R = 2.008e+05 m, W = 2.01e+36, W^2 = 4.0e+72; count of the runaway: one e-fold in 1.56e+13 years
+  scatter 0.18 to 1.4 of the count: 1.1e+13 to 8.7e+13 years
+splitting rule holds to 2.0e-15; it opens at a lean of 1/4 for long waves
+electron faster than light by 1/137/(6 pi) = 3.87e-04; it sheds light from 18.4 million eV on
+digits at 1e-31 m: 88.0
+digits at Planck length: 103.2
+71 digits stand for parts of 1.8e-27 m
+73 digits stand for parts of 5.7e-28 m
+limit on the pace of hard light, E2 = 6.0e+20 eV: parts under 1.1e-27 m, 71.8 digits
+limit on the pace of hard light, E2 = 7.3e+20 eV: parts under 9.4e-28 m, 72.1 digits
+one level of the leftover noise: hbar x top beat, 1.9 to 2.6 c/s: 6.0e+05 to 8.2e+05 J a part
+stretch: 0.71/2 = 0.355 h^2 hbar c/s a part
+  -0.99 hbar/(c s): -2.08e+15 protons, push to 370 km/s -0.238 J
+  -0.70 hbar/(c s): -1.47e+15 protons, push to 370 km/s -0.169 J
+  +0.07 hbar/(c s): +1.47e+14 protons, push to 370 km/s +0.017 J
+  +0.29 hbar/(c s): +6.10e+14 protons, push to 370 km/s +0.070 J
+  +2.10 hbar/(c s): +4.42e+15 protons, push to 370 km/s +0.506 J

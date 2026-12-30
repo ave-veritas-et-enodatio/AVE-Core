@@ -1,0 +1,113 @@
+line	kind	mark	state	met	of	waits_for	digits	first_grading	before
+1	smooth	in	put in	4	4			in	in
+1	ours	open	open	0	4			hand	hand
+1	rows	hand	in part	1	4	9		hand	hand
+1	flashes	open	open	0	4			hand	hand
+1	readings	open	open	0	4			open	open
+1	links	in	put in	4	4			in	in
+1	strings	in	put in	4	4			in	in
+2	smooth	in	put in	6	6			in	in
+2	ours	in	put in	6	6			in	in
+2	rows	hand	in part	5	6	9		in	in
+2	flashes	open	open	0	6	9		open	open
+2	readings	open	open	0	6			open	open
+2	links	hand	in part	5	6			in	in
+2	strings	hand	in part	5	6	6		in	in
+3	smooth	in	put in	7	7			in	in
+3	ours	hand	trimmed	7	7		28	hand	hand
+3	rows	hand	in part	6	7	9		hand	hand
+3	flashes	open	open	0	7			itself	itself
+3	readings	open	open	0	7			open	open
+3	links	in	put in	7	7			in	in
+3	strings	in	put in	7	7			in	in
+4	smooth	in	put in	5	5			in	in
+4	ours	hand	in part	1	5	12		in	in
+4	rows	in	put in	5	5			in	in
+4	flashes	open	open	0	5			open	open
+4	readings	hand	in part	1	5	12		in	in
+4	links	hand	in part	1	5	12		itself	itself
+4	strings	hand	in part	4	5			in	in
+5	smooth	in	put in	2	2			in	in
+5	ours	in	put in	2	2			in	in
+5	rows	in	put in	2	2			in	in
+5	flashes	open	open	0	2			open	open
+5	readings	in	put in	2	2			in	in
+5	links	hand	in part	1	2	11		in	in
+5	strings	hand	in part	1	2	11		in	in
+6	smooth	hand	trimmed	3	3		55	hand	hand
+6	ours	hand	trimmed	3	3		108	hand	hand
+6	rows	hand	in part	1	3	9		open	open
+6	flashes	open	open	0	3			hand	hand
+6	readings	hand	in part	1	3	2		hand	hand
+6	links	fails	misses	2	3			fails	fails
+6	strings	open	open	0	3			open	open
+7	smooth	in	put in	4	4			in	in
+7	ours	hand	trimmed	4	4		19	hand	hand
+7	rows	in	put in	4	4			in	in
+7	flashes	open	open	0	4			open	open
+7	readings	open	open	0	4			hand	hand
+7	links	hand	in part	3	4			in	in
+7	strings	in	put in	4	4			hand	open
+8	smooth	itself	comes out	2	2			itself	itself
+8	ours	open	open	0	2	12		hand	hand
+8	rows	itself	comes out	2	2			itself	itself
+8	flashes	open	open	0	2			open	open
+8	readings	open	open	0	2			open	open
+8	links	open	open	0	2			open	open
+8	strings	open	open	0	2	11		hand	hand
+9	smooth	in	put in	7	7			in	in
+9	ours	hand	trimmed	7	7		15	hand	hand
+9	rows	open	open	0	7			open	open
+9	flashes	open	open	0	7			open	open
+9	readings	hand	in part	1	7	2		hand	hand
+9	links	hand	in part	6	7			itself	itself
+9	strings	hand	in part	3	7	6		itself	itself
+10	smooth	in	put in	4	4			in	in
+10	ours	in	put in	4	4			in	in
+10	rows	in	put in	4	4			in	in
+10	flashes	open	open	0	4			open	open
+10	readings	in	put in	4	4			in	in
+10	links	in	put in	4	4			in	in
+10	strings	in	put in	4	4			in	in
+11	smooth	in	put in	8	8			in	in
+11	ours	fails	misses	6	8		26	fails	fails
+11	rows	open	open	0	8			open	open
+11	flashes	open	open	0	8			open	open
+11	readings	open	open	0	8			open	open
+11	links	open	open	0	8			open	open
+11	strings	hand	in part	3	8			hand	in
+12	smooth	hand	trimmed	7	7		10	in	in
+12	ours	hand	in part	3	7			hand	hand
+12	rows	in	put in	7	7			in	in
+12	flashes	open	open	0	7			open	open
+12	readings	open	open	0	7			open	open
+12	links	open	open	0	7			open	open
+12	strings	hand	in part	2	7	11		in	in
+13	smooth	in	put in	6	6			in	in
+13	ours	hand	in part	3	6	11	31	hand	hand
+13	rows	hand	in part	3	6	11		in	in
+13	flashes	open	open	0	6			open	open
+13	readings	open	open	0	6			hand	hand
+13	links	open	open	0	6			in	open
+13	strings	hand	in part	3	6	11		hand	hand
+14	smooth	in	put in	3	3			in	in
+14	ours	open	open	0	3			hand	hand
+14	rows	hand	in part	1	3	9		in	in
+14	flashes	open	open	0	3			in	in
+14	readings	open	open	0	3	2 9		hand	hand
+14	links	fails	misses	0	3			hand	hand
+14	strings	in	put in	3	3			hand	hand
+15	smooth	open	open	0	1			open	new
+15	ours	open	open	0	1			open	new
+15	rows	open	open	0	1			open	new
+15	flashes	open	open	0	1			open	new
+15	readings	open	open	0	1			open	new
+15	links	open	open	0	1			open	new
+15	strings	open	open	0	1			open	new
+16	smooth	open	open	0	1			open	new
+16	ours	open	open	0	1			open	new
+16	rows	open	open	0	1			open	new
+16	flashes	open	open	0	1			open	new
+16	readings	open	open	0	1			open	new
+16	links	open	open	0	1			open	new
+16	strings	open	open	0	1			open	new

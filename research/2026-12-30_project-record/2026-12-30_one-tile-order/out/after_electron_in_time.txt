@@ -1,0 +1,54 @@
+2 + 1 directions, 24 points, draw 1. The rooms fill the box but for 0e+00
+   an even wave of all four parts at rest: what is left of the law 1.5e-16 (both hands, so neither is shifted)
+   weight 0.0, a wave of 4.8 boxes: 14 waves get across, farthest from a real z above nought 1.2e-12
+   weight 0.5, a wave of 4.8 boxes: 14 waves get across, farthest from a real z above nought 6.8e-13
+   waves of  31 boxes: electron's pace over light's, minus 1, in three directions: -5.5e-04 -6.7e-04 -5.7e-04   (its own pace 0.999278 0.999099 0.999268)
+   waves of  63 boxes: electron's pace over light's, minus 1, in three directions: -1.4e-04 -1.5e-04 -1.4e-04   (its own pace 0.999819 0.999774 0.999817)
+   waves of 126 boxes: electron's pace over light's, minus 1, in three directions: -1.9e-05 -4.6e-05 -3.2e-05   (its own pace 0.999955 0.999944 0.999954)
+   weight put in: beat at rest over it, and pace squared by direction. 0.20: 0.96815, 1.0062 1.0163; 0.10: 0.98371, 1.0037 1.0089; 0.05: 0.99176, 1.0020 1.0047
+   alike links to all within 1.6 spacings instead: farthest from a real z above nought 1.8e+00
+2 + 1 directions, 24 points, draw 2. The rooms fill the box but for 2e-16
+   an even wave of all four parts at rest: what is left of the law 1.4e-16 (both hands, so neither is shifted)
+   weight 0.0, a wave of 4.8 boxes: 14 waves get across, farthest from a real z above nought 1.8e-13
+   weight 0.5, a wave of 4.8 boxes: 14 waves get across, farthest from a real z above nought 2.6e-13
+   waves of  31 boxes: electron's pace over light's, minus 1, in three directions: -6.8e-04 -7.2e-04 -6.9e-04   (its own pace 0.999257 0.999169 0.999232)
+   waves of  63 boxes: electron's pace over light's, minus 1, in three directions: -1.7e-04 -1.8e-04 -1.7e-04   (its own pace 0.999814 0.999792 0.999808)
+   waves of 126 boxes: electron's pace over light's, minus 1, in three directions: -3.2e-05 -4.4e-05 -3.9e-05   (its own pace 0.999953 0.999948 0.999952)
+   weight put in: beat at rest over it, and pace squared by direction. 0.20: 0.96943, 1.0113 1.0172; 0.10: 0.98438, 1.0063 1.0093; 0.05: 0.99210, 1.0033 1.0049
+   alike links to all within 1.6 spacings instead: farthest from a real z above nought 2.0e+00
+2 + 1 directions, 24 points, draw 3. The rooms fill the box but for 0e+00
+   an even wave of all four parts at rest: what is left of the law 1.3e-16 (both hands, so neither is shifted)
+   weight 0.0, a wave of 4.8 boxes: 16 waves get across, farthest from a real z above nought 3.2e-11
+   weight 0.5, a wave of 4.8 boxes: 16 waves get across, farthest from a real z above nought 1.2e-10
+   waves of  31 boxes: electron's pace over light's, minus 1, in three directions: -8.4e-04 -7.4e-04 -7.2e-04   (its own pace 0.998809 0.998862 0.998874)
+   waves of  63 boxes: electron's pace over light's, minus 1, in three directions: -2.0e-04 -1.7e-04 -1.8e-04   (its own pace 0.999702 0.999715 0.999718)
+   waves of 126 boxes: electron's pace over light's, minus 1, in three directions: -7.1e-05 -5.9e-06 +2.9e-05   (its own pace 0.999925 0.999929 0.999930)
+   weight put in: beat at rest over it, and pace squared by direction. 0.20: 0.96494, 1.0022 1.0067; 0.10: 0.98204, 1.0017 1.0041; 0.05: 0.99091, 1.0010 1.0022
+   alike links to all within 1.6 spacings instead: farthest from a real z above nought 2.0e+00
+3 + 1 directions, 16 points, draw 1. The rooms fill the box but for 0e+00
+   an even wave of all four parts at rest: what is left of the law 1.5e-16 (both hands, so neither is shifted)
+   weight 0.0, a wave of 4.6 boxes: 16 waves get across, farthest from a real z above nought 1.9e-13
+   weight 0.5, a wave of 4.6 boxes: 16 waves get across, farthest from a real z above nought 4.1e-13
+   waves of  31 boxes: electron's pace over light's, minus 1, in three directions: -1.4e-03 -1.7e-03 -1.6e-03   (its own pace 0.998397 0.997976 0.998152)
+   waves of  63 boxes: electron's pace over light's, minus 1, in three directions: -3.6e-04 -4.2e-04 -4.0e-04   (its own pace 0.999598 0.999493 0.999537)
+   waves of 126 boxes: electron's pace over light's, minus 1, in three directions: -9.0e-05 -1.0e-04 -9.7e-05   (its own pace 0.999900 0.999873 0.999884)
+   weight put in: beat at rest over it, and pace squared by direction. 0.20: 0.96155, 1.0391 1.0283 1.0299; 0.10: 0.98027, 1.0214 1.0157 1.0166; 0.05: 0.99000, 1.0112 1.0083 1.0087
+   alike links to all within 1.6 spacings instead: farthest from a real z above nought 2.0e+00
+3 + 1 directions, 16 points, draw 2. The rooms fill the box but for 0e+00
+   an even wave of all four parts at rest: what is left of the law 1.7e-16 (both hands, so neither is shifted)
+   weight 0.0, a wave of 4.6 boxes: 12 waves get across, farthest from a real z above nought 2.1e-12
+   weight 0.5, a wave of 4.6 boxes: 12 waves get across, farthest from a real z above nought 9.9e-13
+   waves of  31 boxes: electron's pace over light's, minus 1, in three directions: -8.1e-04 -6.4e-04 -9.8e-04   (its own pace 0.998781 0.999233 0.998673)
+   waves of  63 boxes: electron's pace over light's, minus 1, in three directions: -2.0e-04 -1.6e-04 -2.4e-04   (its own pace 0.999695 0.999808 0.999667)
+   waves of 126 boxes: electron's pace over light's, minus 1, in three directions: -5.0e-05 -4.3e-05 -5.9e-05   (its own pace 0.999924 0.999952 0.999917)
+   weight put in: beat at rest over it, and pace squared by direction. 0.20: 0.96852, 1.0642 1.0567 1.0538; 0.10: 0.98390, 1.0339 1.0300 1.0284; 0.05: 0.99185, 1.0174 1.0154 1.0146
+   alike links to all within 1.6 spacings instead: farthest from a real z above nought 2.0e+00
+3 + 1 directions, 16 points, draw 3. The rooms fill the box but for 0e+00
+   an even wave of all four parts at rest: what is left of the law 1.7e-16 (both hands, so neither is shifted)
+   weight 0.0, a wave of 4.6 boxes: 12 waves get across, farthest from a real z above nought 2.2e-13
+   weight 0.5, a wave of 4.6 boxes: 12 waves get across, farthest from a real z above nought 3.5e-14
+   waves of  31 boxes: electron's pace over light's, minus 1, in three directions: -1.2e-03 -1.5e-03 -1.3e-03   (its own pace 0.998444 0.998116 0.998423)
+   waves of  63 boxes: electron's pace over light's, minus 1, in three directions: -3.1e-04 -3.9e-04 -3.3e-04   (its own pace 0.999610 0.999528 0.999605)
+   waves of 126 boxes: electron's pace over light's, minus 1, in three directions: -7.8e-05 -9.0e-05 -8.2e-05   (its own pace 0.999902 0.999882 0.999901)
+   weight put in: beat at rest over it, and pace squared by direction. 0.20: 0.96391, 1.0467 1.0346 1.0524; 0.10: 0.98150, 1.0253 1.0188 1.0283; 0.05: 0.99063, 1.0131 1.0098 1.0147
+   alike links to all within 1.6 spacings instead: farthest from a real z above nought 2.0e+00

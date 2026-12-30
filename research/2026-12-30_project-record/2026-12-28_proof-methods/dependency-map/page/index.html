@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What rests on what</title>
+<meta name="claude:search" content="Interactive dependency map of a physical model of the vacuum. Tap a rule, a result or a row of the scorecard to see what falls with it and what carries it. Blocks of results stand on a teal ground of foundation stones, split into software that any vacuum needs and hardware that only voxels need. Below are a ranked list of the rules that carry the most, reasons that run in a circle, and pairs that can't both hold.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Libre+Caslon+Text&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#0d1416);--ink:light-dark(#14161a,#e9eeee);--soft:light-dark(#4d565b,#a9b6b8);--line:light-dark(#d5dadb,#2a383b);
+--ground:light-dark(#0b5d63,#0a3f44);--onground:#fff;--stone:light-dark(#4f9298,#2f7177);
+--brick:light-dark(#d3dcdd,#2b3b3e);--carry:light-dark(#0b5d63,#5cc3cb);--fall:light-dark(#cf3317,#ff7355);--onfall:light-dark(#fff,#1a0702);--oncarry:light-dark(#fff,#06191b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.12;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,48px)}h2{font-size:clamp(24px,3.2vw,32px)}h3{font-size:16px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}a{color:var(--carry)}
+section{padding:28px max(16px,calc((100vw - 1120px)/2))}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--fall);outline-offset:2px}
+.top{padding-bottom:20px}
+.top p{margin:12px 0 16px}
+label{display:block;font-weight:600;margin-bottom:6px}
+select{width:100%;max-width:640px;min-height:48px;padding:8px 12px;font-size:16px;background:var(--bg);border:2px solid var(--ink);border-radius:4px}
+.band{font-size:14px;color:var(--soft);margin:22px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{border:0;border-radius:3px;background:var(--brick);padding:6px 10px;font-size:14px;line-height:1.35;text-align:start}
+.chips small{font-size:13px;opacity:.8}
+.bricks,.stones{display:flex;flex-wrap:wrap;gap:4px}
+.bricks button,.stones button{width:clamp(18px,2.1vw,23px);height:clamp(18px,2.1vw,23px);padding:0;border:0;border-radius:2px;background:var(--brick)}
+.ground{background:var(--ground);color:var(--onground);padding-block:18px 24px}
+.ground .band{color:inherit;margin:0 0 10px;max-width:none}
+.ground .band:not(:first-child){margin-top:20px}
+.ground .band b{font-weight:600}
+.take{border:1px solid #a9d3d6;border-radius:4px;background:none;color:inherit;font-size:14px;min-height:36px;padding:4px 12px;margin-inline-start:8px}
+.take.sel{background:#fff;color:#0b3f44}
+.stones{gap:6px}
+.stones button{width:clamp(22px,2.5vw,28px);height:clamp(22px,2.5vw,28px);background:var(--stone)}
+.stones .unlisted{background:none;border:2px dashed #a9d3d6}
+.stones .shelf{background:none;border:2px solid #a9d3d6}
+.stones .number{border-radius:50%}
+.stones .carry,.stones .sel{background:#fff;border-color:#fff}
+.stones .fall{background:var(--fall);border-color:var(--fall)}
+.top .fall{background:var(--fall);color:var(--onfall)}
+.top .carry{background:var(--carry);color:var(--oncarry)}
+.stones .carry{background:#fff}
+.sel{outline:3px solid var(--ink);outline-offset:2px}
+.stones .sel{outline-color:#fff}
+.kind{color:var(--soft);margin:6px 0 16px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px 40px}
+.count{font-size:18px;line-height:1.4;margin-bottom:10px}
+.count b{font-weight:600}
+.falls b{color:var(--fall)}.rests b{color:var(--carry)}
+ul{list-style:none;margin:0;padding:0}
+.names{columns:420px 2;column-gap:40px}.names li{break-inside:avoid}
+.names button{display:block;width:100%;min-height:44px;padding:9px 0;border:0;border-top:1px solid var(--line);background:none;text-align:start;line-height:1.4}
+.names button:hover,.names button:focus-visible{text-decoration:underline;text-underline-offset:3px}
+.tag{color:var(--soft);font-size:14px}
+.more{border:1px solid var(--ink);border-radius:4px;background:none;min-height:44px;padding:8px 16px;margin-top:10px}
+.why{margin-top:20px;border-top:1px solid var(--line);padding-top:14px}
+.rank button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;width:100%;min-height:44px;padding:9px 0 11px;border:0;background:none;text-align:start;line-height:1.4}
+.rank i{grid-column:1/-1;height:8px;background:var(--brick);border-radius:2px;overflow:hidden}
+.rank i::before{content:"";display:block;height:100%;width:var(--w);background:var(--carry)}
+.rank button>span:last-of-type{color:var(--soft);font-size:14px;white-space:nowrap;padding-top:2px}
+.rank{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 40px;margin-top:14px}
+.pairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 40px;margin-top:14px}
+.pairs li{border-top:1px solid var(--line);padding:14px 0}
+.pairs p{margin:4px 0 0}
+.last{background:var(--ground);color:var(--onground)}.last a{color:inherit}
+</style>
+</head>
+<body>
+<section class="top">
+<h1>What rests on what</h1>
+<p id="lead">Pick anything. What falls with it turns red, and what carries it lights up.</p>
+<label for="pick">Rule, result or row of the scorecard</label>
+<select id="pick"></select>
+<p class="band">The scorecard, 13 things the model has to do</p>
+<div class="chips" id="rows"></div>
+<p class="band" id="outs">What comes out</p>
+<div class="bricks" id="results"></div>
+</section>
+<section class="ground">
+<p class="band" id="softband"></p>
+<div class="stones" id="softstones"></div>
+<p class="band" id="hardband"></p>
+<div class="stones" id="hardstones"></div>
+<p class="band" id="restband"></p>
+<div class="stones" id="reststones"></div>
+</section>
+<section id="detail" aria-live="polite"><h2 id="say">Loading the map</h2></section>
+<section>
+<h2>What carries the most</h2>
+<p style="margin-top:10px">How many results lose something they need if this one falls.</p>
+<div class="rank" id="rank"></div>
+<button class="more" id="all">Show all</button>
+</section>
+<section>
+<h2>Reasons that run in a circle</h2>
+<p style="margin-top:10px">Each one names the next as its reason, and the last names the first. That’s no mistake as long as one of them is put in by hand. But then they’re one input, and they can’t count as proof of each other.</p>
+<div class="two" id="circles"></div>
+</section>
+<section>
+<h2>Pairs that can’t both hold as they stand</h2>
+<p id="both" style="margin-top:10px"></p>
+<ul class="pairs" id="pairs"></ul>
+</section>
+<section class="last">
+<h2>How far to trust this</h2>
+<p style="margin-top:12px">Claude read what each result leans on out of the rules tracker and the framings on December 27, 2026. The tracker has a cleaned-up list since 20:31 Pacific that evening, and this map follows it. Its 157 rules match the tracker one by one, in their status and in whether they need voxels. A script follows the chains.</p>
+<p>The independent check, by another Claude, held 24 of the results against the tracker’s own words. None of them named a wrong support, and four left something out, which is filled in now. It also agrees with how the list was cleaned up. No person has checked either.</p>
+<p>What’s software and what’s hardware is a sort by Claude. Three other Claudes sorted the same list and ended with 39, 40 and 41 rules put in, so nobody should lean on the last digit.</p>
+<p>A result that falls here has lost a reason. It may still be true for another one.</p>
+<p>Energy: a map moves none. Nothing goes in, nothing is stored and nothing comes out.</p>
+<p><a href="https://claude.ai/artifact/ETwmhtFEDzUKDuuJcZnPZR">The framings, with the datasheet and the rules tracker</a><br><a href="https://claude.ai/artifact/BsamH9E8efwyerK2xTNNsc">Proof methods, adapted for physics</a></p>
+</section>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const KIND = {soft: 'Software. It’s put in by hand, and any vacuum needs it', hard: 'Hardware. It’s put in by hand, and only voxels need it',
+  shelf: 'Not in use yet. No row of the scorecard rests on it', unlisted: 'It stands only in the small print of a result', number: 'A number from outside', out: 'Comes out',
+  half: 'Its form comes out, and its number is put in', row: 'A row of the scorecard', case: 'A case, not a thing we assume',
+  dropped: 'From a picture we’ve dropped', measured: 'Measured'};
+const TAG = {soft: 'software', hard: 'hardware', shelf: 'not in use yet', unlisted: 'small print', number: 'a number', case: 'a case', dropped: 'dropped picture', measured: 'measured'};
+const GROUPS = [['Software, put in for any vacuum', 'soft'], ['Hardware, put in for voxels only', 'hard'], ['Not in use yet', 'shelf'], ['Only in the small print', 'unlisted'],
+  ['Numbers from outside', 'number'], ['The scorecard', 'row'], ['Comes out', 'out half']];
+const SAYS = {T: 'the rules tracker', R: 'the rechecked numbers', scorecard: 'the scorecard', textbook: 'textbook physics', math: 'plain math', geometry: 'plain geometry'};
+const SHORT = {r01: 'Weak force', r02: 'Noise that doesn’t weigh', r03: 'Links', r04: 'One top speed', r05: 'Families, neutrinos', r06: 'Light', r07: 'Gravity',
+  r08: 'Color, quarks', r09: 'Never sharing', r10: 'Half spin, magnet', r11: 'Hydrogen', r12: 'Charge', r13: 'Weight and speed'};
+const hash = id => id.replace('.', 'k').replace(':', '-');
+const many = (n, one, more) => `${n} ${n === 1 ? one : more}`;
+
+fetch('map.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(start)
+  .catch(() => { $('say').textContent = 'The map didn’t load. Reload the page to try again.'; });
+
+function start(data) {
+  // A rule that's put in is software if any vacuum needs it, and hardware if only voxels do.
+  for (const x of data.items) if (x.kind === 'in') x.kind = x.needs_voxels === 'Yes' ? 'hard' : 'soft';
+  const all = new Map(data.items.map(x => [x.id, x]));
+  const needs = new Map(data.items.map(x => [x.id, x.leans_on.split(' ').filter(Boolean).map(t => t.split('|'))]));
+  const isResult = k => /^(out|half)$/.test(all.get(k).kind);
+  const isBase = k => !isResult(k) && all.get(k).kind !== 'row';
+  const isPut = k => /^(soft|hard)$/.test(all.get(k).kind);
+  const label = k => { const [, name, state] = all.get(k).name.match(/^(.*?)(?: \[(.*)\])?$/); return {name, state}; };
+
+  // Everything that can be built up step by step without the ids in gone. Of a|b one is enough.
+  const grounded = gone => {
+    const have = new Set([...all.keys()].filter(j => isBase(j) && !gone.has(j)));
+    for (let again = true; again;) {
+      again = false;
+      for (const [j, need] of needs)
+        if (!have.has(j) && !gone.has(j) && !isBase(j) && need.every(alt => alt.some(a => have.has(a)))) { have.add(j); again = true; }
+    }
+    return have;
+  };
+  const stood = grounded(new Set());
+  // Everything that loses a needed support once the ids in gone are taken away. Two that are left with nothing but each other fall as well.
+  const falls = (...gone) => {
+    const out = new Set(gone);
+    for (let again = true; again;) {
+      again = false;
+      const have = grounded(out);
+      for (const [j, need] of needs)
+        if (!out.has(j) && (need.some(alt => alt.every(a => out.has(a))) || stood.has(j) && !have.has(j))) { out.add(j); again = true; }
+    }
+    gone.forEach(k => out.delete(k));
+    return out;
+  };
+  // Everything under k, with every alternative counted.
+  const rests = k => {
+    const seen = new Set(), todo = [k];
+    while (todo.length) for (const a of needs.get(todo.pop()).flat()) if (!seen.has(a)) { seen.add(a); todo.push(a); }
+    return seen;
+  };
+  const ids = kinds => data.items.filter(x => kinds.split(' ').includes(x.kind)).map(x => x.id);
+  const results = ids('out half'), rows = ids('row');
+  const order = ['passes', 'partly', 'set by hand', 'conflict', 'missing'];
+  rows.sort((a, b) => order.indexOf(label(a).state) - order.indexOf(label(b).state));
+
+  const soft = ids('soft'), hard = ids('hard');
+  const leaning = results.filter(k => [...rests(k)].some(isPut)).length;
+  $('lead').textContent = `${leaning} of the model’s ${results.length} results lean on a rule that we put in by hand. ${$('lead').textContent}`;
+  $('outs').textContent = `${results.length} results that come out`;
+  $('softband').innerHTML = `<b>Software:</b> ${soft.length} rules put in that any vacuum needs <button class="take" data-id="soft">Take all ${soft.length} away</button>`;
+  $('hardband').innerHTML = `<b>Hardware:</b> ${hard.length} rules put in that only voxels need <button class="take" data-id="hard">Take all ${hard.length} away</button>`;
+  $('restband').innerHTML = `<b>Beside them:</b> ${ids('shelf').length} rules that aren’t in use yet (framed), ${ids('unlisted').length} things that stand only in small print (dashed), and ${ids('number').length} numbers from outside (round)`;
+  $('pick').innerHTML = `<optgroup label="A whole kind at once"><option value="soft">All ${soft.length} software rules</option><option value="hard">All ${hard.length} hardware rules</option></optgroup>` + GROUPS.map(([title, kinds]) => `<optgroup label="${title}">` +
+    ids(kinds).map(k => `<option value="${esc(k)}">${esc(label(k).name)}</option>`).join('') + '</optgroup>').join('');
+  $('rows').innerHTML = rows.map(k => `<button data-id="${k}" title="${esc(label(k).name)}">${SHORT[k]} <small>${label(k).state}</small></button>`).join('');
+  const block = k => `<button tabindex="-1" data-id="${esc(k)}" class="${all.get(k).kind}" title="${esc(label(k).name)}" aria-label="${esc(label(k).name)}"></button>`;
+  $('results').innerHTML = results.map(block).join('');
+  $('softstones').innerHTML = soft.map(block).join('');
+  $('hardstones').innerHTML = hard.map(block).join('');
+  $('reststones').innerHTML = ids('shelf').concat(ids('unlisted'), ids('number')).map(block).join('');
+
+  const names = (list, limit = 8) => {
+    const li = k => `<li><button data-id="${esc(k)}">${esc(label(k).name)}${isResult(k) ? '' :
+      ` <span class="tag">${esc(all.get(k).kind === 'row' ? 'scorecard, ' + label(k).state : TAG[all.get(k).kind])}</span>`}</button></li>`;
+    return `<ul class="names">${list.slice(0, limit).map(li).join('')}</ul>` + (list.length > limit
+      ? `<button class="more" data-more="${esc(list.slice(limit).join(' '))}">Show ${list.length - limit} more</button>` : '');
+  };
+  const said = x => {
+    const t = x.said_by.split(' ').filter(Boolean);
+    if (!t.length) return 'the rules tracker';
+    if (x.said_by.includes('parameter list')) return x.said_by.replace('tracker, ', 'the rules tracker and ').replace('parameter list', 'the datasheet’s parameter list');
+    if (!t.every(w => SAYS[w] || /^F\d+$/.test(w))) return x.said_by.replace(/F(\d+)/g, 'framing $1');
+    const w = t.map(v => SAYS[v] || 'framing ' + v.slice(1));
+    return w.length < 2 ? w[0] : w.slice(0, -1).join(', ') + ' and ' + w.at(-1);
+  };
+  const quote = list => list.map(k => `<b>${esc(label(k).name)}</b>`).join(', ');
+
+  function offList(k) {
+    const have = data.would_bring.filter(w => w.put_in === k);
+    return have.map(w => {
+      const by = w.brought_by.split(' '), circle = by.filter(b => falls(k).has(b));
+      const takes = [...new Set(by.flatMap(b => [...rests(b)]))].filter(j => /^(soft|hard|shelf|unlisted|number)$/.test(all.get(j).kind));
+      return `<p>${quote(by)}. ${circle.length ? `That walks in a circle, because ${circle.length < by.length ? 'part of it' : 'it'} needs this rule.`
+        : takes.length ? `It would take this in its place: ${esc(takes.map(j => label(j).name).join('; '))}.` : by.every(isBase) ? 'That’s put in as well.' : ''} <span class="tag">${esc(w.note)}.</span></p>`;
+    }).join('');
+  }
+
+  // Color the blocks: what's picked, what falls with it and what carries it.
+  function paint(picked, up, down) {
+    document.querySelectorAll('.top [data-id],.ground [data-id]').forEach(b => {
+      const j = b.dataset.id;
+      b.classList.toggle('sel', picked.includes(j));
+      b.classList.toggle('fall', up.has(j));
+      b.classList.toggle('carry', down.has(j) && !up.has(j) && !picked.includes(j));
+    });
+  }
+  const loss = (upResults, upRows) => [upResults.length && `<b>${many(upResults.length, 'result', 'results')}</b>`,
+    upRows.length && `<b>${many(upRows.length, 'row', 'rows')}</b> of the scorecard`].filter(Boolean).join(' and ');
+
+  // One kind of rule taken away as a whole.
+  function showAll(kind) {
+    const list = ids(kind), up = falls(...list), upRows = rows.filter(j => up.has(j)), upResults = results.filter(j => up.has(j)), stand = rows.filter(j => !up.has(j));
+    paint([kind, ...list], up, new Set());
+    $('pick').value = kind;
+    $('detail').innerHTML = `<h2>Without the ${list.length} ${kind === 'hard' ? 'hardware' : 'software'} rules</h2>
+      <p class="kind">${kind === 'hard' ? 'All that we assume about voxels is taken away. The rows that fall lean on our foam, so another kind of hardware would need a reason of its own for each of them.'
+        : 'The known physics that we put in is taken away. Every kind of hardware has to run it.'}</p>
+      <div class="two"><div class="falls"><p class="count">${loss(upResults, upRows)} fall.</p>${names(upRows.concat(upResults))}</div>
+      <div class="rests"><p class="count">${stand.length ? `<b>${many(stand.length, 'row', 'rows')}</b> of the scorecard still ${stand.length === 1 ? 'stands' : 'stand'}.` : 'No row of the scorecard stands.'}</p>${stand.length ? names(stand) : ''}</div></div>`;
+  }
+
+  const isKind = k => k === 'soft' || k === 'hard';
+  function show(k) {
+    if (isKind(k)) return showAll(k);
+    const x = all.get(k), up = falls(k), down = rests(k);
+    paint([k], up, down);
+    $('pick').value = k;
+    const upRows = rows.filter(j => up.has(j)), upResults = results.filter(j => up.has(j));
+    const under = [...all.keys()].filter(j => down.has(j) && isBase(j));
+    const count = kind => under.filter(j => all.get(j).kind === kind).length;
+    const parts = [[count('soft'), 'software rule', 'software rules'], [count('hard'), 'hardware rule', 'hardware rules'], [count('shelf'), 'rule that isn’t in use yet', 'rules that aren’t in use yet'],
+      [count('unlisted'), 'thing from the small print', 'things from the small print'], [count('number'), 'number from outside', 'numbers from outside']].filter(p => p[0]).map(p => many(...p));
+    const clash = data.clashes.filter(c => c.a === k || c.b === k);
+    const spared = [...needs.values()].filter(need => need.some(alt => alt.includes(k))).length;
+    const off = offList(k);
+    $('detail').innerHTML = `<h2>${esc(label(k).name)}</h2>
+      <p class="kind">${esc(KIND[x.kind])}${label(k).state ? `, ${label(k).state}` : ''}. Read from ${esc(said(x))}.${x.note ? ' ' + esc(x.note) + '.' : ''}</p>
+      <div class="two">
+      ${x.kind === 'row' ? '' : `<div class="falls"><p class="count">${up.size ? `If it falls, so ${up.size === 1 ? 'does' : 'do'} ${loss(upResults, upRows)}.` : spared ? `If it falls, nothing else does. ${many(spared, 'thing leans on it and has', 'things lean on it, and each has')} a second support.`
+        : 'Nothing here leans on it.'}</p>${up.size ? names(upRows.concat(upResults)) : ''}</div>`}
+      ${isBase(k) ? '' : `<div class="rests"><p class="count">${under.length ? `It rests on <b>${parts.join(', ') || 'a case'}</b>.`
+        : x.kind === 'row' ? 'Nothing carries it yet.' : 'It rests on nothing of ours.'}</p>${under.length ? names(under, 12) : ''}</div>`}
+      </div>
+      ${off ? `<div class="why"><h3>What might take it off the list</h3>${off}</div>` : ''}
+      ${clash.length ? `<div class="why"><h3>Can’t hold together with</h3>${clash.map(c => `<p>${quote([c.a === k ? c.b : c.a])}. ${esc(c.why)}. <span class="tag">${esc(c.open)}.</span></p>`).join('')}</div>` : ''}`;
+  }
+
+  const loads = ids('soft hard shelf unlisted number').map(k => {
+    const f = [...falls(k)];
+    return {k, n: f.filter(isResult).length, m: f.filter(j => all.get(j).kind === 'row').length};
+  }).sort((a, b) => b.n - a.n || b.m - a.m);
+  const rank = list => list.map(({k, n, m}) => `<button data-id="${esc(k)}"><span>${esc(label(k).name)}${` <span class="tag">${TAG[all.get(k).kind]}</span>`}</span><span>${n}${m
+    ? `, and ${many(m, 'row', 'rows')}` : ''}</span><i style="--w:${100 * n / loads[0].n}%"></i></button>`).join('');
+  $('rank').innerHTML = rank(loads.slice(0, 12));
+  $('all').textContent = `Show all ${loads.length}`;
+  $('all').onclick = e => { $('rank').innerHTML = rank(loads); e.target.remove(); };
+
+  // Results that name each other as a reason, in the order in which they lean on each other.
+  const seen = new Set(), circles = [];
+  for (const k of results) {
+    if (seen.has(k) || !rests(k).has(k)) continue;
+    const ring = [k];
+    for (;;) {
+      const next = needs.get(ring.at(-1)).flat().find(a => isResult(a) && rests(a).has(k) && !ring.includes(a));
+      if (!next) break;
+      ring.push(next);
+    }
+    ring.forEach(j => seen.add(j));
+    circles.push(ring);
+  }
+  const about = k => all.get(k).id === '.41407' ? ['Never sharing a place, and half a unit of turning', 'The spin work had found this by hand. The half unit and never sharing are one input.']
+    : ['The switches and the small part', 'With Grant’s flip rule put in, both follow. Without it they only hold each other up. The spin work had found this one by hand, too.'];
+  $('circles').innerHTML = circles.map(c => {
+    const [title, text] = about(c.find(k => k === '.41407') || c[0]);
+    return `<div><h3>${title}</h3><p>${text}</p>${names(c)}</div>`;
+  }).join('');
+  const both = c => isPut(c.a) && isPut(c.b);
+  const waits = c => [c.a, c.b].some(k => all.get(k).kind === 'shelf');
+  $('both').textContent = `Of these ${data.clashes.length} pairs, ${data.clashes.filter(both).length} stand between two rules that are both put in. They come first. ${data.clashes.filter(waits).length} more have a side that isn’t in use yet.`;
+  $('pairs').innerHTML = data.clashes.filter(both).concat(data.clashes.filter(c => !both(c))).map(c =>
+    `<li>${quote([c.a])}, and ${quote([c.b])}${both(c) ? ' <span class="tag">both put in</span>' : waits(c) ? ' <span class="tag">one isn’t in use yet</span>' : ''}<p>${esc(c.why)}. ${esc(c.open)}.</p></li>`).join('');
+
+  const go = (k, jump) => {
+    location.replace('#' + hash(k));
+    show(k);
+    if (jump) document.querySelector('.top').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'});
+  };
+  $('pick').onchange = e => go(e.target.value);
+  document.addEventListener('click', e => {
+    const more = e.target.closest('[data-more]');
+    if (more) {
+      more.previousElementSibling.insertAdjacentHTML('beforeend', names(more.dataset.more.split(' '), 999).replace(/^<ul[^>]*>|<\/ul>$/g, ''));
+      more.remove();
+      return;
+    }
+    const b = e.target.closest('[data-id]');
+    if (b) go(b.dataset.id, !b.closest('.top,.ground'));
+  });
+  const fromHash = () => ['soft', 'hard', ...all.keys()].find(k => '#' + hash(k) === location.hash);
+  addEventListener('hashchange', () => { const k = fromHash(); if (k) show(k); });
+  show(fromHash() || '.4806');
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+links a part 32 | x^2: 120 | x^4: 144 against 3 x^2y^2: 144 | x^6: 240 against 5 x^4y^2: 240 and 15 x^2y^2z^2: 240 | x^8: 624 against 7 x^6y^2: 336
+alike in all directions at (ks)^2 if x^4 = 3 x^2y^2, at (ks)^4 if x^6 = 5 x^4y^2 = 15 x^2y^2z^2. The lag at (ks)^2 stays: 1/10
+{"inside_over_between": 2.0, "wide": 4, "lag": {"axis": 0.10228, "face diagonal": 0.05833, "body diagonal": 0.04367}, "split": {"axis": 0.0, "face diagonal": 0.00506, "body diagonal": 0.00024}, "skew": 0.05861}
+{"inside_over_between": 4.0, "wide": 4, "lag": {"axis": 0.16039, "face diagonal": 0.10931, "body diagonal": 0.09232}, "split": {"axis": 0.0, "face diagonal": 0.02003, "body diagonal": 0.00108}, "skew": 0.06807}
+{"inside_over_between": 2.0, "wide": 8, "lag": {"axis": 0.10253, "face diagonal": 0.0586, "body diagonal": 0.04395}, "split": {"axis": 0.0, "face diagonal": 0.00501, "body diagonal": 3e-05}, "skew": 0.05858}
+{"inside_over_between": 4.0, "wide": 8, "lag": {"axis": 0.16108, "face diagonal": 0.1102, "body diagonal": 0.09326}, "split": {"axis": 0.0, "face diagonal": 0.01966, "body diagonal": 0.00013}, "skew": 0.06783}

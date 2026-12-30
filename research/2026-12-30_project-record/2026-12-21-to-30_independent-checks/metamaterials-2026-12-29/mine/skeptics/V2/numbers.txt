@@ -1,0 +1,11 @@
+electron 8.187e-14 J; matter on rows 6.22e+06 J a kg a year
+visible n 8.09e-18 swing 8.54e-26
+sky as a whole 2.52e-15 J/m3 = 0.0157 eV/cm3
+  Fermi leftover >0.1 GeV      power ratio 1.4e+04, swing ratio 117
+  Fermi all >0.1 GeV           power ratio 8.7e+03, swing ratio 93
+  cascade cap 5.8e-7 eV/cm3    power ratio 2.7e+04, swing ratio 165
+  cascade cap 8.3e-8 eV/cm3    power ratio 1.9e+05, swing ratio 435
+6.02 dB: stages 61.3 53.6 49.6; share off 3/1000 -> weight 20.2%; loss off 3/1000 -> 13.6%; quarter needs loss off 0.52%; parts 1% wider, common share: muon/electron off 0.127%
+5.00 dB: stages 73.7 64.4 59.5; share off 3/1000 -> weight 24.7%; loss off 3/1000 -> 13.6%; quarter needs loss off 0.53%; parts 1% wider, common share: muon/electron off 0.127%
+4.00 dB: stages 91.8 80.3 74.1; share off 3/1000 -> weight 31.7%; loss off 3/1000 -> 13.5%; quarter needs loss off 0.53%; parts 1% wider, common share: muon/electron off 0.128%
+twist: 0.34 deg over the oldest light's way = 2.7e-32 of its turns

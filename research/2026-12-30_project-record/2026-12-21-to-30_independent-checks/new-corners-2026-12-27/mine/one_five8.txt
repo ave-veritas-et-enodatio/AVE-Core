@@ -1,0 +1,1 @@
+five corners, own directions, at most 8 ends x 3 t' +0.75: right -8.8257  one wrong -6.9893  one right -5.1183  wrong -4.7431 | one right among wrong -0.3752, one wrong among right +1.8364

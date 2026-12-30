@@ -1,0 +1,16 @@
+(a) S H = H S to 4e-16 ; its own adjoint to 0e+00 ; mirror turns it over to 0e+00 ; the film leaves it to 0e+00
+(b) net of  48: the balance moves by 0.03432 of a step (every step shrinks 0.02088, light sent out and taken back 0.00518, Coulomb 0.00827)
+(b) net of  96: the balance moves by 0.03433 of a step (every step shrinks 0.02088, light sent out and taken back 0.00518, Coulomb 0.00827)
+(b) net of 144: the balance moves by 0.03433 of a step (every step shrinks 0.02088, light sent out and taken back 0.00518, Coulomb 0.00827)
+    published for time in steps as well: 51.4347 e^2/(16 pi^2) = 0.02987
+(c) phases up to 0.05 of half a turn: the table with the wide steps, own adjoint to 1e-15, mark kept to 1e-15; its answer to a slow push, less the voxel's own part, keeps the plain hand to 3e-14 (of its largest entry); the table with steps to neighbors only: 1.39
+(c) phases up to 0.30 of half a turn: the table with the wide steps, own adjoint to 8e-16, mark kept to 1e-15; its answer to a slow push, less the voxel's own part, keeps the plain hand to 3e-15 (of its largest entry); the table with steps to neighbors only: 0.52
+(c) phases up to 1.00 of half a turn: the table with the wide steps, own adjoint to 1e-15, mark kept to 1e-15; its answer to a slow push, less the voxel's own part, keeps the plain hand to 5e-15 (of its largest entry); the table with steps to neighbors only: 0.39
+(d) price +0.5: light electrons 0 ; (d) price -0.1: light electrons 1 ; (d) price -0.5: light electrons 1 ; (d) price -1.0: light electrons 1 ; (d) price -1.5: light electrons 1 ; (d) price -1.9: light electrons 1 ; (d) price -2.1: light electrons 4 ; (d) price -3.9: light electrons 4 ; (d) price -4.1: light electrons 7 ; 
+    speed when slow, prices -0.5, -1, -1.5: [2.0, 1.0, 0.6667]
+    price -0.5: size of the steps straight ahead over 0 to 7 voxels: [1.81691e+00 2.70010e-01 3.80100e-02 1.00600e-02 3.23000e-03 1.14000e-03
+ 4.30000e-04 1.70000e-04]
+    price -1.0: size of the steps straight ahead over 0 to 7 voxels: [1.72272e+00 3.40240e-01 4.11700e-02 9.33000e-03 3.10000e-03 1.10000e-03
+ 4.10000e-04 1.60000e-04]
+    price -1.5: size of the steps straight ahead over 0 to 7 voxels: [1.59463e+00 4.14410e-01 3.67900e-02 1.21200e-02 4.03000e-03 1.74000e-03
+ 8.00000e-04 4.00000e-04]

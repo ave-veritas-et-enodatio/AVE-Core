@@ -1,0 +1,25 @@
+evened 12 voxels 78 corners law 1 price 2.52 to 16.64 all seams plus: exclusion -1.55185
+ from nearly no turn: no turn -0.43962, ends -1.48554 a corner worst product of two dials 0.0000, mean of the worst 0.0000 seams in full (|kappa|>.99): 156 of 156, dark 0 steps 4 largest pull left 2.4e-08 turns 4 to 180 exclusion at the same signs -1.48554 75 s
+ held at a third of a turn about own seams: -1.25591 (started from the same signs), -1.26874 (by lot); worst product 0.982, mean of the worst 0.456; smallest |kappa| 0.329 86 s
+ from nearly no turn: no turn -0.44202, ends -1.49759 a corner worst product of two dials 0.0000, mean of the worst 0.0000 seams in full (|kappa|>.99): 156 of 156, dark 0 steps 4 largest pull left 3.7e-11 turns 3 to 180 exclusion at the same signs -1.49759 139 s
+ held at a third of a turn about own seams: -1.26636 (started from the same signs), -1.27224 (by lot); worst product 0.982, mean of the worst 0.456; smallest |kappa| 0.330 147 s
+evened 12 voxels 78 corners law 2 price 2.06 to 86.10 all seams plus: exclusion -0.95666
+ from nearly no turn: no turn -0.21507, ends -0.88000 a corner worst product of two dials 0.0000, mean of the worst 0.0000 seams in full (|kappa|>.99): 156 of 156, dark 0 steps 5 largest pull left 3.1e-14 turns 3 to 180 exclusion at the same signs -0.88000 75 s
+ held at a third of a turn about own seams: -0.72656 (started from the same signs), -0.74249 (by lot); worst product 0.982, mean of the worst 0.456; smallest |kappa| 0.347 83 s
+ from nearly no turn: no turn -0.21832, ends -0.88086 a corner worst product of two dials 0.0000, mean of the worst 0.0000 seams in full (|kappa|>.99): 156 of 156, dark 0 steps 5 largest pull left 8.3e-15 turns 3 to 180 exclusion at the same signs -0.88086 158 s
+ held at a third of a turn about own seams: -0.72918 (started from the same signs), -0.75181 (by lot); worst product 0.982, mean of the worst 0.456; smallest |kappa| 0.292 165 s
+evened 12 voxels 78 corners law 1 price 5.03 to 33.29 all seams plus: exclusion -0.78394
+ from nearly no turn: no turn -0.22402, ends -0.77493 a corner worst product of two dials 0.0000, mean of the worst 0.0000 seams in full (|kappa|>.99): 156 of 156, dark 0 steps 4 largest pull left 8.5e-10 turns 4 to 180 exclusion at the same signs -0.77493 71 s
+ held at a third of a turn about own seams: -0.65333 (started from the same signs), -0.65400 (by lot); worst product 0.982, mean of the worst 0.456; smallest |kappa| 0.309 80 s
+ from nearly no turn: no turn -0.22770, ends -0.77665 a corner worst product of two dials 0.0000, mean of the worst 0.0000 seams in full (|kappa|>.99): 156 of 156, dark 0 steps 4 largest pull left 1.5e-12 turns 3 to 180 exclusion at the same signs -0.77665 148 s
+ held at a third of a turn about own seams: -0.65468 (started from the same signs), -0.65397 (by lot); worst product 0.982, mean of the worst 0.456; smallest |kappa| 0.310 159 s
+fell 12 voxels 81 corners law 1 price 2.49 to 22.34 all seams plus: exclusion -1.68311
+ from nearly no turn: no turn -0.50249, ends -1.63404 a corner worst product of two dials 0.0000, mean of the worst 0.0000 seams in full (|kappa|>.99): 162 of 162, dark 0 steps 5 largest pull left 1.5e-08 turns 4 to 180 exclusion at the same signs -1.63404 75 s
+ held at a third of a turn about own seams: -1.31278 (started from the same signs), -1.31167 (by lot); worst product 0.990, mean of the worst 0.483; smallest |kappa| 0.426 87 s
+ from nearly no turn: no turn -0.50931, ends -1.62376 a corner worst product of two dials 0.0000, mean of the worst 0.0000 seams in full (|kappa|>.99): 162 of 162, dark 0 steps 5 largest pull left 1.2e-09 turns 2 to 180 exclusion at the same signs -1.62376 153 s
+ held at a third of a turn about own seams: -1.30713 (started from the same signs), -1.31589 (by lot); worst product 0.990, mean of the worst 0.483; smallest |kappa| 0.433 167 s
+fell 12 voxels 81 corners law 2 price 2.22 to 791.28 all seams plus: exclusion -0.99906
+ from nearly no turn: no turn -0.23883, ends -0.94934 a corner worst product of two dials 0.0000, mean of the worst 0.0000 seams in full (|kappa|>.99): 162 of 162, dark 0 steps 5 largest pull left 1.5e-12 turns 2 to 180 exclusion at the same signs -0.94934 81 s
+ held at a third of a turn about own seams: -0.73772 (started from the same signs), -0.74058 (by lot); worst product 0.990, mean of the worst 0.483; smallest |kappa| 0.198 93 s
+ from nearly no turn: no turn -0.23935, ends -0.94648 a corner worst product of two dials 0.0000, mean of the worst 0.0000 seams in full (|kappa|>.99): 162 of 162, dark 0 steps 5 largest pull left 1.2e-13 turns 1 to 180 exclusion at the same signs -0.94648 178 s
+ held at a third of a turn about own seams: -0.73373 (started from the same signs), -0.73676 (by lot); worst product 0.990, mean of the worst 0.483; smallest |kappa| 0.181 190 s

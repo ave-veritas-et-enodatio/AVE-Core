@@ -1,0 +1,12 @@
+largest miss of the hardest light: 1.55e-22
+same as a scale: 1.73e+26 eV (the paper says 1.73e26)
+a pair out of that light needs a miss of 5.61e-20, so the three photons bite first
+(1, 0, 0) no miss at the 4th power
+(1, 1, 0)  C = 1.04e-03: links up to 1.3e-27 m, rows 9.0e-28 m apart
+(1, 1, 1)  C = 1.23e-03: links up to 1.2e-27 m, rows 8.6e-28 m apart
+mean       C = 7.94e-04: links up to 1.4e-27 m, rows 9.6e-28 m apart
+a lone proton, share 3e-05: links up to 6.1e-32 m = 3.8e+03 Planck lengths
+a lone proton, share 5e-04: links up to 3.0e-32 m = 1.9e+03 Planck lengths
+iron, 56 nucleons, share 3e-05: links up to 2.6e-29 m = 1.6e+06 Planck lengths
+iron, 56 nucleons, share 5e-04: links up to 1.3e-29 m = 7.8e+05 Planck lengths
+plain grid (cubes_width.py): 2.0e-31 m. Gain by the hardest light: 8000 times

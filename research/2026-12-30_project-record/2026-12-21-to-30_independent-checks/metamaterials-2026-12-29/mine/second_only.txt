@@ -1,0 +1,4 @@
+ratio of hops 2.0000010000003057 pace^2 0.9999996666664909
+weights [0.001 0.004 0.01 ] skew before 2.5e-03 after second neighbors alone 7.2e-06, hops moved 2.4e-03; levels at X [np.float64(0.001), np.float64(0.004), np.float64(0.01)]
+weights [0.0003 0.0012 0.003 ] skew before 7.5e-04 after second neighbors alone 6.5e-07, hops moved 2.5e-03; levels at X [np.float64(0.0003), np.float64(0.0012), np.float64(0.003)]
+weights [0.0001 0.0004 0.001 ] skew before 2.5e-04 after second neighbors alone 7.2e-08, hops moved 3.3e-04; levels at X [np.float64(0.0001), np.float64(0.0004), np.float64(0.001)]

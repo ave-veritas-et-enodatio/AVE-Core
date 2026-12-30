@@ -1,0 +1,46 @@
+five corners at most 2 ends dim 206848 cos
+T0 0.200 strength 0.00 | +1: -2.79419 next +0.12828 wrong at the new corner 0.500 | -1: -2.79419 next +0.12828 wrong at the new corner 0.500
+T0 0.200 strength 0.05 | +1: -2.79770 next +0.12838 wrong at the new corner 0.500 | -1: -2.79770 next +0.12838 wrong at the new corner 0.500
+T0 0.200 strength 0.10 | +1: -2.80822 next +0.12870 wrong at the new corner 0.500 | -1: -2.80822 next +0.12869 wrong at the new corner 0.500
+T0 0.200 strength 0.15 | +1: -2.82572 next +0.12922 wrong at the new corner 0.500 | -1: -2.82573 next +0.12918 wrong at the new corner 0.500
+T0 0.200 strength 0.20 | +1: -2.85016 next +0.12994 wrong at the new corner 0.500 | -1: -2.85017 next +0.12982 wrong at the new corner 0.500
+T0 0.200 strength 0.25 | +1: -2.88146 next +0.13087 wrong at the new corner 0.500 | -1: -2.88148 next +0.13055 wrong at the new corner 0.499
+T0 0.200 strength 0.30 | +1: -2.91955 next +0.13199 wrong at the new corner 0.499 | -1: -2.91958 next +0.13131 wrong at the new corner 0.499
+T0 0.200 strength 0.35 | +1: -2.96431 next +0.13329 wrong at the new corner 0.499 | -1: -2.96436 next +0.13199 wrong at the new corner 0.498
+T0 0.200 strength 0.40 | +1: -3.01562 next +0.13478 wrong at the new corner 0.497 | -1: -3.01572 next +0.13244 wrong at the new corner 0.497
+T0 0.200 strength 0.50 | +1: -3.13738 next +0.13824 wrong at the new corner 0.494 | -1: -3.13760 next +0.13182 wrong at the new corner 0.492
+T0 0.200 strength 0.60 | +1: -3.28361 next +0.14220 wrong at the new corner 0.488 | -1: -3.28404 next +0.12767 wrong at the new corner 0.485
+T0 0.200 strength 0.70 | +1: -3.45291 next +0.14642 wrong at the new corner 0.479 | -1: -3.45367 next +0.11920 wrong at the new corner 0.473
+T0 0.200 strength 0.85 | +1: -3.74689 next +0.15192 wrong at the new corner 0.459 | -1: -3.74852 next +0.10106 wrong at the new corner 0.443
+T0 0.200 strength 1.00 | +1: -4.08433 next +0.15124 wrong at the new corner 0.428 | -1: -4.08763 next +0.08125 wrong at the new corner 0.394
+T0 0.200 smallest gap within a half: 0.12828 0.08125, over T0: 0.641 0.406
+T0 0.050 strength 0.00 | +1: -2.93799 next +0.02520 wrong at the new corner 0.500 | -1: -2.93799 next +0.02520 wrong at the new corner 0.500
+T0 0.050 strength 0.05 | +1: -2.94136 next +0.02520 wrong at the new corner 0.500 | -1: -2.94137 next +0.02479 wrong at the new corner 0.500
+T0 0.050 strength 0.10 | +1: -2.95147 next +0.02518 wrong at the new corner 0.500 | -1: -2.95151 next +0.02360 wrong at the new corner 0.498
+T0 0.050 strength 0.15 | +1: -2.96828 next +0.02516 wrong at the new corner 0.500 | -1: -2.96850 next +0.02180 wrong at the new corner 0.490
+T0 0.050 strength 0.20 | +1: -2.99174 next +0.02512 wrong at the new corner 0.500 | -1: -2.99254 next +0.01981 wrong at the new corner 0.464
+T0 0.050 strength 0.25 | +1: -3.02180 next +0.02506 wrong at the new corner 0.499 | -1: -3.02403 next +0.01851 wrong at the new corner 0.402
+T0 0.050 strength 0.30 | +1: -3.05838 next +0.02498 wrong at the new corner 0.499 | -1: -3.06356 next +0.01925 wrong at the new corner 0.299
+T0 0.050 strength 0.35 | +1: -3.10137 next +0.02486 wrong at the new corner 0.497 | -1: -3.11149 next +0.02295 wrong at the new corner 0.193
+T0 0.050 strength 0.40 | +1: -3.15066 next +0.02472 wrong at the new corner 0.495 | -1: -3.16757 next +0.02942 wrong at the new corner 0.118
+T0 0.050 strength 0.50 | +1: -3.26766 next +0.02429 wrong at the new corner 0.489 | -1: -3.30226 next +0.04798 wrong at the new corner 0.049
+T0 0.050 strength 0.60 | +1: -3.40824 next +0.02363 wrong at the new corner 0.478 | -1: -3.46440 next +0.07129 wrong at the new corner 0.024
+T0 0.050 strength 0.70 | +1: -3.57119 next +0.02269 wrong at the new corner 0.459 | -1: -3.65153 next +0.09764 wrong at the new corner 0.013
+T0 0.050 strength 0.85 | +1: -3.85499 next +0.02058 wrong at the new corner 0.402 | -1: -3.97431 next +0.14092 wrong at the new corner 0.007
+T0 0.050 strength 1.00 | +1: -4.18968 next +0.01613 wrong at the new corner 0.109 | -1: -4.34145 next +0.18232 wrong at the new corner 0.004
+T0 0.050 smallest gap within a half: 0.01613 0.01851, over T0: 0.323 0.370
+T0 0.010 strength 0.00 | +1: -3.01440 next +0.00500 wrong at the new corner 0.500 | -1: -3.01440 next +0.00500 wrong at the new corner 0.500
+T0 0.010 strength 0.05 | +1: -3.01777 next +0.00500 wrong at the new corner 0.500 | -1: -3.01778 next +0.00460 wrong at the new corner 0.497
+T0 0.010 strength 0.10 | +1: -3.02787 next +0.00500 wrong at the new corner 0.500 | -1: -3.02816 next +0.00377 wrong at the new corner 0.437
+T0 0.010 strength 0.15 | +1: -3.04469 next +0.00499 wrong at the new corner 0.500 | -1: -3.04653 next +0.00444 wrong at the new corner 0.209
+T0 0.010 strength 0.20 | +1: -3.06815 next +0.00497 wrong at the new corner 0.499 | -1: -3.07360 next +0.00801 wrong at the new corner 0.069
+T0 0.010 strength 0.25 | +1: -3.09822 next +0.00494 wrong at the new corner 0.497 | -1: -3.10879 next +0.01345 wrong at the new corner 0.028
+T0 0.010 strength 0.30 | +1: -3.13479 next +0.00490 wrong at the new corner 0.493 | -1: -3.15171 next +0.02019 wrong at the new corner 0.013
+T0 0.010 strength 0.35 | +1: -3.17778 next +0.00483 wrong at the new corner 0.487 | -1: -3.20213 next +0.02801 wrong at the new corner 0.007
+T0 0.010 strength 0.40 | +1: -3.22707 next +0.00473 wrong at the new corner 0.478 | -1: -3.25986 next +0.03681 wrong at the new corner 0.004
+T0 0.010 strength 0.50 | +1: -3.34405 next +0.00443 wrong at the new corner 0.449 | -1: -3.39637 next +0.05707 wrong at the new corner 0.002
+T0 0.010 strength 0.60 | +1: -3.48461 next +0.00398 wrong at the new corner 0.400 | -1: -3.55945 next +0.08049 wrong at the new corner 0.001
+T0 0.010 strength 0.70 | +1: -3.64752 next +0.00340 wrong at the new corner 0.331 | -1: -3.74715 next +0.10656 wrong at the new corner 0.001
+T0 0.010 strength 0.85 | +1: -3.93099 next +0.00243 wrong at the new corner 0.206 | -1: -4.07050 next +0.14951 wrong at the new corner 0.000
+T0 0.010 strength 1.00 | +1: -4.25854 next +0.00176 wrong at the new corner 0.035 | -1: -4.43800 next +0.19553 wrong at the new corner 0.000
+T0 0.010 smallest gap within a half: 0.00176 0.00377, over T0: 0.176 0.377

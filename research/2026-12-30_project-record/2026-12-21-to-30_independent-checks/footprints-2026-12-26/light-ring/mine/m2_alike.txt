@@ -1,0 +1,7 @@
+alike flywheel 1.035 | bare 10.587 (level at other mu 0.039) | mu/hop 0.483 and 0.725 | <L2> 4.59 and 4.29 | RINGS -27.85 and -27.65 | DARK -24.84 | LEAD 3.01 and 2.82
+alike m 0.0 | bare 10.556 (level at other mu 0.154) | mu/hop 0.436 and 0.684 | <L2> 4.84 and 4.47 | RINGS -20.28 and -20.05 | DARK -19.37 | LEAD 0.91 and 0.68
+alike m 0.5 | bare 10.657 (level at other mu 0.078) | mu/hop 0.425 and 0.679 | <L2> 4.84 and 4.45 | RINGS -21.96 and -21.75 | DARK -20.34 | LEAD 1.62 and 1.41
+alike m 1.0 | bare 10.731 (level at other mu 0.036) | mu/hop 0.419 and 0.665 | <L2> 4.86 and 4.49 | RINGS -23.44 and -23.24 | DARK -21.26 | LEAD 2.18 and 1.98
+alike m 2.0 | bare 10.844 (level at other mu 0.019) | mu/hop 0.395 and 0.614 | <L2> 4.99 and 4.65 | RINGS -25.77 and -25.61 | DARK -22.78 | LEAD 2.99 and 2.83
+alike m 4.0 | bare 11.032 (level at other mu 0.020) | mu/hop 0.332 and 0.492 | <L2> 5.32 and 5.06 | RINGS -28.65 and -28.56 | DARK -24.66 | LEAD 3.98 and 3.89
+alike m 8.0 | bare 11.290 (level at other mu 0.013) | mu/hop 0.239 and 0.321 | <L2> 5.88 and 5.74 | RINGS -31.32 and -31.29 | DARK -26.32 | LEAD 5.00 and 4.98

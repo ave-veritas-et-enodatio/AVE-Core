@@ -1,0 +1,10 @@
+measured level: 2.518e-47 GeV^4
+begun at  100.0 GeV, g = 106.75: 1.01e+05 times the measured level
+begun at  100.0 GeV, g = 100.00: 9.45e+04 times the measured level
+begun at   30.0 GeV, g =  86.25: 17.8 times the measured level
+begun at   20.0 GeV, g =  86.25: 1.04 times the measured level
+begun at   19.5 GeV, g = 106.75: 1.08 times the measured level
+fits for g =  86.25 if it began at 19.9 GeV
+fits for g = 100.00 if it began at 19.5 GeV
+fits for g = 106.75 if it began at 19.3 GeV
+five times hotter: 78125 times more

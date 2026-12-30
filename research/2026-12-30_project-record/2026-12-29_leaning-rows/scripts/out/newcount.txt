@@ -1,0 +1,3 @@
+shells W=24: level found 0.3701 at 0.0000 ; loop there: |det(1-T)| = 1.1e-13
+shells W=50: level found 0.3203 at 0.0000 ; loop there: |det(1-T)| = 5.0e-13
+shells W=100: level found 0.2364 at 0.2944 ; loop there: |det(1-T)| = 2.2e-12

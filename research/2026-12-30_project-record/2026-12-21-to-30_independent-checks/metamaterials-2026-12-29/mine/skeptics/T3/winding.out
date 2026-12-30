@@ -1,0 +1,9 @@
+m=-2.0: at beat nought [1] net +1 ; at half the beat [1, 1, -1, 1, -1, -1, 1] net +1
+m=+2.0: at beat nought [1, -1, -1, 1, -1, 1, 1] net +1 ; at half the beat [1] net +1
+m=+0.5: at beat nought [1, -1, -1, -1] net -2 ; at half the beat [-1, -1, -1, 1] net -2
+m=-0.5: at beat nought [1, -1, -1, -1] net -2 ; at half the beat [-1, -1, -1, 1] net -2
+work's rule m=-2: winding (1+0j) ; with an overall phase exp(i sin k1): (1+0j)
+pump of 3 random kicks, 2 levels a place: winding (-0+0j), levels go all round the pump's beat: True
+pump of 3 random kicks, 3 levels a place: winding (-0+0j), levels go all round the pump's beat: True
+pump of 3 random kicks, 4 levels a place: winding (-0-0j), levels go all round the pump's beat: True
+four levels, diag(u, u^-1): whole (-0+0j), low part (1+0j), high part (-1-0j)

@@ -1,0 +1,14 @@
+beat length = 4 pi E / dm2 : at 1 GeV 988 km (fast pair), 33564 km (slow pair); at 4 MeV 3.95 km and 134 km
+energy kept (sum over exits) check: 1.000000000000
+Daya Bay far hall 1.58 km : kept 0.930
+JUNO 52.5 km              : kept 0.317
+KamLAND 180 km            : kept 0.596
+T2K 295 km, 0.6 GeV       : mu kept 0.009, mu to e 0.052
+NOvA 810 km, 2 GeV        : mu kept 0.102, mu to e 0.048
+air showers through the Earth, 1 to 10 GeV: mu kept (up, 12000 km) 0.40, (down, 20 km) 1.00
+sun: electron line loaded by matter. Kept at the Earth:
+   pp    0.27 MeV : 0.546   (without the load 0.552)
+   7Be   0.86 MeV : 0.526   (without the load 0.552)
+   pep   1.44 MeV : 0.511   (without the load 0.552)
+   8B   10.00 MeV : 0.318   (without the load 0.552)
+   energy at which the load just cancels the detuning at the center: 2.0 MeV

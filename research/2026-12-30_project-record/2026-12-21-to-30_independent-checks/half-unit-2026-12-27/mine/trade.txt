@@ -1,0 +1,2 @@
+scalar part = -1+6g^2-4g^3 for all 24 choices and both hands
+-(2*G - 1)*(2*G**2 - 2*G - 1) [75.5224878140701]

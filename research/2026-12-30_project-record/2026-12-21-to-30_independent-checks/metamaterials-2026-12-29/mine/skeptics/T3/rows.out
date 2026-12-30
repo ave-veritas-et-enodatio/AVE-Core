@@ -1,0 +1,50 @@
+check K=2 b=.5 order 2 pace: chain 0.1402 a^2, full matrix at a=0.10 gives 0.1381 a^2
+check K=2 b=.5 order 2 pace: chain 0.1402 a^2, full matrix at a=0.05 gives 0.1397 a^2
+check K=2 b=.5 order 2 ohms: chain 0.0948 a^2, full matrix at a=0.10 gives 0.0918 a^2
+check K=2 b=.5 order 2 ohms: chain 0.0948 a^2, full matrix at a=0.05 gives 0.0939 a^2
+swing for the turning Earth's lean, b=1/2: 4.65e-08
+
+b=0.50: first order m at which pairs are allowed, their rate, and digits over (+) or under (-) the Earth's own heat
+  pattern  2.50 parts long, pump beat 1.257 c/s: order  2, rate pace 4.4e-02 a^m, ohms 1.6e-01 a^m, log10(light made/Earth's heat) +113, +114
+  pattern  3.14 parts long, pump beat 1.000 c/s: order  2, rate pace 2.9e-02 a^m, ohms 6.6e-02 a^m, log10(light made/Earth's heat) +112, +113
+  pattern  4.00 parts long, pump beat 0.785 c/s: order  3, rate pace 1.2e-02 a^m, ohms 5.9e-02 a^m, log10(light made/Earth's heat) +97, +99
+  pattern  5.00 parts long, pump beat 0.628 c/s: order  4, rate pace 4.8e-03 a^m, ohms 2.9e-02 a^m, log10(light made/Earth's heat) +82, +83
+  pattern  6.00 parts long, pump beat 0.524 c/s: order  4, rate pace 4.8e-04 a^m, ohms 1.8e-02 a^m, log10(light made/Earth's heat) +80, +83
+  pattern  8.00 parts long, pump beat 0.393 c/s: order  5, rate pace 3.6e-03 a^m, ohms 4.0e-03 a^m, log10(light made/Earth's heat) +67, +67
+  pattern 10.00 parts long, pump beat 0.314 c/s: order  7, rate pace 5.4e-05 a^m, ohms 1.8e-03 a^m, log10(light made/Earth's heat) +34, +37
+  pattern 12.00 parts long, pump beat 0.262 c/s: order  8, rate pace 5.7e-06 a^m, ohms 6.8e-04 a^m, log10(light made/Earth's heat) +17, +21
+  pattern 14.00 parts long, pump beat 0.224 c/s: order  9, rate pace 5.2e-06 a^m, ohms 2.4e-04 a^m, log10(light made/Earth's heat) +2, +6
+  pattern 16.00 parts long, pump beat 0.196 c/s: order 10, rate pace 1.3e-05 a^m, ohms 8.3e-05 a^m, log10(light made/Earth's heat) -12, -10
+  pattern 18.00 parts long, pump beat 0.175 c/s: order 11, rate pace 2.0e-03 a^m, ohms 2.5e-05 a^m, log10(light made/Earth's heat) -22, -26
+  pattern 20.00 parts long, pump beat 0.157 c/s: order 13, rate pace 6.0e-09 a^m, ohms 1.2e-05 a^m, log10(light made/Earth's heat) -62, -56
+  pattern 24.00 parts long, pump beat 0.131 c/s: order 15, rate pace 4.2e-06 a^m, ohms 2.0e-06 a^m, log10(light made/Earth's heat) -86, -87
+
+b=0.20: first order m at which pairs are allowed, their rate, and digits over (+) or under (-) the Earth's own heat
+  pattern  2.50 parts long, pump beat 0.503 c/s: order  3, rate pace 2.3e-02 a^m, ohms 9.3e-02 a^m, log10(light made/Earth's heat) +99, +100
+  pattern  3.14 parts long, pump beat 0.400 c/s: order  3, rate pace 2.1e-02 a^m, ohms 5.4e-02 a^m, log10(light made/Earth's heat) +98, +99
+  pattern  4.00 parts long, pump beat 0.314 c/s: order  4, rate pace 1.2e-02 a^m, ohms 3.1e-02 a^m, log10(light made/Earth's heat) +84, +85
+  pattern  5.00 parts long, pump beat 0.251 c/s: order  5, rate pace 5.1e-03 a^m, ohms 1.7e-02 a^m, log10(light made/Earth's heat) +69, +70
+  pattern  6.00 parts long, pump beat 0.209 c/s: order  5, rate pace 9.1e-05 a^m, ohms 4.8e-03 a^m, log10(light made/Earth's heat) +65, +69
+  pattern  8.00 parts long, pump beat 0.157 c/s: order  7, rate pace 2.6e-04 a^m, ohms 1.6e-03 a^m, log10(light made/Earth's heat) +38, +39
+  pattern 10.00 parts long, pump beat 0.126 c/s: order  9, rate pace 6.3e-05 a^m, ohms 4.4e-04 a^m, log10(light made/Earth's heat) +8, +10
+  pattern 12.00 parts long, pump beat 0.105 c/s: order 10, rate pace 1.1e-06 a^m, ohms 1.0e-04 a^m, log10(light made/Earth's heat) -9, -6
+  pattern 14.00 parts long, pump beat 0.090 c/s: order 12, rate pace 1.9e-06 a^m, ohms 3.1e-05 a^m, log10(light made/Earth's heat) -37, -35
+  pattern 16.00 parts long, pump beat 0.079 c/s: order 14, rate pace 4.7e-07 a^m, ohms 8.8e-06 a^m, log10(light made/Earth's heat) -67, -64
+  pattern 18.00 parts long, pump beat 0.070 c/s: order 15, rate pace 1.4e-08 a^m, ohms 2.5e-06 a^m, log10(light made/Earth's heat) -84, -80
+  pattern 20.00 parts long, pump beat 0.063 c/s: order 17, rate pace 1.7e-08 a^m, ohms 7.3e-07 a^m, log10(light made/Earth's heat) -112, -109
+  pattern 24.00 parts long, pump beat 0.052 c/s: order 20, rate pace 1.7e-10 a^m, ohms 6.4e-08 a^m, log10(light made/Earth's heat) -159, -154
+
+b=0.05: first order m at which pairs are allowed, their rate, and digits over (+) or under (-) the Earth's own heat
+  pattern  2.50 parts long, pump beat 0.126 c/s: order  5, rate pace 2.5e-03 a^m, ohms 7.4e-03 a^m, log10(light made/Earth's heat) +70, +71
+  pattern  3.14 parts long, pump beat 0.100 c/s: order  3, rate pace 7.8e-04 a^m, ohms 8.8e-03 a^m, log10(light made/Earth's heat) +96, +98
+  pattern  4.00 parts long, pump beat 0.079 c/s: order  4, rate pace 2.7e-03 a^m, ohms 7.6e-03 a^m, log10(light made/Earth's heat) +83, +84
+  pattern  5.00 parts long, pump beat 0.063 c/s: order  5, rate pace 1.3e-03 a^m, ohms 3.8e-03 a^m, log10(light made/Earth's heat) +69, +70
+  pattern  6.00 parts long, pump beat 0.052 c/s: order  6, rate pace 6.7e-04 a^m, ohms 1.9e-03 a^m, log10(light made/Earth's heat) +55, +56
+  pattern  8.00 parts long, pump beat 0.039 c/s: order  8, rate pace 1.6e-04 a^m, ohms 4.9e-04 a^m, log10(light made/Earth's heat) +27, +27
+  pattern 10.00 parts long, pump beat 0.031 c/s: order 10, rate pace 4.0e-05 a^m, ohms 1.2e-04 a^m, log10(light made/Earth's heat) -2, -1
+  pattern 12.00 parts long, pump beat 0.026 c/s: order 12, rate pace 9.5e-06 a^m, ohms 3.2e-05 a^m, log10(light made/Earth's heat) -30, -29
+  pattern 14.00 parts long, pump beat 0.022 c/s: order 14, rate pace 2.3e-06 a^m, ohms 8.2e-06 a^m, log10(light made/Earth's heat) -58, -57
+  pattern 16.00 parts long, pump beat 0.020 c/s: order 16, rate pace 5.3e-07 a^m, ohms 2.1e-06 a^m, log10(light made/Earth's heat) -87, -86
+  pattern 18.00 parts long, pump beat 0.017 c/s: order 18, rate pace 1.2e-07 a^m, ohms 5.7e-07 a^m, log10(light made/Earth's heat) -115, -114
+  pattern 20.00 parts long, pump beat 0.016 c/s: order 20, rate pace 2.6e-08 a^m, ohms 1.5e-07 a^m, log10(light made/Earth's heat) -144, -142
+  pattern 24.00 parts long, pump beat 0.013 c/s: order 23, rate pace 6.2e-10 a^m, ohms 5.5e-09 a^m, log10(light made/Earth's heat) -187, -186

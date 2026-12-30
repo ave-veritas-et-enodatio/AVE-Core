@@ -1,0 +1,92 @@
+line	kind	mark	reason	source
+1	smooth	in	No resistance is put in	datasheet, the spec
+1	ours	hand	Lasting voxels lose nothing. But as space grows new ones come in, and nobody pays for their 3.7 million J of light's noise	test 17, checked
+1	rows	hand	Rows that stay lose nothing. But as space grows new rows would have to come in, and that's the same open bill	Claude's reading
+1	flashes	hand	Flashes that are really there jolt whatever crosses them, so energy comes from nowhere (by hand). How hard isn't fixed. Measured on one electron in a trap: 4.0e-9 eV a second at most, 6.4e-28 J (by hand, from how rarely one jumped). In the simplest picture of old neutrinos: a neutrino's weight since the beginning at most	electron-on-flashes/result.md; arXiv 2208.06519, 0709.0539
+1	readings	open	Whether waves get from cell to cell at all is shown in a simplified version only, and in one version matter loses a little energy to the grain of space. Filled 2026-12-28 11:40 UTC, checked 12:31 UTC (the two blind readers: open, open)	arXiv 2112.03992, 1711.05183; pages-for-each-kind/result.md
+1	links	in	The best-worked case is an ordinary quantum system at its edge, and that loses nothing	textbook
+1	strings	in	Built in	textbook
+2	smooth	in	One number, 1/137	datasheet, the spec
+2	ours	in	On paper, with two rules: one pace runs all of a voxel, and walls stand square or pull alike wherever they look	test 17, checked
+2	rows	in	Light's two waves, at one pace for long waves. Short ones fall behind, by up to 36 percent along a row (the check's sum)	arXiv cond-mat/0305401 (the two polarizations as the check read them); arXiv 2011.10658 for light with electrons, ground states only
+2	flashes	open	A plain wave from far off keeps its beat on paper. Light itself has only been written down	arXiv 1009.3058, 0807.2066
+2	readings	open	In some versions light's pace hangs on its color. Measurements leave little room for that where it grows with the color, and much where it grows with the square	arXiv 2501.09370; 2402.06009 (read by the check)
+2	links	in	Forces like light live inside the best-worked case	arXiv 1810.05337
+2	strings	in	Light is one of a string's notes	textbook
+3	smooth	in	Exact, because the law is built that way	datasheet, the spec
+3	ours	hand	Parts that last always have a state of rest, because they can be counted. So it has to be hidden: by size, or by a number	count worked by hand (first-pass.md), checked 2026-12-28; close in print: arXiv 1504.06070, gr-qc/0605006 for random points; test 10
+3	rows	hand	The same, and the rows point somewhere, too. Cubes that stand still have to be finer than some 3.7e-31 m (test 11), and 0.1 to 0.9 Planck lengths if the hardest cosmic ray was iron. Rows with 24 equal grips get by with 5.4e-30 m, but no rule tried lets an electron live on them. Equal top speeds are set by hand, or for slow plain waves by a voxel that holds on to its last beat as to a neighbor. For an electron that works on cubes only	framings 65 and 71 (checked); test 11 (not checked); arXiv 1210.1847, gr-qc/0403053
+3	flashes	itself	Flashes thrown at random show no state of rest. With walls between them that only holds inside a sum over all the ways they could fall	gr-qc/0605006, framing 58
+3	readings	open	On paper everybody reads the same steps at any speed. That's disputed: a sum over nets doesn't get rid of a state of rest if each net fits large things badly for some observers. For light it isn't settled, either	gr-qc/0205108; gr-qc/0604040 (an argument, no proof); arXiv 2501.09370
+3	links	in	In the best-worked case somebody picks an edge that has the symmetry, and space takes it over. The version with electron-like waves picks a direction in time at every point	textbook; arXiv 2111.05556
+3	strings	in	Built in	textbook
+4	smooth	in	A full turn of the phase is no turn	datasheet, the spec
+4	ours	in	The same rule	datasheet, the spec
+4	rows	in	The same rule	arXiv 2011.10658
+4	flashes	open	Nobody has shown it. There's no force on an electron there yet	arXiv 2306.04800
+4	readings	in	Once light's field is kept as loops, charge comes in whole steps. That follows from the same rule as elsewhere, that a full turn of the phase is no turn. How big a step is stays free	arXiv hep-th/9703177
+4	links	itself	In the best-worked case charge has to come in whole steps, and every whole charge has to exist	arXiv 1810.05337
+4	strings	in	Put in by picking a version without loose parts of a charge. Many versions have them, and then they have to be heavy. In the quadrillion below none is light, as far as the check could see	arXiv 0910.3697 (abstract); 1903.00009
+5	smooth	in	The half unit is put in, and never two alike follows	datasheet, the spec
+5	ours	in	On paper, with six rules and one number	datasheet, the spec
+5	rows	in	Put on the net, or out of plain switches that follow Levin and Wen's rule	arXiv cond-mat/0407140
+5	flashes	open	Not at a single flash (by hand): a fixed number of switches for half a unit of turning asks for a state of rest, and a random throw has none to give. On the steps from flash to flash nobody has tried. Ideas in print are unfinished, one has chances under zero	electron-on-flashes/result.md; arXiv gr-qc/0605006, 2306.04800, 1305.0443
+5	readings	in	An electron is the loose end of a line in the net, and it takes a simple rule	arXiv gr-qc/9401011, 1012.4719
+5	links	in	Put in. In one version electron-like waves are what the links are made of	arXiv 1409.2568
+5	strings	in	Half units of turning come with the kind of string that's used	textbook
+6	smooth	hand	For charge yes. For gravity one number is trimmed by hand	datasheet, the spec
+6	ours	hand	The same. A foam doesn't do it by itself	test 17, checked
+6	rows	open	For charge yes. Gravity isn't there yet	
+6	flashes	hand	The leftover has about the right size by itself, but it wobbles, and its middle is put at zero	arXiv 0710.1675, 2307.13743
+6	readings	hand	One number, set so that it fits what's seen	arXiv 2101.07527
+6	links	fails	The best-worked version has the wrong sign: its empty space pulls together. Only toys have our sign so far, and five ways around are open (step 10, checked 2026-12-29 01:34 UTC)	Physics 15, 107; PRL essay 2025; links-up-close/result.md
+6	strings	open	Whether our sign is possible at all is disputed	arXiv 1808.09440, 2212.06086
+7	smooth	in	One number	datasheet, the spec
+7	ours	hand	The same number, trimmed to 19 digits. A stack of stages would do without the trim, but this design has none, and nobody knows what would build it (step 14, checked 2026-12-29 20:01 UTC)	datasheet, the spec
+7	rows	in	With a stack of some 60 to 90 stages behind each place, and one share for the electron's weight, an electron stays light without a trim. With light's force and color only, and no reason known for the stages. Each further weight is one more setting. Without the stack a lone electron's weight has to be trimmed to 19 digits, because no plain rule on a net can hold just one light (2508.19329). Changed from by hand 2026-12-29 20:08 UTC (step 14, checked 20:01 UTC, three blind readers: put in, put in, put in)	metamaterials/result.md (in the folder of that thread); independent-audit/metamaterials-2026-12-29/CHECK.md; arXiv 2508.19329; the stack as computers use it: hep-lat 0705.2340 (not opened here)
+7	flashes	open	A wave without spin has weight: on the average exact in two directions, in four only when flashes lie dense against the wave. An electron doesn't yet	arXiv 2306.04800, 1010.5514, 2307.08864
+7	readings	hand	A weight can be written in. That an electron then moves as it should isn't shown. Filled 2026-12-28 11:40 UTC as open, by hand since the check at 12:31 UTC, because line 13 has the same reason and that mark (two of three blind readers: by hand)	arXiv gr-qc/9705019 (abstract); pages-for-each-kind/result.md
+7	links	in	Put in	textbook
+7	strings	open	Nobody has got the measured weights out. In single versions the couplings behind them can be computed by now	arXiv 2402.01615
+8	smooth	itself	Calculated from lines 2, 4 and 7. The magnet agrees to about 1 part in a trillion	datasheet, the spec; arXiv 2209.13084
+8	ours	hand	The first step comes out	datasheet, the spec
+8	rows	itself	The electron's magnet has been calculated on a grid, within some 15 percent at each of the first three steps. Hydrogen hasn't been looked up	arXiv 2103.10106
+8	flashes	open	Can't be asked yet, because there's no force on an electron there	electron-on-flashes/result.md
+8	readings	open	Hangs on lines 2 and 7, and we found nobody who has it. Filled 2026-12-28 11:40 UTC, checked 12:31 UTC (the two blind readers: open, open)	pages-for-each-kind/result.md
+8	links	open	An atom inside matches the edge's books for a whole class of edges, but the pull is put in from inside, and no edge holds our electron. Filled 2026-12-28 11:40 UTC, checked 12:31 UTC (the two blind readers: open, by hand)	arXiv 2207.00606; pages-for-each-kind/result.md
+8	strings	hand	For long waves a string is an ordinary particle, so this follows once lines 2 and 7 are right. No version has both. Filled 2026-12-28 11:40 UTC, checked 12:31 UTC (the two blind readers: by hand, by hand)	arXiv 2612.12480; pages-for-each-kind/result.md
+9	smooth	in	Einstein's law, put in	datasheet, the spec
+9	ours	hand	On paper, with rules put in and the pace of its waves set by hand. The whole law has to be put in: out of lasting parts with readings of their own and one shared clock it can't come exactly (Marolf)	datasheet, the spec; arXiv 1409.2509
+9	rows	open	Waves of the right kind may turn up in one model, and its authors say that needs confirming. All of Einstein's law can't come out of such parts exactly (Marolf). With links that carry alike both ways gravity is out, because the Earth's turning turns a gyroscope. With links that lean it's open with three bills (step 11, old-work/result.md, checked 2026-12-29 07:30 UTC)	arXiv 0907.1203, 1409.2509, 1105.3456, 1209.4503
+9	flashes	open	The law is there as an average, if the flashes already look like space. That they do so by themselves is shown in part	arXiv 2405.14059
+9	readings	hand	Built from gravity's law. Whether it comes back for long waves is shown for weak fields in one model	arXiv 1812.02110
+9	links	itself	Einstein's law follows from how linked the parts are, for small ripples and to second order for one class of edges, in an empty space that pulls together. For our kind of empty space only where space and a balance are put in (step 10). A close call between by itself and put in	arXiv 1312.7856, 1705.03026, 1505.04753; links-up-close/result.md
+9	strings	itself	A wave just like gravity's is among a string's notes. Nobody put it in	arXiv 0708.1917
+10	smooth	in	The whole has one state. That's put in	datasheet, the spec
+10	ours	in	The same. It's Grant's working assumption	framing 10
+10	rows	in	The same	
+10	flashes	open	The rule for chances with links isn't found yet	arXiv 1903.11544
+10	readings	in	Built in	
+10	links	in	This kind starts from there, so it's told, as on strings and readings ("built in"). Changed from by itself 2026-12-30 13:47 UTC, with step 15: what a kind is told by name can't come out of it by itself. One yardstick for all kinds, no new result. It was marked as a close call before, and one blind reader of the razor said the same	arXiv 1005.3035; local-bulk/result.md
+10	strings	in	Built in	textbook
+11	smooth	in	Three numbers	datasheet, the spec
+11	ours	fails	An unseen twin is left over. The design as it stands is judged here. For nets without neat rows there is one recipe, for light's sort of force only, with one step a conjecture, and nobody has let its parts swap neighbors	scorecard; ../left-halves/result.md; arXiv 2601.04304
+11	rows	open	On a plain net each left half brings a right one, on rows too. Ahead of the other kinds with parts: a recipe with a running clock for color, the weak force and hypercharge, without the Higgs, so the 174 GeV are missing. Proven is that the unwanted twins stay heavy, at a force of 10^-424 and a reach of 8 x 10^44 steps. The practical version is an estimate. With time as a row, too, one construction is proven for all cases without net magnetic flux	Nielsen-Ninomiya; arXiv 2612.33953, 2503.07708, 0709.3658; ../left-halves/result.md
+11	flashes	open	Nobody has shown it, no force on an electron there at all	
+11	readings	open	One sum finds the twin again, another sees it fade, with no light in it. On nets at random the twin fades for a lone electron and comes back once light is on (flat, by computer)	arXiv 1507.01232, 2205.12208, hep-lat/9307011
+11	links	open	One group gets a force on left halves only, with eight kinds of three families each put in, and only for plain fields. Its smallest size picks a direction in time at every point, so it hasn't got line 3. Since July 2026 it claims forces of the weak force's sort in full quantum form, without left halves	arXiv 1409.2568, 2607.08488, 2111.05556
+11	strings	in	At least a quadrillion versions have the right one-sided particles. The 174 GeV hasn't been shown	arXiv 1903.00009
+12	smooth	in	One number. The law allows a second one, an angle, and that's measured close to nought	datasheet, the spec
+12	ours	hand	The thirds and two of the eight waves come out at a seam. The rest is put in	framing 32, checked
+12	rows	in	Computers run it. The neutron's lead over the proton comes out, with color and light	arXiv 1406.4088
+12	flashes	open	Only written down	arXiv 0807.2066
+12	readings	open	On paper such forces can follow from the electrons on the net	arXiv 1012.4719
+12	links	open	In one version, with the families put in	arXiv 1409.2568
+12	strings	in	In the same versions	arXiv 1903.00009 (Scientific American)
+13	smooth	in	19 numbers	datasheet, the spec
+13	ours	hand	Copies can be put in, one more set of switches at each corner for each kind of particle. That they run with their weights isn't shown, and nothing in our picture asks for them (the scorecard says missing). Neutrinos with left halves only fall under line 11. Same yardstick as readings and strings, not a new result. Changed from open 2026-12-29 18:00 UTC, agreed by the check of the razor table (17:59 UTC)	scorecard, framing 31; razor/result.md
+13	rows	in	Copies are put in, up to about 16 light kinds of quark. Neutrinos with left halves only fall under line 11	textbook
+13	flashes	open	Nobody has shown it	
+13	readings	hand	Copies can be written in. That they run with their weights isn't shown. Same yardstick as strings, whose weights are open, too. Filled 2026-12-28 11:40 UTC, checked 12:31 UTC, against the first two blind readers (put in, put in, each a coin toss) and with a third one who fixed a rule first (by hand, 60 percent sure)	arXiv gr-qc/9705019 (abstract); pages-for-each-kind/result.md
+13	links	open	No version has them beside lines 9 and 10, so the line stays open. In the version with left halves three families go in as a number that is needed, and nobody has the weights	arXiv 1409.2568
+13	strings	hand	Three families by picking a flux and a shape for the rolled-up directions. The weights are open, and the line asks for them, too	arXiv 1903.00009

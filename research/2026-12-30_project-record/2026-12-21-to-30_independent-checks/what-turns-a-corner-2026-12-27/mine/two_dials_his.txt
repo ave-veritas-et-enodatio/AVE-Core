@@ -1,0 +1,4 @@
+box one dial -1.57188 two dials, signs free -1.81178 share of ports turned over 0.00
+five one dial -1.34071 two dials, signs free -1.36228 share of ports turned over 0.00
+eight one dial -1.33223 two dials, signs free -1.33623 share of ports turned over 0.00
+diamond2 one dial -1.30243 two dials, signs free -1.29989 share of ports turned over 0.00

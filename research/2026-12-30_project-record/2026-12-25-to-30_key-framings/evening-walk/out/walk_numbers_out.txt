@@ -1,0 +1,20 @@
+beat 903.293363302732 J  electron length 3.8615926778787043e-13 m
+--- weight as a reflection a voxel 9.063617765928283e-17
+--- strong/weak: plain row, c=2td/hbar, mc2=t1-t2:  (t1-t2)/t = 1.8127235531856566e-16 ; each off the mean by 9.063617765928283e-17
+    repeat 2d = 7e-29  wave 4d = 1.4e-28  stop band keV 1021.9978998240407
+--- critical energy density 7.668836333951351e-10  dark energy 5.253152888756676e-10 J/m3
+    size ratio since the oldest light 1091.0  G ~ d^2 change 1190281.0
+    doubling: today's rate 10.055769224729508  next doubling 11.15677340620086  dark energy alone 12.149824708177523 Gyr
+    z 5.7 matter/dark 138.30707299270074  size 6.7  pull 44.89  count 300.76300000000003  age Gyr 0.992451119660722
+    z 6.5 matter/dark 194.00091240875912  size 7.5  pull 56.25  count 421.875  age Gyr 0.8382604903402918
+    z 7 matter/dark 235.44525547445255  size 8  pull 64  count 512  age Gyr 0.7610292701022178
+    z 7.9 matter/dark 324.1828248175183  size 8.9  pull 79.21000000000001  count 704.969  age Gyr 0.6486870904606646
+    G ~ 1/count: dG/G per yr 2.067908973652656e-10
+    2GM/(c2R) at c/H0: 0.9999999999999998  at c*age: 0.9043734020986476  age 13.796334878395205  matter alone 0.315
+--- star, 500 G: longest-lived bound 3774.036889640947 years at the Eddington limit; Chandrasekhar mass down by 11180.339887498949
+--- whirl: v/c at the rim 2.425511553009214e-09  energy share 1.176621258756234e-18
+--- 19,000 J a voxel: 4.431486880466474e+89 J/m3, times what space holds 8.435861232882039e+98  collapse in 5.983202164940513e-32 s
+--- weak reach 2.455262356610091e-18 m ; neutron decay keV 782.329999999969
+--- 158 vs 105: one side 0.0006499059775562553  both sides 0.0012998119551125107
+--- push to c/2 keV 79.05197511179762
+--- moon ranging ~1e-13/yr is smaller than 3H0 by 2067.9089736526557

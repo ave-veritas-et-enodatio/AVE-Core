@@ -1,0 +1,44 @@
+   13.2 s  graded
+  129.8 s  combined, tested
+build d61648f9f646 in 129.8 s; 18 tests failed [('Neat rows with depth', 'T5'), ('Our voxels', 'T5'), ('An uneven foam that stands still', 'T5'), ('A fixed number of parts that stretch', 'T5'), ('Leaning rows', 'T5'), ('Pumped rows', 'T5'), ('Powered rows', 'T5'), ('Negative or resonant rows', 'T5'), ('Nonlinear rows', 'T5'), ('Hyperbolic rows', 'T5')]
+  moved: Smooth space color c f
+  moved: Smooth space f_proton from color, charm, bottom from alpha, weak, charm, bottom
+  moved: Links laid on a space that's there color c f
+  moved: Links laid on a space that's there f_proton from color, charm, bottom from alpha, weak, charm, bottom
+  moved: Neat rows with depth bottom c f
+  moved: Neat rows with depth f_proton from color, charm, bottom from alpha, me, weak, color, mu, tau, charm
+  moved: Neat rows with depth T5 pass fail
+  moved: Our voxels color c f
+  moved: Our voxels f_proton from color, charm, bottom from alpha, weak, charm, bottom
+  moved: Our voxels T5 pass fail
+  moved: An uneven foam that stands still color c f
+  moved: An uneven foam that stands still f_proton from color, charm, bottom from alpha, weak, charm, bottom
+  moved: An uneven foam that stands still T5 pass fail
+  moved: A fixed number of parts that stretch bottom c f
+  moved: A fixed number of parts that stretch f_proton from color, charm, bottom from alpha, me, weak, color, mu, tau, charm
+  moved: A fixed number of parts that stretch T5 pass fail
+  moved: Leaning rows bottom c f
+  moved: Leaning rows f_proton from color, charm, bottom from alpha, me, weak, color, mu, tau, charm
+  moved: Leaning rows T5 pass fail
+  moved: Pumped rows bottom c f
+  moved: Pumped rows f_proton from color, charm, bottom from alpha, me, weak, color, mu, tau, charm
+  moved: Pumped rows T5 pass fail
+  moved: Powered rows bottom c f
+  moved: Powered rows f_proton from color, charm, bottom from alpha, me, weak, color, mu, tau, charm
+  moved: Powered rows T5 pass fail
+  moved: Negative or resonant rows bottom c f
+  moved: Negative or resonant rows f_proton from color, charm, bottom from alpha, me, weak, color, mu, tau, charm
+  moved: Negative or resonant rows T5 pass fail
+  moved: Nonlinear rows bottom c f
+  moved: Nonlinear rows f_proton from color, charm, bottom from alpha, me, weak, color, mu, tau, charm
+  moved: Nonlinear rows T5 pass fail
+  moved: Hyperbolic rows bottom c f
+  moved: Hyperbolic rows f_proton from color, charm, bottom from alpha, me, weak, color, mu, tau, charm
+  moved: Hyperbolic rows T5 pass fail
+  moved: Handed rows bottom c f
+  moved: Handed rows f_proton from color, charm, bottom from alpha, me, weak, color, mu, tau, charm
+  moved: Handed rows T5 pass fail
+  moved: Rows with long links bottom c f
+  moved: Rows with long links f_proton from color, charm, bottom from alpha, me, weak, color, mu, tau, charm
+  moved: Rows with long links T5 pass fail
+  THE PAGE SAYS SOMETHING THIS BUILD DOES NOT BEAR OUT: No set of the 26 gives another one of them

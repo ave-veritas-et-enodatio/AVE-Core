@@ -1,0 +1,19 @@
+ON THE BENCH AS IT IS
+  each part, links added up (Foster: 1)       {'cubes': np.float64(1.0), "Kelvin's foam": np.float64(1.0), 'random foam': np.float64(1.0), 'evened foam': np.float64(1.0)}
+  voltage on a held unit x eps x width        {'cubes': 0.252731, "Kelvin's foam": 0.284298, 'random foam': 0.250945, 'evened foam': 0.272325}  cubes should be 0.252731009859 off by -1.1e-07
+  walls for each voxel, Kelvin's should be 5.31473970: {"Kelvin's foam": np.float64(5.3147397), 'random foam': np.float64(5.78426523), 'evened foam': np.float64(5.52197866)}
+  Kelvin's counts {'walls': 14.0, 'seams': 12.0, 'corners': 6.0}  corners round a wall 5.1429
+  light's noise on cubes, should be 2.387602: grid of 6 2.387959, grid of 24 2.387603
+  Kelvin's foam  own ball in own room at most 0.6802 (never over 0.7547); equal balls 0.6802 (never over 0.7405); rooms add up to 1.000000000 of the box
+  random foam    own ball in own room at most 0.3775 (never over 0.7547); equal balls 0.0003 (never over 0.7405); rooms add up to 1.000000000 of the box
+  evened foam    own ball in own room at most 0.5447 (never over 0.7547); equal balls 0.2249 (never over 0.7405); rooms add up to 1.000000000 of the box
+BROKEN ON PURPOSE: does the test see it?
+                                           links add to 1   held unit     walls 5.3147   push (bench's own T9: strength 1, power 2)
+  nothing                                  1.000000000    +0.00e+00    +1.7e-14      0.9997, 2.0001
+  one capacitor doubled                    1.000000000    +5.03e-04    +1.7e-14      0.9997, 2.0001
+  a wall missing                           1.000000000    -5.38e-04    -4.7e-03      0.9996, 2.0001
+  all capacitors 1 percent up              1.000000000    -7.77e-16    +1.7e-14      0.9997, 2.0001
+  capacitor as area, not area over gap     1.000000000    +3.81e-03    +1.7e-14      0.9997, 2.0001
+  a link wired to the wrong part           1.000000000    +2.12e-04    +1.7e-14      1.0000, 1.9988
+  all walls 1 percent larger               1.000000000    +0.00e+00    +1.0e-02      0.9997, 2.0001
+  Kelvin's foam, voltage on a held unit x eps x width = 0.284298 (a second program, counter_case.py part E, gives 0.28429792)

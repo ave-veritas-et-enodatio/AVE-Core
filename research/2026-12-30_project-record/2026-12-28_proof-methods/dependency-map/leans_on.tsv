@@ -1,0 +1,199 @@
+id	kind	needs_voxels	name	leans_on	said_by	note
+.3011	in	Yes	One potential all through a voxel			
+.3099	in	No	Only the whole has a state. States add up like waves, and the odds go by the square			The row on links needs the whole line for its 85 in 100
+.60474	in	Yes	The two halves are kept apart at every voxel			
+.60628	out	Yes	An electron owes nothing for the field on its own voxel	.3099 .60474 .41064	T F89	
+.3173	out	No	What flows in flows out or stays as charge		textbook	Holds on any net
+.3260	half	No	Charge comes in whole units	.3587 .5722	scorecard F18	Number put in: the size of one charge. It only sets a unit
+.3377	shelf	No	Every piece of matter ends a second line, counted odd or even		framing 34	It's for what has spin and no charge, neutrons and neutrinos, and those aren't in the picture yet
+.38198	out	Yes	A voxel that turns like a flywheel pays at most 2.8 beats for its first whole unit	.24807 .4806	T	Side result, nothing has to be a flywheel
+.3457	out	Yes	53 to 71 charges on one voxel make a pair pop out	.3011 .3641 .4750 n:net	F7	
+.11337	out	Yes	A voxel without charge sits at the average of its neighbors	.3011 .3641 .3173	F56	
+.22092	out	Yes	A voxel that lasts can tell its own next beat from a neighbor's	.9448	T F71	
+.48404	in	No	One pace runs everything at a place			
+.52856	out	Yes	Four ports give a voxel a hand only if all four differ		geometry	
+.58964	shelf	Yes	All ports of a voxel are alike		framing 82	Only the lead on the weak force uses it, minus voxels wound as mirror images
+.3529	in	No	Only differences count			
+.3587	in	No	A full turn of the phase is no turn			
+.3641	in	Yes	The wall is the capacitor, area over gap			Still waits for Grant's yes (framing 14)
+.10571	in	Yes	A wall is as thick as one fixed share of the way, here the whole way			Its second half names two ways to an even pace of light: walls stand square, or none pulls harder because of where it looks
+.48050	shelf	Yes	If a gap is a thing of its own, a stiff push holds it open		framings 86 and 91	We use the other case, a gap that is the whole way between two voxels
+.48175	out	Yes	Light's noise makes neighboring walls trade thickness	.3641 .5074 c:gapown	T F51	
+.3713	shelf	Yes	Neighbors prefer to be opposite, plus next to minus		framings 37, 62 and 75	One of two ways to keep an electron's halves apart. What we use is that they are kept apart, by whatever does it. It wants a pattern that lasts, and a foam that flows has none
+.3763	out	No	An electron crosses a wall by matching its phase	.3529 .5722	the check of the count, P4	It follows from two others: only differences count, and charge is tied to phase. Both blind readers dropped it for that
+.3830	out	Yes	Driven hard, a port's coil bends along AVE's curve	.3587 .4002	F7	Any wall that repeats after a full turn does nearly the same
+.11536	out	No	On three alike phases the shared part is charge, the differences are color		textbook	
+.11703	out	Yes	Opening a wall is cogging, not inertia	.3641 .5074	F35 R	
+.19679	out	Yes	Full shells of charge push two voxels apart	.41064	T F51	
+.26485	in	Yes	A voxel's walls carry light and very little else			Still waits for Grant's yes (asked at 18:52 on December 25)
+.23336	out	Yes	A line's end that changes wires at a wall turns by half a turn	d:twowires	F34	
+.58379	shelf	Yes	Every wall turns an electron's wave by half a turn, the same way round		framing 82	Only the lead on the weak force uses it, minus voxels wound as mirror images. The unseen twin stays all the same
+.58508	out	Yes	Plus and minus voxels wind up as mirror images, for free	.58379 .58964	F82	This plus and minus is a voltage. The one that keeps an electron's halves apart is the sign of a bias, so 'neighbors prefer to be opposite' isn't needed here (framing 82)
+.3898	out	No	Around a loop, voltages add up to the change of flux inside		textbook	Holds on any net
+.4002	in	Yes	The coil sits around a seam, sized by its triangle over the seam's length			
+.4091	out	Yes	A field that turns around a seam drives its three walls in three-phase	.4544 .4002	F32	
+.83481	in	Yes	Whole charges sit on the seams, a third on each of the three voxels			It goes against 'one potential all through a voxel', and the quark thread says that both can hold (12:10 on December 25, not checked)
+.8845	out	Yes	Each of the three voxels at a seam holds exactly a third	.4544 .83481	T F32	
+.4180	out	Yes	The sheet between plus and minus never ends and never forks	.4544 .3713	F37	
+.4258	out	Yes	The lines through odd rings never end	.4544	F37 textbook	
+.4314	out	Yes	When voxels trade neighbors, counts are handed over through a third voxel	.4544 .3011 .9448	F35	
+.20247	out	Yes	A swap of neighbors hands light's lines on	.61447 .4314	F68 F42	
+.9898	out	Yes	A new wall starts with no line and no phase, its rings pull it into step	.4544 .3641 .9448	F35	
+.19224	out	No	Run backwards, only no turn and half a turn stay as they are		textbook	
+.4406	out	No	One full turn flips an electron's sign	.68908	T	
+.4482	out	No	Two electrons that trade places count minus	.41407	T	
+.30957	out	Yes	Where three voxels meet, half a unit asks for never sharing	.4544 u:bothsides	T F34	
+.32668	out	Yes	What every wall turns over can't run freely through a foam	.4544	T	
+.42267	out	Yes	An electron leaves a footprint on every seam it passes	.41590 .41807	T	
+.42501	in	Yes	A step and a pair leave the same footprint			
+.83567	in	Yes	An electron steps only along a seam, and no pull reaches farther			The half unit follows only for pulls that stay short. Half of it is software: that no pull reaches farther goes for any vacuum, because nothing acts at a distance
+.49347	out	Yes	An electron and its positron step with the same sign	.41590 .42501	F34 F78	
+.42604	out	Yes	An electron's step is at most 0.75 times as strong as the making of a pair	.38382	T F34	
+.33124	out	No	A mirror-alike electron takes one number set by hand to be light		math	
+.4544	in	Yes	Three voxels at a seam, four at a corner			
+.41064	out	No	Two alike electrons can't share a place, not even one corner	.41253	T F78	
+.41253	in	Yes	Grant's flip rule at each corner, with half a unit of turning that sits there			
+.75776	in	Yes	A port hands an electron and a positron on straight and alike			
+.83675	in	Yes	A corner's ports turn for free, and let an electron across at any turn			The flip rule is exact only then (checked at 08:14 on December 27)
+.41407	out	Yes	Any number of electrons keep apart, exactly	.41253 .42267 .4544	T F34	The part at a corner and the footprints need each other
+.58133	out	Yes	That holds at a crooked corner, too	.41407 .83675	T F78	
+.49475	out	Yes	The vacuum picks Grant's flip rule, because it costs the least	.75776 .42501 .84026	T F78	A third of its lead hangs on the quarter of a cycle for each crossing
+.73162	out	Yes	Four plain switches a corner turn into the flip rule	.75776 .41253|.70674	T F78	
+.73518	out	Yes	With one switch for all kinds an electron would be far too heavy	.42501 n:step	T	
+.49702	out	Yes	Two unlike ends at one corner count minus	.41253 m:kinds	T	
+.49860	out	Yes	A corner winds itself up until every port is different	.83675 .75776	T F82	
+.70674	out	Yes	A plain small part winds up to half a unit by itself	.49702|.73162 u:quarter	T	It needs a minus between unlike ends that is there already
+.75373	out	Yes	A new corner takes both halves of the flip rule on from its neighbors	.41253 .70674 .73162 .75776	T	
+.50039	out	Yes	A new corner takes the flip rule on	.41253 .57413 .46329 n:turn	T F78	
+.57413	out	Yes	A new corner needs a ground, or a wrong one stays behind	.41253 u:ground	T F78	
+.64599	out	Yes	A new corner's seams get the right signs only if a footprint costs a little	.41253 .42267 .46329	T F78	
+.66835	out	Yes	New voxels and swaps ask for the flip rule	.42267 u:finercut	T F78	
+.67274	in	Yes	A very short seam acts like a wire			
+.54434	out	Yes	The states along a port form a trefoil on the map of all states	.41253	F89	
+.57616	out	Yes	An uneven corner hands an electron on with nothing lost	.57929	T F89	
+.57929	in	Yes	Each seam pulls as strongly as its triangle			
+.41590	in	Yes	Half units fit at a corner only in twos			
+.46329	half	Yes	Two more half units cost a corner next to nothing	.41590 n:footprint	tracker, parameter list	That a corner can take two more half units follows from only in twos. What they cost follows from nothing. It's a number that is owed, one of the nine, with a ceiling, next to nothing, and the row on half spin rests on that ceiling
+.41807	out	Yes	An electron takes a half unit of its own along when it steps	.41934 .68908	T	
+.41934	in	Yes	An electron's charge and its turning are one thing			It says as well that an electron has one unit of its own, and that a positron has the same
+.42068	out	Yes	A charge that stays in one voxel could never be light	.4544 .42501	T R	
+.11840	out	Yes	In foam a voxel can't be opposite to all its neighbors	.4544	T F37	
+.14382	out	Yes	Two line ends side by side would split a spin's two states	d:doubleend	T	
+.21064	out	Yes	Two alike wires keep a spin's two states together	d:twowires	T	
+.28594	out	Yes	A swap of two wires can't turn spin up into spin down	d:twowires	T	
+.4625	out	No	Magnetic lines never end		textbook	Holds on any net
+.4668	half	No	Light is two sideways waves at one speed	.3011 .4544 .3641 u:square|.84026 .10571 .4002	F38 F40 scorecard	Numbers put in: light's speed and 377 ohms. Both only set units. An even pace takes walls that stand square, or none that pulls harder because of where it looks. The second way was worked for long waves only
+.4750	half	No	One charge loads light's line by 1/137	.3529 .5722 n:alpha	parameter list	That a charge loads the line at all follows from two others: only differences count, and charge is tied to phase. How much is a number, and it's one of the 27
+.8953	in	No	Only the same count on all three phases can be alone			
+.83781	in	No	Color has eight waves			Known physics. Two of the eight come out at a seam
+.4806	in	No	Light, the electron, gravity's waves and everything else share one top speed			Takes in the line on gravity's waves since the cleanup
+.38382	in	Yes	No electron wave outruns light, down to waves about as short as a voxel			
+.4866	in	No	The steady bias of 174 GeV			
+.83825	in	No	The weak force has waves of its own			Known physics
+.4925	half	No	A weak tie between its two halves gives an electron weight and inertia	.4806 .60474 .84204 n:me	scorecard F27	
+.12030	out	Yes	Plus and minus voxels that mirror each other hold one weightless electron	.3713 u:mirror	T F54	
+.14277	out	Yes	Levels that only count against neighbors add up to zero	.3529 .3641	T F59	
+.12155	out	Yes	The electron's own noise tips plus and minus out of balance	.3713 .5074	T F55	
+.5014	out	No	Near 1.3e18 V/m the field makes pairs	.4750 n:me	textbook	
+.57107	out	No	A spot of charge trips the vacuum by its whole net charge	.4750 n:me	F7	
+.12289	out	No	In a strong field light slows a little and flux crowds inward	.4750 n:me	textbook	
+.5074	out	No	The line hums with half a quantum for each wave	.5722	textbook	
+.5139	out	Yes	Light has a hard edge far up, and a tiny delay below it	.4668 n:size	F8	
+.10694	out	Yes	Voxels lock in step and mirror light once their walls couple strongly enough	.3641 .3587	F38	
+.16450	out	Yes	Light stops where a voxel's line has 9 to 17 times its 377 ohms	.4668 .3587 .4750	F70	
+.19393	out	Yes	Filled levels choose half a turn on squares, no special turn in a foam	.3763 .4544	F70	
+.23537	half	Yes	A row of waves at a port settles into strong and weak steps by itself	.23685 n:pull	T F72	
+.23685	shelf	Yes	Every voxel has the same number of waves at a port		framings 72 and 75, first tab	The other way to do the same. It brings 28 kinds of waves, too many for a foam that flows. Whether it rests is a question that waits for Grant
+.10837	out	Yes	By our own hop rules voxels are 1.4 to 24e-32 m wide at most	c:still n:step	T F12	Judge: the Crab's electrons
+.64016	out	Yes	Voxels that stand still are 3.7e-31 m wide at most	.4668 c:still	T F12	Judge: the Crab's electrons
+.23785	out	Yes	A foam without order that stands still throws a fast electron off	c:still	T F66	
+.56648	out	Yes	An electron's own field throws it off its way on uneven voxels that stand still	.4750 c:still	T F89	
+.12480	out	Yes	Light and electrons share one top speed, if a voxel holds its last beat like a neighbor	u:square|.84026 u:ownbeat	T F65	Square walls, or none that pulls harder because of where it looks
+.12626	out	Yes	Voxels in good order give the vacuum a state of rest	.9448	T F65	
+.5231	half	No	Near a mass, L and C rise together (gravity as a sag)	.48404	F4	Number put in: gravity's strength. It only sets a unit
+.83879	in	No	Gravity's own law: near a mass light slows by twice the offset, and an uneven beat has no price			Known physics. With a price on an uneven beat gravity would show the vacuum's state of rest. If a voxel's swelling ever gets a price, that's one number more
+.17952	out	Yes	Light's noise slows gravity's waves	.9448 .5074	T F42	
+.20416	out	No	The vacuum runs into a black hole and stays still around a star	.21750 .9448 .5231	F73	
+.21750	in	Yes	As many voxels go out of a place as come in			
+.24807	in	Yes	One favorite size			
+.53834	out	Yes	A fixed price for walls, seams or room can't hold a foam	.5074	F86	
+.54042	out	Yes	Film and vapor hold a voxel only if the vapor is sealed in	c:vapor	F86	A result about one candidate wall law
+.59116	out	Yes	Walls with a favorite size hold while a voxel is charged up	.24807 .4750	T	
+.29852	shelf	Yes	A voxel carries a full set of electron-like waves, however tiny		framings 74 and 75	It goes against walls that carry light and very little else, and that's the one we use. It also counts against the picture, because a voxel shrinks under it (framing 74)
+.24908	out	Yes	Known particles' flicker makes a voxel shrink	.29852 .5074 u:slide m:kinds	T F74	
+.61447	in	Yes	A moving voxel hands its light on			
+.26258	out	Yes	How many kinds of waves run on its walls decides whether a foam flows	.3641 .5074 u:halfway	T F75	
+.27564	out	No	No part that only pulls can tie an electron's wires with the right sign	d:twowires	math	
+.27746	out	Yes	No rule for how voxels are arranged can hold one electron that light	.3260 c:backward	textbook	
+.52991	out	Yes	A push that each voxel makes by itself leaves as many left as right halves		math	
+.53153	out	Yes	Mirror-wound voxels run left and right waves at two speeds	.58508	T F82	
+.58781	out	Yes	In a foam every voxel winds up by itself, all the same way round	.58379 .58964 .4544	F82	
+.31146	out	Yes	An electron has two spin states, and they travel with it	.68908 .42267	T F34	
+.33962	out	Yes	The second line costs an electron nothing for its length	.3377 n:color	F34	
+.38500	out	Yes	An electron runs free, because the vacuum is full of footprints	.41590 .42501 .46329	T F34	
+.21920	out	Yes	Voxels in no order give a state of rest, too	.9448	T F58	
+.20511	out	No	A vacuum that stands still can't make a black hole black	c:still	T F68	
+.20708	out	No	A black hole's edge keeps only charge, mass, momentum and turn		textbook	
+.5302	half	No	Empty space holds 5e-10 J in each cubic meter, also while it grows	.5394 .24807 .54245 n:dark	tracker, parameter list	The tracker says why the level never moves: new voxels all come in at one size. How high it is is a number, one of the 27, and the line on gravity's zero names it a second time
+.5394	in	Yes	Space grows by new voxels			
+.54245	in	No	Gravity reads only changes			
+.76142	out	Yes	A foam settles by itself at no pressure	u:fixed|.54245	T F91	At one price for all voxels it holds as well, but the tracker counts that price as one with 'gravity reads only changes', and that's put in
+.76412	out	Yes	377 ohms stay, for soft walls as for stiff ones	.3641 .10571 u:square|.84026	the rules tracker, F91 and the check of test 17	Two conditions since the check of December 27: a gap is the whole way between two voxels, and walls stand square or none pulls harder because of where it looks
+.9448	in	Yes	Voxels last, and flow like a quiet liquid			It says as well that voxels last, and that their walls open and shut slowly
+.5458	out	No	A closed universe has as much plus as minus	.3173	textbook	
+.5548	half	No	The edge sets how strong gravity is	n:G	F85	A guess on the list, not a result
+.10255	in	No	In is stored plus out, and nothing turns into heat			Takes in the line on energy in, stored and out since the cleanup
+.10430	out	No	Nothing settles by itself, what is let go leaves as a wave	.10255	textbook	
+.84026	in	No	Nothing in the vacuum favors a direction in space			It does real work: on Kelvin's neat foam even one and a half units get through if a pull may favor a direction (check of 08:29 on December 27)
+.14500	in	No	The weak force grips only the left half			
+.53314	out	No	What hides an electron's twin has to turn over in a mirror	.14500	T F61	
+.5722	in	No	Planck's constant ties energy to rate, and charge to phase			
+.84204	in	No	Which particles there are, and that an electron is a wave of two halves			Known physics
+.84355	in	No	Matter's particles come three times over			Known physics. Nothing in the picture asks for it
+.12724	out	No	Gravity can't tell plus from minus		textbook	
+.22227	out	No	What holds one half of an electron isn't a direction in space		math	
+.26664	out	No	Any light wave of two halves has a magnet twice as strong	.84204	textbook	
+.34166	out	No	A light electron can't do without never sharing a place		textbook	
+.68908	out	No	A light end that keeps its like away has just half a unit of turning	.41407 .4806 .84026 .83567 .41934	T scorecard	All its states at light's speed is meant for long waves, so it's one top speed that does it (check of 08:29 on December 27)
+.71035	out	Yes	One price for every corner keeps an electron light in a crooked foam	.57929 .41407	T F34	
+u:bothsides	unlisted		What sits on a wall looks the same from both sides		T F34	Named in the line that it helps, and nothing else rests on it
+u:finercut	unlisted		How finely space is cut mustn't show		T F78	Named in the line that it helps, as put in
+u:quarter	unlisted		Each crossing counts a quarter of a cycle		T F34 F78	Named in the line on the small part at a corner, as put in
+u:ground	unlisted		New corners have a ground, something that doesn't turn with them		T F78	Named in the line that it helps. The newer way, a corner that learns from its neighbors, does without it
+u:mirror	unlisted		Plus and minus voxels are exact mirror images		T F59	Named in the line that it helps. It belongs to the balanced mix, and that isn't in use yet
+u:fixed	unlisted		The number of voxels is given		T F91	Named in the line on settling. We assume the opposite, that new voxels form
+u:ownbeat	unlisted		A voxel holds on to its own last beat as firmly as to a neighbor		T F65	Named in the line that it helps. It's one way to one top speed, and that line stands for it. Voxels that last can't do it to the letter (framing 71)
+u:slide	unlisted		A wall may slide toward either of its two voxels		F74	Named in framing 74 only. Framing 75 takes the opposite
+u:halfway	unlisted		A wall always stands halfway between its two voxels		T F75	Named in the line on which foam flows. Framing 74 takes the opposite
+u:square	unlisted		Every wall stands square on the way between its two voxels		T	Named in the line on how thick a wall is, as one of two ways to an even pace of light
+n:me	number		The electron's weight		parameter list, to characterize	
+n:size	number		A voxel's width		parameter list, to characterize	
+n:color	number		Color's strength		parameter list, to characterize	
+n:net	number		Which net		parameter list, owed	
+n:step	number		How strongly an electron steps		parameter list, owed	
+n:turn	number		What a full turn costs a new corner		parameter list, owed	
+n:pull	number		What pulls a port's steps into strong and weak		F72	Not on the parameter list by name
+n:G	number		Gravity's strength		parameter list, sets a unit	
+n:alpha	number		1/137		parameter list	
+n:dark	number		Dark energy's level		parameter list	
+n:footprint	number		What a footprint costs a corner		parameter list	
+m:kinds	measured		Many kinds of particle, 24 known		measured	
+c:still	case		If voxels stand still		T	A case that gives a limit, not a thing we assume
+c:gapown	case		If a gap is a thing of its own		T	We use the other case, a gap that is the whole way between two voxels
+c:vapor	case		If a wall is a film with vapor sealed in		F86	One candidate law for a wall
+c:backward	case		If a film of the vacuum can run backward		T	A condition of the proof. Named in the line that it helps
+d:twowires	dropped		Every line has two alike wires		F34	Dropped picture
+d:doubleend	dropped		An electron is two line ends side by side		F34	Dropped picture
+r01	row		The weak force grips only the left half [conflict]	.14500 .4866 .83825 .84204	scorecard	
+r02	row		The vacuum's own noise doesn't weigh [set by hand]	.54245 .5302	scorecard	
+r03	row		Electrons stay linked [set by hand]	.3099	scorecard	
+r04	row		Light and electrons share one top speed [set by hand]	.4806 u:square|.84026	scorecard	For light the pace is the same in every direction only if walls stand square or none pulls harder because of where it looks (check of test 17)
+r05	row		Three families, and neutrinos [missing]	.84355 .84204	scorecard	Nothing in the picture asks for either. So both are put in, as in known physics
+r06	row		Light [partly]	.4668 .61447	scorecard	The second one is needed because voxels flow. If light stayed where it was when a voxel moves, its top speed would double (framing 75)
+r07	row		Gravity [partly]	.5231 .4806 .20416 .26485 .24807 .67274 .83879	scorecard	Voxels that flow need a favorite size to hold them (framing 73) and very short seams that act like wires, or every swap would throw energy off (framing 78)
+r08	row		Color and quarks [partly]	.8845 .8953 .83781	scorecard	Two of color's eight waves come out of the three voxels at a seam, and the row says that the other six are put in
+r09	row		Two electrons never share a place [set by hand]	.41407 .58133 .75776 .42501	scorecard	
+r10	row		An electron's half spin and its magnet [passes]	.31146 .4406 .26664 .38500 .38382	scorecard	The row itself names one rule that's put in here, that nothing outruns light
+r11	row		Hydrogen's light and the magnet's last bit [partly]	.4750 .4925 .4806	scorecard	
+r12	row		An electron's charge [passes]	.3260 .3529 .4750	scorecard	
+r13	row		An electron's weight and speed [passes]	.4925 .60628 .9448 .57616 .67274	scorecard	Uneven voxels mustn't stand still, and then they swap. Without very short seams that act like wires each swap would jolt the electron's flicker (framing 78)

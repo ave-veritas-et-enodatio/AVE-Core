@@ -1,0 +1,56 @@
+Version 4
+SymbolType BLOCK
+RECTANGLE Normal 48 96 -48 -96
+LINE Normal -64 -80 -48 -80
+LINE Normal -64 -48 -48 -48
+LINE Normal -64 -16 -48 -16
+LINE Normal -64 16 -48 16
+LINE Normal -64 48 -48 48
+LINE Normal -64 80 -48 80
+LINE Normal 48 -80 64 -80
+LINE Normal 48 -48 64 -48
+LINE Normal 48 -16 64 -16
+LINE Normal 48 16 64 16
+LINE Normal 48 48 64 48
+LINE Normal 48 80 64 80
+WINDOW 0 0 -100 Bottom 2
+WINDOW 3 0 0 Center 2
+SYMATTR Value UNMIX
+SYMATTR Prefix X
+SYMATTR Description the neutrinos' winding, back
+PIN -64 -80 NONE 8
+PINATTR PinName 1x
+PINATTR SpiceOrder 1
+PIN -64 -48 NONE 8
+PINATTR PinName 1y
+PINATTR SpiceOrder 2
+PIN -64 -16 NONE 8
+PINATTR PinName 2x
+PINATTR SpiceOrder 3
+PIN -64 16 NONE 8
+PINATTR PinName 2y
+PINATTR SpiceOrder 4
+PIN -64 48 NONE 8
+PINATTR PinName 3x
+PINATTR SpiceOrder 5
+PIN -64 80 NONE 8
+PINATTR PinName 3y
+PINATTR SpiceOrder 6
+PIN 64 -80 NONE 8
+PINATTR PinName ex
+PINATTR SpiceOrder 7
+PIN 64 -48 NONE 8
+PINATTR PinName ey
+PINATTR SpiceOrder 8
+PIN 64 -16 NONE 8
+PINATTR PinName mx
+PINATTR SpiceOrder 9
+PIN 64 16 NONE 8
+PINATTR PinName my
+PINATTR SpiceOrder 10
+PIN 64 48 NONE 8
+PINATTR PinName tx
+PINATTR SpiceOrder 11
+PIN 64 80 NONE 8
+PINATTR PinName ty
+PINATTR SpiceOrder 12

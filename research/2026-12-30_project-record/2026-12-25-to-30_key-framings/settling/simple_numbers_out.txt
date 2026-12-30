@@ -1,0 +1,36 @@
+light's noise per voxel      3.68e+06 J
+dark energy per voxel        5.25e-103 J
+ratio                        7e+108
+noise as a level             3.68e+99 J/m^3, doubling every 1.45e-37 s
+one beat                     3.34e-40 s; H0 = 2.18e-18 /s
+  one beat late, softest law (hardness 0.49) 7.5e+51 times the measured level
+  one beat late, film 1 N, vapor            8.6e+51 times the measured level
+  one beat late, stiff 10.4                 1.6e+53 times the measured level
+  one beat late, stiffest 300               4.6e+54 times the measured level
+horizon                      1.37e+26 m = 14.5 billion light-years
+  skin of 0.05 N per a^2 presses with 5.1e+50 times the measured level
+  skin of 0.10 N per a^2 presses with 1e+51 times the measured level
+  skin of 0.50 N per a^2 presses with 5.1e+51 times the measured level
+  skin of 1.00 N per a^2 presses with 1e+52 times the measured level
+  skin of 5.40 N per a^2 presses with 5.5e+52 times the measured level
+skin share of a ball         3a/R = 2.2e-57
+  squeeze of a voxel's width 2.4e-58 (skin 1.0, hardness 2.0)
+  squeeze of a voxel's width 3.5e-58 (skin 3.4, hardness 4.7)
+a third of the oldest light  1.39e-14 J/m^3, against dark energy 2.6e-05
+voxel-beats in one Hubble 4-volume 1.5e+229, strewn share 2.6e-115, as a level 1.8e-06 of the measured one
+one wall: in 7249, stored 7233, out 15.7 -> gap 0.3 J
+all walls: in 36832 (1 per cent of N), stored 36683, out 147 -> gap 2 J
+one hexagon's share of a Kelvin voxel's own walls (4 hexagons + 3 squares): 0.194 -> 7145 J
+area -0.43, span +0.15 -> capacity -0.58 per cent
+gap 1 per cent wider: echo 0.50 per cent of the amplitude, 2.5e-05 of the energy
+
+--- line 3 under strain
+field that tears out pairs   1.32e+18 V/m;  books' yield 1.13e+17 V/m = 0.0854 of it
+neutron star, 1.4 Suns, 12 km: offset 0.172, books' strain 7GM/(c^2 R) = 1.21
+SLAC electrons 46.6 GeV: gamma 9.12e+04, head on they see a pulse 1.82e+05 times stronger
+  strain 3.5 in their view -> 2.17e+12 V/m in the lab, 5.2e+04 times below the yield
+CERN's crystals, 8.4 on the books' scale = 0.72 of the pair field
+  run after a lone wave at 0.9000 c: its field falls to 0.2294; E^2-c^2B^2 stays 0
+  run after a lone wave at 0.9900 c: its field falls to 0.0709; E^2-c^2B^2 stays 0
+  run after a lone wave at 0.9999 c: its field falls to 0.0071; E^2-c^2B^2 stays 0
+lead nuclei at CERN cross in  1.7e-26 s

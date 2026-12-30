@@ -1,0 +1,9 @@
+stages a side, tie per stage | lightest weight, B x (r^n)^2 | share at the middle / r^n | per cent for 1 % of bias | sum of all pulls
+   3 a side, -10.5 dB: 6.6343e-06, 7.2900e-06; with the norm of the halves 6.6343e-06 | 0.9540 | 1.00000 | 1.00000
+   5 a side, -5.0 dB: 2.1630e-05, 3.1600e-05; with the norm of the halves 2.1630e-05 | 0.8273 | 1.00000 | 1.00000
+   5 a side, -5.0 dB: 2.1629e-04, 3.1600e-04; with the norm of the halves 2.1630e-04 | 0.8273 | 0.99994 | 1.00000
+   8 a side, -8.0 dB: 3.6078e-09, 4.2950e-09; with the norm of the halves 3.6078e-09 | 0.9165 | 1.00000 | 1.00000
+half barriers, dB on each side of the bias link (link 1): electron 55.32, muon 32.17, tau 19.91
+   the ring in these words: the three half barriers let through [0.00171 0.02463 0.10103]; common part over ripple 1.00001
+THE W'S EVEN GRIP. If its line touches only the first d stages of a 5 dB row it holds this share of the left half: 1: 0.6838, 2: 0.9000, 3: 0.9684, 4: 0.9900, 5: 0.9968, 6: 0.9990, 7: 0.9997, 8: 0.9999
+   so for a grip that is even to 1 part in 1,000 its line has to reach 6 stages deep, or the first stages of all rows are alike to 0.009 dB

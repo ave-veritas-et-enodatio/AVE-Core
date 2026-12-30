@@ -1,0 +1,18 @@
+filling  wave runs along         pace    fade number   green light gets, light years   12.2 TeV ray, m
+  54 %   cube edge, both           5.64      2.03               18.6                      7.3e-09
+  54 %   face diagonal, softer     3.73      1.04               23.9                      9.3e-09
+  54 %   space diagonal, both      4.46      1.37               21.8                      8.5e-09
+  58 %   cube edge, both           7.15      2.44               19.6                      7.7e-09
+  58 %   face diagonal, softer     5.06      1.20               28.3                      1.1e-08
+  58 %   space diagonal, both      5.84      1.61               24.2                      9.5e-09
+  63 %   cube edge, both          11.45      3.61               21.2                      8.3e-09
+  63 %   face diagonal, softer     8.40      1.72               32.7                      1.3e-08
+  63 %   space diagonal, both      9.53      2.35               27.1                      1.1e-08
+  68 %   cube edge, both          23.09      6.91               22.4                      8.7e-09
+  68 %   face diagonal, softer    17.37      3.14               37.0                      1.4e-08
+  68 %   space diagonal, both     19.46      4.40               29.6                      1.2e-08
+  73 %   cube edge, both         198.84     55.34               24.0                      9.4e-09
+  73 %   face diagonal, softer   150.39     25.66               39.2                      1.5e-08
+  73 %   space diagonal, both    168.10     35.55               31.6                      1.2e-08
+
+green light, 5.0e-7 m: 18.6 to 39.2 light years. The other paper agrees within 1 percent in pace and 3 in fade where both have a value.

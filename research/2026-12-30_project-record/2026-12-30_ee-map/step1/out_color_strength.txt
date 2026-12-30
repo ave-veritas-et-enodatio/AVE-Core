@@ -1,0 +1,12 @@
+1. STRENGTH AT A VOXEL'S BEAT
+  1.0e-31 m, 1.97e+15 GeV: one loop 1/42.8, two loops 1/43.2
+  3.3e-31 m, 5.98e+14 GeV: one loop 1/41.4, two loops 1/41.9
+  1.0e-32 m, 1.97e+16 GeV: one loop 1/45.3, two loops 1/45.8
+2. ONE PERCENT MORE STRENGTH AT 1e-31 m
+  1 loop(s): the beat where the line loads itself moves from 0.576 to 0.774 GeV, so the size shrinks by 26 %
+  ok      by hand: exp(2 pi/9 x change of 1/strength): 1.3438 (wanted 1.3438)
+  2 loop(s): the beat where the line loads itself moves from 0.871 to 1.153 GeV, so the size shrinks by 24 %
+  ok      one loop up and down again gives back the start: 0.10807 (wanted 0.10807)
+3. SO: a voxel of 1e-31 m sits 16 powers of ten below the proton's size, and a strength of 1/43 there does it, through e^(37)
+
+2 of 2 checks pass

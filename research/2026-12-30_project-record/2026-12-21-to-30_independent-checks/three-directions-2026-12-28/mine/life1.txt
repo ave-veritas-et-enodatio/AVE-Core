@@ -1,0 +1,24 @@
+4 0.7 0 1 LEFT after 256200 rounds, way 3.38
+6 0.7 0 1 LEFT after 33200 rounds, way 4.60
+8 0.7 0 1 LEFT after 35300 rounds, way 6.16
+4 0.7 0 2 LEFT after 88700 rounds, way 3.27
+6 0.7 0 2 LEFT after 28200 rounds, way 4.64
+8 0.7 0 2 LEFT after 57200 rounds, way 6.81
+4 0.7 0 3 LEFT after 79000 rounds, way 3.21
+6 0.7 0 3 LEFT after 22400 rounds, way 4.88
+8 0.7 0 3 LEFT after 31500 rounds, way 6.16
+4 0.7 0 4 LEFT after 55200 rounds, way 3.20
+6 0.7 0 4 LEFT after 29600 rounds, way 5.02
+8 0.7 0 4 LEFT after 42400 rounds, way 6.11
+4 1 0 1 LEFT after 204100 rounds, way 3.36
+6 1 0 1 LEFT after 30400 rounds, way 5.43
+8 1 0 1 LEFT after 70700 rounds, way 6.01
+4 1 0 2 STILL THERE after 800000 rounds, way 2.45
+6 1 0 2 LEFT after 82000 rounds, way 5.01
+8 1 0 2 LEFT after 88300 rounds, way 7.38
+4 1 0 3 STILL THERE after 800000 rounds, way 2.35
+6 1 0 3 LEFT after 43300 rounds, way 4.60
+8 1 0 3 LEFT after 82100 rounds, way 6.33
+4 1 0 4 LEFT after 375400 rounds, way 3.39
+6 1 0 4 LEFT after 31500 rounds, way 5.54
+8 1 0 4 LEFT after 75700 rounds, way 6.10

@@ -1,0 +1,10 @@
+closeness of the real ring 5.08e-06, of an exactly true ring read as sharply as today 5.08e-06; its tau 1776.969 MeV
+share of throws with at least one hit (504 formulas; "plus" = 126 with plus signs only):
+  all three weights thrown   all  with 1    real 0.384 | true ring, tau read x1, x2, x5, x10, x20, x50 sharper: 0.384, 0.325, 0.270, 0.240, 0.215, 0.186 | under 1 in 100 from never up to x10,000
+  all three weights thrown   all  without 1 real 0.080 | true ring, tau read x1, x2, x5, x10, x20, x50 sharper: 0.080, 0.040, 0.016, 0.008, 0.004, 0.002 | under 1 in 100 from x8.0 (tau to +- 0.011 MeV)
+  all three weights thrown   plus with 1    real 0.346 | true ring, tau read x1, x2, x5, x10, x20, x50 sharper: 0.346, 0.301, 0.255, 0.229, 0.205, 0.178 | under 1 in 100 from never up to x10,000
+  all three weights thrown   plus without 1 real 0.045 | true ring, tau read x1, x2, x5, x10, x20, x50 sharper: 0.045, 0.023, 0.009, 0.004, 0.002, 0.001 | under 1 in 100 from x4.4 (tau to +- 0.021 MeV)
+  the tau alone thrown       all  with 1    real 0.403 | true ring, tau read x1, x2, x5, x10, x20, x50 sharper: 0.403, 0.322, 0.235, 0.178, 0.124, 0.055 | under 1 in 100 from x94.4 (tau to +- 0.001 MeV)
+  the tau alone thrown       all  without 1 real 0.091 | true ring, tau read x1, x2, x5, x10, x20, x50 sharper: 0.091, 0.047, 0.019, 0.009, 0.005, 0.002 | under 1 in 100 from x9.6 (tau to +- 0.009 MeV)
+  the tau alone thrown       plus with 1    real 0.370 | true ring, tau read x1, x2, x5, x10, x20, x50 sharper: 0.370, 0.304, 0.227, 0.174, 0.121, 0.054 | under 1 in 100 from x92.2 (tau to +- 0.001 MeV)
+  the tau alone thrown       plus without 1 real 0.045 | true ring, tau read x1, x2, x5, x10, x20, x50 sharper: 0.045, 0.023, 0.009, 0.004, 0.002, 0.001 | under 1 in 100 from x4.5 (tau to +- 0.020 MeV)

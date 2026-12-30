@@ -1,0 +1,1418 @@
+* rooms.lib   two rooms for sheet M8 that are only lists of who is next to whom. Needs nothing else. Written by check/make/rooms.py
+* One farad a link (LINK), one henry a ring of four links (RING4). No meters anywhere: names, links and rings are all there is. loss = share of its swing that everything loses each second, only there
+* so that the tones have a width
+.subckt LINK a
+C1 a 0 1
+R1 a 0 {1/loss}
+.ends LINK
+* RING4  the coil round a ring, fed by its four links through ideal windings, written as one farad behind gyrators: volts on q = amperes in the coil. sa .. sd = 1 or -1: with or against the link's own arrow
+.subckt RING4 a b c d params: sa=1 sb=1 sc=1 sd=1
+Ga1 0 q a 0 {sa}
+Ga2 a 0 q 0 {sa}
+Gb1 0 q b 0 {sb}
+Gb2 b 0 q 0 {sb}
+Gc1 0 q c 0 {sc}
+Gc2 c 0 q 0 {sc}
+Gd1 0 q d 0 {sd}
+Gd2 d 0 q 0 {sd}
+C1 q 0 1
+R1 q 0 {1/loss}
+.ends RING4
+* ROOMA  the list of a cube net, five voxels to a side and closed on itself, names shuffled. 375 links, 375 rings. In each LINK's name the two voxels it ties
+.subckt ROOMA p
+XL48_68 k0 LINK
+XL1_46 p LINK
+XL27_63 k2 LINK
+XL72_81 k3 LINK
+XL13_107 k4 LINK
+XL0_88 k5 LINK
+XL59_92 k6 LINK
+XL93_106 k7 LINK
+XL80_115 k8 LINK
+XL60_107 k9 LINK
+XL26_89 k10 LINK
+XL8_90 k11 LINK
+XL94_104 k12 LINK
+XL48_84 k13 LINK
+XL1_67 k14 LINK
+XL3_9 k15 LINK
+XL9_59 k16 LINK
+XL39_120 k17 LINK
+XL81_98 k18 LINK
+XL35_116 k19 LINK
+XL34_94 k20 LINK
+XL55_97 k21 LINK
+XL101_108 k22 LINK
+XL88_105 k23 LINK
+XL2_112 k24 LINK
+XL51_70 k25 LINK
+XL4_45 k26 LINK
+XL73_89 k27 LINK
+XL121_123 k28 LINK
+XL19_106 k29 LINK
+XL10_84 k30 LINK
+XL6_76 k31 LINK
+XL3_107 k32 LINK
+XL25_93 k33 LINK
+XL70_106 k34 LINK
+XL39_111 k35 LINK
+XL56_122 k36 LINK
+XL33_112 k37 LINK
+XL9_25 k38 LINK
+XL28_51 k39 LINK
+XL48_111 k40 LINK
+XL95_115 k41 LINK
+XL61_98 k42 LINK
+XL34_78 k43 LINK
+XL45_99 k44 LINK
+XL29_82 k45 LINK
+XL6_40 k46 LINK
+XL29_50 k47 LINK
+XL44_79 k48 LINK
+XL64_85 k49 LINK
+XL51_81 k50 LINK
+XL38_69 k51 LINK
+XL12_29 k52 LINK
+XL7_44 k53 LINK
+XL4_118 k54 LINK
+XL57_75 k55 LINK
+XL27_109 k56 LINK
+XL38_109 k57 LINK
+XL11_30 k58 LINK
+XL24_92 k59 LINK
+XL49_69 k60 LINK
+XL10_115 k61 LINK
+XL62_104 k62 LINK
+XL20_43 k63 LINK
+XL4_17 k64 LINK
+XL73_92 k65 LINK
+XL7_46 k66 LINK
+XL26_88 k67 LINK
+XL91_114 k68 LINK
+XL62_96 k69 LINK
+XL19_61 k70 LINK
+XL21_31 k71 LINK
+XL43_112 k72 LINK
+XL60_98 k73 LINK
+XL13_82 k74 LINK
+XL52_96 k75 LINK
+XL72_93 k76 LINK
+XL17_109 k77 LINK
+XL64_110 k78 LINK
+XL31_33 k79 LINK
+XL14_97 k80 LINK
+XL20_65 k81 LINK
+XL57_108 k82 LINK
+XL66_95 k83 LINK
+XL7_100 k84 LINK
+XL40_79 k85 LINK
+XL51_67 k86 LINK
+XL33_94 k87 LINK
+XL19_49 k88 LINK
+XL40_100 k89 LINK
+XL39_88 k90 LINK
+XL56_79 k91 LINK
+XL22_124 k92 LINK
+XL14_53 k93 LINK
+XL41_66 k94 LINK
+XL76_99 k95 LINK
+XL40_104 k96 LINK
+XL27_42 k97 LINK
+XL6_63 k98 LINK
+XL53_99 k99 LINK
+XL38_93 k100 LINK
+XL18_81 k101 LINK
+XL78_104 k102 LINK
+XL6_97 k103 LINK
+XL52_87 k104 LINK
+XL17_50 k105 LINK
+XL54_67 k106 LINK
+XL6_53 k107 LINK
+XL67_75 k108 LINK
+XL62_79 k109 LINK
+XL56_114 k110 LINK
+XL21_41 k111 LINK
+XL13_21 k112 LINK
+XL1_118 k113 LINK
+XL18_71 k114 LINK
+XL5_81 k115 LINK
+XL29_103 k116 LINK
+XL19_89 k117 LINK
+XL26_61 k118 LINK
+XL49_116 k119 LINK
+XL57_110 k120 LINK
+XL75_86 k121 LINK
+XL37_51 k122 LINK
+XL50_73 k123 LINK
+XL36_86 k124 LINK
+XL13_102 k125 LINK
+XL14_24 k126 LINK
+XL8_46 k127 LINK
+XL8_91 k128 LINK
+XL12_68 k129 LINK
+XL24_89 k130 LINK
+XL45_106 k131 LINK
+XL18_37 k132 LINK
+XL8_83 k133 LINK
+XL20_49 k134 LINK
+XL16_110 k135 LINK
+XL56_75 k136 LINK
+XL18_31 k137 LINK
+XL66_87 k138 LINK
+XL32_85 k139 LINK
+XL5_15 k140 LINK
+XL1_110 k141 LINK
+XL16_100 k142 LINK
+XL35_77 k143 LINK
+XL22_76 k144 LINK
+XL11_98 k145 LINK
+XL0_58 k146 LINK
+XL58_68 k147 LINK
+XL105_107 k148 LINK
+XL16_118 k149 LINK
+XL65_66 k150 LINK
+XL38_71 k151 LINK
+XL79_86 k152 LINK
+XL91_105 k153 LINK
+XL2_74 k154 LINK
+XL80_99 k155 LINK
+XL25_95 k156 LINK
+XL55_66 k157 LINK
+XL62_119 k158 LINK
+XL87_117 k159 LINK
+XL59_96 k160 LINK
+XL39_92 k161 LINK
+XL38_112 k162 LINK
+XL30_114 k163 LINK
+XL55_63 k164 LINK
+XL47_100 k165 LINK
+XL8_107 k166 LINK
+XL33_47 k167 LINK
+XL32_36 k168 LINK
+XL45_89 k169 LINK
+XL68_110 k170 LINK
+XL20_123 k171 LINK
+XL33_71 k172 LINK
+XL22_44 k173 LINK
+XL12_113 k174 LINK
+XL9_73 k175 LINK
+XL26_111 k176 LINK
+XL52_95 k177 LINK
+XL19_115 k178 LINK
+XL87_112 k179 LINK
+XL23_53 k180 LINK
+XL47_104 k181 LINK
+XL52_80 k182 LINK
+XL50_113 k183 LINK
+XL76_92 k184 LINK
+XL34_41 k185 LINK
+XL63_104 k186 LINK
+XL2_77 k187 LINK
+XL46_122 k188 LINK
+XL27_82 k189 LINK
+XL42_74 k190 LINK
+XL65_84 k191 LINK
+XL53_74 k192 LINK
+XL91_119 k193 LINK
+XL91_122 k194 LINK
+XL15_72 k195 LINK
+XL54_70 k196 LINK
+XL2_116 k197 LINK
+XL26_58 k198 LINK
+XL27_47 k199 LINK
+XL16_74 k200 LINK
+XL47_83 k201 LINK
+XL30_39 k202 LINK
+XL43_82 k203 LINK
+XL48_120 k204 LINK
+XL54_118 k205 LINK
+XL23_40 k206 LINK
+XL35_70 k207 LINK
+XL24_115 k208 LINK
+XL3_109 k209 LINK
+XL10_28 k210 LINK
+XL24_99 k211 LINK
+XL68_103 k212 LINK
+XL34_85 k213 LINK
+XL13_83 k214 LINK
+XL54_86 k215 LINK
+XL12_20 k216 LINK
+XL55_102 k217 LINK
+XL49_113 k218 LINK
+XL52_93 k219 LINK
+XL78_108 k220 LINK
+XL58_121 k221 LINK
+XL0_46 k222 LINK
+XL76_79 k223 LINK
+XL7_90 k224 LINK
+XL18_60 k225 LINK
+XL83_101 k226 LINK
+XL40_108 k227 LINK
+XL88_122 k228 LINK
+XL58_113 k229 LINK
+XL24_111 k230 LINK
+XL48_57 k231 LINK
+XL28_36 k232 LINK
+XL17_42 k233 LINK
+XL22_45 k234 LINK
+XL1_37 k235 LINK
+XL4_116 k236 LINK
+XL33_77 k237 LINK
+XL32_77 k238 LINK
+XL67_122 k239 LINK
+XL15_62 k240 LINK
+XL32_117 k241 LINK
+XL98_105 k242 LINK
+XL41_84 k243 LINK
+XL36_80 k244 LINK
+XL37_64 k245 LINK
+XL100_101 k246 LINK
+XL60_121 k247 LINK
+XL23_86 k248 LINK
+XL68_123 k249 LINK
+XL101_110 k250 LINK
+XL42_100 k251 LINK
+XL43_69 k252 LINK
+XL97_120 k253 LINK
+XL29_97 k254 LINK
+XL87_94 k255 LINK
+XL90_119 k256 LINK
+XL38_116 k257 LINK
+XL5_11 k258 LINK
+XL3_50 k259 LINK
+XL4_113 k260 LINK
+XL78_83 k261 LINK
+XL45_54 k262 LINK
+XL80_106 k263 LINK
+XL1_58 k264 LINK
+XL28_75 k265 LINK
+XL32_94 k266 LINK
+XL37_121 k267 LINK
+XL71_90 k268 LINK
+XL109_124 k269 LINK
+XL2_117 k270 LINK
+XL78_114 k271 LINK
+XL22_73 k272 LINK
+XL12_14 k273 LINK
+XL4_74 k274 LINK
+XL92_97 k275 LINK
+XL5_114 k276 LINK
+XL84_123 k277 LINK
+XL15_52 k278 LINK
+XL102_120 k279 LINK
+XL62_114 k280 LINK
+XL43_66 k281 LINK
+XL10_111 k282 LINK
+XL44_122 k283 LINK
+XL49_121 k284 LINK
+XL12_74 k285 LINK
+XL61_121 k286 LINK
+XL8_18 k287 LINK
+XL35_37 k288 LINK
+XL59_95 k289 LINK
+XL63_87 k290 LINK
+XL56_108 k291 LINK
+XL9_105 k292 LINK
+XL17_22 k293 LINK
+XL72_119 k294 LINK
+XL21_123 k295 LINK
+XL64_77 k296 LINK
+XL14_65 k297 LINK
+XL86_99 k298 LINK
+XL39_56 k299 LINK
+XL10_61 k300 LINK
+XL27_112 k301 LINK
+XL47_90 k302 LINK
+XL11_95 k303 LINK
+XL15_36 k304 LINK
+XL23_32 k305 LINK
+XL2_20 k306 LINK
+XL25_69 k307 LINK
+XL16_77 k308 LINK
+XL65_117 k309 LINK
+XL90_109 k310 LINK
+XL30_59 k311 LINK
+XL55_59 k312 LINK
+XL5_28 k313 LINK
+XL76_96 k314 LINK
+XL53_117 k315 LINK
+XL28_85 k316 LINK
+XL9_124 k317 LINK
+XL65_115 k318 LINK
+XL5_34 k319 LINK
+XL51_61 k320 LINK
+XL78_102 k321 LINK
+XL71_72 k322 LINK
+XL7_17 k323 LINK
+XL13_103 k324 LINK
+XL21_60 k325 LINK
+XL3_82 k326 LINK
+XL93_124 k327 LINK
+XL19_25 k328 LINK
+XL96_124 k329 LINK
+XL11_41 k330 LINK
+XL60_69 k331 LINK
+XL35_71 k332 LINK
+XL31_83 k333 LINK
+XL6_42 k334 LINK
+XL89_113 k335 LINK
+XL57_85 k336 LINK
+XL31_64 k337 LINK
+XL63_96 k338 LINK
+XL36_70 k339 LINK
+XL41_102 k340 LINK
+XL7_118 k341 LINK
+XL35_118 k342 LINK
+XL16_23 k343 LINK
+XL44_54 k344 LINK
+XL101_103 k345 LINK
+XL23_57 k346 LINK
+XL0_103 k347 LINK
+XL0_107 k348 LINK
+XL31_34 k349 LINK
+XL0_50 k350 LINK
+XL29_42 k351 LINK
+XL30_102 k352 LINK
+XL55_82 k353 LINK
+XL26_67 k354 LINK
+XL46_101 k355 LINK
+XL25_98 k356 LINK
+XL119_124 k357 LINK
+XL70_72 k358 LINK
+XL44_119 k359 LINK
+XL21_43 k360 LINK
+XL30_105 k361 LINK
+XL3_69 k362 LINK
+XL106_116 k363 LINK
+XL81_91 k364 LINK
+XL10_11 k365 LINK
+XL64_123 k366 LINK
+XL108_120 k367 LINK
+XL80_117 k368 LINK
+XL73_88 k369 LINK
+XL84_85 k370 LINK
+XL15_94 k371 LINK
+XL75_111 k372 LINK
+XL103_120 k373 LINK
+XL14_48 k374 LINK
+XR1 k222 p k264 k146 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR2 k222 k188 k228 k5 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR3 k222 k355 k345 k347 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR4 k222 k127 k166 k348 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR5 k350 k183 k229 k146 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR6 k350 k123 k369 k5 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR7 k350 k47 k116 k347 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR8 k350 k259 k32 k348 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR9 k146 k198 k67 k5 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR10 k146 k147 k212 k347 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR11 k5 k23 k148 k348 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR12 k347 k324 k4 k348 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR13 k235 k267 k221 k264 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR14 k235 k122 k86 k14 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR15 k235 k245 k78 k141 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR16 k235 k288 k342 k113 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR17 p k188 k239 k14 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR18 p k355 k250 k141 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR19 p k66 k341 k113 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR20 k264 k198 k354 k14 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR21 k264 k147 k170 k141 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR22 k14 k106 k205 k113 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR23 k141 k135 k149 k113 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR24 k306 k216 k285 k154 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR25 k306 k63 k72 k24 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR26 k306 k134 k119 k197 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR27 k306 k81 k309 k270 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR28 k154 k200 k308 k187 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR29 k154 k274 k236 k197 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR30 k154 k192 k315 k270 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR31 k187 k237 k37 k24 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR32 k187 k143 k19 k197 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR33 k187 k238 k241 k270 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR34 k24 k162 k257 k197 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR35 k24 k179 k159 k270 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR36 k15 k175 k123 k259 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR37 k15 k38 k307 k362 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR38 k15 k292 k148 k32 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR39 k15 k317 k269 k209 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR40 k259 k47 k45 k326 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR41 k259 k105 k77 k209 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR42 k362 k252 k203 k326 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR43 k362 k331 k9 k32 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR44 k362 k51 k57 k209 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR45 k326 k74 k4 k32 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR46 k326 k189 k56 k209 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR47 k64 k293 k234 k26 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR48 k64 k233 k190 k274 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR49 k64 k105 k183 k260 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR50 k64 k323 k341 k54 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR51 k26 k169 k335 k260 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR52 k26 k131 k363 k236 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR53 k26 k262 k205 k54 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR54 k274 k285 k174 k260 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR55 k274 k200 k149 k54 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR56 k260 k218 k119 k236 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR57 k236 k19 k342 k54 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR58 k258 k365 k210 k313 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR59 k258 k330 k185 k319 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR60 k258 k145 k18 k115 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR61 k258 k58 k163 k276 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR62 k140 k304 k232 k313 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR63 k140 k371 k20 k319 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR64 k140 k195 k3 k115 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR65 k140 k240 k280 k276 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR66 k313 k316 k213 k319 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR67 k313 k39 k50 k115 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR68 k319 k43 k271 k276 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR69 k115 k364 k68 k276 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR70 k46 k89 k251 k334 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR71 k46 k206 k180 k107 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR72 k46 k96 k186 k98 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR73 k46 k85 k223 k31 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR74 k334 k190 k192 k107 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR75 k334 k97 k2 k98 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR76 k334 k351 k254 k103 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR77 k107 k99 k95 k31 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR78 k107 k93 k80 k103 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR79 k98 k338 k314 k31 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR80 k98 k164 k21 k103 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR81 k31 k184 k275 k103 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR82 k323 k293 k173 k53 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR83 k323 k77 k310 k224 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR84 k323 k233 k251 k84 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR85 k53 k283 k188 k66 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR86 k53 k359 k256 k224 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR87 k53 k344 k205 k341 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR88 k66 k127 k11 k224 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR89 k66 k355 k246 k84 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR90 k224 k302 k165 k84 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR91 k84 k142 k149 k341 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR92 k287 k137 k333 k133 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR93 k287 k114 k268 k11 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR94 k287 k101 k364 k128 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR95 k287 k225 k9 k166 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR96 k127 k355 k226 k133 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR97 k127 k188 k194 k128 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR98 k133 k201 k302 k11 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR99 k133 k214 k4 k166 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR100 k11 k256 k193 k128 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR101 k128 k153 k148 k166 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR102 k38 k156 k289 k16 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR103 k38 k356 k242 k292 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR104 k38 k33 k327 k317 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR105 k16 k6 k65 k175 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR106 k16 k311 k361 k292 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR107 k16 k160 k329 k317 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR108 k175 k369 k23 k292 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR109 k175 k272 k92 k317 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR110 k365 k145 k42 k300 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR111 k365 k330 k243 k30 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR112 k365 k303 k41 k61 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR113 k210 k39 k320 k300 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR114 k210 k316 k370 k30 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR115 k210 k265 k372 k282 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR116 k300 k118 k176 k282 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR117 k300 k70 k178 k61 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR118 k30 k13 k40 k282 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR119 k30 k191 k318 k61 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR120 k282 k230 k208 k61 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR121 k58 k352 k340 k330 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR122 k58 k311 k289 k303 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR123 k58 k361 k242 k145 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR124 k330 k94 k83 k303 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR125 k303 k156 k356 k145 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR126 k273 k297 k81 k216 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR127 k273 k80 k254 k52 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR128 k273 k374 k0 k129 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR129 k273 k93 k192 k285 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR130 k216 k171 k249 k129 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR131 k216 k134 k218 k174 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR132 k52 k116 k212 k129 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR133 k52 k351 k190 k285 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR134 k52 k47 k183 k174 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR135 k129 k147 k229 k174 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR136 k112 k360 k203 k74 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR137 k112 k71 k333 k214 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR138 k112 k111 k340 k125 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR139 k112 k325 k9 k4 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR140 k74 k353 k217 k125 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR141 k74 k45 k116 k324 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR142 k214 k261 k321 k125 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR143 k214 k226 k345 k324 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR144 k125 k279 k373 k324 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR145 k126 k230 k40 k374 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR146 k126 k211 k99 k93 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR147 k126 k208 k318 k297 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR148 k126 k59 k275 k80 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR149 k374 k13 k191 k297 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR150 k374 k204 k253 k80 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR151 k93 k315 k309 k297 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR152 k304 k244 k182 k278 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR153 k304 k339 k358 k195 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR154 k304 k168 k266 k371 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR155 k278 k75 k69 k240 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR156 k278 k219 k76 k195 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR157 k278 k104 k255 k371 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR158 k240 k158 k294 k195 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR159 k240 k62 k12 k371 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR160 k343 k180 k192 k200 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR161 k343 k305 k238 k308 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR162 k343 k206 k89 k142 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR163 k343 k346 k120 k135 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR164 k200 k190 k251 k142 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR165 k308 k296 k78 k135 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR166 k308 k143 k342 k149 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR167 k142 k246 k250 k135 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR168 k293 k272 k123 k105 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR169 k293 k92 k269 k77 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR170 k233 k351 k47 k105 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR171 k233 k97 k56 k77 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR172 k137 k337 k245 k132 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR173 k137 k71 k325 k225 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR174 k137 k79 k172 k114 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR175 k132 k267 k247 k225 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR176 k132 k288 k332 k114 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR177 k132 k122 k50 k101 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR178 k225 k73 k18 k101 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR179 k114 k322 k3 k101 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR180 k328 k307 k60 k88 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR181 k328 k356 k42 k70 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR182 k328 k33 k7 k29 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR183 k328 k156 k41 k178 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR184 k88 k284 k286 k70 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR185 k88 k218 k335 k117 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR186 k88 k119 k363 k29 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR187 k70 k118 k10 k117 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR188 k117 k169 k131 k29 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR189 k117 k130 k208 k178 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR190 k29 k263 k8 k178 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR191 k63 k252 k60 k134 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR192 k63 k281 k150 k81 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR193 k63 k360 k295 k171 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR194 k134 k284 k28 k171 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR195 k81 k191 k277 k171 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR196 k71 k349 k185 k111 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR197 k71 k337 k366 k295 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR198 k111 k94 k281 k360 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR199 k111 k243 k277 k295 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR200 k360 k252 k331 k325 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR201 k325 k247 k28 k295 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR202 k173 k344 k262 k234 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR203 k173 k48 k223 k144 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR204 k173 k359 k357 k92 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR205 k234 k169 k27 k272 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR206 k234 k44 k95 k144 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR207 k272 k65 k184 k144 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR208 k144 k314 k329 k92 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR209 k305 k241 k315 k180 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR210 k305 k139 k336 k346 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR211 k305 k168 k124 k248 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR212 k206 k227 k82 k346 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR213 k206 k85 k152 k248 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR214 k180 k99 k298 k248 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR215 k346 k55 k121 k248 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR216 k130 k27 k65 k59 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR217 k130 k169 k44 k211 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR218 k130 k10 k176 k230 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR219 k59 k184 k95 k211 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR220 k59 k161 k35 k230 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR221 k211 k155 k8 k208 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR222 k307 k51 k100 k33 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR223 k307 k331 k73 k356 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR224 k33 k219 k177 k156 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR225 k198 k221 k286 k118 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR226 k198 k229 k335 k10 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR227 k118 k320 k86 k354 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR228 k354 k239 k228 k67 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR229 k354 k108 k372 k176 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR230 k67 k369 k27 k10 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR231 k67 k90 k35 k176 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR232 k97 k251 k165 k199 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR233 k97 k351 k45 k189 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR234 k199 k181 k186 k2 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR235 k199 k302 k310 k56 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR236 k199 k167 k37 k301 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR237 k2 k164 k353 k189 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR238 k2 k290 k179 k301 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR239 k189 k203 k72 k301 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR240 k56 k57 k162 k301 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR241 k232 k339 k25 k39 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR242 k232 k124 k121 k265 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR243 k232 k168 k139 k316 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR244 k39 k86 k108 k265 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR245 k265 k55 k336 k316 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR246 k45 k353 k21 k254 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR247 k254 k253 k373 k116 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR248 k202 k161 k6 k311 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR249 k202 k17 k279 k352 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR250 k202 k90 k23 k361 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR251 k202 k299 k110 k163 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR252 k311 k312 k217 k352 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR253 k352 k321 k271 k163 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR254 k361 k153 k68 k163 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR255 k79 k87 k20 k349 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR256 k79 k237 k296 k337 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR257 k79 k167 k201 k333 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR258 k349 k213 k49 k337 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR259 k349 k43 k261 k333 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR260 k168 k244 k368 k241 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR261 k238 k296 k49 k139 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR262 k238 k237 k87 k266 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR263 k139 k213 k20 k266 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR264 k266 k255 k159 k241 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR265 k167 k302 k268 k172 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR266 k167 k181 k12 k87 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR267 k172 k332 k143 k237 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR268 k172 k151 k162 k37 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR269 k87 k255 k179 k37 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR270 k185 k340 k321 k43 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR271 k185 k243 k370 k213 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR272 k43 k102 k12 k20 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR273 k288 k122 k25 k207 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR274 k288 k245 k296 k143 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR275 k207 k358 k322 k332 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR276 k207 k34 k363 k19 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR277 k207 k196 k205 k342 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR278 k332 k151 k257 k19 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR279 k339 k34 k263 k244 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR280 k339 k196 k215 k124 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR281 k244 k155 k298 k124 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR282 k122 k320 k286 k267 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR283 k245 k366 k28 k267 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR284 k51 k252 k72 k162 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR285 k51 k60 k119 k257 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR286 k151 k322 k76 k100 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR287 k151 k268 k310 k57 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR288 k100 k327 k269 k57 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR289 k100 k7 k363 k257 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR290 k299 k36 k228 k90 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR291 k299 k136 k372 k35 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR292 k299 k291 k367 k17 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR293 k90 k369 k65 k161 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR294 k161 k275 k253 k17 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR295 k35 k40 k204 k17 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR296 k85 k109 k62 k96 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR297 k85 k91 k291 k227 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR298 k89 k165 k181 k96 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR299 k89 k246 k22 k227 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR300 k96 k102 k220 k227 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR301 k94 k150 k191 k243 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR302 k94 k157 k217 k340 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR303 k281 k157 k353 k203 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR304 k281 k138 k179 k72 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR305 k344 k215 k152 k48 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR306 k344 k106 k239 k283 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR307 k48 k109 k158 k359 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR308 k48 k91 k36 k283 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR309 k359 k193 k194 k283 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR310 k262 k215 k298 k44 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR311 k262 k196 k34 k131 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR312 k44 k155 k263 k131 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR313 k201 k226 k246 k165 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR314 k201 k261 k102 k181 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR315 k231 k120 k170 k0 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR316 k231 k336 k370 k13 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR317 k231 k55 k372 k40 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR318 k231 k82 k367 k204 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR319 k0 k249 k277 k13 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR320 k0 k212 k373 k204 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR321 k60 k331 k247 k284 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR322 k218 k229 k221 k284 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR323 k123 k27 k335 k183 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR324 k320 k42 k18 k50 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR325 k86 k106 k196 k25 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR326 k25 k358 k3 k50 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR327 k182 k368 k159 k104 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR328 k182 k263 k7 k219 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR329 k182 k8 k41 k177 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR330 k104 k138 k83 k177 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR331 k104 k290 k338 k75 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR332 k219 k327 k329 k75 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR333 k177 k289 k160 k75 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR334 k99 k155 k368 k315 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR335 k106 k108 k121 k215 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR336 k312 k160 k338 k164 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR337 k312 k289 k83 k157 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR338 k312 k6 k275 k21 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR339 k164 k290 k138 k157 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR340 k21 k253 k279 k217 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR341 k136 k121 k152 k91 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR342 k136 k55 k82 k291 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR343 k136 k108 k239 k36 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR344 k91 k109 k280 k110 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR345 k291 k220 k271 k110 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR346 k110 k68 k194 k36 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR347 k336 k49 k78 k120 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR348 k82 k22 k250 k120 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR349 k147 k249 k28 k221 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR350 k6 k184 k314 k160 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR351 k73 k242 k148 k9 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR352 k73 k42 k286 k247 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR353 k109 k223 k314 k69 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR354 k69 k338 k186 k62 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR355 k69 k329 k357 k158 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR356 k62 k102 k271 k280 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR357 k280 k68 k193 k158 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR358 k290 k255 k12 k186 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR359 k49 k370 k277 k366 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR360 k78 k170 k249 k366 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR361 k150 k83 k41 k318 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR362 k150 k138 k159 k309 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR363 k318 k8 k368 k309 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR364 k212 k345 k250 k170 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR365 k358 k76 k7 k34 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR366 k322 k294 k256 k268 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR367 k3 k364 k193 k294 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR368 k76 k327 k357 k294 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR369 k223 k152 k298 k95 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR370 k261 k226 k22 k220 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR371 k321 k279 k367 k220 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR372 k364 k153 k242 k18 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR373 k23 k153 k194 k228 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR374 k310 k269 k357 k256 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR375 k345 k373 k367 k22 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+.ends ROOMA
+* ROOMB  the same list, a tenth of its links tied anew by a dice throw. Every voxel still has six links. 375 links, 267 rings. In each LINK's name the two voxels it ties
+.subckt ROOMB p
+XL48_68 k0 LINK
+XL1_46 p LINK
+XL27_63 k2 LINK
+XL72_81 k3 LINK
+XL13_107 k4 LINK
+XL0_88 k5 LINK
+XL59_92 k6 LINK
+XL66_106 k7 LINK
+XL80_115 k8 LINK
+XL60_107 k9 LINK
+XL26_89 k10 LINK
+XL8_90 k11 LINK
+XL94_104 k12 LINK
+XL48_84 k13 LINK
+XL67_124 k14 LINK
+XL3_9 k15 LINK
+XL9_59 k16 LINK
+XL39_120 k17 LINK
+XL81_98 k18 LINK
+XL35_116 k19 LINK
+XL34_102 k20 LINK
+XL55_97 k21 LINK
+XL101_108 k22 LINK
+XL88_105 k23 LINK
+XL2_112 k24 LINK
+XL51_90 k25 LINK
+XL4_45 k26 LINK
+XL73_89 k27 LINK
+XL121_123 k28 LINK
+XL19_106 k29 LINK
+XL10_112 k30 LINK
+XL6_76 k31 LINK
+XL3_107 k32 LINK
+XL25_93 k33 LINK
+XL106_114 k34 LINK
+XL39_111 k35 LINK
+XL56_122 k36 LINK
+XL33_112 k37 LINK
+XL9_25 k38 LINK
+XL28_51 k39 LINK
+XL48_111 k40 LINK
+XL95_115 k41 LINK
+XL61_98 k42 LINK
+XL34_110 k43 LINK
+XL45_99 k44 LINK
+XL29_82 k45 LINK
+XL6_68 k46 LINK
+XL29_50 k47 LINK
+XL44_79 k48 LINK
+XL64_85 k49 LINK
+XL81_96 k50 LINK
+XL38_69 k51 LINK
+XL12_29 k52 LINK
+XL7_44 k53 LINK
+XL4_118 k54 LINK
+XL57_75 k55 LINK
+XL27_109 k56 LINK
+XL38_109 k57 LINK
+XL11_30 k58 LINK
+XL24_92 k59 LINK
+XL49_69 k60 LINK
+XL10_115 k61 LINK
+XL62_104 k62 LINK
+XL20_43 k63 LINK
+XL4_17 k64 LINK
+XL73_92 k65 LINK
+XL7_46 k66 LINK
+XL26_88 k67 LINK
+XL91_114 k68 LINK
+XL62_96 k69 LINK
+XL19_61 k70 LINK
+XL21_31 k71 LINK
+XL43_112 k72 LINK
+XL60_98 k73 LINK
+XL13_82 k74 LINK
+XL52_96 k75 LINK
+XL72_93 k76 LINK
+XL17_109 k77 LINK
+XL64_110 k78 LINK
+XL31_33 k79 LINK
+XL14_97 k80 LINK
+XL20_65 k81 LINK
+XL57_108 k82 LINK
+XL66_95 k83 LINK
+XL7_100 k84 LINK
+XL40_79 k85 LINK
+XL51_67 k86 LINK
+XL33_94 k87 LINK
+XL19_49 k88 LINK
+XL40_100 k89 LINK
+XL39_88 k90 LINK
+XL56_79 k91 LINK
+XL22_124 k92 LINK
+XL14_53 k93 LINK
+XL41_66 k94 LINK
+XL76_99 k95 LINK
+XL40_104 k96 LINK
+XL27_42 k97 LINK
+XL6_63 k98 LINK
+XL53_99 k99 LINK
+XL38_93 k100 LINK
+XL18_81 k101 LINK
+XL78_104 k102 LINK
+XL6_97 k103 LINK
+XL52_78 k104 LINK
+XL17_50 k105 LINK
+XL54_67 k106 LINK
+XL6_53 k107 LINK
+XL67_75 k108 LINK
+XL62_79 k109 LINK
+XL56_114 k110 LINK
+XL21_41 k111 LINK
+XL13_21 k112 LINK
+XL1_118 k113 LINK
+XL18_71 k114 LINK
+XL5_81 k115 LINK
+XL29_103 k116 LINK
+XL19_89 k117 LINK
+XL26_61 k118 LINK
+XL49_116 k119 LINK
+XL57_110 k120 LINK
+XL75_86 k121 LINK
+XL37_51 k122 LINK
+XL50_73 k123 LINK
+XL36_86 k124 LINK
+XL13_102 k125 LINK
+XL14_24 k126 LINK
+XL8_46 k127 LINK
+XL8_91 k128 LINK
+XL12_68 k129 LINK
+XL24_89 k130 LINK
+XL45_106 k131 LINK
+XL18_37 k132 LINK
+XL8_83 k133 LINK
+XL20_49 k134 LINK
+XL16_110 k135 LINK
+XL56_75 k136 LINK
+XL18_31 k137 LINK
+XL66_87 k138 LINK
+XL32_85 k139 LINK
+XL5_15 k140 LINK
+XL1_110 k141 LINK
+XL16_100 k142 LINK
+XL35_77 k143 LINK
+XL22_76 k144 LINK
+XL11_98 k145 LINK
+XL0_58 k146 LINK
+XL58_68 k147 LINK
+XL105_107 k148 LINK
+XL16_118 k149 LINK
+XL65_66 k150 LINK
+XL38_71 k151 LINK
+XL79_86 k152 LINK
+XL91_105 k153 LINK
+XL2_74 k154 LINK
+XL80_99 k155 LINK
+XL25_95 k156 LINK
+XL55_119 k157 LINK
+XL21_62 k158 LINK
+XL87_117 k159 LINK
+XL59_96 k160 LINK
+XL39_92 k161 LINK
+XL38_112 k162 LINK
+XL30_114 k163 LINK
+XL55_63 k164 LINK
+XL47_100 k165 LINK
+XL8_107 k166 LINK
+XL33_47 k167 LINK
+XL32_36 k168 LINK
+XL83_89 k169 LINK
+XL40_62 k170 LINK
+XL20_123 k171 LINK
+XL33_71 k172 LINK
+XL22_44 k173 LINK
+XL12_113 k174 LINK
+XL9_73 k175 LINK
+XL26_65 k176 LINK
+XL52_95 k177 LINK
+XL19_115 k178 LINK
+XL84_87 k179 LINK
+XL23_53 k180 LINK
+XL47_104 k181 LINK
+XL52_80 k182 LINK
+XL50_113 k183 LINK
+XL76_92 k184 LINK
+XL34_41 k185 LINK
+XL63_104 k186 LINK
+XL2_77 k187 LINK
+XL46_122 k188 LINK
+XL27_82 k189 LINK
+XL42_74 k190 LINK
+XL84_94 k191 LINK
+XL53_74 k192 LINK
+XL66_91 k193 LINK
+XL91_122 k194 LINK
+XL15_72 k195 LINK
+XL54_70 k196 LINK
+XL2_116 k197 LINK
+XL26_58 k198 LINK
+XL27_47 k199 LINK
+XL16_74 k200 LINK
+XL45_47 k201 LINK
+XL30_73 k202 LINK
+XL43_82 k203 LINK
+XL48_120 k204 LINK
+XL54_118 k205 LINK
+XL23_40 k206 LINK
+XL35_70 k207 LINK
+XL115_119 k208 LINK
+XL3_109 k209 LINK
+XL10_28 k210 LINK
+XL24_99 k211 LINK
+XL68_103 k212 LINK
+XL34_85 k213 LINK
+XL13_83 k214 LINK
+XL54_86 k215 LINK
+XL12_20 k216 LINK
+XL55_111 k217 LINK
+XL49_113 k218 LINK
+XL52_93 k219 LINK
+XL78_108 k220 LINK
+XL58_121 k221 LINK
+XL0_46 k222 LINK
+XL76_79 k223 LINK
+XL7_90 k224 LINK
+XL18_60 k225 LINK
+XL83_101 k226 LINK
+XL40_108 k227 LINK
+XL88_122 k228 LINK
+XL58_113 k229 LINK
+XL24_111 k230 LINK
+XL48_57 k231 LINK
+XL28_36 k232 LINK
+XL17_42 k233 LINK
+XL22_45 k234 LINK
+XL1_37 k235 LINK
+XL4_116 k236 LINK
+XL33_77 k237 LINK
+XL32_77 k238 LINK
+XL67_122 k239 LINK
+XL15_87 k240 LINK
+XL32_117 k241 LINK
+XL98_105 k242 LINK
+XL41_84 k243 LINK
+XL36_80 k244 LINK
+XL37_64 k245 LINK
+XL100_101 k246 LINK
+XL60_121 k247 LINK
+XL23_86 k248 LINK
+XL68_123 k249 LINK
+XL101_110 k250 LINK
+XL42_100 k251 LINK
+XL43_69 k252 LINK
+XL97_120 k253 LINK
+XL29_97 k254 LINK
+XL87_94 k255 LINK
+XL70_119 k256 LINK
+XL38_116 k257 LINK
+XL5_11 k258 LINK
+XL3_50 k259 LINK
+XL4_113 k260 LINK
+XL78_83 k261 LINK
+XL45_54 k262 LINK
+XL80_106 k263 LINK
+XL1_58 k264 LINK
+XL28_75 k265 LINK
+XL32_94 k266 LINK
+XL37_121 k267 LINK
+XL71_90 k268 LINK
+XL109_124 k269 LINK
+XL2_117 k270 LINK
+XL70_78 k271 LINK
+XL22_39 k272 LINK
+XL12_14 k273 LINK
+XL4_74 k274 LINK
+XL92_97 k275 LINK
+XL5_114 k276 LINK
+XL84_123 k277 LINK
+XL15_52 k278 LINK
+XL102_120 k279 LINK
+XL62_114 k280 LINK
+XL43_93 k281 LINK
+XL17_111 k282 LINK
+XL44_122 k283 LINK
+XL49_121 k284 LINK
+XL12_74 k285 LINK
+XL61_121 k286 LINK
+XL8_18 k287 LINK
+XL35_37 k288 LINK
+XL23_59 k289 LINK
+XL63_87 k290 LINK
+XL56_108 k291 LINK
+XL9_105 k292 LINK
+XL17_22 k293 LINK
+XL24_72 k294 LINK
+XL21_123 k295 LINK
+XL64_77 k296 LINK
+XL14_65 k297 LINK
+XL86_99 k298 LINK
+XL39_56 k299 LINK
+XL10_61 k300 LINK
+XL27_115 k301 LINK
+XL47_90 k302 LINK
+XL11_95 k303 LINK
+XL15_36 k304 LINK
+XL23_32 k305 LINK
+XL2_20 k306 LINK
+XL25_69 k307 LINK
+XL77_101 k308 LINK
+XL65_117 k309 LINK
+XL90_109 k310 LINK
+XL30_59 k311 LINK
+XL55_59 k312 LINK
+XL5_28 k313 LINK
+XL76_96 k314 LINK
+XL53_117 k315 LINK
+XL28_85 k316 LINK
+XL9_124 k317 LINK
+XL65_112 k318 LINK
+XL5_34 k319 LINK
+XL51_61 k320 LINK
+XL78_102 k321 LINK
+XL71_72 k322 LINK
+XL7_10 k323 LINK
+XL13_103 k324 LINK
+XL60_119 k325 LINK
+XL3_82 k326 LINK
+XL1_93 k327 LINK
+XL19_25 k328 LINK
+XL96_124 k329 LINK
+XL11_41 k330 LINK
+XL60_69 k331 LINK
+XL35_71 k332 LINK
+XL31_83 k333 LINK
+XL6_42 k334 LINK
+XL89_113 k335 LINK
+XL57_85 k336 LINK
+XL31_64 k337 LINK
+XL51_63 k338 LINK
+XL36_70 k339 LINK
+XL41_102 k340 LINK
+XL7_118 k341 LINK
+XL35_118 k342 LINK
+XL16_95 k343 LINK
+XL44_54 k344 LINK
+XL101_103 k345 LINK
+XL23_57 k346 LINK
+XL0_103 k347 LINK
+XL0_107 k348 LINK
+XL31_34 k349 LINK
+XL0_50 k350 LINK
+XL29_42 k351 LINK
+XL30_102 k352 LINK
+XL55_82 k353 LINK
+XL26_67 k354 LINK
+XL16_46 k355 LINK
+XL25_98 k356 LINK
+XL119_124 k357 LINK
+XL70_72 k358 LINK
+XL44_119 k359 LINK
+XL21_43 k360 LINK
+XL30_105 k361 LINK
+XL3_69 k362 LINK
+XL106_116 k363 LINK
+XL81_91 k364 LINK
+XL10_11 k365 LINK
+XL64_123 k366 LINK
+XL108_120 k367 LINK
+XL80_117 k368 LINK
+XL73_88 k369 LINK
+XL84_85 k370 LINK
+XL15_94 k371 LINK
+XL75_111 k372 LINK
+XL103_120 k373 LINK
+XL14_48 k374 LINK
+XR1 k222 p k264 k146 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR2 k222 k188 k228 k5 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR3 k222 k127 k166 k348 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR4 k350 k183 k229 k146 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR5 k350 k123 k369 k5 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR6 k350 k47 k116 k347 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR7 k350 k259 k32 k348 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR8 k146 k198 k67 k5 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR9 k146 k147 k212 k347 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR10 k5 k23 k148 k348 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR11 k347 k324 k4 k348 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR12 k235 k267 k221 k264 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR13 k235 k245 k78 k141 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR14 k235 k288 k342 k113 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR15 p k355 k135 k141 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR16 p k66 k341 k113 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR17 p k355 k149 k113 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR18 k141 k135 k149 k113 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR19 k306 k216 k285 k154 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR20 k306 k63 k72 k24 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR21 k306 k81 k318 k24 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR22 k306 k134 k119 k197 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR23 k306 k81 k309 k270 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR24 k154 k274 k236 k197 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR25 k154 k192 k315 k270 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR26 k187 k237 k37 k24 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR27 k187 k143 k19 k197 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR28 k187 k238 k241 k270 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR29 k24 k162 k257 k197 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR30 k24 k318 k309 k270 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR31 k15 k175 k123 k259 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR32 k15 k38 k307 k362 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR33 k15 k292 k148 k32 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR34 k15 k317 k269 k209 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR35 k259 k47 k45 k326 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR36 k259 k105 k77 k209 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR37 k362 k252 k203 k326 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR38 k362 k331 k9 k32 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR39 k362 k51 k57 k209 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR40 k326 k74 k4 k32 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR41 k326 k189 k56 k209 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR42 k64 k293 k234 k26 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR43 k64 k233 k190 k274 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR44 k64 k105 k183 k260 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR45 k26 k131 k363 k236 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR46 k26 k262 k205 k54 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR47 k274 k285 k174 k260 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR48 k274 k200 k149 k54 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR49 k260 k218 k119 k236 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR50 k236 k19 k342 k54 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR51 k258 k365 k210 k313 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR52 k258 k330 k185 k319 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR53 k258 k145 k18 k115 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR54 k258 k58 k163 k276 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR55 k140 k304 k232 k313 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR56 k140 k195 k3 k115 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR57 k313 k316 k213 k319 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR58 k115 k364 k68 k276 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR59 k334 k190 k192 k107 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR60 k334 k97 k2 k98 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR61 k334 k351 k254 k103 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR62 k107 k99 k95 k31 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR63 k107 k93 k80 k103 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR64 k98 k164 k21 k103 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR65 k31 k184 k275 k103 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR66 k53 k283 k188 k66 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR67 k53 k344 k205 k341 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR68 k66 k127 k11 k224 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR69 k66 k355 k142 k84 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR70 k66 k355 k149 k341 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR71 k224 k302 k165 k84 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR72 k84 k142 k149 k341 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR73 k287 k137 k333 k133 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR74 k287 k114 k268 k11 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR75 k287 k101 k364 k128 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR76 k287 k225 k9 k166 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR77 k127 k188 k194 k128 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR78 k133 k214 k4 k166 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR79 k128 k153 k148 k166 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR80 k38 k356 k242 k292 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR81 k16 k311 k202 k175 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR82 k16 k6 k65 k175 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR83 k16 k311 k361 k292 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR84 k16 k160 k329 k317 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR85 k175 k202 k361 k292 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR86 k175 k369 k23 k292 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR87 k365 k145 k42 k300 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR88 k365 k303 k41 k61 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR89 k210 k39 k320 k300 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR90 k300 k70 k178 k61 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR91 k58 k352 k340 k330 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR92 k58 k361 k242 k145 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR93 k330 k94 k83 k303 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR94 k303 k156 k356 k145 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR95 k273 k297 k81 k216 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR96 k273 k80 k254 k52 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR97 k273 k374 k0 k129 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR98 k273 k93 k192 k285 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR99 k216 k171 k249 k129 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR100 k216 k134 k218 k174 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR101 k52 k116 k212 k129 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR102 k52 k351 k190 k285 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR103 k52 k47 k183 k174 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR104 k129 k147 k229 k174 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR105 k112 k360 k203 k74 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR106 k112 k71 k333 k214 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR107 k112 k111 k340 k125 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR108 k74 k45 k116 k324 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR109 k214 k261 k321 k125 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR110 k214 k226 k345 k324 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR111 k125 k279 k373 k324 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR112 k126 k230 k40 k374 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR113 k126 k211 k99 k93 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR114 k126 k59 k275 k80 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR115 k374 k204 k253 k80 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR116 k93 k315 k309 k297 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR117 k304 k244 k182 k278 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR118 k304 k339 k358 k195 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR119 k304 k168 k266 k371 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR120 k278 k219 k76 k195 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR121 k200 k190 k251 k142 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR122 k142 k246 k250 k135 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR123 k293 k92 k269 k77 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR124 k293 k272 k35 k282 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR125 k233 k351 k47 k105 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR126 k233 k97 k56 k77 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR127 k137 k337 k245 k132 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR128 k137 k79 k172 k114 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR129 k132 k267 k247 k225 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR130 k132 k288 k332 k114 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR131 k225 k73 k18 k101 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR132 k114 k322 k3 k101 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR133 k328 k307 k60 k88 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR134 k328 k356 k42 k70 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR135 k328 k156 k41 k178 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR136 k88 k284 k286 k70 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR137 k88 k218 k335 k117 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR138 k88 k119 k363 k29 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR139 k70 k118 k10 k117 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR140 k29 k263 k8 k178 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR141 k63 k252 k60 k134 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR142 k63 k72 k318 k81 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR143 k63 k360 k295 k171 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR144 k134 k284 k28 k171 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR145 k71 k349 k185 k111 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR146 k71 k337 k366 k295 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR147 k111 k243 k277 k295 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR148 k272 k161 k184 k144 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR149 k173 k344 k262 k234 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR150 k173 k48 k223 k144 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR151 k173 k359 k357 k92 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR152 k234 k44 k95 k144 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR153 k144 k314 k329 k92 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR154 k305 k241 k315 k180 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR155 k305 k139 k336 k346 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR156 k305 k168 k124 k248 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR157 k206 k227 k82 k346 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR158 k206 k85 k152 k248 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR159 k180 k99 k298 k248 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR160 k346 k55 k121 k248 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR161 k130 k27 k65 k59 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR162 k59 k184 k95 k211 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR163 k59 k161 k35 k230 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR164 k307 k51 k100 k33 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR165 k307 k252 k281 k33 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR166 k307 k331 k73 k356 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR167 k33 k219 k177 k156 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR168 k198 k221 k286 k118 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR169 k198 k229 k335 k10 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR170 k118 k320 k86 k354 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR171 k354 k239 k228 k67 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR172 k67 k369 k27 k10 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR173 k97 k251 k165 k199 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR174 k97 k351 k45 k189 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR175 k199 k181 k186 k2 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR176 k199 k302 k310 k56 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR177 k2 k164 k353 k189 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR178 k232 k124 k121 k265 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR179 k232 k168 k139 k316 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR180 k39 k86 k108 k265 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR181 k265 k55 k336 k316 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR182 k45 k353 k21 k254 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR183 k254 k253 k373 k116 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR184 k311 k6 k65 k202 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR185 k202 k369 k23 k361 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR186 k361 k153 k68 k163 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR187 k79 k237 k296 k337 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR188 k349 k213 k49 k337 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR189 k349 k43 k78 k337 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR190 k168 k244 k368 k241 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR191 k238 k296 k49 k139 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR192 k238 k237 k87 k266 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR193 k139 k370 k191 k266 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR194 k266 k255 k159 k241 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR195 k167 k302 k268 k172 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR196 k167 k181 k12 k87 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR197 k172 k332 k143 k237 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR198 k172 k151 k162 k37 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR199 k185 k243 k370 k213 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR200 k213 k336 k120 k43 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR201 k213 k49 k78 k43 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR202 k288 k245 k296 k143 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR203 k207 k358 k322 k332 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR204 k207 k196 k205 k342 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR205 k332 k151 k257 k19 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR206 k339 k196 k215 k124 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR207 k244 k155 k298 k124 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR208 k122 k320 k286 k267 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR209 k245 k366 k28 k267 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR210 k51 k252 k281 k100 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR211 k51 k252 k72 k162 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR212 k51 k60 k119 k257 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR213 k151 k322 k76 k100 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR214 k151 k268 k310 k57 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR215 k100 k281 k72 k162 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR216 k299 k36 k228 k90 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR217 k299 k136 k372 k35 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR218 k299 k291 k367 k17 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR219 k90 k369 k65 k161 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR220 k161 k275 k253 k17 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR221 k35 k40 k204 k17 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR222 k85 k91 k291 k227 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR223 k89 k165 k181 k96 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR224 k89 k246 k22 k227 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR225 k96 k102 k220 k227 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR226 k94 k138 k179 k243 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR227 k344 k215 k152 k48 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR228 k344 k196 k256 k359 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR229 k344 k106 k239 k283 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR230 k48 k91 k36 k283 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR231 k262 k215 k298 k44 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR232 k44 k155 k263 k131 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR233 k231 k336 k370 k13 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR234 k231 k55 k372 k40 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR235 k231 k82 k367 k204 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR236 k0 k249 k277 k13 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR237 k0 k212 k373 k204 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR238 k60 k331 k247 k284 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR239 k218 k229 k221 k284 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR240 k123 k27 k335 k183 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR241 k182 k8 k41 k177 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR242 k99 k155 k368 k315 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR243 k106 k108 k121 k215 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR244 k312 k6 k275 k21 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR245 k136 k121 k152 k91 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR246 k136 k55 k82 k291 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR247 k136 k108 k239 k36 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR248 k91 k109 k280 k110 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR249 k110 k68 k194 k36 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR250 k336 k49 k78 k120 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR251 k82 k22 k250 k120 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR252 k147 k249 k28 k221 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR253 k6 k184 k314 k160 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR254 k73 k242 k148 k9 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR255 k73 k42 k286 k247 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR256 k109 k223 k314 k69 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR257 k290 k255 k12 k186 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR258 k296 k308 k250 k78 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR259 k49 k370 k277 k366 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR260 k150 k138 k159 k309 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR261 k193 k68 k34 k7 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR262 k223 k152 k298 k95 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR263 k261 k226 k22 k220 RING4 params: sa=1 sb=1 sc=1 sd=-1
+XR264 k321 k279 k367 k220 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR265 k364 k153 k242 k18 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+XR266 k23 k153 k194 k228 RING4 params: sa=1 sb=-1 sc=1 sd=-1
+XR267 k345 k373 k367 k22 RING4 params: sa=1 sb=1 sc=-1 sd=-1
+.ends ROOMB

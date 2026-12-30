@@ -1,0 +1,6 @@
+BAO+CMB: steady chi2 15.03 Om 0.3009 h 0.6834 | w0wa chi2 7.01 w0 -0.46+-0.23 wa -1.61+-0.68 | gain 8.01 = 2.36 sigma
+today: no SN 2.36, with SN 3.20
+no SN    real    median 2.86 +- 0.61 | over 5: 0.0 % | over 3.4: 21 % | under 3: 57 % | went up: 79 %
+no SN    steady  median 2.04 +- 0.50 | over 5: 0.0 % | over 3.4: 0 % | under 3: 98 % | went up: 26 %
+with SN  real    median 3.40 +- 0.30 | over 5: 0.0 % | over 3.4: 49 % | under 3: 10 % | went up: 74 %
+with SN  steady  median 3.08 +- 0.28 | over 5: 0.0 % | over 3.4: 14 % | under 3: 37 % | went up: 31 %

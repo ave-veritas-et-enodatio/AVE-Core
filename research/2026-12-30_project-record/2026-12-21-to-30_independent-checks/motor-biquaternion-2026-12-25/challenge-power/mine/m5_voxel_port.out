@@ -1,0 +1,14 @@
+unitary 4.440892098500626e-16
+third phase 90 deg: lets in 0.02778 kd^2 ; /[(1/36)/sin^2]=1.0000 ; dB lost -0.00 ; one level lacks 0.0556 kd^2.. half distance lacks 0.05556 kd^2 (1/18=0.05556)
+third phase 60 deg: lets in 0.03690 kd^2 ; /[(1/36)/sin^2]=0.9962 ; dB lost 1.25 ; one level lacks -19.1708 kd^2.. half distance lacks 0.07407 kd^2 (1/18=0.05556)
+third phase 45 deg: lets in 0.05519 kd^2 ; /[(1/36)/sin^2]=0.9934 ; dB lost 3.01 ; one level lacks -33.2217 kd^2.. half distance lacks 0.11111 kd^2 (1/18=0.05556)
+third phase 30 deg: lets in 0.10983 kd^2 ; /[(1/36)/sin^2]=0.9885 ; dB lost 6.02 ; one level lacks -57.5107 kd^2.. half distance lacks 0.22220 kd^2 (1/18=0.05556)
+third phase 18 deg: lets in 0.28495 kd^2 ; /[(1/36)/sin^2]=0.9796 ; dB lost 10.20 ; one level lacks -101.9967 kd^2.. half distance lacks 0.58156 kd^2 (1/18=0.05556)
+sideways part at a port at an angle: |feed of F by sideways slope| / |feed by the tie| at 0.6c
+  angle 0.0: side/tie 0.000 ; the note's two lines alone miss by 0.000 of E psi ; with sideways 0.0e+00
+  angle 54.7: side/tie 0.612 ; the note's two lines alone miss by 0.490 of E psi ; with sideways 0.0e+00
+  angle 70.5: side/tie 0.707 ; the note's two lines alone miss by 0.566 of E psi ; with sideways 0.0e+00
+  angle 90.0: side/tie 0.750 ; the note's two lines alone miss by 0.600 of E psi ; with sideways 0.0e+00
+  port across, spin along travel: 2 Im f*b, two motors 0.0000 0.0000
+  port across, spin along port: 2 Im f*b, two motors 0.0000 0.0000
+  port across, spin square to both: 2 Im f*b, two motors 0.3000 0.3000

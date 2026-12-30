@@ -1,0 +1,8 @@
+space, links reach 1: inertia of a lost wave -0.71 +- 0.01 hbar/(c s), levels per beat 0.098, largest turn per part 2.90, rays that reach the edge of the rows 0.0000
+space, links reach 2: inertia of a lost wave -0.65 +- 0.02 hbar/(c s), levels per beat 0.224, largest turn per part 3.60, rays that reach the edge of the rows 0.0000
+space, links reach 3: inertia of a lost wave -0.58 +- 0.05 hbar/(c s), levels per beat 0.386, largest turn per part 3.92, rays that reach the edge of the rows 0.0000
+plane, links reach 1: inertia of a lost wave -0.70 +- 0.02 hbar/(c s), levels per beat 0.549, largest turn per part 2.38, rays that reach the edge of the rows 0.0000
+plane, links reach 2: inertia of a lost wave -0.71 +- 0.04 hbar/(c s), levels per beat 0.773, largest turn per part 2.97, rays that reach the edge of the rows 0.0000
+plane, links reach 3: inertia of a lost wave -0.74 +- 0.05 hbar/(c s), levels per beat 0.830, largest turn per part 3.24, rays that reach the edge of the rows 0.0000
+space, smooth waves with a cap: inertia of a lost wave -0.12 +- 0.00 at 0.1 c, -0.11 +- 0.00 at 0.2 c, -0.11 +- 0.00 at 0.3 c in hbar kc/c
+plane, smooth waves with a cap: inertia of a lost wave -0.13 +- 0.00 at 0.1 c, -0.13 +- 0.00 at 0.2 c, -0.13 +- 0.00 at 0.3 c in hbar kc/c

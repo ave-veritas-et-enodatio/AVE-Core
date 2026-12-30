@@ -1,0 +1,14 @@
+rows with a pull 98, limits and floors 22
+sums by kind: Counter({'own': 52, 'nought': 26, 'told': 24, 'count': 18})
+odds that an honest table of 98 values has at least one miss past 3: 23 in 100; of 120: 28
+cesium and rubidium: 5.5 apart, too far for one law within 3 of each: True
+CDF and the other W: 5.8 apart, True
+CDF with newer quark tables (2607.09861) and the other W: 3.9 apart, False; off the sum by 4.4
+the two positronium splits: 2.5 apart, False
+with the newer sum 203.39191(22) (1402.0876): older -4.6, newer +1.1
+gallium with the newer capture chance (2610.22219, table 1): -4.6 and -5.3
+the Sun caught in gallium, 0.980 +- 0.050 of the sum: against the two tanks (0.795 +- 0.028, no share for a common error): 3.2 apart
+BaBar worked up anew (1705.03782): +1.1; Belle 1.79(10): +1.4; CLEO 1.75(18): +0.6; BaBar against Belle: 0.5 apart
+load 0.02760: W 80.3562 (0.6 off), angle 0.23154 (nine lepton rows -2.0 off), leptons' own reading of the load -1.8 off
+load 0.02769: W 80.3546 (0.8 off), angle 0.23157 (nine lepton rows -2.1 off), leptons' own reading of the load -1.9 off
+load 0.02783: W 80.3520 (1.1 off), angle 0.23162 (nine lepton rows -2.3 off), leptons' own reading of the load -2.1 off

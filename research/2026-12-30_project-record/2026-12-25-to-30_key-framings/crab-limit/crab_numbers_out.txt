@@ -1,0 +1,37 @@
+1. The Crab's electrons, textbook
+   times their own weight, and slower than soft light by: 4.50e+09, 2.47e-20   (thread: 4.5e9, 2.5e-20)
+   the nebula's mean field (112 microgauss) hands on at most, eV a meter: 3.36   (thread: 3.4)
+   radius of the circle, m: 6.85e+14   (thread: 6.9e14)
+   light given off, eV a meter, square to the field and over all angles: 0.84, 0.56   (thread: 0.56)
+   way until its energy is given off, m, months, handoffs at the widest voxel: 4.1e+15, 5.2, 1.2e+44   (thread: 4e15, five, 1e44)
+   motion, J: 3.69e-04   (thread: 3.7e-4)
+   light it shakes off ends at, MeV: 39.4   (thread: 39)
+2. How far light's short waves fall behind, b (nought: not at all)
+   Kelvin's foam (14 walls, 36 seams a voxel), mean, least and most, kindest circle: 0.0240, 0.0207 to 0.0289, 0.0279   (thread: 0.0240, 0.0207 to 0.0289, circle 0.0278)
+   rhombic dodecahedra (12 walls, 24 seams a voxel), mean, least and most, kindest circle: 0.0238, 0.0131 to 0.0306, 0.0262   (thread: 0.0236, 0.0131 to 0.0306, circle 0.0262)
+   foams as they fell, points anywhere: 7.73 walls and 13.46 seams a voxel; b in boxes of 64, 125, 216, 343: 0.0561 +- 0.0009, 0.0619 +- 0.0016, 0.0619 +- 0.0013, 0.0689 +- 0.0034; drawn out to boxes without end 0.0687   (thread: 0.0367 +- 0.0002)
+   foams as they fell, points kept 0.8 apart: 7.52 walls and 13.04 seams a voxel; b in boxes of 64, 125, 216, 343: 0.0394 +- 0.0006, 0.0389 +- 0.0005, 0.0382 +- 0.0005, 0.0381 +- 0.0003; drawn out to boxes without end 0.0374
+   cubes by hand, along edge, face and body diagonal, mean; kindest circle: 0.0833, 0.0417, 0.0278, 0.0500; 0.0417   (thread: 0.0833, 0.0417, 0.0278, 0.0500; 0.0417)
+3. What light alone leaves for any handoff: s = sqrt(27 (1 + T) / 4b) x m/E^2, with T how much more the electron lags than in the textbook
+   m/E^2, m: 1.906e-32   (thread: 1.906e-32)
+   foams as they fell: a perfect handoff and any handoff, m; on the widest voxel, TeV: 2.59e-31, 3.66e-31; 198, 235   (thread: 2.6e-31, 3.7e-31; 198, 235)
+   over all nets, any handoff, m: cubes 3.43e-31, Kelvin's foam 4.20e-31, rhombic dodecahedra 4.33e-31, Weaire and Phelan's foam 4.58e-31, four ports 2.17e-31, in the walls, Weaire and Phelan 7.26e-31   (thread: 3.4, 4.2, 4.3, 4.6, 2.2, 7.3 e-31)
+   times finer than the widest voxel: 96 (48 to 161)   (thread: 96 (48 to 161))
+   the kindest reading, 1.03 PeV and b = 0.0093, m, and how many times under the widest: 3.62e-30, 9.7   (thread: 3.6e-30, 9.7)
+   for the widest voxel b would have to be under, too large by: 4.00e-06, 9166   (thread: 4.0e-6, 9,200)
+   a search over all laws, T = 0: b s^2 E^4/m^2 may be up to: 6.748, by the formula 6.750
+   a search over all laws, T = 1: b s^2 E^4/m^2 may be up to: 13.501, by the formula 13.500
+4. How sharp the top is: a perfect handoff over its top by so much sheds one hard quantum in ... m, with this share of its energy
+   1 per cent: 2.17, 0.67   (thread: 2.2, 0.68)
+   3 per cent: 1.11, 0.69   (thread: 1.1, 0.69)
+   10 per cent: 0.44, 0.71   (thread: 0.44, 0.71)
+   30 per cent: 0.14, 0.73   (thread: 0.14, 0.73)
+   100 per cent: 0.03, 0.73   (thread: 0.03, 0.73)
+   a tenth over: motion and what goes out, J: 4.05e-04, 2.9e-04   (thread: 4.1e-4, 2.9e-4)
+5. The rest
+   light of 1.5 PeV on the widest voxel falls behind by: 1.3e-15   (thread: 1.3e-15)
+   the simplest hop by its pull of 1.01 alone, m; top on the widest voxel, TeV: 1.89e-32, 53   (thread: 1.9e-32, 53)
+   with 2.4e-32, 2.6e-32, 17e-32 and 24e-32 m, TeV: 60, 63, 160, 190   (thread: 60, 62, 161, 189 to 190)
+   light shaken off at 198 TeV ends at, MeV; the flare of 375 MeV takes the mean field times: 0.29, 1284   (thread: 0.29, 1,300)
+   joules a voxel at 3.65e-31 m: times 96: a beat 903 J becomes 8.65e+04, light's noise 10,200 J 9.8e+05, a held count's 10 to 18 J 957 to 1723, a corner's 285 to 375 J 27285 to 35902   (thread: 903 to 8.7e4, 9.8e5, 1,000 to 1,700)
+   (41 s)

@@ -1,0 +1,40 @@
+1. THE ROOM
+   younger than redshift 0.5: 0.7037 of the room; the pull pays 3.694 e-10 J of 5.25, there before 1.556
+   steady level, matter 0.302, h 0.683: redshift 0.417 is 4.53 billion years ago
+   steady level, matter 0.302, h 0.683: redshift 0.500 is 5.16 billion years ago
+   steady level, matter 0.302, h 0.683: redshift 1.000 is 7.90 billion years ago
+   steady: age 13.77 billion years; younger than the Sun (redshift 0.417): 64.9 % of the room
+2. TWO NUMBERS
+   no supernovae  -w now 0.451, at 1 1.261; highest 37.3 % over today at redshift 0.51, 5.0 billion years ago; at 0.5 1.373, at 2 0.75; gain 7.9 is 2.33 sigma
+                  there before 2.136 + the pull 3.114 = 5.250 e-10 J
+                  a new voxel cost most at redshift 0.92, 7.2 billion years ago, 1.55 of what one holds today
+   Pantheon+      -w now 0.828, at 1 1.118; highest 8.9 % over today at redshift 0.42, 4.5 billion years ago; at 0.5 1.087, at 2 0.83; gain 10.1 is 2.73 sigma
+                  there before 1.691 + the pull 3.559 = 5.250 e-10 J
+                  a new voxel cost most at redshift 0.85, 7.2 billion years ago, 1.15 of what one holds today
+   Union3.1       -w now 0.756, at 1 1.161; highest 13.1 % over today at redshift 0.43, 4.5 billion years ago; at 0.5 1.129, at 2 0.78; gain 9.9 is 2.70 sigma
+                  there before 1.757 + the pull 3.493 = 5.250 e-10 J
+                  a new voxel cost most at redshift 0.85, 7.1 billion years ago, 1.21 of what one holds today
+   DES-Dovekie    -w now 0.821, at 1 1.141; highest 8.7 % over today at redshift 0.39, 4.2 billion years ago; at 0.5 1.082, at 2 0.79; gain 10.7 is 2.83 sigma
+                  there before 1.684 + the pull 3.566 = 5.250 e-10 J
+                  a new voxel cost most at redshift 0.81, 6.9 billion years ago, 1.15 of what one holds today
+   sigma for a gain of 6.2: 2.00, 11.8: 3.00
+3. RARE MEANS SHARP
+   once in 1e54 beats: a steepness of ln(1e54) = 124.3
+   coming in late: the pull has to climb with the pace of growth, (1.311)^(1/124): 0.22 % since redshift 0.5
+   old ones that slip: level goes as time^(-1/123), time 8.61 to 13.77: 0.38 %
+4. SIZE OF THE VOXELS
+   level 1.083 at redshift 0.5: size up by 2.0 to 2.7 % (level as 1/size^4 to 1/size^3)
+   level 1.086 at redshift 0.5: size up by 2.1 to 2.8 % (level as 1/size^4 to 1/size^3)
+   level 1.129 at redshift 0.5: size up by 3.1 to 4.1 % (level as 1/size^4 to 1/size^3)
+5. A LEAK
+   Pantheon+    leak 67 billion years, heat that thins like matter: heat today 0.297 e-10 J/m3 = 5.7 % of the level = 712 times the oldest light; level at 0.5 1.060; there before 1.649, the pull 3.601
+   Pantheon+    leak 67 billion years, heat that thins like light: heat today 0.237 e-10 J/m3 = 4.5 % of the level = 569 times the oldest light; level at 0.5 1.064; there before 1.656, the pull 3.594
+   Union3.1     leak 89 billion years, heat that thins like matter: heat today 0.224 e-10 J/m3 = 4.3 % of the level = 538 times the oldest light; level at 0.5 1.045; there before 1.626, the pull 3.624
+   Union3.1     leak 89 billion years, heat that thins like light: heat today 0.179 e-10 J/m3 = 3.4 % of the level = 429 times the oldest light; level at 0.5 1.048; there before 1.631, the pull 3.619
+   DES-Dovekie  leak 75 billion years, heat that thins like matter: heat today 0.266 e-10 J/m3 = 5.1 % of the level = 637 times the oldest light; level at 0.5 1.053; there before 1.639, the pull 3.611
+   DES-Dovekie  leak 75 billion years, heat that thins like light: heat today 0.212 e-10 J/m3 = 4.0 % of the level = 509 times the oldest light; level at 0.5 1.057; there before 1.645, the pull 3.605
+   the oldest light holds 4.17e-14 J/m3
+6. ONE BEAT OF THE WHOLE VACUUM
+   today's pace of growth as a beat: 1.46e-33 eV; a voxel at 3.5e-29 m beats at 5.64e+21 eV, 54.7 powers of ten more than 1.05e-33 eV
+7. THE LEVEL AGAINST LIGHT'S NOISE at 3.5e-29 m
+   10,200 J a voxel over (3.5e-29 m)^3 = 2.38e+89 J/m3; the level is 2.2e-99 of it

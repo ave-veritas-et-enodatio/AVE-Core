@@ -1,0 +1,21 @@
+Version 4
+SymbolType CELL
+LINE Normal 0 0 0 16
+LINE Normal 0 16 10 21
+LINE Normal 10 21 -10 31
+LINE Normal -10 31 10 41
+LINE Normal 10 41 -10 51
+LINE Normal -10 51 10 61
+LINE Normal 10 61 0 64
+LINE Normal 0 64 0 80
+WINDOW 0 16 24 Left 2
+WINDOW 3 16 56 Left 2
+SYMATTR Value R
+SYMATTR Prefix R
+SYMATTR Description resistor
+PIN 0 0 NONE 8
+PINATTR PinName 1
+PINATTR SpiceOrder 1
+PIN 0 80 NONE 8
+PINATTR PinName 2
+PINATTR SpiceOrder 2

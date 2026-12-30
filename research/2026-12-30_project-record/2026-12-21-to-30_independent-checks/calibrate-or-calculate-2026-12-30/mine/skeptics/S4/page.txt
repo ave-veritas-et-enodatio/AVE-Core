@@ -1,0 +1,73 @@
+
+Calibrate or calculate sweep
+Geometry fixes none of the 26 numbers yet, on any kind of vacuum
+Each kind of vacuum is a schematic, and its settings are the component values. The program holds the schematic still, turns every value that can still be turned, and watches which of known physics' 26 numbers move. A number that moves has to be calibrated. A number that nothing moves can be calculated.
+The sweepThe ruleWhat followsSI or newExact ones and tricksThe testerUnit testsClaimsEnergyRebuild
+Every kind against every number
+A number in a blue box says how many digits have to be set by hand to keep something exact that known physics gets for free. Marks for what runs, what's open and what fails come from the hardware map, read each time this is rebuilt.
+The rule: turn it, and see if the number moves
+[SVG]
+Both resistors: The capacitor: 
+CalculateVoltage at the middle: 0.500 of the supply
+The drawing says the two resistors are alike. Turn both as far as you like, and it stays one half. Geometry gives this number.
+CalibrateCorner frequency: 
+The drawing says a capacitor is there. It doesn't say how large, so this number moves with it and has to be measured.
+Two more answers are possible. Some numbers move only together with others, so they follow once those are calibrated. And if a line of the spec is open on a kind, its number is not shown, and if a line fails, there's no place for it. Whole numbers, such as three copies or 61 stages, are picks: chosen and checked by counting, and never called a calculation. Nothing that needs one number picked by hand counts as calculated.
+Tick what you measure, and see what follows
+Units go in first on every kind: light's speed, Planck's constant, the electron's charge and gravity's strength. Then any set of the 26 can be an input. The program went through all of them, and no set gives another one of the 26. What follows are these 17 other numbers.
+All sets were tried on 22 of the 26 vacuums. Flashes have a law for one number only, dark energy's level, and strings and two of the kinds that are out have none. On only readings, and on links with nothing under them, known physics' own law stands in where a line is open.
+On this kind:Tick allClear
+Number that follows
+Needs
+Calculated
+Measured
+Now
+Each kind's own values: matched to SI, or new?
+A setting of a material is matched if numbers that we have already measured fix it. It's a new number if you can turn it, let the others follow, and nothing measured moves. Then it needs a reading of its own, and the last column says which one could tell it. These lists go as far as each kind has been written out, and a full list never ends: every longer link or bent curve of a part would add a setting that nothing measured reads. Our voxels have been written out furthest.
+Kind:
+Own value
+In SI
+What it is
+Limit or note
+What could read it
+Where the kinds really differ: the exact numbers
+Eight numbers read exactly nought or exactly one. In known physics seven of them have to, because space and time look the same at every speed and in every direction, and because a full turn of the phase is no turn. Nobody knows why the eighth, color's angle, does. Parts break the first of these reasons, so a kind with parts often has to set one of the seven by hand, to as many digits as the box shows. Each metamaterial trick is neat rows with one thing added, and the last column says how much room the readings leave it.
+Trick on neat rows
+What it does
+Exact number it breaks
+Digits by hand
+Room left
+First the tester had to prove itself
+Before any vacuum was graded, the same program graded eight real materials whose answers are known. Two of them had to come out as a miss, because their drawing leaves a setting out.
+Thirteen unit tests, the same for every material
+Claims that one of the numbers comes out
+Eight claims in print, each with something picked by hand, or a miss. We collected them and didn't look for new ones, because that would spend a try.
+Number
+On
+What it says
+Measured
+Picked by hand
+So
+Source
+Next to AVE-Core's page on form and value
+Number
+AVE-Core says
+This sweep says
+So
+The energy ledger
+Turning a value on paper costs nothing. What a vacuum itself holds is an open bill on every kind.
+Kind
+In
+Stored
+Out
+Who pays
+Rebuilt whenever the rule changes
+One command, python3 build.py, reads the criterion, the materials, today's measured values and the hardware map, grades everything again, runs all the tests and lists every mark that moved. No mark or value here is typed in by hand. If a rebuild makes one of the page's own sentences wrong, the page says so at the top.
+Shown on December 30: with the coarse grade tightened from 1 percent to 0.05 percent, six boxes moved. On smooth space and on links laid on it, the W's and the Z's weights then lean on the charged particles' weights and on color, too, and a muon's life leans on 1/137.
+What this can't do
+It sees only settings that somebody has written down. One setting that moves a number is proof enough for "calibrate", but "calculate" is only as good as the list of settings. For kinds with parts the law is known physics carried down to one part, 10⁻³¹ m wide. Nobody has derived it from the parts, so "calibrate" there says that this law has a free setting. It doesn't look for new formulas. No person has checked it yet, and the rule itself is Claude's and Grant hasn't ruled on it.
+Built (Pacific)
+What had changed
+Marks moved
+Tests failed
+[SCRIPT 19100]

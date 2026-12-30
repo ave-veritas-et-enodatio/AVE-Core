@@ -1,0 +1,4 @@
+2 kinds, at most 4 ends, states 14251 plain -3.78302 right -4.65742 gain 0.87440 3 s
+T 0.05 k 0.005 J 0.100 seed 1: -4.22418 (right corner -4.52264, higher by 0.2985), turns [52 53 51 54], largest overlap 0.803, gears 0, 1/2, 1, ...: [0.    0.002 0.997 0.   ] | 233 s
+T 0.05 k 0.005 J 0.140 seed 1: -4.11773 (right corner -4.48264, higher by 0.3649), turns [52 53 51 54], largest overlap 0.803, gears 0, 1/2, 1, ...: [0.    0.007 0.993 0.   ] | 580 s
+T 0.05 k 0.005 J 0.170 seed 1: -4.45270 (right corner -4.45265, higher by -0.0001), turns [121 122 114 120], largest overlap 0.009, gears 0, 1/2, 1, ...: [0. 1. 0. 0.] | 1226 s

@@ -1,0 +1,5 @@
+corners 96 seams 192
+x 3 eta -1 all plus -1.32231 (gap 0.000), downhill from noise -1.30882, random -1.25518: worth 0.0671
+x 3 eta +1 all plus -1.19157 (gap 0.000), downhill from noise -1.21554, random -1.20382: worth 0.0117
+x 6 eta -1 all plus -0.66520 (gap 3.000), downhill from noise -0.66427, random -0.65553: worth 0.0097
+x 6 eta +1 all plus -0.64561 (gap 3.000), downhill from noise -0.64754, random -0.64662: worth 0.0009

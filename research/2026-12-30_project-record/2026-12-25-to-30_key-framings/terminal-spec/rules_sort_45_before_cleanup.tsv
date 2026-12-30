@@ -1,0 +1,46 @@
+id	group	short name
+.3529	needed	Only differences count
+.3587	needed	A full turn of the phase is no turn
+.3763	needed	An electron crosses a wall by matching its phase
+.4806	needed	Light and the electron share one top speed
+.10255	needed	Nothing turns into heat
+.5661	needed	Energy in is energy stored plus energy out
+.5722	needed	Planck's constant ties energy to rate, and charge to phase
+.4750	needed	1/137
+.4866	needed	The steady bias of 174 GeV
+.5302	needed	5 x 10^-10 J in each cubic meter, also while space grows
+.8953	needed	Only the same count on all three phases can be alone
+.14500	needed	The weak force grips only the left half
+.48404	needed	One pace runs everything at a place (smooth form: everything falls alike)
+.54245	needed	Gravity reads only changes
+.3099	needed	Only the whole has a state (smooth form: what was made together shares one state)
+.17881	follows	Gravity's waves keep light's pace (it is line 3 of the spec)
+.3011	line	A voxel is at one potential all through
+.4544	line	Three voxels at a seam, four at a corner
+.3641	line	The wall is the capacitor, area over gap
+.10571	line	Every wall stands square, thick as one fixed share of the way
+.4002	line	The coil sits around a seam
+.41253	electron	The flip rule at each corner
+.41590	electron	Half units fit at a corner only in twos
+.46329	electron	What two more half units cost
+.41934	electron	Charge and half unit are one thing
+.42501	electron	A step and the making of a pair leave the same footprint
+.38382	electron	Nothing outruns light, however short its wave
+.60474	electron	The two halves are kept apart at every voxel
+.24807	hold	One favorite size
+.5394	hold	Space grows by new voxels
+.21750	hold	As many voxels go out of a place as come in
+.9448	hold	Voxels flow like a quiet liquid
+.61447	hold	A moving voxel hands its light on
+.3713	open	Neighbors prefer to be opposite
+.58964	open	All ports of a voxel are alike
+.48050	open	If a gap is a thing of its own, a stiff push holds it open
+.26485	open	A voxel's walls carry light and very little else
+.58379	open	Every wall turns a wave by half a turn, the same way round
+.23685	open	Every voxel has the same number of waves at a port
+.29852	open	A voxel carries a full set of electron-like waves
+.67274	open	A seam that shrinks to nothing acts like a short wire
+.57929	open	Each seam pulls as strongly as its triangle
+.3377	nobody	Matter ends a second line, counted odd or even
+.5602	nobody	Distant matter sets inertia (Mach)
+.75776	electron	A port hands an electron and a positron on straight and alike

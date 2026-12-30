@@ -1,0 +1,13 @@
+electron grip sits 18 stages from the right half: lowest ['4.394e+5', '9.375e+5', '9.894e+23'] eV
+muon grip sits 10 stages from the right half: lowest ['3231.0', '1.275e+8', '9.894e+23'] eV
+tau grip sits 6 stages from the right half: lowest ['201.9', '2.04e+9', '9.894e+23'] eV
+no Higgs, all stages: two pairs, each half tied to its own leftover partner: ['6.418e+5', '6.418e+5', '9.894e+23']
+120 stages: ['2.398e-27', '4.981e+5', '9.873e+23']
+how long must the stack be so that the ties to the leftovers don't spoil it (grip 18 stages from the end)?
+  N=61: electron 937515.2 eV, leftover pair 4.39e+5 eV
+  N=64: electron 510707.8 eV, leftover pair 1.26e+4 eV
+  N=67: electron 498305.9 eV, leftover pair 202.0 eV
+  N=70: electron 498107.3 eV, leftover pair 3.15 eV
+  N=75: electron 498104.1 eV, leftover pair 0.00308 eV
+  N=80: electron 498104.1 eV, leftover pair 3.01e-6 eV
+  N=80, grip 10 stages off: muon 1.2751e+8 eV, leftover 1.18e-8

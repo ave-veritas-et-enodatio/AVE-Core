@@ -1,0 +1,83 @@
+A. A light half by the wall law. Light's pace is 1 under the same law
+  cubes                                          parts    1   top speed over light's pace: 0.999999888, from 0.999999838 to 0.999999931   (share of the even wave at least 1.000)
+  Kelvin's cells                                 parts   16   top speed over light's pace: 0.999999980, from 0.999999979 to 0.999999982   (share of the even wave at least 1.000)
+  icosahedral, two bricks 1/1                    parts   32   top speed over light's pace: 0.999999972, from 0.999997687 to 1.000002252   (share of the even wave at least 1.000)
+  icosahedral, two bricks 2/1                    parts  136   top speed over light's pace: 0.999999982, from 0.999999191 to 1.000000769   (share of the even wave at least 1.000)
+  24 points at random                            parts   24   top speed over light's pace: 0.999999918, from 0.999976291 to 1.000023461   (share of the even wave at least 1.000)
+  48 points at random                            parts   48   top speed over light's pace: 0.999999585, from 0.999951639 to 1.000047250   (share of the even wave at least 1.000)
+  30 points, most of them in a third of the box  parts   30   top speed over light's pace: 0.999999813, from 0.999966331 to 1.000033206   (share of the even wave at least 1.000)
+   with all steps equally strong instead:
+  24 points at random                            parts   24   top speed over light's pace: 1572.047515562, from 961.401328691 to 2182.610337295   (share of the even wave at least 0.114)
+B. The plain half on the one-shape order: the lowest 16 states at rest, over the mean step (all 16 are nought on cubes: eight halves, two parts each)
+   4 cubes wide, equal steps  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]   next 1.0
+   4 cubes wide, draw 1       [0.0345 0.0345 0.0345 0.0345 0.1445 0.1445 0.1445 0.1445 0.1728 0.1728
+ 0.1728 0.1728 0.2402 0.2402 0.2402 0.2402]   next 0.765
+   4 cubes wide, draw 2       [0.0085 0.0085 0.0085 0.0085 0.0368 0.0368 0.0368 0.0368 0.1467 0.1467
+ 0.1467 0.1467 0.2091 0.2091 0.2091 0.2091]   next 0.727
+   4 cubes wide, draw 3       [0.0353 0.0353 0.0353 0.0353 0.0874 0.0874 0.0874 0.0874 0.1692 0.1692
+ 0.1692 0.1692 0.2178 0.2178 0.2178 0.2178]   next 0.684
+   8 cubes wide, equal steps  [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]   next 0.707
+   8 cubes wide, draw 1       [0.1224 0.1224 0.1224 0.1224 0.1474 0.1474 0.1474 0.1474 0.1518 0.1518
+ 0.1518 0.1518 0.1656 0.1656 0.1656 0.1656]   next 0.561
+   8 cubes wide, draw 2       [0.0009 0.0009 0.0009 0.0009 0.0256 0.0256 0.0256 0.0256 0.0415 0.0415
+ 0.0415 0.0415 0.0732 0.0732 0.0732 0.0732]   next 0.53
+   8 cubes wide, draw 3       [0.0317 0.0317 0.0317 0.0317 0.0639 0.0639 0.0639 0.0639 0.0924 0.0924
+ 0.0924 0.0924 0.1088 0.1088 0.1088 0.1088]   next 0.481
+C. A stack of stages behind each place, half of a wave kept from stage to stage (6 dB). What is left at rest, in steps, against the depth
+   4 cubes wide, equal steps                       left 4: 4.739e-02 8: 2.930e-03 12: 1.831e-04 16: 1.144e-05   kept for each stage [0.4986 0.5    0.5   ]   [1 s]
+   4 cubes wide, draw 1, mirror contacts differ    left 4: 6.112e-02 8: 5.535e-03 12: 5.399e-04 16: 1.611e-04   kept for each stage [0.5486 0.5589 0.7391]   [1 s]
+   4 cubes wide, draw 1, mirror contacts alike     left 4: 5.675e-02 8: 4.660e-03 12: 3.948e-04 16: 3.369e-05   kept for each stage [0.5353 0.5395 0.5405]   [1 s]
+   4 cubes wide, draw 2, mirror contacts differ    left 4: 5.879e-02 8: 5.154e-03 12: 1.633e-03 16: 1.579e-03   kept for each stage [0.5441 0.7503 0.9916]   [1 s]
+   4 cubes wide, draw 2, mirror contacts alike     left 4: 5.315e-02 8: 3.876e-03 12: 2.903e-04 16: 4.009e-05   kept for each stage [0.5197 0.5231 0.6096]   [1 s]
+   4 cubes wide, draw 3, mirror contacts differ    left 4: 6.405e-02 8: 6.147e-03 12: 1.384e-03 16: 1.258e-03   kept for each stage [0.5566 0.6889 0.9763]   [1 s]
+   4 cubes wide, draw 3, mirror contacts alike     left 4: 5.367e-02 8: 3.980e-03 12: 3.013e-04 16: 2.478e-05   kept for each stage [0.5218 0.5245 0.5355]   [1 s]
+E. An endless stack. Top speed of the light halves in steps (1 with equal steps), how uneven by direction, and how far the two hands lie from the middle level at rest
+   2 cubes wide, equal steps                       top speed 1.000000, uneven by 1.50e-08, levels 5.35e-16 (next state 2.000, room for the light state 1.000)  [0 s]
+   2 cubes wide, draw 1, mirror contacts differ    top speed 0.986948, uneven by 1.80e-01, levels 4.27e-04 (next state 1.984, room for the light state 0.731)  [0 s]
+   2 cubes wide, draw 1, mirror contacts alike     top speed 1.015268, uneven by 1.41e-01, levels 1.79e-04 (next state 1.989, room for the light state 0.866)  [0 s]
+   2 cubes wide, draw 2, mirror contacts differ    top speed 1.052431, uneven by 2.63e-01, levels 2.15e-04 (next state 1.987, room for the light state 0.743)  [0 s]
+   2 cubes wide, draw 2, mirror contacts alike     top speed 1.046684, uneven by 1.12e-01, levels 1.37e-04 (next state 1.986, room for the light state 0.927)  [0 s]
+   2 cubes wide, draw 3, mirror contacts differ    top speed 1.005811, uneven by 2.66e-01, levels 6.47e-04 (next state 1.969, room for the light state 0.733)  [0 s]
+   2 cubes wide, draw 3, mirror contacts alike     top speed 0.992389, uneven by 5.93e-02, levels 4.64e-05 (next state 1.987, room for the light state 0.822)  [0 s]
+   4 cubes wide, equal steps                       top speed 1.000000, uneven by 6.00e-08, levels 4.14e-16 (next state 1.414, room for the light state 1.000)  [0 s]
+   4 cubes wide, draw 1, mirror contacts differ    top speed 1.029129, uneven by 5.74e-02, levels 1.79e-04 (next state 1.399, room for the light state 0.813)  [0 s]
+   4 cubes wide, draw 1, mirror contacts alike     top speed 1.020096, uneven by 5.11e-02, levels 4.01e-06 (next state 1.404, room for the light state 0.835)  [0 s]
+   4 cubes wide, draw 2, mirror contacts differ    top speed 1.035254, uneven by 8.16e-02, levels 2.01e-03 (next state 1.392, room for the light state 0.852)  [0 s]
+   4 cubes wide, draw 2, mirror contacts alike     top speed 1.026486, uneven by 5.31e-02, levels 4.30e-05 (next state 1.416, room for the light state 0.901)  [0 s]
+   4 cubes wide, draw 3, mirror contacts differ    top speed 1.019061, uneven by 1.08e-01, levels 1.66e-03 (next state 1.384, room for the light state 0.784)  [0 s]
+   4 cubes wide, draw 3, mirror contacts alike     top speed 0.995270, uneven by 4.23e-02, levels 1.21e-05 (next state 1.385, room for the light state 0.815)  [0 s]
+   8 cubes wide, draw 1, mirror contacts differ    top speed 1.024876, uneven by 1.67e-02, levels 1.61e-03 (next state 0.762, room for the light state 0.818)  [34 s]
+   8 cubes wide, draw 1, mirror contacts alike     top speed 1.026595, uneven by 1.44e-02, levels 1.39e-06 (next state 0.761, room for the light state 0.826)  [35 s]
+   8 cubes wide, draw 2, mirror contacts differ    top speed 1.028034, uneven by 2.71e-02, levels 3.18e-03 (next state 0.763, room for the light state 0.811)  [80 s]
+   8 cubes wide, draw 2, mirror contacts alike     top speed 1.031376, uneven by 1.71e-02, levels 3.60e-06 (next state 0.771, room for the light state 0.858)  [70 s]
+   8 cubes wide, draw 3, mirror contacts differ    top speed 1.018845, uneven by 2.94e-02, levels 3.56e-04 (next state 0.758, room for the light state 0.794)  [85 s]
+   8 cubes wide, draw 3, mirror contacts alike     top speed 1.005240, uneven by 1.24e-02, levels 1.35e-06 (next state 0.755, room for the light state 0.820)  [73 s]
+F. One even stuff filling all the room, and an endless stack. The four states nearest to nought at rest (one electron: two hands, two turns), the next one, and the top speed along its slowest and fastest axis
+   cubes                            M 0.6: at rest 2.4e-16, next inf, top speed 1.666667 to 1.666667 (room 0.600)
+   cubes                            M 1.0: at rest 2.4e-16, next inf, top speed 1.000000 to 1.000000 (room 1.000)
+   cubes                            M 1.4: at rest 2.4e-16, next inf, top speed 0.714286 to 0.714286 (room 1.400)
+   Kelvin's cells                   M 0.6: at rest 1.4e-15, next 1.919, top speed 1.666667 to 1.666667 (room 0.600)
+   Kelvin's cells                   M 1.0: at rest 8.1e-16, next 1.884, top speed 1.000000 to 1.000000 (room 1.000)
+   Kelvin's cells                   M 1.4: at rest 1.3e-15, next 1.825, top speed 0.714286 to 0.714286 (room 1.400)
+   icosahedral, two bricks 1/1      M 0.6: at rest 1.1e-15, next 1.837, top speed 1.666667 to 1.666667 (room 0.600)
+   icosahedral, two bricks 1/1      M 1.0: at rest 1.6e-15, next 1.743, top speed 1.000000 to 1.000000 (room 1.000)
+   icosahedral, two bricks 1/1      M 1.4: at rest 6.5e-16, next 1.585, top speed 0.714286 to 0.714286 (room 1.055)
+   icosahedral, two bricks 2/1      M 0.6: at rest 2.9e-15, next 1.523, top speed 1.666667 to 1.666667 (room 0.600)
+   icosahedral, two bricks 2/1      M 1.0: at rest 1.6e-15, next 1.243, top speed 1.000000 to 1.000000 (room 1.000)
+   icosahedral, two bricks 2/1      M 1.4: at rest 1.3e-15, next 0.966, top speed 0.714286 to 0.714286 (room 1.073)
+   24 points at random              M 0.6: at rest 1.6e-15, next 1.803, top speed 1.666667 to 1.666667 (room 0.600)
+   24 points at random              M 1.0: at rest 1.2e-15, next 1.722, top speed 1.000000 to 1.000000 (room 0.980)
+   24 points at random              M 1.4: at rest 6.6e-16, next 1.599, top speed 0.714286 to 0.714286 (room 0.654)
+   48 points at random              M 0.6: at rest 5.8e-16, next 1.722, top speed 1.666667 to 1.666667 (room 0.600)
+   48 points at random              M 1.0: at rest 2.4e-15, next 1.576, top speed 1.000000 to 1.000000 (room 0.890)
+   48 points at random              M 1.4: at rest 1.3e-15, next 1.372, top speed 0.714286 to 0.714286 (room 0.696)
+   30, most in a third of the box   M 0.6: at rest 1.8e-15, next 1.799, top speed 1.666667 to 1.666667 (room 0.600)
+   30, most in a third of the box   M 1.0: at rest 1.7e-15, next 1.711, top speed 1.000000 to 1.000000 (room 0.941)
+   30, most in a third of the box   M 1.4: at rest 9.2e-16, next 1.567, top speed 0.714286 to 0.714286 (room 0.661)
+G. Is what a plain half gets at rest really a weight, or does a wave without beat only move elsewhere? The smallest beat over all wave vectors, in steps
+   4 cubes wide, draw 1, mirror contacts differ    at rest 0.0350, smallest anywhere 3.50e-02
+   4 cubes wide, draw 1, mirror contacts alike     at rest 0.0093, smallest anywhere 9.33e-03
+   4 cubes wide, draw 2, mirror contacts differ    at rest 0.0087, smallest anywhere 6.19e-11
+   4 cubes wide, draw 2, mirror contacts alike     at rest 0.0032, smallest anywhere 6.85e-11
+   4 cubes wide, draw 3, mirror contacts differ    at rest 0.0354, smallest anywhere 3.22e-14
+   4 cubes wide, draw 3, mirror contacts alike     at rest 0.0424, smallest anywhere 6.33e-11

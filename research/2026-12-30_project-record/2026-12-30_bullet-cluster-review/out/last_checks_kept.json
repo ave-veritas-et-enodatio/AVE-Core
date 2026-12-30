@@ -1,0 +1,692 @@
+[
+{
+"case": "kept, big core 278, bullet core 30 inside, lost 0.0e+00",
+"big": 0.229,
+"small": 0.159,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+197,
+4,
+0.94
+],
+"big": [
+12,
+198,
+1.15
+]
+},
+"P": false,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.06,
+"big_gal_over_gas": 1.08,
+"small_within_250": 7.3
+},
+{
+"case": "kept, big core 278, bullet core 30 inside, lost 1.7e+13",
+"big": 0.238,
+"small": 0.179,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+197,
+4,
+0.94
+],
+"big": [
+12,
+198,
+1.14
+]
+},
+"P": false,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.07,
+"big_gal_over_gas": 1.06,
+"small_within_250": 8.4
+},
+{
+"case": "kept, big core 278, bullet core 30 inside, lost 3.0e+13",
+"big": 0.243,
+"small": 0.191,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+197,
+4,
+0.95
+],
+"big": [
+12,
+198,
+1.13
+]
+},
+"P": false,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.07,
+"big_gal_over_gas": 1.05,
+"small_within_250": 9.1
+},
+{
+"case": "kept, big core 278, bullet core 60 inside, lost 0.0e+00",
+"big": 0.229,
+"small": 0.162,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.18
+],
+"big": [
+12,
+198,
+1.15
+]
+},
+"P": true,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.07,
+"big_gal_over_gas": 1.08,
+"small_within_250": 7.4
+},
+{
+"case": "kept, big core 278, bullet core 60 inside, lost 1.7e+13",
+"big": 0.238,
+"small": 0.181,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.17
+],
+"big": [
+12,
+198,
+1.14
+]
+},
+"P": true,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.08,
+"big_gal_over_gas": 1.06,
+"small_within_250": 8.5
+},
+{
+"case": "kept, big core 278, bullet core 60 inside, lost 3.0e+13",
+"big": 0.242,
+"small": 0.192,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.17
+],
+"big": [
+12,
+198,
+1.13
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.08,
+"big_gal_over_gas": 1.05,
+"small_within_250": 9.1
+},
+{
+"case": "kept, big core 278, bullet core 100 inside, lost 0.0e+00",
+"big": 0.229,
+"small": 0.166,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.23
+],
+"big": [
+12,
+198,
+1.15
+]
+},
+"P": true,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.08,
+"big_gal_over_gas": 1.08,
+"small_within_250": 7.7
+},
+{
+"case": "kept, big core 278, bullet core 100 inside, lost 1.7e+13",
+"big": 0.237,
+"small": 0.185,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.22
+],
+"big": [
+12,
+198,
+1.14
+]
+},
+"P": true,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.08,
+"big_gal_over_gas": 1.06,
+"small_within_250": 8.7
+},
+{
+"case": "kept, big core 278, bullet core 100 inside, lost 3.0e+13",
+"big": 0.242,
+"small": 0.195,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.22
+],
+"big": [
+12,
+198,
+1.13
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.09,
+"big_gal_over_gas": 1.05,
+"small_within_250": 9.3
+},
+{
+"case": "kept, big core 278, one lump of core 60, 2.7e+12",
+"big": 0.229,
+"small": 0.162,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.18
+],
+"big": [
+12,
+198,
+1.15
+]
+},
+"P": true,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.07,
+"big_gal_over_gas": 1.08,
+"small_within_250": 7.4
+},
+{
+"case": "kept, big core 278, one lump of core 60, 2.0e+13",
+"big": 0.236,
+"small": 0.167,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+159,
+35,
+0.73
+],
+"big": [
+12,
+198,
+1.14
+]
+},
+"P": false,
+"S": false,
+"L": true,
+"small_gal_over_gas": 0.79,
+"big_gal_over_gas": 1.06,
+"small_within_250": 10.0
+},
+{
+"case": "kept, big core 278, one lump of core 60, 3.3e+13",
+"big": 0.24,
+"small": 0.161,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+196,
+6,
+0.64
+],
+"big": [
+12,
+198,
+1.13
+]
+},
+"P": false,
+"S": false,
+"L": true,
+"small_gal_over_gas": 0.69,
+"big_gal_over_gas": 1.05,
+"small_within_250": 10.9
+},
+{
+"case": "kept, big core 278, one lump of core 120, 2.7e+12",
+"big": 0.229,
+"small": 0.151,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.05
+],
+"big": [
+12,
+198,
+1.15
+]
+},
+"P": true,
+"S": false,
+"L": true,
+"small_gal_over_gas": 0.98,
+"big_gal_over_gas": 1.08,
+"small_within_250": 7.3
+},
+{
+"case": "kept, big core 278, one lump of core 120, 2.0e+13",
+"big": 0.236,
+"small": 0.211,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.19
+],
+"big": [
+12,
+198,
+1.14
+]
+},
+"P": true,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.12,
+"big_gal_over_gas": 1.06,
+"small_within_250": 9.8
+},
+{
+"case": "kept, big core 278, one lump of core 120, 3.3e+13",
+"big": 0.24,
+"small": 0.18,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+166,
+28,
+0.82
+],
+"big": [
+12,
+198,
+1.13
+]
+},
+"P": false,
+"S": false,
+"L": true,
+"small_gal_over_gas": 0.81,
+"big_gal_over_gas": 1.05,
+"small_within_250": 10.8
+},
+{
+"case": "kept, big core 150, bullet core 30 inside, lost 0.0e+00",
+"big": 0.241,
+"small": 0.162,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+197,
+4,
+0.94
+],
+"big": [
+12,
+198,
+1.21
+]
+},
+"P": false,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.07,
+"big_gal_over_gas": 1.1,
+"small_within_250": 7.4
+},
+{
+"case": "kept, big core 150, bullet core 30 inside, lost 1.7e+13",
+"big": 0.25,
+"small": 0.182,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+197,
+4,
+0.95
+],
+"big": [
+12,
+198,
+1.19
+]
+},
+"P": false,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.07,
+"big_gal_over_gas": 1.08,
+"small_within_250": 8.6
+},
+{
+"case": "kept, big core 150, bullet core 30 inside, lost 3.0e+13",
+"big": 0.255,
+"small": 0.194,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+197,
+4,
+0.95
+],
+"big": [
+12,
+198,
+1.19
+]
+},
+"P": false,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.07,
+"big_gal_over_gas": 1.07,
+"small_within_250": 9.2
+},
+{
+"case": "kept, big core 150, bullet core 60 inside, lost 0.0e+00",
+"big": 0.241,
+"small": 0.165,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.18
+],
+"big": [
+12,
+198,
+1.21
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.07,
+"big_gal_over_gas": 1.1,
+"small_within_250": 7.6
+},
+{
+"case": "kept, big core 150, bullet core 60 inside, lost 1.7e+13",
+"big": 0.25,
+"small": 0.184,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.17
+],
+"big": [
+12,
+198,
+1.19
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.08,
+"big_gal_over_gas": 1.08,
+"small_within_250": 8.7
+},
+{
+"case": "kept, big core 150, bullet core 60 inside, lost 3.0e+13",
+"big": 0.254,
+"small": 0.195,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.17
+],
+"big": [
+12,
+198,
+1.19
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.08,
+"big_gal_over_gas": 1.07,
+"small_within_250": 9.3
+},
+{
+"case": "kept, big core 150, bullet core 100 inside, lost 0.0e+00",
+"big": 0.241,
+"small": 0.169,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.23
+],
+"big": [
+12,
+198,
+1.21
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.08,
+"big_gal_over_gas": 1.1,
+"small_within_250": 7.9
+},
+{
+"case": "kept, big core 150, bullet core 100 inside, lost 1.7e+13",
+"big": 0.249,
+"small": 0.187,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.22
+],
+"big": [
+12,
+198,
+1.2
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.09,
+"big_gal_over_gas": 1.08,
+"small_within_250": 8.9
+},
+{
+"case": "kept, big core 150, bullet core 100 inside, lost 3.0e+13",
+"big": 0.254,
+"small": 0.198,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.22
+],
+"big": [
+12,
+198,
+1.19
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.09,
+"big_gal_over_gas": 1.07,
+"small_within_250": 9.5
+},
+{
+"case": "kept, big core 150, one lump of core 60, 2.7e+12",
+"big": 0.241,
+"small": 0.165,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.18
+],
+"big": [
+12,
+198,
+1.21
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.07,
+"big_gal_over_gas": 1.1,
+"small_within_250": 7.6
+},
+{
+"case": "kept, big core 150, one lump of core 60, 2.0e+13",
+"big": 0.248,
+"small": 0.17,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+159,
+35,
+0.74
+],
+"big": [
+12,
+198,
+1.19
+]
+},
+"P": false,
+"S": true,
+"L": true,
+"small_gal_over_gas": 0.79,
+"big_gal_over_gas": 1.08,
+"small_within_250": 10.1
+},
+{
+"case": "kept, big core 150, one lump of core 60, 3.3e+13",
+"big": 0.252,
+"small": 0.164,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+196,
+6,
+0.64
+],
+"big": [
+12,
+198,
+1.19
+]
+},
+"P": false,
+"S": true,
+"L": true,
+"small_gal_over_gas": 0.7,
+"big_gal_over_gas": 1.07,
+"small_within_250": 11.1
+},
+{
+"case": "kept, big core 150, one lump of core 120, 2.7e+12",
+"big": 0.241,
+"small": 0.154,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.05
+],
+"big": [
+12,
+198,
+1.21
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 0.98,
+"big_gal_over_gas": 1.1,
+"small_within_250": 7.5
+},
+{
+"case": "kept, big core 150, one lump of core 120, 2.0e+13",
+"big": 0.248,
+"small": 0.214,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.19
+],
+"big": [
+12,
+198,
+1.19
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.13,
+"big_gal_over_gas": 1.08,
+"small_within_250": 9.9
+},
+{
+"case": "kept, big core 150, one lump of core 120, 3.3e+13",
+"big": 0.252,
+"small": 0.183,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+166,
+28,
+0.82
+],
+"big": [
+12,
+198,
+1.19
+]
+},
+"P": false,
+"S": true,
+"L": true,
+"small_gal_over_gas": 0.81,
+"big_gal_over_gas": 1.07,
+"small_within_250": 10.9
+}
+]

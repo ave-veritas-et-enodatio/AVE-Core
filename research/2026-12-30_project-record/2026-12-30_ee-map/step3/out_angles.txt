@@ -1,0 +1,23 @@
+=== Candidate 3: two coils, one with no spring of its own
+  this year, 90 % ranges as such (VERDICT)         tangent 0.2249, sine 0.2194 +- 0.0011; read 0.2243 +- 0.0008: 2.2 % and 3.6 uncertainties low
+  this year, the ranges taken as one uncertainty   tangent 0.2249, sine 0.2194 +- 0.0017; read 0.2243 +- 0.0008: 2.2 % and 2.5 uncertainties low
+  last year's strange, as on the plan page         tangent 0.2242, sine 0.2188 +- 0.0018; read 0.2243 +- 0.0008: 2.5 % and 2.8 uncertainties low
+  the other road, over the two ratios: strange/down 19.98 +- 0.18, sine 0.2183 +- 0.0009: 4.7 uncertainties low
+  against the reading from kaon to muon alone, 0.2250(4): 4.9 uncertainties
+  against the reading from kaon to pion alone, 0.2233(5): 3.3 uncertainties
+  the same rule for the next pair: root(strange/bottom) 0.141, sine 0.140; read 0.0407 +- 0.0013. Missed by a factor 3.5
+  repair: the same missing spring among up and charm (root 0.0465) with a turn of 91 degrees between the two pairs. Costs one setting, saves one
+  what the repair says besides: |Vub/Vcb| = 0.0465, read 0.0956 +- 0.0050 (7 uncertainties); |Vtd/Vts| = 0.2249, read 0.207 +- 0.003 (5.6 uncertainties)
+  light's and color's load: down and strange are loaded alike, so the ratio stays. Nothing to add
+
+=== Candidate 4: one neutrino mode is Clarke's alpha mode, shares 2/3, 1/6, 1/6
+  first angle: 0.3180 +- 0.0004; JUNO 0.3036 +- 0.0064: 2.25 uncertainties (VERDICT). With all roads together, 0.3088 +- 0.0067 (NuFIT 6.1, first JUNO data): 1.4
+  second statement, second angle at first low point 0.470    one-way turn 97.5 or 262.5 degrees (check: first mode 0.6667 0.1667 0.1667)
+  second statement, second angle at 0.456                    one-way turn 101.0 or 259.0 degrees (check: first mode 0.6667 0.1667 0.1667)
+  second statement, second angle at 0.487                    one-way turn 93.2 or 266.8 degrees (check: first mode 0.6667 0.1667 0.1667)
+  second statement, second angle at second low point 0.561   one-way turn 74.5 or 285.5 degrees (check: first mode 0.6667 0.1667 0.1667)
+  read 212 +26 -36: 1.9 uncertainties from 262.5 (its own +- 4.3)
+  today's fit gives the first mode shares 0.681 0.110 0.209
+
+  who pins the alpha mode? S = (2/3)J - 1 is what a plain junction of three alike lines does to a wave, X swaps the muon and tau lines
+  S X = 1 - 2 |alpha><alpha| : largest difference 3.3e-16. So alike after the junction AND the swap pins it, either one alone doesn't

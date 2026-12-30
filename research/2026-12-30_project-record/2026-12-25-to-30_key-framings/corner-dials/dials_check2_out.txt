@@ -1,0 +1,12 @@
+angle between two seams: 109.4712 degrees
+aba=bab for a third of a turn, all 12 pairs, largest miss 2.3e-16
+click  90 degrees fits axes 90.00 degrees apart
+click 108 degrees fits axes 103.65 degrees apart
+click 120 degrees fits axes 109.47 degrees apart
+click 180 degrees fits axes 120.00 degrees apart
+three clicks at one port = minus one: True
+tie chi^2 = W^3 - 108 t^4, miss 2.7e-16
+half unit starts along the axis of the half turn:
+  straight through, rounds (seams, between axes): {(2, 3): 48}
+  click by click, rounds (seams, between axes):   {(2, 2): 48}
+half unit starts along one of the other two axes, click by click: {(2, 2): 48, (0, 0): 48}

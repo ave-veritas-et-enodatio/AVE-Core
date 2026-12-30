@@ -1,0 +1,11 @@
+check 1: noise table turns like an arrow in time, worst miss 5.6e-14, always forward: PASS
+check 2: the SAME flashes, looked at through a box at rest and through a box of the same size that moves (speed angle 1 = 0.76 of light's speed)
+         arrow = sum of the steps to the nearest later flashes (none in between), two directions
+  flashes in the box | nearest flashes (mean) | arrow in the box at rest | arrow in the moving box | how far it moved along (1 = all the way)
+        100          |    5.2                 | +0.01, spread 0.62       | +0.98, spread 0.61      | 0.97 +- 0.02
+       1000          |    7.4                 | -0.01, spread 0.73       | +1.00, spread 0.72      | 1.02 +- 0.02
+      10000          |    9.8                 | +0.00, spread 0.76       | +0.99, spread 0.72      | 0.99 +- 0.02
+     100000          |   11.9                 | -0.02, spread 0.80       | +1.06, spread 0.75      | 1.08 +- 0.05
+  the arrow goes with the box and not with the flashes: they have none of their own
+  (3 s)
+check 3: a step from one flash to a later one gives a table that never goes under zero: PASS

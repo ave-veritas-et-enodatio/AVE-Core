@@ -1,0 +1,15 @@
+python3 treeg.py 1 1 T 0 3 1 5,13 16
+python3 treeg.py 1 1 T 0 3 -1 5,13 14,18,24
+python3 treeg.py -1 -1 S 6 3 1 5,13 0
+python3 treeg.py -1 -1 S 0.1 3 1 5,13 0
+python3 treeg.py 1 1 T 0.1 3 -1 5,13 0.1
+python3 treeg.py 1 -1 T 0.1 3 1 5,13 0.1
+python3 treeg.py 1 -1 T 0.1 3 -1 5,13 0.1
+python3 treeg.py 1 1 T 0 6 -1 5,13 30,40,48
+python3 treeg.py 1 1 T 0 6 1 5,13 40
+python3 treeg.py -1 -1 S 0.1 6 1 5,13 0
+python3 treeg.py 1 -1 T 0.1 6 1 5,13 0.1
+python3 treeg.py 1 -1 T 0.1 6 -1 5,13 0.1
+python3 treeg.py -1 -1 ST 0.1 6 1 5,13 0.1
+python3 treeg.py -1 -1 ST 0 3 1 5,13 0.1,10
+python3 treeg.py 1 1 T 6 3 -1 5,13 30,40

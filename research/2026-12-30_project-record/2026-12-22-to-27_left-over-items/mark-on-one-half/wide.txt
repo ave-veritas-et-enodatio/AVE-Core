@@ -1,0 +1,17 @@
+balances at rest: [6.4746 6.4746 6.4746 6.4746 4.3388 4.3388 4.3388 4.3388 4.3388 4.3388
+ 4.3388 4.3388]
+(1) price 6.60: levels at rest [1.7797 1.7797 1.7797 1.7797 1.7797 1.7797]; mark kept to 2e-15; speed [1778.446 1778.446 1778.446]; least level at 400 waves 1.25, at a wave of length 1.46; the row's own gap at least 0.28
+(1) price 6.45: levels at rest [0.     0.     0.     0.     1.9582 1.9582]; mark kept to 2e-15; speed [22.089 22.089 22.089]; least level at 400 waves 1.09, at a wave of length 0.71; the row's own gap at least 0.27
+(1) price 6.00: levels at rest [0.     0.     0.     0.     1.9509 1.9509]; mark kept to 2e-15; speed [1.188 1.188 1.188]; least level at 400 waves 0.60, at a wave of length 0.71; the row's own gap at least 0.37
+(1) price 5.40: levels at rest [0.     0.     0.     0.     1.9311 1.9311]; mark kept to 3e-15; speed [0.561 0.561 0.561]; least level at 400 waves 0.35, at a wave of length 0.71; the row's own gap at least 0.44
+(1) price 4.80: levels at rest [0.     0.     0.     0.     1.8872 1.8872]; mark kept to 3e-15; speed [0.396 0.396 0.396]; least level at 400 waves 0.25, at a wave of length 0.71; the row's own gap at least 0.31
+(1) price 4.40: levels at rest [0.     0.     0.     0.     1.8109 1.8109]; mark kept to 2e-15; speed [0.35 0.35 0.35]; least level at 400 waves 0.22, at a wave of length 0.71; the row's own gap at least 0.11
+(1) price 4.20: levels at rest [0. 0. 0. 0. 0. 0.]; mark kept to 2e-15; speed [0.131 0.131 0.131]; least level at 400 waves 0.22, at a wave of length 0.71; the row's own gap at least 0.13
+(2) foam 1, 12 voxels, 1248 rows; first balance at rest near 6.321 (within 0.004); walls with a phase 90 of 90
+    prices with a light electron at rest: [(6.8, 0), (6.2, 0), (5.8, 0), (5.0, 0)]
+    price 5.400, no light: lowest levels [0.01427 0.01427 0.01427 0.01427 0.65832 0.65832]; mark kept to 1e-15; the table with steps to neighbors only, same price: [0.218 0.218 0.218 0.218 0.25  0.25 ]
+    with phases of light up to 1 radian: own adjoint to 4e-16; mark kept to 2e-15; answer to a slow push, less the voxel's own part, keeps the plain hand to 1e-14 of its largest entry; 12 s
+(2) foam 2, 12 voxels, 1312 rows; first balance at rest near 5.988 (within 0.012); walls with a phase 94 of 94
+    prices with a light electron at rest: [(6.8, 0), (6.2, 0), (5.8, 0), (5.0, 0)]
+    price 5.400, no light: lowest levels [3.4000e-04 3.4000e-04 3.4000e-04 3.4000e-04 6.5797e-01 6.5797e-01]; mark kept to 1e-15; the table with steps to neighbors only, same price: [0.108 0.108 0.108 0.108 0.219 0.219]
+    with phases of light up to 1 radian: own adjoint to 4e-16; mark kept to 1e-15; answer to a slow push, less the voxel's own part, keeps the plain hand to 2e-14 of its largest entry; 36 s

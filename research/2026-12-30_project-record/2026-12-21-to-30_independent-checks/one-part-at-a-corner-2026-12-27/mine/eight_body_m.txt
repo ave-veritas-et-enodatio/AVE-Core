@@ -1,0 +1,10 @@
+eta -1 plain -7.43417 (1, 1, 1, 1, 1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1) 49 s
+eta -1 one right -7.45782 (1, 1, 1, 1, 1, -1, -1, -1, 1, -1, -1, -1, 1, -1, -1, -1) 151 s
+signs best for plain : corner 0 at rest -7.43417, right -7.45782
+  J 0.050: from -7.41218 to -7.41598, turns [76 76 76 76], largest overlap 0.492, gears [0.54  0.458 0.002 0.   ], 27 rounds | 508 s
+  J 0.080: from -7.41109 to -7.41109, turns [0 0 0 0], largest overlap 1.000, gears [0.977 0.023 0.    0.   ], 6 rounds | 597 s
+  J 0.100: from -7.41072 to -7.41072, turns [0 0 0 0], largest overlap 1.000, gears [0.985 0.015 0.    0.   ], 4 rounds | 646 s
+signs best for one right : corner 0 at rest -7.33336, right -7.45782
+  J 0.050: from -7.31138 to -7.39991, turns [182  87  86  87], largest overlap 0.467, gears [0.013 0.983 0.004 0.   ], 62 rounds | 1457 s
+  J 0.080: from -7.31029 to -7.37029, turns [184  86  85  86], largest overlap 0.466, gears [0.026 0.972 0.002 0.   ], 87 rounds | 3053 s
+  J 0.100: from -7.30991 to -7.30991, turns [0 0 0 0], largest overlap 1.000, gears [0.985 0.015 0.    0.   ], 7 rounds | 3155 s

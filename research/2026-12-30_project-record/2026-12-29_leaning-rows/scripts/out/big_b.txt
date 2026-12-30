@@ -1,0 +1,3 @@
+160 1.5 1 fastest 0.0272 at 0.27 growing 27 found 60 reach 0.184 sum 0.114 n=541696 155s gentle
+160 1.5 2 fastest 0.0364 at 0.21 growing 28 found 60 reach 0.182 sum 0.101 n=541696 153s gentle
+160 1.5 3 fastest 0.0203 at 0.31 growing 28 found 60 reach 0.181 sum 0.131 n=541696 164s gentle

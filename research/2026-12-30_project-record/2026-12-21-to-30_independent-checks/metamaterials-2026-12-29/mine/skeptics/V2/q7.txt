@@ -1,0 +1,4 @@
+smooth pumps, two levels a place: ['-0.0000', '-0.0000', '0.0000', '-0.0000', '0.0000']
+the walk's low levels 1.0000, their mirror (high levels) -1.0000, together 0.0000
+low rest beat [1] half beat [1, 1, -1, 1, -1, -1, 1] nets 1 1
+high rest beat [-1] half beat [-1, -1, 1, -1, 1, 1, -1] nets -1 -1

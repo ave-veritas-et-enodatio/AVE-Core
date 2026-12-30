@@ -1,0 +1,27 @@
+   13.3 s  graded
+   99.2 s  combined, tested
+build 5370c7bf6907 in 99.2 s; 2 tests failed [('Our voxels', 'T5'), ('An uneven foam that stands still', 'T5')]
+  moved: Smooth space top c f
+  moved: Links laid on a space that's there top c f
+  moved: Neat rows with depth top c f
+  moved: Our voxels top c f
+  moved: Our voxels T5 pass fail
+  moved: Only readings top c f
+  moved: An uneven foam that stands still top c f
+  moved: An uneven foam that stands still T5 pass fail
+  moved: A fixed number of parts that stretch top c f
+  moved: Leaning rows top c f
+  moved: Pumped rows top c f
+  moved: Powered rows top c f
+  moved: Negative or resonant rows top c f
+  moved: Nonlinear rows top c f
+  moved: Hyperbolic rows top c f
+  moved: Handed rows top c f
+  moved: Rows with long links top c f
+  moved: Graded rows top c f
+  moved: Squeeze-free or squeeze-locked rows top c f
+  moved: Surface-only rows, with depth top c f
+  moved: Rows with four ports top c f
+  moved: Rule-bound rows top c f
+  moved: Rows that never repeat top c f
+  THE PAGE SAYS SOMETHING THIS BUILD DOES NOT BEAR OUT: No set of the 26 gives another one of them

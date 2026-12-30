@@ -1,0 +1,27 @@
+tie wanted, weight over a part's energy: 2.590e-19
+m=-2.5 G0 part of light's own ties, by stages apart: ['-3.11e-02', '2.59e-03', '1.35e-04', '9.36e-05', '7.49e-06', '5.99e-06']
+   end to stage d: ['6.2e-02', '1.1e-02', '1.3e-03', '5.2e-04', '1.1e-04', '4.9e-05', '1.5e-05', '6.8e-06', '2.7e-06', '1.3e-06', '5.7e-07', '2.8e-07', '1.4e-07', '6.9e-08', '3.5e-08', '1.9e-08']
+m=-2.5
+  N=4 level bare 4.739e-02 with light 3.835e-02
+  N=6 level bare 1.173e-02 with light 8.382e-03 share bare 0.4975, with light 0.4675
+  N=8 level bare 2.930e-03 with light 1.843e-03 share bare 0.4998, with light 0.4689
+  N=10 level bare 7.324e-04 with light 4.056e-04 share bare 0.5000, with light 0.4691
+  N=12 level bare 1.831e-04 with light 8.914e-05 share bare 0.5000, with light 0.4688
+  N=14 level bare 4.578e-05 with light 1.961e-05 share bare 0.5000, with light 0.4691
+  N=16 level bare 1.144e-05 with light 4.316e-06 share bare 0.5000, with light 0.4691
+m=-3.5 G0 part of light's own ties, by stages apart: ['-3.42e-02', '1.25e-03', '3.92e-04', '1.40e-04', '5.34e-05', '2.12e-05']
+   end to stage d: ['7.0e-02', '7.1e-03', '2.0e-03', '6.4e-04', '2.2e-04', '8.2e-05', '3.2e-05', '1.3e-05', '5.1e-06', '2.1e-06', '8.7e-07', '3.7e-07', '1.6e-07', '6.8e-08', '3.0e-08', '1.5e-08']
+m=-3.5
+  N=4 level bare 4.739e-02 with light 6.096e-02
+  N=6 level bare 1.173e-02 with light 1.746e-02 share bare 0.4975, with light 0.5351
+  N=8 level bare 2.930e-03 with light 5.074e-03 share bare 0.4998, with light 0.5391
+  N=10 level bare 7.324e-04 with light 1.478e-03 share bare 0.5000, with light 0.5398
+  N=12 level bare 1.831e-04 with light 4.307e-04 share bare 0.5000, with light 0.5398
+  N=14 level bare 4.578e-05 with light 1.256e-04 share bare 0.5000, with light 0.5400
+  N=16 level bare 1.144e-05 with light 3.662e-05 share bare 0.5000, with light 0.5400
+share 0.50: 61.3 stages for the electron
+share 0.53: 66.9 stages for the electron
+share 0.54: 68.9 stages for the electron
+share 0.55: 71.0 stages for the electron
+share 0.47: 56.4 stages for the electron
+share 0.46: 54.8 stages for the electron

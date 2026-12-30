@@ -1,0 +1,16 @@
+40 1.5 2 fastest 0.1329 at 0.00 growing 28 found 76 37s
+40 1.5 1 fastest 0.0822 at 0.22 growing 29 found 74 42s
+40 1.5 3 fastest 0.0911 at 0.11 growing 30 found 75 40s
+40 1.5 4 fastest 0.1496 at 0.00 growing 31 found 74 40s
+40 1.5 5 fastest 0.1056 at 0.32 growing 25 found 72 37s
+40 1.5 6 fastest 0.1631 at 0.29 growing 28 found 74 40s
+56 1.5 1 fastest 0.0709 at 0.00 growing 36 found 80 90s
+56 1.5 2 fastest 0.1851 at 0.00 growing 29 found 80 85s
+56 1.5 3 fastest 0.0799 at 0.15 growing 32 found 80 92s
+56 1.5 4 fastest 0.1188 at 0.00 growing 35 found 80 110s
+56 1.5 5 fastest 0.0540 at 0.40 growing 37 found 80 98s
+56 1.5 6 fastest 0.1081 at 0.09 growing 35 found 80 82s
+80 1.5 1 fastest 0.0854 at 0.09 growing 34 found 80 217s
+80 1.5 2 fastest 0.1178 at 0.21 growing 30 found 80 244s
+xargs: timeout: terminated by signal 9
+80 1.5 4 fastest 0.0603 at 0.00 growing 33 found 80 207s

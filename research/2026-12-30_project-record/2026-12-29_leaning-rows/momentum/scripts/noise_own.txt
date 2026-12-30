@@ -1,0 +1,12 @@
+1. Rows tied to nearest neighbors: a wave along a row has the pace c(1-(ks)^2/8), so light of different colors would arrive at different times.
+   E2 > 6.9e+11 GeV: along a row s < 9.91e-28 m, digits 72.0; corner to corner (three times less late) s < 1.72e-27 m, digits 71.1
+   E2 > 7.3e+11 GeV: along a row s < 9.36e-28 m, digits 72.1; corner to corner (three times less late) s < 1.62e-27 m, digits 71.2
+   for comparison: widest rows that carry 3.7e15 eV: s = 1.07e-22 m, digits 51.9; 1e-31 m: 88.0; Planck length: 103.2
+2. Hold of a lone proton goes as 1/s^2: 9e18 to 1.7e19 years at 68 suns and 1e-31 m.
+   at 1.1e-22 m: 7 years. Three suns, as long as the universe is old: s < 5.4e-28 m, digits 73.1
+   at 1.1e-22 m: 14 years. Three suns, as long as the universe is old: s < 7.4e-28 m, digits 72.5
+3. Two levels left over with a flat top: noise of a part = top - B x volume (two kinds of light, half a quantum each)
+   top 2.0 c/s: 6.3e+05 J a part at 1e-31 m, whatever the volume
+   top 2.4 c/s: 7.6e+05 J a part at 1e-31 m, whatever the volume
+   top 2.6 c/s: 8.2e+05 J a part at 1e-31 m, whatever the volume
+4. Where the flat part has to begin if m waves can meet at one place and no whole turn may go missing: below 2 pi/m = [2.09, 1.57, 1.05]

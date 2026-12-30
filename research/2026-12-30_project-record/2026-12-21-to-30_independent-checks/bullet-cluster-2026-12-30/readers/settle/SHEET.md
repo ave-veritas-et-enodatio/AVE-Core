@@ -1,0 +1,10 @@
+# Settling a check: is the changed text right?
+A review of the Bullet Cluster in a project's books (all paths under /home/user/audit65/) was checked (out/CHECK.md), and its author changed it. Page as it was: src/PAGE.txt; as it stands now: src2/PAGE.txt. New program: src2/map_check.py, output src2/out/map_check.txt. Reference data and readers of the check: run/, sk/, repo/ (a copy of the books, read only).
+Read the changed text as NEW text, not as a list of fixes. For every sentence or number that's new: is it right on its own, does it agree with the rest of the page and with the check, does it say more than was shown, did a fix bring in a new error? Rework the new numbers yourself. Copy a program into your own folder before you run it.
+Then go through the check point by point: TAKEN / TAKEN IN PART (what's left) / NOT TAKEN (is the reason good?) / THE CHECK WAS WRONG (say so plainly).
+The author argues four points. Judge each by your own sum:
+1. Largest pull at a 100 kpc bullet core: 0.69 a0 over all visible matter, not the check's 0.49. (The rule: a = sqrt(gN a0) below a0 and none above, or as the books have it; see the page and out/CHECK.md. Find which matter, which radius and which centre each number means.)
+2. The strain-energy formula may not be pending: clause G was ratified on August 10 (repo: _orchestration/docket-entries/2026-08-10-ruling-r43-ratification.md, if it's in the copy).
+3. The nearest miss: 0.85 to 0.91 for the author, 0.94 at the top in the check (and 1.15 for the big cluster).
+4. Energy freed by falling together: 1.8 to 2.3 for the author, 2.1 to 3.0 (1e57 J) in the check.
+Limits: write only in settle/<letter>/. Never open /mnt/project-files, project pages, memory tools, GitHub. Never run a program of the books. No web. Nothing stepped in time. OMP_NUM_THREADS=1 python3 -I. At most 20 minutes. Plain full sentences, US spelling, no em-dashes, no arrows, "they" for a person. answer.md, at most 700 words, most important first, exact words to change; return it whole.

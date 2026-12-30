@@ -1,0 +1,20 @@
+* 3-breakdown.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* 3-breakdown.asc
+XL N001 N002 MATCHL
+XS N001 N002 N003 N004 TONE
+X1 N003 N004 N005 N006 LINE20
+X2 N005 N006 N007 N008 LINE20 volts={push}
+VA2 N007 oa 0
+VB2 N008 ob 0
+XR oa ob MATCHR volts={push}
+RJ Jstore 0 1
+.include vacuum.lib
+.include particle-electron.txt
+.param against={2*min(1,max(0,charge+1))-1}    ; the sign that pushes against the particle
+.param push={against*kick*Vunit}      ; kick = volts across the step, in units of weight / charge
+.step param kick 0 3.2 0.05
+.param kick=2.5
+.ac lin 3 {0.999*ftest/SLOW} {1.001*ftest/SLOW}   ; the middle one counts. Three, so that .meas has a stretch to read from
+.options meascplxfmt=cartesian
+.meas ac passed FIND re(V(oa)*conj(I(VA2))+V(ob)*conj(I(VB2)))*Zown/(2*Rwave*cos(PHhalf)) AT={ftest/SLOW}
+.end

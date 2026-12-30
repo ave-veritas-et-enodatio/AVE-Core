@@ -1,0 +1,16 @@
+x 3 --- wall of five, odd part alone -0.05979, with one seam hanging on -0.05774, so each of ten seams changes it by -3.4 % | 61 s
+     wall of six beyond its open pieces: -0.03110 +0.03145 | 127 s
+x 3 +-+ wall of five, odd part alone +0.01747, with one seam hanging on +0.01667, so each of ten seams changes it by -4.6 % | 51 s
+     wall of six beyond its open pieces: +0.00641 -0.00640 | 107 s
+x 3 --+ wall of five, odd part alone -0.03470, with one seam hanging on -0.03068, so each of ten seams changes it by -11.6 % | 46 s
+     wall of six beyond its open pieces: -0.01487 +0.01551 | 104 s
+x 3 +-- wall of five, odd part alone +0.01323, with one seam hanging on +0.01155, so each of ten seams changes it by -12.8 % | 50 s
+     wall of six beyond its open pieces: +0.00533 -0.00380 | 112 s
+x 6 --- wall of five, odd part alone -0.00479, with one seam hanging on -0.00475, so each of ten seams changes it by -0.9 % | 44 s
+     wall of six beyond its open pieces: -0.00130 +0.00130 | 99 s
+x 6 +-+ wall of five, odd part alone +0.00158, with one seam hanging on +0.00156, so each of ten seams changes it by -1.3 % | 41 s
+     wall of six beyond its open pieces: +0.00039 -0.00039 | 91 s
+x 6 --+ wall of five, odd part alone -0.00406, with one seam hanging on -0.00389, so each of ten seams changes it by -4.1 % | 33 s
+     wall of six beyond its open pieces: -0.00104 +0.00105 | 74 s
+x 6 +-- wall of five, odd part alone +0.00142, with one seam hanging on +0.00136, so each of ten seams changes it by -4.5 % | 41 s
+     wall of six beyond its open pieces: +0.00035 -0.00035 | 101 s

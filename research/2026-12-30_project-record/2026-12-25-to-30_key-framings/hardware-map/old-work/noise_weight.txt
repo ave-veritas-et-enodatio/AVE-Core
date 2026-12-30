@@ -1,0 +1,9 @@
+noise of a cube at rest: 2.3876 hbar c/a = 754847 J at 1e-31 m
+  d=0.05  stiffness mu, energy = mu h^2/2: 0.7117 hbar c/a^4
+  d=0.02  stiffness mu, energy = mu h^2/2: 0.7117 hbar c/a^4
+  d=0.01  stiffness mu, energy = mu h^2/2: 0.7117 hbar c/a^4
+  by formula                              : 0.7117
+  slanting stretch, by formula            : 0.7723
+a=3.5e-29 m: weight 1.56e+16 eV, 8.2e+38 times the limit; the stiffness is 6.7e+77 times too much
+a=3.7e-31 m: weight 1.39e+20 eV, 7.3e+42 times the limit; the stiffness is 5.4e+85 times too much
+a=1.0e-31 m: weight 1.91e+21 eV, 1.0e+44 times the limit; the stiffness is 1.0e+88 times too much

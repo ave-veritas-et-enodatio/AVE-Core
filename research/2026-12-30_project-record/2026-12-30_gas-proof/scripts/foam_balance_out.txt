@@ -1,0 +1,6 @@
+Kelvin's foam   16 cells, wall areas 0.20 to 0.52: leftover 8e-15 and 1e-14. Values turned by 1 percent at random: 9e-02 and 6e-02
+foam            48 cells, wall areas 0.00 to 1.21: leftover 4e-15 and 7e-15. Values turned by 1 percent at random: 3e-02 and 2e-02
+foam            48 cells, wall areas 0.00 to 1.88: leftover 8e-15 and 2e-14. Values turned by 1 percent at random: 2e-02 and 2e-02
+green light   voxels of 1e-31 m off by 100 percent at random: thins out within 8.0e+49 light years. To come 1.3e+26 m they have to be alike to 8e+19
+12.2 TeV ray  voxels of 1e-31 m off by 100 percent at random: thins out within 1.4e-01 light years. To come 1.8e+25 m they have to be alike to 8e-06
+shape only, one order in (voxel over wave) further down on each side: about 3e+37 m for the 12.2 TeV ray, ROUGH

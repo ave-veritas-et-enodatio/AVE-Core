@@ -1,0 +1,19 @@
+1. A hole that was always there: no matter, no momentum anywhere. Nows of the same rule (as many voxels in as out), both far clocks forward
+   strength 0.7      at far time   0.81 GM/c^3, throat at 1.9321
+   strength 1.199    at far time   2.43 GM/c^3, throat at 1.7150
+   strength 1.298    at far time   6.60 GM/c^3, throat at 1.5242
+   strength 1.29903  at far time  11.06 GM/c^3, throat at 1.5022
+   it ends at 3 sqrt 3 / 4 = 1.299038, the same as for a star that falls in
+2. Sliding outside the edge, in units of the hole's own energy
+   by local rulers 0.2159, as seen from far away 0.1055
+3. How much a voxel may give in the sag, if only 1/137 shifts with it
+   clocks: 1/137 follows the pull by at most 3.6e-08; a voxel by 8.5e-06; swelling outruns light 199 times; stiffness over weight 3.9e+04
+   falling platinum and titanium: 1/137 follows the pull by at most 3.5e-12; a voxel by 8.3e-10; swelling outruns light 20,051 times; stiffness over weight 4.0e+08
+   electric share of the weight: platinum 4.10e-03, titanium 2.12e-03; at 8.5e-6 the two would part by 7e-11, seen is under 7e-15
+4. Which beat
+   one voxel's own beats against the voxel below it at the ground: one beat in c/g = 354 days
+5. A pattern that can be felt
+   stiffness 1.0 beat a voxel: gravity's waves weigh 1.8e+16 eV; measured under 1.9e-23
+   stiffness 0.21 beat a voxel: gravity's waves weigh 8.5e+15 eV; measured under 1.9e-23
+6. Sizes
+   3 Planck lengths = 4.8e-35 m; 3.5e-29 m is 7.2e+05 times wider; 24 grips: 5.4e-30 m is 6.5 times finer, 1.3e-32 m 2692 times

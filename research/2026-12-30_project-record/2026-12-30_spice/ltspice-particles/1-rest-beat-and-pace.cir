@@ -1,0 +1,18 @@
+* 1-rest-beat-and-pace.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* 1-rest-beat-and-pace.asc
+V1 N001 0 AC 1
+R1 N001 N002 {Zown}
+R2 N003 0 {Zown}
+X1 N002 N003 p N004 LINE5
+X2 p N004 m N005 LINE1
+X3 m N005 n N006 LINE1
+X4 n N006 N007 N008 LINE5
+X5 N007 N008 DUMMYR
+RJ Jstore 0 1
+.include vacuum.lib
+.include particle-electron.txt
+.param fref={ftest/1.25}
+.ac lin 401 {0.02*fref/SLOW} {3*fref/SLOW}
+.options meascplxfmt=cartesian
+.meas ac restbeat WHEN re(2-(V(p)+V(n))/V(m))=0
+.end

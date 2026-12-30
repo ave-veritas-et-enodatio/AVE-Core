@@ -1,0 +1,25 @@
+1. NOISE IN SPACE ITSELF
+  voxels 3.5e-29 m         that differ by 17 % each by itself: rows across 1 cm2 8e+52, one row is off by 6.4e-15 m, the beam by 2.2e-41 m
+  voxels 1e-31 m           that differ by 17 % each by itself: rows across 1 cm2 1e+58, one row is off by 3.4e-16 m, the beam by 3.4e-45 m
+  voxels 9 Planck lengths  that differ by 17 % each by itself: rows across 1 cm2 5e+63, one row is off by 1.3e-17 m, the beam by 1.9e-49 m
+  Holometer h^2 < 0.10 Planck times: 2.9e-21 m per root Hz; in step across the beam: d^2*width < 0.050 Planck lengths; at 1e-31 m d < 0.28 %
+  Holometer h^2 < 0.25 Planck times: 4.6e-21 m per root Hz; in step across the beam: d^2*width < 0.125 Planck lengths; at 1e-31 m d < 0.45 %
+2. A LONE MAGNETIC POLE
+  one count of flux h/e = 4.1357e-15 Wb; in units of the electron charge 68.5
+  simple cubic grid: energy*width = 1.720e-24 J m = 54.4 hbar c
+  conductivity of the seam net for one unit a seam: [1. 1. 1.]
+  pull of one corner to far away, one unit a seam: [np.float64(0.46016), np.float64(0.46595), np.float64(0.46885), np.float64(0.47175)] -> 0.47754
+  Kelvin's foam: energy*width = 2.579e-24 J m = 81.6 hbar c
+  voxels 3.5e-29 m  cubic : a pole holds 4.91e+04 J = 3.1e+14 GeV = 5.47e-13 kg, horizon radius/width 0.00
+  voxels 3.5e-29 m  Kelvin: a pole holds 7.37e+04 J = 4.6e+14 GeV = 8.20e-13 kg, horizon radius/width 0.00
+  voxels 1e-31 m    cubic : a pole holds 1.72e+07 J = 1.1e+17 GeV = 1.91e-10 kg, horizon radius/width 0.00
+  voxels 1e-31 m    Kelvin: a pole holds 2.58e+07 J = 1.6e+17 GeV = 2.87e-10 kg, horizon radius/width 0.00
+  voxels 12.2 lP    cubic : a pole holds 8.72e+09 J = 5.4e+19 GeV = 9.71e-08 kg, horizon radius/width 0.73
+  voxels 12.2 lP    Kelvin: a pole holds 1.31e+10 J = 8.2e+19 GeV = 1.46e-07 kg, horizon radius/width 1.10
+  voxels 7.3 lP     cubic : a pole holds 1.46e+10 J = 9.1e+19 GeV = 1.62e-07 kg, horizon radius/width 2.04
+  voxels 7.3 lP     Kelvin: a pole holds 2.19e+10 J = 1.4e+20 GeV = 2.43e-07 kg, horizon radius/width 3.06
+  MACRO: fewer than 5.9e-17 poles a cubic meter at 1e-3 c, one in a cube 257 km wide, one corner in 1e+110
+
+real	0m0.299s
+user	0m0.537s
+sys	0m0.058s

@@ -1,0 +1,6 @@
+a +1 c +1 pairs T C 0 O 18 x 3 eta +1: D5 -1.19061 D13 -1.24928 ends a corner 0.3286 open pairs 0.00662 closed 0.00000 | 1363 s
+a +1 c +1 pairs T C 0 O 20 x 3 eta +1: D5 -1.18126 D13 -1.23703 ends a corner 0.3216 open pairs 0.00571 closed 0.00000 | 1148 s
+a +1 c +1 pairs T C 0 O 24 x 3 eta +1: D5 -1.16593 D13 -1.21717 ends a corner 0.3105 open pairs 0.00437 closed 0.00000 | 922 s
+a +1 c +1 pairs T C 0 O 30 x 3 eta +1: D5 -1.14876 D13 -1.19527 ends a corner 0.2989 open pairs 0.00311 closed 0.00000 | 815 s
+a +1 c +1 pairs T C 0 O 44 x 6 eta +1: D5 -0.63997 D13 -0.64969 ends a corner 0.1016 open pairs 0.00043 closed 0.00000 | 509 s
+a +1 c +1 pairs T C 0 O 50 x 6 eta +1: D5 -0.63797 D13 -0.64738 ends a corner 0.1007 open pairs 0.00036 closed 0.00000 | 561 s

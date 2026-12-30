@@ -1,0 +1,40 @@
+C7_4_definitions.lean:52:0: warning: automatically included section variable(s) unused in theorem `t_share_one`:
+  [TopologicalSpace G]
+  [IsTopologicalGroup G]
+  [CompactSpace G]
+  [T2Space G]
+  [SecondCountableTopology G]
+  [BorelSpace G]
+  [IsProbabilityMeasure μG]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace
+  G] [IsTopologicalGroup
+  G] [CompactSpace G] [T2Space G] [SecondCountableTopology G] [BorelSpace G] [IsProbabilityMeasure μG] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+C7_4_definitions.lean:59:0: warning: automatically included section variable(s) unused in theorem `t_no_twist`:
+  [TopologicalSpace G]
+  [IsTopologicalGroup G]
+  [CompactSpace G]
+  [T2Space G]
+  [SecondCountableTopology G]
+  [BorelSpace G]
+  [IsProbabilityMeasure μG]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace
+  G] [IsTopologicalGroup
+  G] [CompactSpace G] [T2Space G] [SecondCountableTopology G] [BorelSpace G] [IsProbabilityMeasure μG] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+C7_4_definitions.lean:173:0: warning: automatically included section variable(s) unused in theorem `t_twist_slides`:
+  [TopologicalSpace G]
+  [IsTopologicalGroup G]
+  [CompactSpace G]
+  [T2Space G]
+  [SecondCountableTopology G]
+  [BorelSpace G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace
+  G] [IsTopologicalGroup G] [CompactSpace G] [T2Space G] [SecondCountableTopology G] [BorelSpace G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

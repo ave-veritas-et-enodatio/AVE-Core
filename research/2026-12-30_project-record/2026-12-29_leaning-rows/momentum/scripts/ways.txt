@@ -1,0 +1,7 @@
+inertia of a lost wave in hbar/(c s), pace 0.05 c, in space; in brackets the size of the single push P, root mean square, in hbar/s
+nearest neighbors                          boosted all the way              lean 1.50: -0.704 +- 0.030 (0.098); lean 1.20: -0.298 +- 0.005 (0.037); lean 1.05: -0.055 +- 0.003 (0.007)  largest turn per part 0.71
+nearest neighbors                          rain time inside, squeezed       lean 1.50: +0.160 +- 0.007 (0.220); lean 1.20: +0.076 +- 0.017 (0.095); lean 1.05: +0.013 +- 0.007 (0.017)  largest turn per part 0.73
+nearest neighbors                          rain time inside, not squeezed   lean 1.50: +0.297 +- 0.010 (0.218); lean 1.20: +0.134 +- 0.008 (0.094); lean 1.05: +0.026 +- 0.003 (0.017)  largest turn per part 0.73
+whole momentum, short waves outrun light   boosted all the way              lean 1.50: -0.759 +- 0.058 (0.446); lean 1.20: -0.223 +- 0.009 (0.134); lean 1.05: -0.040 +- 0.005 (0.019)  largest turn per part 0.83
+whole momentum, short waves outrun light   rain time inside, squeezed       lean 1.50: -0.206 +- 0.019 (0.035); lean 1.20: -0.073 +- 0.012 (0.015); lean 1.05: -0.015 +- 0.005 (0.004)  largest turn per part 0.80
+whole momentum, short waves outrun light   rain time inside, not squeezed   lean 1.50: +0.000 +- 0.000 (0.002); lean 1.20: +0.000 +- 0.000 (0.000); lean 1.05: +0.000 +- 0.000 (0.000)  largest turn per part 0.80

@@ -1,0 +1,10 @@
+sum A D n_z^2 / V, has to be 1: 1.0
+speed with one share, of light in the gaps: 0.7071067811865475  with one thickness: 0.7057368239177693  change in percent: -0.1937412149377704
+3.5e-29 spread 0.1 -> voxels under 4.7502308290410905e-36 m = 0.294 Planck lengths
+3.5e-29 spread 0.15 -> voxels under 3.625104590279505e-36 m = 0.224 Planck lengths
+3.5e-29 spread 0.2 -> voxels under 2.992457906684222e-36 m = 0.185 Planck lengths
+3.5e-29 spread 0.3 -> voxels under 2.283672790681839e-36 m = 0.141 Planck lengths
+1e-31 spread 0.1 -> voxels under 4.481404746557167e-36 m = 0.277 Planck lengths
+1e-31 spread 0.15 -> voxels under 3.419951893353396e-36 m = 0.212 Planck lengths
+1e-31 spread 0.2 -> voxels under 2.8231080866430868e-36 m = 0.175 Planck lengths
+1e-31 spread 0.3 -> voxels under 2.1544346900318853e-36 m = 0.133 Planck lengths

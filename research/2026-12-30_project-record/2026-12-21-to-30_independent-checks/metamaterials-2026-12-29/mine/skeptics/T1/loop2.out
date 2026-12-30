@@ -1,0 +1,60 @@
+check plain rows L=8: tadpole 0.3076 (0.3098), all 0.3219 (0.3257)
+check plain rows L=12: tadpole 0.3089 (0.3098), all 0.3242 (0.3257)
+check plain rows L=16: tadpole 0.3093 (0.3098), all 0.3249 (0.3257)
+check plain rows L=20: tadpole 0.3095 (0.3098), all 0.3252 (0.3257)
+
+M=0.5 share |1-M|=0.50
+  N= 4 bare 4.739e-02 first order dm 1.121e-02 ratio 0.237 | whole matrix 5.921e-02 | corner tie Sigma(1,N) -3.96e-04 / Sigma(N,1) 3.56e-04, middle diag shift 0.0296 
+  N= 6 bare 1.173e-02 first order dm 4.451e-03 ratio 0.379 | whole matrix 1.671e-02 | corner tie Sigma(1,N) -5.82e-05 / Sigma(N,1) 5.46e-05, middle diag shift 0.0294  share a stage: bare 0.498 whole 0.531 corner 0.387
+  N= 8 bare 2.930e-03 first order dm 1.551e-03 ratio 0.529 | whole matrix 4.786e-03 | corner tie Sigma(1,N) -9.77e-06 / Sigma(N,1) 9.45e-06, middle diag shift 0.0294  share a stage: bare 0.500 whole 0.535 corner 0.413
+  N=10 bare 7.324e-04 first order dm 4.992e-04 ratio 0.682 | whole matrix 1.374e-03 | corner tie Sigma(1,N) -1.76e-06 / Sigma(N,1) 1.75e-06, middle diag shift 0.0294  share a stage: bare 0.500 whole 0.536 corner 0.428
+  N=12 bare 1.831e-04 first order dm 1.529e-04 ratio 0.835 | whole matrix 3.949e-04 | corner tie Sigma(1,N) -3.33e-07 / Sigma(N,1) 3.39e-07, middle diag shift 0.0294  share a stage: bare 0.500 whole 0.536 corner 0.437
+  N=14 bare 4.578e-05 first order dm 4.530e-05 ratio 0.990 | whole matrix 1.135e-04 | corner tie Sigma(1,N) -6.49e-08 / Sigma(N,1) 6.72e-08, middle diag shift 0.0294  share a stage: bare 0.500 whole 0.536 corner 0.443
+
+M=1.5 share |1-M|=0.50
+  N= 4 bare 4.739e-02 first order dm -8.360e-03 ratio -0.176 | whole matrix 3.954e-02 | corner tie Sigma(1,N) -4.06e-04 / Sigma(N,1) 2.48e-04, middle diag shift 0.0266 
+  N= 6 bare 1.173e-02 first order dm -3.296e-03 ratio -0.281 | whole matrix 8.795e-03 | corner tie Sigma(1,N) -3.84e-05 / Sigma(N,1) 2.98e-05, middle diag shift 0.0266  share a stage: bare 0.498 whole 0.472 corner 0.323
+  N= 8 bare 2.930e-03 first order dm -1.138e-03 ratio -0.388 | whole matrix 1.969e-03 | corner tie Sigma(1,N) -4.76e-06 / Sigma(N,1) 4.74e-06, middle diag shift 0.0266  share a stage: bare 0.500 whole 0.473 corner 0.373
+  N=10 bare 7.324e-04 first order dm -3.636e-04 ratio -0.496 | whole matrix 4.411e-04 | corner tie Sigma(1,N) -7.69e-07 / Sigma(N,1) 9.53e-07, middle diag shift 0.0266  share a stage: bare 0.500 whole 0.473 corner 0.426
+  N=12 bare 1.831e-04 first order dm -1.107e-04 ratio -0.604 | whole matrix 9.882e-05 | corner tie Sigma(1,N) -1.56e-07 / Sigma(N,1) 2.25e-07, middle diag shift 0.0266  share a stage: bare 0.500 whole 0.473 corner 0.470
+  N=14 bare 4.578e-05 first order dm -3.261e-05 ratio -0.712 | whole matrix 2.214e-05 | corner tie Sigma(1,N) -3.66e-08 / Sigma(N,1) 5.84e-08, middle diag shift 0.0266  share a stage: bare 0.500 whole 0.473 corner 0.500
+
+M=0.3 share |1-M|=0.70
+  N= 4 bare 1.379e-01 first order dm 1.904e-02 ratio 0.138 | whole matrix 1.574e-01 | corner tie Sigma(1,N) -3.38e-04 / Sigma(N,1) 4.20e-04, middle diag shift 0.0300 
+  N= 6 bare 6.238e-02 first order dm 1.324e-02 ratio 0.212 | whole matrix 7.629e-02 | corner tie Sigma(1,N) -6.18e-05 / Sigma(N,1) 9.01e-05, middle diag shift 0.0299  share a stage: bare 0.673 whole 0.696 corner 0.448
+  N= 8 bare 2.976e-02 first order dm 8.772e-03 ratio 0.295 | whole matrix 3.933e-02 | corner tie Sigma(1,N) -1.43e-05 / Sigma(N,1) 2.31e-05, middle diag shift 0.0299  share a stage: bare 0.691 whole 0.718 corner 0.497
+  N=10 bare 1.446e-02 first order dm 5.533e-03 ratio 0.383 | whole matrix 2.076e-02 | corner tie Sigma(1,N) -3.78e-06 / Sigma(N,1) 6.50e-06, middle diag shift 0.0299  share a stage: bare 0.697 whole 0.726 corner 0.523
+  N=12 bare 7.067e-03 first order dm 3.345e-03 ratio 0.473 | whole matrix 1.106e-02 | corner tie Sigma(1,N) -1.06e-06 / Sigma(N,1) 1.90e-06, middle diag shift 0.0299  share a stage: bare 0.699 whole 0.730 corner 0.537
+  N=14 bare 3.460e-03 first order dm 1.956e-03 ratio 0.565 | whole matrix 5.908e-03 | corner tie Sigma(1,N) -3.11e-07 / Sigma(N,1) 5.71e-07, middle diag shift 0.0299  share a stage: bare 0.700 whole 0.731 corner 0.545
+
+M=1.7 share |1-M|=0.70
+  N= 4 bare 1.379e-01 first order dm -1.475e-02 ratio -0.107 | whole matrix 1.236e-01 | corner tie Sigma(1,N) -4.70e-04 / Sigma(N,1) 3.50e-04, middle diag shift 0.0258 
+  N= 6 bare 6.238e-02 first order dm -1.061e-02 ratio -0.170 | whole matrix 5.238e-02 | corner tie Sigma(1,N) -5.33e-05 / Sigma(N,1) 5.24e-05, middle diag shift 0.0258  share a stage: bare 0.673 whole 0.651 corner 0.359
+  N= 8 bare 2.976e-02 first order dm -7.183e-03 ratio -0.241 | whole matrix 2.323e-02 | corner tie Sigma(1,N) -8.17e-06 / Sigma(N,1) 9.79e-06, middle diag shift 0.0259  share a stage: bare 0.691 whole 0.666 corner 0.412
+  N=10 bare 1.446e-02 first order dm -4.591e-03 ratio -0.317 | whole matrix 1.044e-02 | corner tie Sigma(1,N) -1.59e-06 / Sigma(N,1) 2.18e-06, middle diag shift 0.0259  share a stage: bare 0.697 whole 0.670 corner 0.458
+  N=12 bare 7.067e-03 first order dm -2.799e-03 ratio -0.396 | whole matrix 4.711e-03 | corner tie Sigma(1,N) -3.72e-07 / Sigma(N,1) 5.59e-07, middle diag shift 0.0259  share a stage: bare 0.699 whole 0.672 corner 0.497
+  N=14 bare 3.460e-03 first order dm -1.646e-03 ratio -0.476 | whole matrix 2.128e-03 | corner tie Sigma(1,N) -1.00e-07 / Sigma(N,1) 1.60e-07, middle diag shift 0.0259  share a stage: bare 0.700 whole 0.672 corner 0.528
+
+M=0.8 share |1-M|=0.20
+  N= 4 bare 1.536e-03 first order dm 1.550e-03 ratio 1.009 | whole matrix 3.367e-03 | corner tie Sigma(1,N) -3.93e-04 / Sigma(N,1) 2.31e-04, middle diag shift 0.0288 
+  N= 6 bare 6.144e-05 first order dm 1.506e-04 ratio 2.451 | whole matrix 2.633e-04 | corner tie Sigma(1,N) -3.77e-05 / Sigma(N,1) 2.32e-05, middle diag shift 0.0287  share a stage: bare 0.200 whole 0.280 corner 0.312
+  N= 8 bare 2.458e-06 first order dm 1.472e-05 ratio 5.991 | whole matrix 2.455e-05 | corner tie Sigma(1,N) -3.91e-06 / Sigma(N,1) 2.56e-06, middle diag shift 0.0287  share a stage: bare 0.200 whole 0.305 corner 0.326
+  N=10 bare 9.830e-08 first order dm 1.544e-06 ratio 15.711 | whole matrix 2.623e-06 | corner tie Sigma(1,N) -4.32e-07 / Sigma(N,1) 3.04e-07, middle diag shift 0.0287  share a stage: bare 0.200 whole 0.327 corner 0.337
+  N=12 bare 3.932e-09 first order dm 1.767e-07 ratio 44.927 | whole matrix 3.091e-07 | corner tie Sigma(1,N) -5.03e-08 / Sigma(N,1) 3.84e-08, middle diag shift 0.0287  share a stage: bare 0.200 whole 0.343 corner 0.347
+  N=14 bare 1.573e-10 first order dm 2.190e-08 ratio 139.233 | whole matrix 3.913e-08 | corner tie Sigma(1,N) -6.13e-09 / Sigma(N,1) 5.13e-09, middle diag shift 0.0287  share a stage: bare 0.200 whole 0.356 corner 0.356
+
+M=1.0 share |1-M|=0.00
+  N= 4 bare 0.000e+00 first order dm 2.024e-04 ratio 0.000 | whole matrix 2.462e-04 | corner tie Sigma(1,N) -3.59e-04 / Sigma(N,1) 2.02e-04, middle diag shift 0.0282 
+  N= 6 bare 0.000e+00 first order dm 2.066e-05 ratio 0.000 | whole matrix 2.571e-05 | corner tie Sigma(1,N) -3.13e-05 / Sigma(N,1) 2.07e-05, middle diag shift 0.0282  share a stage: bare 0.000 whole 0.323 corner 0.304
+  N= 8 bare 0.000e+00 first order dm 2.419e-06 ratio 0.000 | whole matrix 3.050e-06 | corner tie Sigma(1,N) -3.15e-06 / Sigma(N,1) 2.42e-06, middle diag shift 0.0282  share a stage: bare 0.000 whole 0.344 corner 0.327
+  N=10 bare 0.000e+00 first order dm 3.196e-07 ratio 0.000 | whole matrix 4.045e-07 | corner tie Sigma(1,N) -3.57e-07 / Sigma(N,1) 3.20e-07, middle diag shift 0.0282  share a stage: bare 0.000 whole 0.364 corner 0.348
+  N=12 bare 0.000e+00 first order dm 4.677e-08 ratio 0.000 | whole matrix 5.908e-08 | corner tie Sigma(1,N) -4.49e-08 / Sigma(N,1) 4.68e-08, middle diag shift 0.0282  share a stage: bare 0.000 whole 0.382 corner 0.368
+  N=14 bare 0.000e+00 first order dm 7.423e-09 ratio 0.000 | whole matrix 9.332e-09 | corner tie Sigma(1,N) -6.24e-09 / Sigma(N,1) 7.42e-09, middle diag shift 0.0282  share a stage: bare 0.000 whole 0.397 corner 0.386
+
+M=1.2 share |1-M|=0.20
+  N= 4 bare 1.536e-03 first order dm -6.640e-04 ratio -0.432 | whole matrix 1.013e-03 | corner tie Sigma(1,N) -3.47e-04 / Sigma(N,1) 2.01e-04, middle diag shift 0.0277 
+  N= 6 bare 6.144e-05 first order dm -3.567e-05 ratio -0.581 | whole matrix 3.915e-05 | corner tie Sigma(1,N) -3.06e-05 / Sigma(N,1) 2.20e-05, middle diag shift 0.0276  share a stage: bare 0.200 whole 0.197 corner 0.310
+  N= 8 bare 2.458e-06 first order dm -1.125e-06 ratio -0.458 | whole matrix 2.361e-06 | corner tie Sigma(1,N) -3.29e-06 / Sigma(N,1) 2.90e-06, middle diag shift 0.0276  share a stage: bare 0.200 whole 0.246 corner 0.343
+  N=10 bare 9.830e-08 first order dm 8.557e-08 ratio 0.870 | whole matrix 2.658e-07 | corner tie Sigma(1,N) -4.21e-07 / Sigma(N,1) 4.50e-07, middle diag shift 0.0276  share a stage: bare 0.200 whole 0.335 corner 0.375
+  N=12 bare 3.932e-09 first order dm 3.152e-08 ratio 8.017 | whole matrix 4.393e-08 | corner tie Sigma(1,N) -6.31e-08 / Sigma(N,1) 7.95e-08, middle diag shift 0.0276  share a stage: bare 0.200 whole 0.407 corner 0.404
+  N=14 bare 1.573e-10 first order dm 7.059e-09 ratio 44.882 | whole matrix 8.465e-09 | corner tie Sigma(1,N) -1.08e-08 / Sigma(N,1) 1.54e-08, middle diag shift 0.0276  share a stage: bare 0.200 whole 0.439 corner 0.428

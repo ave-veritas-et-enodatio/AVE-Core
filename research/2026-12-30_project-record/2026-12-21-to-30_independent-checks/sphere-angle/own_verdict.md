@@ -1,0 +1,11 @@
+# Own verdicts, written before opening scripts, outputs or RESULT
+Code: own.py, own2.py, own3.py, cone.py, wolff.c (outputs *.out).
+- S1 PASS (paper). Re-zeroing generator is pi_i - sum_j p_ij = 0 (strong M2). [theta,pi]=ihbar + 2pi identification: n whole. exp(i b_ij) raises p_ij, n_i by 1, lowers n_j by 1, commutes with every generator; total n commutes with H. Follows from the minimal-coupling form put in. On a closed periodic block the total is forced to be zero.
+- S2 FAIL. omega^2=(kappa lam+J)/rho twice, J/rho+(J/I)mu four times, 0 four times. 10x10 at 600 k: 1.4e-15 rel (own.out).
+- S3 PASS, to second order, J below an ESTIMATED edge. E2=-(J^2/4)[1/(W+hp/rho)+1/(W-hp/rho)] checked by exact diagonalisation of a closed ring of contacts (own2.out). No linear/quadratic term in a: forced by M2 (closed rings enter first at J^10). rho rise J^2 hbar^2/(rho W^3); p^4 negative. SCF edge J=U/6.
+- S4 FAIL under frozen method (first order, J<U/6): rest >= U/4+f > f=0.00634, needs 1.295e-15 at d=5e-28 m; d>=2.448 fm.
+  BUT the first-order formula does not cover the true range where light is free. My Monte Carlo of the neutral rotor model on the srs net (wolff4/6.out): rest gap/U = .228 (J/U=1/6), .18 (.19), .128 (.21), .066 (.23), ~.03 finite-size (.25): it goes on falling past U/6 toward zero, edge near .24-.25 U. The same self-consistent field argument used for the edge gives omega^2=U^2/4-(JU/2)eps(k): zero rest gap AT its own edge, and a dispersion with a rest term. So S4 as worded ("some J and I inside the range where light is free") is not excluded near the edge; it would need fine tuning. Strictly: could not decide; "for every J and I" would be an overclaim.
+- S5 FAIL. curvature 1.0000 all directions; m*c^2=1/t, rest=U/2+f-3t. Equal only by choice; min forced rest at J<=U/6: 1.738 (U=6.92). Close to the edge own inertia relation holds with the unit's own speed sqrt(JU/4), not c, so still needs a condition: fail robust.
+- S6 FAIL under first order: range 6t, max/rest <1.994 at J<=U/6. Same caveat as S4 near true edge. s=sqrt(8/3)=1.632993 at (5/6,5/6,1/6)2pi/A.
+- Overall: Moves PASS (S1,S3). Electron NOT YET (S5 alone suffices).
+- F=0.998503. Levels Gamma 3,-1x3; H -3,1x3; P +-sqrt3 x2; N +-1,+-sqrt5. lam_max=48 -> 1.2247. max rho rise at the edge 0.01235.

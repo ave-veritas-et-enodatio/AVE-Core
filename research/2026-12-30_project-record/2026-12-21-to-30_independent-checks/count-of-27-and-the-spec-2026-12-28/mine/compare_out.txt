@@ -1,0 +1,23 @@
+author needed 15 | both blind needed 12 | in common 11
+author only:
+   7 needed / follows | Only what has the same count on all three phases can be alone, so a third o
+   29 needed / follows | Each cubic meter of empty space holds 5 × 10⁻¹⁰ J, also while space grows. 
+   31 follows / follows | An electron crosses a wall by matching its phase
+   42 follows / follows | Energy in is energy stored plus energy out
+blind only:
+   38 line | The coil sits around a seam. That gives light two waves instead of one. Acr
+blind voxels only 26 | author line+electron+hold+open 27 | in common 25
+  author not blind:
+   11 electron follows follows No electron wave outruns light, however short it is
+   38 line needed needed The coil sits around a seam. That gives light two waves instead of one. Acr
+  blind not author:
+   37 nobody Every piece of matter ends a second line, counted odd or even. It’s all its
+needed by {'S1': 14, 'S2': 12} any of three 16 all of three 11
+sets a unit 4 4
+calculated 14 13
+characterize 27 13
+owed 9 9
+per unit: electron 4.19e-23, bias 1.43e-17, level 1.13e-123, voxel 6187; Planck energy 1.956e+09 J, length 1.616e-35 m
+two readings of 1/137: 5.5 sigma apart; magnet moves 1.4e-12
+at 1e-31 m: 1.97e+15 GeV, color 0.0234, 1/137 becomes 1/110, so 55 to 1 | one loop
+light's charge part runs away at 1e41 GeV

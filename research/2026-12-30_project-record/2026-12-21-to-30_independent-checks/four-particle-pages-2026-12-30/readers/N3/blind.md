@@ -1,0 +1,17 @@
+# N3 blind (written before opening page/3-LIGHT.md or light.py)
+1. Two lines a, b; capacity per length C_a, C_b goes as 1/g^2; same pace; coil 1/L_x between them. Matrix C w^2 = K, K rank one on (1,-1).
+   Free mix: the SAME VOLTAGE on both (1,1). Energy share on each line = its capacity: C_a/(C_a+C_b) = sin^2 = 0.231 (W3), 0.769 (B). Unequal strengths change the shares, not the freedom. "Alike" must mean equal voltage, not equal energy or amplitude.
+   Heavy mix: opposite CHARGE on the two, shares swapped (0.769 on W3, 0.231 on B). w0^2 = (1/L_x)(1/C_a+1/C_b).
+   Drop line b (or make it endlessly stiff, C_b to infinity, which is what an earth IS): W3 alone gets w0^2=(1/L_x)/C_a, i.e. mW = mZ cos. 79.95 (0.2312) vs 80.37 read: 0.5 % off, known loops.
+2. Second coil between the same two: in parallel, Z heavier, light still free (exactly: numeric 0). Second coil that sees another mix (another ratio of windings, a charged bias): rank two, light gets weight. 1 % off ratio: light^2/Z^2 = 4e-6.
+3. Coil to ground L_g: m_light^2/m_Z^2 = (L_x/L_g) s2(1-s2) (0.178). With 1e-18 eV: weight ratio 1.1e-29 (one power), squared 1.2e-58, coil ratio 1/L_g : 1/L_x < 6.8e-58. So "1 part in 1e29" is a WEIGHT; as a coil it is 1 part in about 1.5e57.
+4. Mechanism of no ground coil: count, not a ban. One bias doublet = 4 numbers; 4 lines (W1,W2,W3,B); rank three. One free mix always. But a coil from B alone to ground (Stueckelberg) is allowed by every known rule; only the reading keeps it out. So it's told (measured), not derived.
+5. Earth: W1 and W2 each have the same coil and NO partner line: it goes to ground. So the bias is an earth for them; for the W3/B pair it only ties the two. "The vacuum has no earth" too wide: "light has no coil to earth". Also every capacitor has its other plate somewhere: earth for capacitors is there.
+   Also in real space gas: plasma beat 3.7e-11 eV * sqrt(n per cm3), an earth far above 1e-18 for waves (not for still magnetic fields).
+6. "never notices": the ripple of the bias (Higgs) goes to two light counts (seen, 0.23 %), through W and top loops. So in the linear net yes; in the real one the coil's body does notice, without giving weight.
+7. "One phase, its own opposite": true as real field, C-odd (flips sign). But two ways to sway. Same true for Z and Higgs, so not special to light.
+8. Third line alone: fine for the free mix and the Z; hides W+-, whose weight is the one check of coil against 0.231, and which hang to earth.
+9. 1e-18 eV: from memory: Ryutov 2007 (solar wind out to Pluto, MHD model), taken by the particle tables. Assumes Parker spiral, Proca. Criticized by Retino, Spallicci, Vaivads (Cluster: about 1e-49 to 3e-51 kg = 8e-14..2e-15 eV). Lab: Williams, Faller, Hill 1971 1e-14 eV; Luo 2003 7e-19 eV (leans on the sky's own vector potential). Radio bursts: few 1e-15 eV. If Higgs-like weight, vortices can undo galactic limits (Adelberger, Dvali, Gruzinov). Check.
+   With 1e-14 eV (lab): weight 1e-25, coil 7e-50.
+10. Noise: half count a tone, two sways, sphere to k=pi/a: hbar c k^4/(8 pi^2). a=1e-31 m gives 3.9e98; with the right number of tones per cell 9.2e98; a cube net 7.5e98. So 4e98 = sphere at pi/a, a = 1e-31 m, light only, factor 2 loose.
+    Other lines: 28 plus kinds, 90 minus kinds (96 with right neutrinos): total -31 (-34) x light = about -1.2e100. SIGN flips. Electron alone -2 x light. Light alone isn't the vacuum's sum.

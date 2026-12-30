@@ -1,0 +1,4 @@
+b3 smooth rank 25 fails {} | of the 26 now follow: [('higgs', [['bias']])]
+b3 rows rank 26 fails {} | of the 26 now follow: []
+b3 ours rank 26 fails {} | of the 26 now follow: []
+b3 readings rank 25 fails {} | of the 26 now follow: []

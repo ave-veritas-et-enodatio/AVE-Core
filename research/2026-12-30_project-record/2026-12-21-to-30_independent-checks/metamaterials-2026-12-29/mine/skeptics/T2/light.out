@@ -1,0 +1,20 @@
+centre (0,0,0) 12 slope change/alpha [9.30034 9.30034 9.30034] own-across 0.00000
+centre (0,0,0) 20 slope change/alpha [9.85031 9.85031 9.85031] own-across 0.00000
+centre (0,0,0) 32 slope change/alpha [10.31006 10.31006 10.31006] own-across 0.00000
+copy (pi,0,0) 12 slope change/alpha [9.80988 9.63753 9.63753] own-across 0.17235
+copy (pi,0,0) 20 slope change/alpha [10.35985 10.18749 10.18749] own-across 0.17235
+copy (pi,0,0) 32 slope change/alpha [10.8196  10.64725 10.64725] own-across 0.17235
+(pi,pi,0) 12 slope change/alpha [9.63753 9.63753 9.80988] own-across 0.17235
+(pi,pi,0) 20 slope change/alpha [10.18749 10.18749 10.35985] own-across 0.17235
+(pi,pi,0) 32 slope change/alpha [10.64725 10.64725 10.8196 ] own-across 0.17235
+(pi,pi,pi) 12 slope change/alpha [9.30034 9.30034 9.30034] own-across 0.00000
+(pi,pi,pi) 20 slope change/alpha [9.85031 9.85031 9.85031] own-across 0.00000
+(pi,pi,pi) 32 slope change/alpha [10.31006 10.31006 10.31006] own-across -0.00000
+r=0.0 own-across/alpha -0.00000  times 1/137.036: -6.949e-10
+r=0.3 own-across/alpha 0.02537  times 1/137.036: 1.851e-04
+r=0.6 own-across/alpha 0.08338  times 1/137.036: 6.085e-04
+r=0.8 own-across/alpha 0.12762  times 1/137.036: 9.313e-04
+r=1.0 own-across/alpha 0.17235  times 1/137.036: 1.258e-03
+r=1.5 own-across/alpha 0.28040  times 1/137.036: 2.046e-03
+r=2.0 own-across/alpha 0.38075  times 1/137.036: 2.778e-03
+r=4.0 own-across/alpha 0.72327  times 1/137.036: 5.278e-03

@@ -1,0 +1,18 @@
+D631-7 at 3.5 kpc: halo from all 60.7 km/s, halo from stars only 43.9 km/s
+D631-7 at 7.0 kpc: halo from all 57.6 km/s, halo from stars only 39.4 km/s
+D631-7 at 15.0 kpc: halo from all 55.9 km/s, halo from stars only 36.8 km/s
+main_gal 100.0 kpc, 1e13 Msun: {'newton': np.float64(0.59), 'all': np.float64(1.81), 'all_4': np.float64(2.26), 'stars': np.float64(1.0)}
+main_gal 250.0 kpc, 1e13 Msun: {'newton': np.float64(3.28), 'all': np.float64(10.42), 'all_4': np.float64(12.58), 'stars': np.float64(4.92)}
+sub_gal 100.0 kpc, 1e13 Msun: {'newton': np.float64(0.31), 'all': np.float64(1.14), 'all_4': np.float64(1.66), 'stars': np.float64(0.67)}
+sub_gal 250.0 kpc, 1e13 Msun: {'newton': np.float64(1.88), 'all': np.float64(6.9), 'all_4': np.float64(9.4), 'stars': np.float64(3.09)}
+motion at 2600 km/s: 9.12e+56 J
+motion at 4740 km/s: 3.03e+57 J
+lens of 0.87e14 Msun: 1.55e+61 J, times the motion: 5132 to 17057
+g^2/(8 pi G) inside 250 kpc 3.0e+55 J, inside 800 kpc 1.9e+56 J
+heat in 1.54e+14 Msun of gas (inside 1 Mpc) at 14.8 keV: 1.1e+57 J
+X-rays, 2.3e45/h^2 erg/s for 0.15 Gyr: 2.2e+54 J
+light in 0.1 and 0.2 Gyr: 31 and 61 Mpc
+18 kpc at 2600 km/s: 6.8 million years; 0.1 to 0.2 Gyr at 2600 km/s: 266 to 532 kpc
+two halos where they overlap, over their sum, masses 10:1: 0.80
+ampere-turns at permeability 400 and 3.64: 109.4 and 12024
+spread by a drag of 8.45e-7 m^2/s in 13.8 Gyr: 607 km

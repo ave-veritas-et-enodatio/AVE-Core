@@ -1,0 +1,21 @@
+all right -6.28751118
+cos T/N .5, standing odd corners 0000, favor 0.70: level -7.05898, share of wrong at most 0.6327
+cos T/N .5, standing odd corners 0000, favor 0.50: level -6.27090, share of wrong at most 0.4917
+cos T/N .5, standing odd corners 0011, favor 0.70: level -7.05140, share of wrong at most 0.6300
+cos T/N .5, standing odd corners 0011, favor 0.50: level -6.25938, share of wrong at most 0.4859
+cos T/N .5, standing odd corners 0101, favor 0.70: level -7.05330, share of wrong at most 0.6306
+cos T/N .5, standing odd corners 0101, favor 0.50: level -6.26232, share of wrong at most 0.4874
+cos T/N .5, standing odd corners 1001, favor 0.70: level -7.05330, share of wrong at most 0.6306
+cos T/N .5, standing odd corners 1001, favor 0.50: level -6.26232, share of wrong at most 0.4874
+cos T/N .5, standing odd corners 1111, favor 0.70: level -7.05133, share of wrong at most 0.6299
+cos T/N .5, standing odd corners 1111, favor 0.50: level -6.25940, share of wrong at most 0.4859
+sq T/N .5, standing odd corners 0000, favor 0.70: level -7.44853, share of wrong at most 0.6379
+sq T/N .5, standing odd corners 0000, favor 0.50: level -6.65223, share of wrong at most 0.4949
+sq T/N .5, standing odd corners 0011, favor 0.70: level -7.44875, share of wrong at most 0.6379
+sq T/N .5, standing odd corners 0011, favor 0.50: level -6.65379, share of wrong at most 0.4956
+sq T/N .5, standing odd corners 0101, favor 0.70: level -7.45147, share of wrong at most 0.6389
+sq T/N .5, standing odd corners 0101, favor 0.50: level -6.65589, share of wrong at most 0.4967
+sq T/N .5, standing odd corners 1001, favor 0.70: level -7.45147, share of wrong at most 0.6389
+sq T/N .5, standing odd corners 1001, favor 0.50: level -6.65589, share of wrong at most 0.4967
+sq T/N .5, standing odd corners 1111, favor 0.70: level -7.45959, share of wrong at most 0.6418
+sq T/N .5, standing odd corners 1111, favor 0.50: level -6.66362, share of wrong at most 0.5006

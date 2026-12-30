@@ -1,0 +1,4 @@
+--- G, sum u^2, S, T u^2, (T+T)S, TT S: [-0.  0.  0. -1. -1. -2.] left over [3.48979735e-28]
++-+ G, sum u^2, S, T u^2, (T+T)S, TT S: [ 1.  0. -0. -1. -1. -2.] left over [2.52769153e-28]
+--+ G, sum u^2, S, T u^2, (T+T)S, TT S: [ 2. -1. -2.  1.  1. -2.] left over [5.91519529e-28]
++-- G, sum u^2, S, T u^2, (T+T)S, TT S: [ 3. -1. -2.  1.  1. -2.] left over [5.81146635e-28]

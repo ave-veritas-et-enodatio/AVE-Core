@@ -1,0 +1,4 @@
+kept by the four crossings 0.0 by the six ring parts 0.0
+by a cost for lit seams 0.0  among each other they count a minus 0.0
+direction alone against the ring parts [['+', '-', '-', '-', '-', '+'], ['-', '+', '-', '-', '+', '-'], ['-', '-', '+', '+', '-', '-']]
+any four quaternions at right angles: worst trade off a clean minus 6.473657049138937e-16  braid rule off by at least 0.7169574633227691 turns [148.6  94.1  96.3 164.9]

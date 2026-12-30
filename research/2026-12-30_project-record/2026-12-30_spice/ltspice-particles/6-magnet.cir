@@ -1,0 +1,27 @@
+* 6-magnet.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* 6-magnet.asc
+XL0 N001 N002 DUMMYL
+X00 N001 N002 N003 N004 FIELD20 from=-60 tesla={field}
+X01 N003 N004 N005 N006 FIELD20 from=-40 tesla={field}
+X02 N005 N006 up N007 FIELD20 from=-20 tesla={field}
+X03 up N007 N008 N009 FIELD20 from=0 tesla={field}
+X04 N008 N009 N010 N011 FIELD20 from=20 tesla={field}
+X05 N010 N011 N012 N013 FIELD20 from=40 tesla={field}
+XR0 N012 N013 DUMMYR
+I0 0 up AC 1
+XL1 N014 N015 DUMMYL
+X10 N014 N015 N016 N017 FIELD20 from=-60 tesla={-field}
+X11 N016 N017 N018 N019 FIELD20 from=-40 tesla={-field}
+X12 N018 N019 down N020 FIELD20 from=-20 tesla={-field}
+X13 down N020 N021 N022 FIELD20 from=0 tesla={-field}
+X14 N021 N022 N023 N024 FIELD20 from=20 tesla={-field}
+X15 N023 N024 N025 N026 FIELD20 from=40 tesla={-field}
+XR1 N025 N026 DUMMYR
+I1 0 down AC 1
+RJ Jstore 0 1
+.include vacuum.lib
+.include particle-electron.txt
+.param Bpair={Pl/(TwoPi*Qe*width*width)}      ; 4.414e9 tesla for the electron
+.param field={0.1*Bpair}
+.ac lin 2401 {0.95*ftest/1.25/SLOW} {1.45*ftest/1.25/SLOW}
+.end

@@ -1,0 +1,13 @@
+A coil on every shortest ring (Kelvin foam: on its squares and its hexagons)
+  cubes                                          parts 1, links 3, loops = links - parts = 2, rings with a coil   3 | light-like 2, heavy 0, still ones beyond the parts' own 0 
+  diamond                                        parts 2, links 4, loops = links - parts = 2, rings with a coil   4 | light-like 2, heavy 0, still ones beyond the parts' own 0 
+  three contacts each (srs)                      parts 4, links 6, loops = links - parts = 2, rings with a coil   6 | light-like 2, heavy 0, still ones beyond the parts' own 0 
+  body-centered                                  parts 1, links 4, loops = links - parts = 3, rings with a coil  12 | light-like 2, heavy 1, still ones beyond the parts' own 0 
+  closest packing                                parts 1, links 6, loops = links - parts = 5, rings with a coil   8 | light-like 2, heavy 3, still ones beyond the parts' own 0 
+  Kelvin foam                                    parts 6, links 12, loops = links - parts = 6, rings with a coil   7 | light-like 2, heavy 4, still ones beyond the parts' own 0 
+Counter-cases
+  cubes, coils on one sort of ring only          parts 1, links 3, loops = links - parts = 2, rings with a coil   1 | light-like 1, heavy 0, still ones beyond the parts' own 1 
+
+real	0m0.455s
+user	0m0.549s
+sys	0m0.020s

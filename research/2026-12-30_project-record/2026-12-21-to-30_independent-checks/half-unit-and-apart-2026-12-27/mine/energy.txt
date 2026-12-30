@@ -1,0 +1,21 @@
+each row: level, price, steps, pairs (a corner, pairs); lowest wave
+exclude, along, S 0.5 price 3: [-1.3304  1.3414 -0.4378 -2.2339] sum of parts -1.3304 lowest 0.6314
+exclude, along, S 1.0 price 3: [-1.3787  1.4674 -0.4799 -2.3662] sum of parts -1.3787 lowest 0.1256
+exclude, along, S 1.5 price 3: [-1.567   1.7936 -0.6333 -2.7272] sum of parts -1.5670 lowest 0.2427
+share, plain, S 0 price 7: [-0.3486  0.6155 -0.1494 -0.8148] sum of parts -0.3486 lowest 1.4564
+share, plain, S 0.5 price 7: [-0.6972  1.2311 -0.2987 -1.6296] sum of parts -0.6972 lowest 1.4564
+share, plain, S 1.0 price 7: [-1.0458  1.8466 -0.4481 -2.4444] sum of parts -1.0458 lowest 1.4564
+exclude, plain, S 0 price 3: [-0.6954  0.6181 -0.2783 -1.0352] lowest 2.4013
+exclude, plain, S 0.5 price 3: [-1.3909  1.2362 -0.5566 -2.0704] lowest 2.4013
+exclude, both, in step on the seam S 0.5 price 3: [-2.4241  1.8249 -0.5592 -3.6899] lowest 2.5220
+   share, both, in step on the seam S 0.5 price 7.0 [-1.3601  2.2654 -0.4325 -3.193 ] lowest 1.2861
+exclude, both, in step on the seam S 1.0 price 3: [-3.1422  2.4762 -0.8387 -4.7797] lowest 2.4001
+   share, both, in step on the seam S 1.0 price 7.0 [-1.7012  2.8428 -0.5763 -3.9677] lowest 1.3018
+exclude, both, quarter apart on the seam S 0.5 price 3: [-2.2716  1.6011 -0.4702 -3.4024] lowest 1.3106
+   share, both, quarter apart on the seam S 0.5 price 7.0 gives way lowest -1.0000
+   share, both, quarter apart on the seam S 0.5 price 7.2 gives way lowest -1.0000
+   share, both, quarter apart on the seam S 0.5 price 7.5 [-1.2921  2.422  -0.4604 -3.2537] lowest 1.1036
+exclude, both, quarter apart on the seam S 1.0 price 3: [-2.9782  2.2269 -0.7392 -4.4658] lowest 1.4627
+   share, both, quarter apart on the seam S 1.0 price 7.0 gives way lowest -1.0000
+   share, both, quarter apart on the seam S 1.0 price 7.2 gives way lowest -1.0000
+   share, both, quarter apart on the seam S 1.0 price 7.5 [-1.596   2.8148 -0.5346 -3.8762] lowest 1.1213

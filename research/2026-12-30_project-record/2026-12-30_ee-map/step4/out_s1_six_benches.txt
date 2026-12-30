@@ -1,0 +1,7 @@
+1 the bias itself                  largest distance from the law up to k = 3:  2.2e-16   tap x bias = 1
+2 a line that loads itself         largest distance from the law up to k = 3:  2.2e-16   gap solved for: 1.000000, strength 1.00243 of the threshold
+3 a row of stages                  largest distance from the law up to k = 3:  1.1e-06   8 stages of 5 dB; the next beat up is at 50929 times the rest beat
+4 a line with a cutoff             largest distance from the law up to k = 3:  2.6e-06   next beats up at rest: 2.00, 3.00, 4.00 times
+5 two unlike halves                largest distance from the law up to k = 3:  8.4e-06   unlike by 1 part in 200 of the carrier
+   its far end: tie 1000, heavy 1e+06 -> light one 0.999999 = tie^2/heavy; 1 % more tie gives 2.01 % more weight
+6 a lump on a nonlinear line       largest distance from the law up to k = 2.1:  4.2e-04   rest energy 7.9997 (8 on a smooth line)

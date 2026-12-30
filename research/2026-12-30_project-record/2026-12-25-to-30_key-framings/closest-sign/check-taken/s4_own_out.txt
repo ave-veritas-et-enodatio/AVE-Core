@@ -1,0 +1,2 @@
+no supernovae    free curve gains 8.0 (w0 -0.46 wa -1.61, crosses -1 at redshift 0.50); a plain field gains 0.0 at w0 -0.98
+with supernovae  free curve gains 13.2 (w0 -0.80 wa -0.65, crosses -1 at redshift 0.45); a plain field gains 7.5 at w0 -0.90

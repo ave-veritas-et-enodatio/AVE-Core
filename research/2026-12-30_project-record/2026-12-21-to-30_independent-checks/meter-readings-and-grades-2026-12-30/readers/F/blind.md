@@ -1,0 +1,22 @@
+# F, blind part (written before opening "The same lines as readings", "What would change with it" or the table)
+Read so far: COMMON.md, F.md, SPEC.txt lines 1 to 73 only. Everything below is from memory unless it says "sum" (s1.py).
+
+General rule. A verdict must change if its proof needs an EXACT premise (exactly the same at every speed, exactly weightless, exactly smooth, "at any frequency"). It can't change if the readings themselves already sit past a finite gap (2 against 2.8; 9 times the glue rate; 3/4 of the bending of light) or if the reading is a whole-number count (two waves, three families).
+
+1. State of rest. "Nothing can tell" becomes "nothing has told". Direct effect at Planck-size parts: (E a)^2 = 7e-39 at 1 GeV, 9e-26 at 3.7 PeV (sum): hidden. But noise loops carry the parts' frame down to long waves at about coupling/pi = 2e-3, with NO power of the size (Collins and others 2004). Against 1e-19 that's one setting to 1 part in 2e16 (sum), once per species. So: verdict "out" goes; what replaces it is "passes only with a fine setting or with a named rule that forbids the leak". Not automatic.
+
+2. Countable parts. Any "must be smooth at all scales" goes. Hides if the size is under the smallest wave tested. Cost: item 1 plus twin (item 4). Finite number of parts is by itself unmeasured.
+
+3. Plans made beforehand. Must NOT change: the readings were taken where the gap shows. 2 against 2.8 is finite, and precision doesn't close it. It rests on: free settings, one outcome per run, no influence between the sides within the time, a fair sample or a high enough catch (over 82.8 percent for equal links, over 2/3 at best). Under a range rule only two holes open: a hidden signal faster than some 1e4 times light (in the frame of the parts), and correlated settings. The pass rule makes the faster signal hole WIDER than before, because a frame may now hide. It costs: speed over the tested bound in a frame, and a proof (Bancal and others 2012) that any finite speed shows up as usable faster-than-light messages with 3 or 4 parties, in tests that haven't been made. Parts that follow the quantum rule themselves aren't in this class.
+
+4. Unseen twin. Weightless or light: still out (Z's hidden share counts 2.98 to 3.00 neutrinos; charged twins would be made at accelerators). Heavy twin with weight from the 174 GeV bias: weight can't be raised at will, 617 GeV at the top strength 3.5, about 550 GeV for quarks from the scattering limit (sum), and it doesn't hide by being heavy: glue to 125 GeV ripple is 9 times too much for one extra pair of heavy quarks, and S rises by 0.21 for a twin family, 0.64 for three (sum) against about 0.0 +- 0.1. Still out. Heavy twin with weight NOT from the bias: must change to "passes above the accelerator limit, about 1 to 2 TeV". How it could get such weight without joining left to right at the bias: strong force among 16 per family (symmetric mass), or a far wall in a fourth direction. Nobody has shown it with the weak force running (N). So "out" goes to "open".
+
+5. Gravity from parts. The proof (Weinberg and Witten 1980) needs an exactly weightless wave, an exact frame rule, a conserved local flow of energy that all observers agree on. Range rule breaks the first two. So "can't" goes. What stays: discontinuities. Tiny weight with extra waves coupled gives light bending 3/4 of what's measured (van Dam, Veltman, Zakharov) and that's measured to 1e-5; two waves only. Cost: speed of its waves to 3e-15 set by hand, other waves hidden, vacuum pressure.
+
+6. Takes light and gives it back. "Absorbs" is out only if phase or direction is lost, or if the delay depends on color. Hides if delay is the same at all tested colors (then it's just the speed). Loss under ln2 over 13.8 billion light years. No fine number if resonance is far above PeV; one near the tested band is out.
+
+7. Fourth direction. "Never seen" becomes: rolled to under about 30 to 50 micrometers if only gravity feels it, under about 4e-20 m (5 TeV, sum) if light or the known particles do. Cost: a radius that must be held still by something, one number, not fine.
+
+Marks: lines 1, 2, 3, 6, 9 lose their "exactly" strikes; 4, 5, 10, 13 (counts) don't move; 11 moves from "conflict" to "open, name the weight and where it comes from"; 3 gets a new duty (the leak). 7, 8, 12, 13 have set numbers: no test for a kind that puts them in.
+
+By chance: 56 readings at two errors: 2.5 misses expected, 7 percent chance of none (sum). For 5 percent overall the cut is 3.3 errors.

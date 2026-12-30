@@ -1,0 +1,26 @@
+* 11-neutrinos-that-swap.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* 11-neutrinos-that-swap.asc
+XA sx sy 0 0 0 0 p1 p2 p3 p4 p5 p6 MIXER
+XB q1 q2 q3 q4 q5 q6 ex ey mx my tx ty UNMIX
+V1 sx 0 AC 1
+V2 sy 0 AC {anti} -90
+T1 p1 0 q1 0 Td=1n Z0=1
+T2 p2 0 q2 0 Td=1n Z0=1
+T3 p3 0 q3 0 Td={per*m21} Z0=1
+T4 p4 0 q4 0 Td={per*m21} Z0=1
+T5 p5 0 q5 0 Td={per*m31} Z0=1
+T6 p6 0 q6 0 Td={per*m31} Z0=1
+R1 ex 0 1
+R2 ey 0 1
+R3 mx 0 1
+R4 my 0 1
+R5 tx 0 1
+R6 ty 0 1
+.include vacuum.lib
+.include particle-electron.txt
+.param n12=33.44 n23=43.28 n13=8.56 nd=212      ; the winding, degrees. Measured
+.param m21=7.388e-5 m31=2.509e-3               ; differences of the weights squared, eV^2. Measured
+.param per={1e-6*Qe/(2*Pl*Cl)}                ; turns of slip for each eV^2 and km/GeV: 0.4033
+.param anti=1                                   ; 1 neutrino, -1 antineutrino
+.ac dec 300 10 1e5
+.end

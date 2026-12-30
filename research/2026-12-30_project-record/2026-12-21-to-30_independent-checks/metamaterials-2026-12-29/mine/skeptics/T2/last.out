@@ -1,0 +1,6 @@
+joined two-rule: copy at (0.0, 0.0, 0.0) share 0.000 hand 1 slopes [1.15 1.15 1.15]
+joined two-rule: copy at (0.5, 0.5, 0.5) share 0.450 hand 1 slopes [0.85 0.85 0.85]
+gap inside 0.55
+worst miss of the 12 turns 8.881784197001252e-16
+3x3 tensors left alone by the 12 turns: 1
+left alone by the turns that keep a face copy: 2

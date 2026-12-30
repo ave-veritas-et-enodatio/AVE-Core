@@ -1,0 +1,37 @@
+liq_0.1.txt reach of the pattern (fall to 1/e): 1.69 spacings | sharpest sign peak 1.4 at q=4.25 | sharpest place peak 1.4 at q=7.45
+   share opposite minus alike at r = 0.8:+0.058 1.1:+0.079 1.4:+0.036 1.8:-0.007 2.0:-0.011 2.4:-0.001 2.6:+0.004 3.0:+0.001 3.2:+0.001 3.5:+0.002 3.9:-0.001 4.2:-0.000 4.5:-0.003
+liq_0.2.txt reach of the pattern (fall to 1/e): 1.04 spacings | sharpest sign peak 1.4 at q=3.25 | sharpest place peak 1.4 at q=7.65
+   share opposite minus alike at r = 0.8:+0.093 1.1:+0.120 1.4:+0.048 1.8:-0.032 2.0:-0.016 2.4:-0.007 2.6:+0.006 3.0:+0.003 3.2:-0.005 3.5:+0.002 3.9:+0.000 4.2:-0.001 4.5:-0.002
+liq_0.35.txt reach of the pattern (fall to 1/e): 1.09 spacings | sharpest sign peak 1.6 at q=3.95 | sharpest place peak 1.4 at q=7.65
+   share opposite minus alike at r = 0.8:+0.093 1.1:+0.180 1.4:+0.068 1.8:-0.059 2.0:-0.039 2.4:-0.003 2.6:+0.016 3.0:+0.005 3.2:-0.004 3.5:-0.002 3.9:-0.003 4.2:+0.004 4.5:+0.003
+liq_0.5.txt reach of the pattern (fall to 1/e): 1.19 spacings | sharpest sign peak 1.8 at q=4.05 | sharpest place peak 1.3 at q=7.35
+   share opposite minus alike at r = 0.8:+0.091 1.1:+0.223 1.4:+0.079 1.8:-0.096 2.0:-0.049 2.4:-0.001 2.6:+0.025 3.0:+0.014 3.2:-0.005 3.5:-0.013 3.9:-0.005 4.2:+0.003 4.5:+0.002
+liq_0.7.txt reach of the pattern (fall to 1/e): 1.24 spacings | sharpest sign peak 2.3 at q=3.75 | sharpest place peak 1.5 at q=7.65
+   share opposite minus alike at r = 0.8:+0.082 1.1:+0.280 1.4:+0.093 1.8:-0.138 2.0:-0.057 2.4:+0.006 2.6:+0.045 3.0:+0.018 3.2:-0.012 3.5:-0.015 3.9:-0.003 4.2:+0.005 4.5:+0.004
+liq_1.0.txt reach of the pattern (fall to 1/e): 1.51 spacings | sharpest sign peak 2.6 at q=4.05 | sharpest place peak 1.4 at q=7.65
+   share opposite minus alike at r = 0.8:+0.061 1.1:+0.347 1.4:+0.108 1.8:-0.185 2.0:-0.077 2.4:+0.004 2.6:+0.069 3.0:+0.036 3.2:-0.025 3.5:-0.030 3.9:-0.011 4.2:+0.014 4.5:+0.014
+liq_1.5.txt reach of the pattern (fall to 1/e): 1.87 spacings | sharpest sign peak 3.0 at q=4.05 | sharpest place peak 1.4 at q=7.45
+   share opposite minus alike at r = 0.8:-0.029 1.1:+0.441 1.4:+0.150 1.8:-0.245 2.0:-0.099 2.4:+0.004 2.6:+0.114 3.0:+0.044 3.2:-0.047 3.5:-0.049 3.9:-0.006 4.2:+0.031 4.5:+0.025
+liq_2.5.txt reach of the pattern (fall to 1/e): 2.28 spacings | sharpest sign peak 6.4 at q=4.15 | sharpest place peak 1.4 at q=7.65
+   share opposite minus alike at r = 0.8:-0.137 1.1:+0.568 1.4:+0.195 1.8:-0.328 2.0:-0.132 2.4:-0.024 2.6:+0.200 3.0:+0.063 3.2:-0.088 3.5:-0.085 3.9:-0.014 4.2:+0.079 4.5:+0.041
+ord_0.5.txt reach of the pattern (fall to 1/e): 1.11 spacings | sharpest sign peak 2.0 at q=4.65 | sharpest place peak 1.4 at q=7.75
+   share opposite minus alike at r = 0.8:+0.114 1.1:+0.226 1.4:+0.074 1.8:-0.102 2.0:-0.049 2.4:+0.005 2.6:+0.026 3.0:+0.014 3.2:-0.009 3.5:-0.007 3.9:-0.004 4.2:+0.003 4.5:+0.002
+ord_1.0.txt reach of the pattern (fall to 1/e): 1.46 spacings | sharpest sign peak 2.8 at q=3.75 | sharpest place peak 1.4 at q=7.45
+   share opposite minus alike at r = 0.8:+0.036 1.1:+0.348 1.4:+0.119 1.8:-0.182 2.0:-0.078 2.4:+0.006 2.6:+0.070 3.0:+0.024 3.2:-0.024 3.5:-0.027 3.9:-0.005 4.2:+0.014 4.5:+0.011
+ord_1.5.txt reach of the pattern (fall to 1/e): 1.86 spacings | sharpest sign peak 3.9 at q=3.95 | sharpest place peak 1.4 at q=6.95
+   share opposite minus alike at r = 0.8:-0.020 1.1:+0.437 1.4:+0.151 1.8:-0.248 2.0:-0.106 2.4:-0.000 2.6:+0.114 3.0:+0.046 3.2:-0.051 3.5:-0.049 3.9:-0.005 4.2:+0.036 4.5:+0.021
+froz_3.txt reach of the pattern (fall to 1/e): 1.31 spacings | sharpest sign peak 3.0 at q=3.95 | sharpest place peak 2.0 at q=6.45
+   share opposite minus alike at r = 0.8:+0.092 1.1:+0.370 1.4:+0.115 1.8:-0.197 2.0:-0.071 2.4:+0.030 2.6:+0.088 3.0:+0.035 3.2:-0.032 3.5:-0.026 3.9:+0.003 4.2:+0.009 4.5:-0.001
+ord_0.35.txt rms drift over the measured part 5.838 spacings opposite among near neighbors 0.5749
+ord_0.5.txt rms drift over the measured part 5.615 spacings opposite among near neighbors 0.5911
+ord_0.7.txt rms drift over the measured part 5.228 spacings opposite among near neighbors 0.6082
+ord_1.0.txt rms drift over the measured part 4.507 spacings opposite among near neighbors 0.6311
+ord_1.5.txt rms drift over the measured part 3.561 spacings opposite among near neighbors 0.6610
+liq_0.1.txt rms drift over the measured part 6.275 spacings opposite among near neighbors 0.5322
+liq_0.2.txt rms drift over the measured part 6.160 spacings opposite among near neighbors 0.5531
+liq_0.35.txt rms drift over the measured part 6.106 spacings opposite among near neighbors 0.5731
+liq_0.5.txt rms drift over the measured part 5.898 spacings opposite among near neighbors 0.5902
+liq_0.7.txt rms drift over the measured part 5.623 spacings opposite among near neighbors 0.6092
+liq_1.0.txt rms drift over the measured part 4.894 spacings opposite among near neighbors 0.6311
+liq_1.5.txt rms drift over the measured part 3.551 spacings opposite among near neighbors 0.6604
+liq_2.5.txt rms drift over the measured part 1.812 spacings opposite among near neighbors 0.7035

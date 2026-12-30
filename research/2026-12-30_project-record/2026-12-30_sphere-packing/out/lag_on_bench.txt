@@ -1,0 +1,12 @@
+links through six-sided walls 64 through squares 48  strength ratio on the bench 2.999999999999324
+3:1 (1, 0, 0) pace ['0.793701', '0.793701'] lag ['0.013021', '0.013021'] exact ['0.013021', '0.013021']
+3:1 (1, 1, 0) pace ['0.793701', '0.793701'] lag ['0.018229', '0.013021'] exact ['0.013021', '0.018229']
+3:1 (1, 1, 1) pace ['0.793701', '0.793701'] lag ['0.016493', '0.016493'] exact ['0.016493', '0.016493']
+2:1 (1, 0, 0) pace ['0.916486', '0.916486'] lag ['0.013889', '0.013889'] exact ['0.013889', '0.013889']
+2:1 (1, 1, 0) pace ['0.916486', '0.916486'] lag ['0.013889', '0.013889'] exact ['0.013889', '0.013889']
+2:1 (1, 1, 1) pace ['0.916486', '0.916486'] lag ['0.013889', '0.013889'] exact ['0.013889', '0.013889']
+fault: none: worst lag off by 0.0 percent;  T9 light: pace 1.000000, spread 6.1e-08, idle 1.8e-16
+fault: one capacitor of 112 doubled: worst lag off by 3.3 percent;  T9 light: pace 0.996922, spread 7.3e-03, idle 1.8e-16
+fault: one coil of 192 doubled: worst lag off by 0.9 percent;  T9 light: pace 0.998647, spread 5.1e-03, idle 1.8e-16
+fault: hexagon and square links in the wrong ratio (3 becomes 3 again if right): ratio 3.00, light at the right pace: worst lag off by 0.0 percent;  T9 light: pace 1.000000, spread 6.1e-08, idle 1.8e-16
+fault: ratio 2 in place of 3, strength per meter kept at 1: worst lag off by 23.8 percent;  T9 light: pace 1.000000, spread 3.5e-10, idle 1.8e-16

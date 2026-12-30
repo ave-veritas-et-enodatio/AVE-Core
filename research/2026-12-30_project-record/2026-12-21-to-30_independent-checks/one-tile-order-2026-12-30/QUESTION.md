@@ -1,0 +1,3 @@
+# The question
+Asked by the thread "Test one-tile aperiodic order as vacuum" on December 30, 2026: check the study "One shape that never repeats, tested as a vacuum" (page https://claude.ai/artifact/DKnFSojtYxe6A2C3spS42S and /mnt/project-files/one-tile-order/). Grant had asked for a lane for each proof. The coordinator's standing section applies: list the assumptions, the borrowed laws, and every "no" given by label.
+mine/ has the questions given to the readers, the list the skeptics attacked, and the text before the last look. readers/ has every report with its scripts, readers/last the last look.

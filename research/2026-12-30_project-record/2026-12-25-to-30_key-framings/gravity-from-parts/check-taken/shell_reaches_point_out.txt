@@ -1,0 +1,73 @@
+widest = widest radius of the shell; age = age of the inside, in units of GM/c^3, when the shell would be a point
+m = 0.300, widest no limit
+    age        3: no good slice found at all
+    age        6: stops, the shell never gets further in than 1.724
+    age       12: stops, the shell never gets further in than 1.482
+    age       30: stops, the shell never gets further in than 1.374
+    age      100: stops, the shell never gets further in than 1.334
+    age    10000: stops, the shell never gets further in than 1.314
+    age    1e+12: stops, the shell never gets further in than 1.314
+m = 0.700, widest no limit
+    age        3: no good slice found at all
+    age        6: stops, the shell never gets further in than 1.777
+    age       12: stops, the shell never gets further in than 1.551
+    age       30: stops, the shell never gets further in than 1.438
+    age      100: stops, the shell never gets further in than 1.395
+    age    10000: stops, the shell never gets further in than 1.374
+    age    1e+12: stops, the shell never gets further in than 1.374
+m = 1.000, widest no limit
+    age        3: no good slice found at all
+    age        6: stops, the shell never gets further in than 1.832
+    age       12: stops, the shell never gets further in than 1.599
+    age       30: stops, the shell never gets further in than 1.505
+    age      100: stops, the shell never gets further in than 1.460
+    age    10000: stops, the shell never gets further in than 1.438
+    age    1e+12: stops, the shell never gets further in than 1.438
+m = 1.127, widest 5.00
+    age        3: no good slice found at all
+    age        6: stops, the shell never gets further in than 1.871
+    age       12: stops, the shell never gets further in than 1.633
+    age       30: stops, the shell never gets further in than 1.538
+    age      100: stops, the shell never gets further in than 1.492
+    age    10000: stops, the shell never gets further in than 1.492
+    age    1e+12: stops, the shell never gets further in than 1.492
+m = 1.300, widest 2.82
+    age        3: no good slice found at all
+    age        6: stops, the shell never gets further in than 1.900
+    age       12: stops, the shell never gets further in than 1.684
+    age       30: stops, the shell never gets further in than 1.585
+    age      100: stops, the shell never gets further in than 1.538
+    age    10000: stops, the shell never gets further in than 1.538
+    age    1e+12: stops, the shell never gets further in than 1.538
+m = 1.500, widest 2.25
+    age        3: no good slice found at all
+    age        6: stops, the shell never gets further in than 1.933
+    age       12: stops, the shell never gets further in than 1.739
+    age       30: stops, the shell never gets further in than 1.662
+    age      100: stops, the shell never gets further in than 1.613
+    age    10000: stops, the shell never gets further in than 1.589
+    age    1e+12: stops, the shell never gets further in than 1.589
+m = 1.620, widest 2.12
+    age        3: no good slice found at all
+    age        6: stops, the shell never gets further in than 1.961
+    age       12: stops, the shell never gets further in than 1.791
+    age       30: stops, the shell never gets further in than 1.686
+    age      100: stops, the shell never gets further in than 1.661
+    age    10000: stops, the shell never gets further in than 1.636
+    age    1e+12: stops, the shell never gets further in than 1.636
+m = 1.800, widest 2.02
+    age        3: no good slice found at all
+    age        6: stops, the shell never gets further in than 1.994
+    age       12: stops, the shell never gets further in than 1.849
+    age       30: stops, the shell never gets further in than 1.767
+    age      100: stops, the shell never gets further in than 1.714
+    age    10000: stops, the shell never gets further in than 1.714
+    age    1e+12: stops, the shell never gets further in than 1.714
+m = 1.950, widest 2.00
+    age        3: no good slice found at all
+    age        6: stops, the shell never gets further in than 2.000
+    age       12: stops, the shell never gets further in than 1.883
+    age       30: stops, the shell never gets further in than 1.800
+    age      100: stops, the shell never gets further in than 1.773
+    age    10000: stops, the shell never gets further in than 1.773
+    age    1e+12: stops, the shell never gets further in than 1.773

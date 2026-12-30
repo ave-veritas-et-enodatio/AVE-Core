@@ -1,0 +1,92 @@
+* material-t3-powered.txt   t3, powered rows. Swap this file in a bench and the bench runs the other material.
+* Neat rows plus one trick: every other wall has a supply that feeds the wave, every other one a resistor that eats it, in balance.
+* Not passive. The supply pays 0.40 of a burst and the resistors burn it. Resistors and supplies make noise, and no sheet carries it. With it nature strikes this kind.
+.param atoms_follow=0        ; 1: atoms stretch along with space (sheet M3)
+.param jolt_watts=0        ; watts that one electron gets out of nowhere (sheet M4)
+
+.param gain=0.02
+
+.subckt CELL side1 side2 push
+* one cube of an endless net, seen by one wave that is "cells" cubes long. Three walls, three seams. Each seam's coil is fed by two walls.
+* The windings' ratios are 2 sin(half the wave's turn from cube to cube), so this is exact and not a shortcut.
+.param nn={sqrt(nx**2+ny**2+nz**2)} pp={sqrt(px**2+py**2+pz**2)}
+.param ux={nx/nn} uy={ny/nn} uz={nz/nn} ax={px/pp} ay={py/pp} az={pz/pp}
+.param bx={uy*az-uz*ay} by={uz*ax-ux*az} bz={ux*ay-uy*ax} kk={TwoPi/cells}
+.param sx={2*sin(kk*ux/2)} sy={2*sin(kk*uy/2)} sz={2*sin(kk*uz/2)}
+Cx wx 0 {Cwall}
+Cy wy 0 {Cwall}
+Cz wz 0 {Cwall}
+Rx wx 0 {Zpart*1e8}
+Ry wy 0 {Zpart*1e8}
+Rz wz 0 {Zpart*1e8}
+* (nothing more at the walls)
+* seam along x: fed by the walls y and z, and so on round
+Lx lx 0 {Lseam} Rser=1u Rpar=1e15
+Xx1 wz 0 lx mx WIND n={sy}
+Xx2 wy 0 mx ox WIND n={-sz}
+Rox ox 0 {Zpart*1e-8}
+Ly ly 0 {Lseam} Rser=1u Rpar=1e15
+Xy1 wx 0 ly my WIND n={sz}
+Xy2 wz 0 my oy WIND n={-sx}
+Roy oy 0 {Zpart*1e-8}
+Lz lz 0 {Lseam} Rser=1u Rpar=1e15
+Xz1 wy 0 lz mz WIND n={sx}
+Xz2 wx 0 mz oz WIND n={-sy}
+Roz oz 0 {Zpart*1e-8}
+* the three handles: ideal windings that push the walls with an even field
+X11 wx 0 side1 h11 WIND n={ax}
+X12 wy 0 h11 h12 WIND n={ay}
+X13 wz 0 h12 0 WIND n={az}
+X21 wx 0 side2 h21 WIND n={bx}
+X22 wy 0 h21 h22 WIND n={by}
+X23 wz 0 h22 0 WIND n={bz}
+X31 wx 0 push h31 WIND n={ux}
+X32 wy 0 h31 h32 WIND n={uy}
+X33 wz 0 h32 0 WIND n={uz}
+.ends CELL
+
+.subckt ROW10 x1 y1 x2 y2 params: from=0
+* ten cubes, supply and resistor by turns
+Xx0 x1 xm1 STEP
+Rx0 x1 0 {-Zpart/gain}
+Xx1 xm1 xm2 STEP
+Rx1 xm1 0 {Zpart/gain}
+Xx2 xm2 xm3 STEP
+Rx2 xm2 0 {-Zpart/gain}
+Xx3 xm3 xm4 STEP
+Rx3 xm3 0 {Zpart/gain}
+Xx4 xm4 xm5 STEP
+Rx4 xm4 0 {-Zpart/gain}
+Xx5 xm5 xm6 STEP
+Rx5 xm5 0 {Zpart/gain}
+Xx6 xm6 xm7 STEP
+Rx6 xm6 0 {-Zpart/gain}
+Xx7 xm7 xm8 STEP
+Rx7 xm7 0 {Zpart/gain}
+Xx8 xm8 xm9 STEP
+Rx8 xm8 0 {-Zpart/gain}
+Xx9 xm9 x2 STEP
+Rx9 xm9 0 {Zpart/gain}
+Xy0 y1 ym1 STEP
+Ry0 y1 0 {-Zpart/gain}
+Xy1 ym1 ym2 STEP
+Ry1 ym1 0 {Zpart/gain}
+Xy2 ym2 ym3 STEP
+Ry2 ym2 0 {-Zpart/gain}
+Xy3 ym3 ym4 STEP
+Ry3 ym3 0 {Zpart/gain}
+Xy4 ym4 ym5 STEP
+Ry4 ym4 0 {-Zpart/gain}
+Xy5 ym5 ym6 STEP
+Ry5 ym5 0 {Zpart/gain}
+Xy6 ym6 ym7 STEP
+Ry6 ym6 0 {-Zpart/gain}
+Xy7 ym7 ym8 STEP
+Ry7 ym7 0 {Zpart/gain}
+Xy8 ym8 ym9 STEP
+Ry8 ym8 0 {-Zpart/gain}
+Xy9 ym9 y2 STEP
+Ry9 ym9 0 {Zpart/gain}
+.ends ROW10
+
+* CELL is that of plain rows: this trick is not in it and shows on sheet M2 only

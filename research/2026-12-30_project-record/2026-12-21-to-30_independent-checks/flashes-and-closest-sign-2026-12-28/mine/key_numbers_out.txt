@@ -1,0 +1,14 @@
+trap: rate < 4.34e-06 /s, k < 4.47e-46 GeV^3, two directions 2.66e-09 eV/s, three 3.99e-09 eV/s = 6.4e-28 J/s, in 13.8 billion years 1.7e+09 eV
+silicon: 8.58e+22 outer electrons a gram, 2.63e-26 eV/s = 4.2e-45 J/s each, k < 2.95e-63 GeV^3, trap/silicon 10^17.2, in 13.8 billion years 1.1e-08 eV
+flashes 1e-31 m apart, memory = own length 3.86e-13 m: k = 6.63e-61 GeV^3, over silicon 225 times
+flashes 1.62e-35 m apart, memory = own length 3.86e-13 m: k = 5.14e-71 GeV^3, over silicon 1.74e-08 times
+memory that gets past silicon at 1e-31 m: 1.69e-12 m = 4.4 own lengths; spacing at which the own length gets past: 1.3e-32 m
+k = 1e-61 for a neutrino of 0.01 eV gives an electron 2.6e-46 GeV^3
+k = 1e-61 for a neutrino of 0.05 eV gives an electron 1.0e-47 GeV^3
+turn 0.277 with error 0.057: 4.9 sigma
+turn 0.200 with error 0.073: 2.7 sigma
+turn 0.200 with error 0.064: 3.1 sigma
+turn 0.200 with error 0.055: 3.6 sigma
+turn 0.277 with error 0.305: 0.9 sigma
+turn 0.200 with error 0.040: 5.0 sigma
+strontium clock: half a step 1.42e-19 J; 13.6 TeV: 1.09e-06 J

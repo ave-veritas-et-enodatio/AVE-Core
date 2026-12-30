@@ -1,0 +1,18 @@
+ties, first neighbor = 1:
+   (1, 0, 0) +1.00000 how many: 6
+   (1, 1, 0) +0.07542 how many: 12
+   (2, 0, 0) +0.03838 how many: 6
+   (1, 1, 1) +0.01320 how many: 8
+   (2, 1, 0) +0.00685 how many: 24
+   (3, 0, 0) +0.00240 how many: 6
+   (2, 1, 1) +0.00189 how many: 24
+   (2, 2, 0) +0.00100 how many: 12
+   (3, 1, 0) +0.00068 how many: 24
+ties up to 1 steps along each axis: top speed 0.8632 0.8632 0.8632 of light's, all waves stable: True
+ties up to 2 steps along each axis: top speed 0.9730 0.9730 0.9730 of light's, all waves stable: True
+ties up to 3 steps along each axis: top speed 0.9948 0.9948 0.9948 of light's, all waves stable: True
+ties up to 5 steps along each axis: top speed 0.9998 0.9998 0.9998 of light's, all waves stable: True
+the same rule for an electron's two halves (weightless, Wilson's way on four equal directions):
+   (1, 0, 0) top speed 0.99997
+   (1, 1, 0) top speed 0.99998
+   (1, 1, 1) top speed 0.99998

@@ -1,0 +1,2 @@
+plane: levels of one sign for each c/R of beat = (0.4944 +- 0.0025) x (width in parts)^1 ; count by hand: rate = sqrt(kap/(4 pi^2 rho)) = 0.506 / width^0.5
+space: levels of one sign for each c/R of beat = (0.0995 +- 0.0013) x (width in parts)^2 ; count by hand: rate = sqrt(kap/(4 pi^2 rho)) = 1.128 / width^1.0

@@ -1,0 +1,23 @@
+what was done	on	tests that notice	tied
+nothing	Smooth space	none	
+nothing	Neat rows with depth	none	
+nothing	Our voxels	none	
+the electron's tie typed in (audit)	Smooth space	T4, T5, T12	
+the electron's tie typed in (audit)	Neat rows with depth	T4, T5	
+color tied to the weak force, no name given (audit)	Smooth space	T5, T12	
+color tied to the weak force, no name given (audit)	Only readings	T5	
+the trough's steepness typed in (audit)	Smooth space	T5, T12	
+the Higgs from the top by a factor (audit)	Smooth space	T4, T5, T12	
+a link wired to the wrong voxel (sphere packing)	Our voxels	T9	
+walls of the wrong share (sphere packing)	Our voxels	T9, T10	
+coils of the wrong share (sphere packing)	Our voxels	T9	
+one coil of the random foam one percent off	Our voxels	T9	
+coils on one sort of square only (gas proof)	Neat rows with depth	T9, T10	
+neat rows said to rest	Neat rows with depth	T18	
+a misspelt mark on the map	Neat rows with depth	T1, T8	
+no payer named	Neat rows with depth	T1	
+a new number with no word on where it can be read	Neat rows with depth	T1	
+a line missing in the sort into local and bulk	Neat rows with depth	T11	
+water's sound expected as calculated	Water at 25 °C	T4	
+A FIND: color tied to the weak force, with a name	Smooth space	none	color's strength is tied, a hit
+NAMED TIES THAT MISS: one sort of part for all particles	Neat rows with depth	none	the tau's weight is tied, a miss, the up quark's weight is tied, a miss, the down quark's weight is tied, a miss, the strange quark's weight is tied, a miss, the charm quark's weight is tied, a miss, the bottom quark's weight is tied, a miss

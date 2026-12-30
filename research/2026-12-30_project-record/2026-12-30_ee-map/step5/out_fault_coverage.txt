@@ -1,0 +1,57 @@
+loads on light's line up to the Z: electron 0.01743, muon 0.00918, tau 0.00481; electron pairs on S levels: hydrogen-like 1S -217.0 MHz
+
+    part pulled or altered                                             how worked out   rows that notice (uncertainties off)
+  1 first load of light on the electron's magnet                       own              el1 none fits, el2 none fits   [no 1/137 at all fits]
+  2 the same, muon                                                     own              mu4 +1824023.1, mu2 +1387.1, mu1 +144.2
+  3 the same, tau                                                      own              NOBODY (nearest: ta10 +0.29)
+  4 electron pairs on light's line                                     own and formula  el1 +529680.7, el2 +322364.6, mu4 +9273.1, mu1 +343.7, ps2 -234.1, ps3 -84.9, wz1 -31.9 ... 22 rows
+  5 muon pairs                                                         own              mu4 +133.5, el1 +19.7, wz1 -16.5, wz17 -9.4, el2 +6.8, wz21 -6.5, wz19 -4.5 ... 9 rows
+  6 tau pairs                                                          own              wz1 -8.3, wz17 -3.9, wz21 -3.7
+  7 light bounces off light through electron loops                     own and formula  mu4 +412.9, li3 +5.2
+  8 the positron as the electron's mirror (weights 1 in 1e8 apart)     own              el4 past its limit
+  9 odd counts stay odd (1 in 1,000 of the odd twin leaks)             own              ps7 -9.8
+ 10 W takes left halves only, at the muon (xi 0.9)                     own              mu9 +144.1
+ 11 the same, tau                                                      own              ta7 +3.4
+ 12 the W pulls the tau as hard as the others (1 % harder)             own              ta1 -5.7, ta2 -5.5, ta15 +3.2
+ 12    the same, 1 % softer                                            own              ta2 +8.4, ta1 +8.3, ta15 -5.5, wz6 +3.5
+ 13 Z pulls left and right unlike (made equal)                         own              wz17 +68.5, wz21 +33.3, wz19 +30.4, wz18 +25.7, wz24 +13.0, wz25 +11.0, wz20 +9.5 ... 12 rows
+ 14 no fourth light neutral behind the Z (one more)                    own              wz15 -135.6, wz16 -68.1
+ 15 the W's grip on light (g 10 % off, so kappa by 0.2)                own              wz27 -5.2
+ 15    the same, the other way                                         own              wz27 +4.3
+ 16 weak part of the muon's magnet                                     own              mu4 +3.0
+ 17 weak part of the electron's magnet                                 own              NOBODY (nearest: el2 -3.49, el1 +2.72)
+ 18 Higgs's tie to the tau                                             own              hi1 +10.1
+ 19 Higgs's tie to the muon                                            own              hi2 +4.5
+ 20 Higgs's tie to the electron                                        own              NOBODY (nearest: hi3 +0.00)
+ 21 the ripple's load on the filter (Higgs at 1,000 GeV)               own              wz2 +19.6, wz1 +15.2, wz17 +5.7
+ 22 matter's load on the electron neutrino in the Sun                  own              nu4 -12.2, nu8 -3.1
+ 23 ties between the neutral lines                                     own              nu4 -35.4, nu2 +21.1, nu12 +10.0, nu6 -9.3, nu7 -5.2, nu5 -4.8, nu8 -3.1
+ 24 the third tie                                                      own              NOBODY (nearest: nu7 -0.93, nu4 -0.76)   [set by Daya Bay itself, 35 uncertainties from nought]
+ 25 the twist                                                          no row           NOBODY
+ 26 the lightest neutral's weight (0.1 eV)                             own              NOBODY (nearest: nu13 +0.00, nu14 +0.00)
+ 27 a neutrino is its own mirror, or isn't                             no row           NOBODY
+ 28 no direct tie between families (1 muon in 1e11)                    own              mu16 past its limit
+ 29 a fast tank beats slower                                           own              mu19 +2138.7, mu20 +1072.2
+ 30 the filter's corner in the muon's own decay                        own              NOBODY (nearest: ta2 +1.49, ta1 +1.32)
+ 31 the ripple's pull on itself                                        no row           NOBODY
+ 32 the W's four-way ties                                              no row           NOBODY
+
+22 of 32 parts are watched by a row, 10 by none: [3, 17, 20, 24, 25, 26, 27, 30, 31, 32]
+watched by a hair (best row under 5 uncertainties): {11: 3.4, 16: 3.0, 19: 4.5}
+
+EACH SETTING WRONG BY TEN OF ITS OWN UNCERTAINTIES: rows that would notice
+  1/137              el1 by 8.1, el2 by 5.0                               second best: rubidium, 1.1e-8 (own 1.5e-8), but cesium disagrees with it
+  bias               none (most: wz1 by 0.01)                             second best: the W with the Z and 1/137: 5.3e-04 of itself (own 5e-7)
+  Z's weight         none (most: wz1 by 2.58)                             second best: the W's weight: 6.9 MeV (own 2.0)
+  Higgs's weight     none (most: wz1 by 0.05)                             second best: the W's weight: 19 GeV (own 0.11)
+  electron's weight  none (most: ps1 by 1.34)                             second best: positronium's first tone: 2.3e-09 of itself (own 3.1e-10)
+  muon's weight      mu1 by 10.5                                          second best: muonium's split: 1.2e-07 of itself (own 1.2e-7)
+  tau's weight       none (most: ta1 by 0.89)                             second best: its doors with its life: 0.8 MeV (own 0.09)
+  first split        nu1 by 3.9                                           second best: KamLAND: 0.18 (own 0.078)
+  second split       nu9 by 4.0, nu10 by 5.9, nu11 by 5.0                 second best: T2K with NOvA: 0.035 (own 0.026)
+  lightest neutral   none                                                 second best: read by nobody
+  first tie          nu2 by 4.4                                           second best: the Sun: 0.013 (own 0.0064)
+  third tie          none (most: nu4 by 0.19)                             second best: RENO and others, not in my table
+  second tie         nu12 by 7.0                                          second best: IceCube: 0.035 (own 0.04)
+  twist              none                                                 second best: hardly read
+  8 of 14 could be wrong by ten of their own uncertainties, and no row of this table would show it

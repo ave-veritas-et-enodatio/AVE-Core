@@ -1,0 +1,14 @@
+26 waves in the box, two charges, time 1.5 crossings
+energy before 6.604513824, after 6.604513824
+how far the charges went: 0.337 and 0.406 of the box
+
+the film run backward: does it retrace the way it came?
+a magnet's field in the film       the particle in the film   a charge's field       misses by 
+stands (jelly keeps its shape)     electron stays electron    the same               5.4e-01  not lawful
+stands (jelly keeps its shape)     electron becomes positron  turned round           2.0e-12  LAWFUL
+stands (jelly keeps its shape)     bent + , pushed -          the same               2.0e-12  LAWFUL
+stands (jelly keeps its shape)     bent - , pushed +          turned round           5.4e-01  not lawful
+runs (turned round)                electron stays electron    the same               2.0e-12  LAWFUL
+runs (turned round)                electron becomes positron  turned round           5.4e-01  not lawful
+runs (turned round)                bent + , pushed -          the same               5.4e-01  not lawful
+runs (turned round)                bent - , pushed +          turned round           2.0e-12  LAWFUL

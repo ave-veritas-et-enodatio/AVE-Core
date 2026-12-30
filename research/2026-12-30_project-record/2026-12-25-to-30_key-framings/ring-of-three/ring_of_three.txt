@@ -1,0 +1,14 @@
+sum over sum of sizes, 12 rings of random shape each
+  3 voxels, row ends in 1/2,  6 orders:  no exclusion 0.000 to 0.000   exclusion 1.000 to 1.000
+  3 voxels, row ends in 2/2,  6 orders:  no exclusion 0.487 to 1.000   exclusion 0.000 to 0.000
+  3 voxels, row ends in 3/2,  6 orders:  no exclusion 0.000 to 0.010   exclusion 0.917 to 1.000
+  4 voxels, row ends in 1/2, 16 orders:  no exclusion 0.515 to 1.000   exclusion 0.024 to 0.562
+  4 voxels, row ends in 2/2, 16 orders:  no exclusion 0.025 to 1.000   exclusion 0.026 to 0.927
+  5 voxels, row ends in 1/2, 40 orders:  no exclusion 0.000 to 0.000   exclusion 0.001 to 0.192
+  5 voxels, row ends in 2/2, 40 orders:  no exclusion 0.521 to 0.908   exclusion 0.000 to 0.000
+
+by hand, one unit a voxel: wall f first, then forward -2 n(f).n(f-1), then backward +2 n(f).n(f+1)
+  full sum over hand formula, order by order: [1. 1. 1. 1. 1. 1.]
+
+three unlike voxels: an end costs D(i) on voxel i, spread by 30 percent, and each order is divided by the two prices it passes
+  left without exclusion, as a share of what exclusion gives: at most 6.7e-17

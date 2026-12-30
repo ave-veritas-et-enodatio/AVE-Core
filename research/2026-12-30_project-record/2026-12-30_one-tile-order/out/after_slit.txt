@@ -1,0 +1,8 @@
+24 at random                     uneven by: area over distance 8.9e-16, area alone (slits of one thickness) 1.4e-01, all alike 3.9e-01   sum of strength x link x link over the volume misses 1 by 7e-16
+48 at random                     uneven by: area over distance 6.7e-16, area alone (slits of one thickness) 1.2e-01, all alike 3.6e-01   sum of strength x link x link over the volume misses 1 by 9e-16
+30, most in a third of the box   uneven by: area over distance 1.1e-15, area alone (slits of one thickness) 1.3e-01, all alike 2.1e-01   sum of strength x link x link over the volume misses 1 by 9e-16
+24 at random                       parts    24  pace 1.000000 uneven 3.8e-07 | lag 0.05542 skew 2.8e-02 (rms 1.0e-02) split max 6.5e-03 mean 3.2e-03 hand 3.7e-05  [1s]
+light's pace squared at long waves (k = 0.01 over the box), over 10 directions and both of its straight waves: (largest - smallest) / mean
+   24 at random                     area over distance: all 3.6e-07, mean of the two waves 3.3e-07 | area alone: all 1.4e-01, mean of the two waves 5.7e-02
+   48 at random                     area over distance: all 2.8e-07, mean of the two waves 2.6e-07 | area alone: all 1.2e-01, mean of the two waves 5.0e-02
+   30, most in a third of the box   area over distance: all 5.0e-07, mean of the two waves 3.5e-07 | area alone: all 1.3e-01, mean of the two waves 4.8e-02

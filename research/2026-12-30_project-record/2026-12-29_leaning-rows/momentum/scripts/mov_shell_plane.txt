@@ -1,0 +1,3 @@
+plane, slants form 0: inertia P/u of a lost wave in hbar/(c s) at pace 0.02 c: -0.697 +- 0.005; 0.10 c: -0.698 +- 0.008; 0.20 c: -0.704 +- 0.012 | levels per beat 0.5398 +- 0.0056, below nought 0.06963, largest k 2.29, reaching the edge 0.00000
+plane, slants form 1: inertia P/u of a lost wave in hbar/(c s) at pace 0.02 c: -0.807 +- 0.006; 0.10 c: -0.799 +- 0.008; 0.20 c: -0.776 +- 0.014 | levels per beat 0.5398 +- 0.0056, below nought 0.06962, largest k 2.40, reaching the edge 0.00000
+plane, slants form 0.5: inertia P/u of a lost wave in hbar/(c s) at pace 0.02 c: -0.765 +- 0.006; 0.10 c: -0.764 +- 0.008; 0.20 c: -0.762 +- 0.014 | levels per beat 0.5398 +- 0.0056, below nought 0.06962, largest k 2.32, reaching the edge 0.00000

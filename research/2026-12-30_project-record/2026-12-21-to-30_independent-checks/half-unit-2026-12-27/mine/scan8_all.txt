@@ -1,0 +1,12 @@
+corners 8 all price 3.0 exclude, all states: vacuum -9.4313, one electron costs 0.0000
+  at most 1 pairs:  exclude -5.5440, 0.65 ends, +1 costs 0.000  | alike at 0: -5.5440, 0.65 ends, +1 costs -0.209  | alike at 0.1: -5.5440, 0.65 ends, +1 costs -0.207  | alike at 1: -5.5440, 0.65 ends, +1 costs -0.195  | alike at 3: -5.5440, 0.65 ends, +1 costs -0.173
+  at most 2 pairs:  exclude -7.9421, 1.38 ends, +1 costs -0.000  | alike at 0: -7.9916, 1.39 ends, +1 costs -0.257  | alike at 0.1: -7.9910, 1.39 ends, +1 costs -0.255  | alike at 1: -7.9869, 1.39 ends, +1 costs -0.238  | alike at 3: -7.9798, 1.39 ends, +1 costs -0.206
+corners 8 all price 3.5 exclude, all states: vacuum -8.3190, one electron costs 0.5000
+  at most 1 pairs:  exclude -5.2321, 0.60 ends, +1 costs 0.500  | alike at 0: -5.2321, 0.60 ends, +1 costs 0.286  | alike at 0.1: -5.2321, 0.60 ends, +1 costs 0.287  | alike at 1: -5.2321, 0.60 ends, +1 costs 0.299  | alike at 3: -5.2321, 0.60 ends, +1 costs 0.321
+  at most 2 pairs:  exclude -7.2901, 1.23 ends, +1 costs 0.500  | alike at 0: -7.3335, 1.24 ends, +1 costs 0.233  | alike at 0.1: -7.3331, 1.24 ends, +1 costs 0.235  | alike at 1: -7.3297, 1.24 ends, +1 costs 0.253  | alike at 3: -7.3237, 1.24 ends, +1 costs 0.284
+corners 8 all price 4.0 exclude, all states: vacuum -7.4256, one electron costs 1.0000
+  at most 1 pairs:  exclude -4.9443, 0.55 ends, +1 costs 1.000  | alike at 0: -4.9443, 0.55 ends, +1 costs 0.782  | alike at 0.1: -4.9443, 0.55 ends, +1 costs 0.783  | alike at 1: -4.9443, 0.55 ends, +1 costs 0.795  | alike at 3: -4.9443, 0.55 ends, +1 costs 0.816
+  at most 2 pairs:  exclude -6.7080, 1.10 ends, +1 costs 1.000  | alike at 0: -6.7457, 1.11 ends, +1 costs 0.726  | alike at 0.1: -6.7453, 1.11 ends, +1 costs 0.728  | alike at 1: -6.7425, 1.11 ends, +1 costs 0.745  | alike at 3: -6.7376, 1.11 ends, +1 costs 0.776
+corners 8 all price 5.0 exclude, all states: vacuum -6.0908, one electron costs 2.0000
+  at most 1 pairs:  exclude -4.4340, 0.47 ends, +1 costs 2.000  | alike at 0: -4.4340, 0.47 ends, +1 costs 1.777  | alike at 0.1: -4.4340, 0.47 ends, +1 costs 1.778  | alike at 1: -4.4340, 0.47 ends, +1 costs 1.789  | alike at 3: -4.4340, 0.47 ends, +1 costs 1.810
+  at most 2 pairs:  exclude -5.7298, 0.87 ends, +1 costs 2.000  | alike at 0: -5.7579, 0.87 ends, +1 costs 1.719  | alike at 0.1: -5.7577, 0.87 ends, +1 costs 1.721  | alike at 1: -5.7558, 0.87 ends, +1 costs 1.737  | alike at 3: -5.7525, 0.87 ends, +1 costs 1.766

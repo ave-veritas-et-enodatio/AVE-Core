@@ -1,0 +1,68 @@
+what was done	on	tests that notice	tied	as it should be, version 8
+nothing	Smooth space	none		yes
+nothing	Neat rows with depth	none		yes
+nothing	Our voxels	none		yes
+the electron's tie typed in (audit)	Smooth space	T4, T5, T8, T12, T20		yes
+the electron's tie typed in (audit)	Neat rows with depth	T4, T5, T20		yes
+color tied to the weak force, no name given (audit)	Smooth space	T5, T8, T12, T20		yes
+color tied to the weak force, no name given (audit)	Only readings	T5, T20		yes
+the trough's steepness typed in (audit)	Smooth space	T5, T8, T12, T20		yes
+the Higgs from the top by a factor (audit)	Smooth space	T4, T5, T8, T12, T20		yes
+a link wired to the wrong voxel (sphere packing)	Our voxels	T9, T21		yes
+walls of the wrong share (sphere packing)	Our voxels	T9, T10		yes
+coils of the wrong share (sphere packing)	Our voxels	T9		yes
+one coil of the random foam one percent off	Our voxels	T9		yes
+the Crab's limit on the width taken with half of light's lag	Neat rows with depth	T9		yes
+coils on one sort of square only (gas proof)	Neat rows with depth	T9, T10, T21		yes
+neat rows said to rest	Neat rows with depth	T18		yes
+a misspelt mark on the map	Neat rows with depth	T1, T8		yes
+no payer named	Neat rows with depth	T1		yes
+a new number with no word on where it can be read	Neat rows with depth	T1, T20		yes
+a line missing in the sort into local and bulk	Neat rows with depth	T11		yes
+water's sound expected as calculated	Water at 25 °C	T4		yes
+the flashes' spacing said to be readable, so that they could predict (audit)	Flashes	T20		yes
+readings that miss counted as met (audit)	Links with nothing under them	T20		yes
+readings met by hand counted as open (audit)	Our voxels	T20		yes
+strings typed as resting, and nobody says who found it (audit)	Strings on a rolled-up shape	T18		yes
+links typed as held by hand, and nobody says by what (audit)	Links with nothing under them	T18		yes
+the highest place taken for the lowest (audit)	Rock salt	T18		yes
+the muon said to be asked of our voxels (audit)	Our voxels	T8, T16		yes
+sodium's spacing half as wide again (audit)	Sodium, a plain metal	T4		yes
+magnesium oxide's sum over all charges 30 percent off (audit)	Magnesium oxide	T4		yes
+every trim one percent off (audit)	Our voxels	T6, T7		yes
+all coils of the cubes a hundred times too large, all capacitors a hundredth (audit)	Neat rows with depth	T9		yes
+the capacitors of one direction 0.1 percent off (audit)	Neat rows with depth	T9, T21		yes
+the fifteen numbers without a reading of their own asked at the electron's weight (audit)	Our voxels	T8, T12		yes
+dark energy asked at no reading at all (audit)	Smooth space	T8, T12		yes
+two swaps of neutrinos marked as met on neat rows (audit)	Neat rows with depth	T8, T20		yes
+every seam loses 2 percent of its current	Neat rows with depth	T21		yes
+a stream like the sink's said to push like a charge	Neat rows with depth	T21		yes
+voxels travel, and nobody says who pays	Our voxels	T21		yes
+the Earth turning a gyroscope marked as met on neat rows	Neat rows with depth	T8, T20, T21		yes
+a charge's field said to be a stream	Neat rows with depth	T21		yes
+a charge's and a magnet's field both said to run	Neat rows with depth	T21		yes
+voxels said to stand still while a picture hands them on	Our voxels	T21		yes
+water said to have the three waves of a crystal	Water at 25 °C	T21		yes
+the level behind the W and the Z with a pace of its own	Neat rows with depth	T21		yes
+a magnet with one pole typed in	Smooth space	T21		yes
+a mirror beside the film that changes nothing	Neat rows with depth	T21		yes
+two rings in a stream said to push by what is held	Neat rows with depth	T21		yes
+two drains said to pull together by pressure alone	Neat rows with depth	T21		yes
+energy that goes round inside an electron's wave said to hold the field outside	Neat rows with depth	T21		yes
+a pump and a charge traded	Neat rows with depth	T21		yes
+a particle let in that is pushed like an electron and bent like a positron	Neat rows with depth	T21		yes
+digits of two trims swapped, 19 and 15 (check of version 7)	Our voxels	T20		yes
+digits of two trims swapped, 19 and 26 (check of version 7)	Our voxels	T20		yes
+one of the five strengths dropped (check of version 7)	Our voxels	T20		yes
+a new number called a sum (check of version 7)	Our voxels	T20		yes
+a missed reading booked as open (check of version 7)	Links with nothing under them	T8		yes
+any one reading opens a number (check of version 7)	Our voxels	T8		yes
+a borrowed law booked as the drawing's own (check of version 7)	Our voxels	T8		yes
+the second coil's 6.3 typed as 9.3 (check of version 7)	Smooth space	T17		yes
+a trim of 12 digits typed as 2 (check of version 7)	Our voxels	T1		yes
+the plainest hop's width doubled (check of version 7)	Neat rows with depth	T9		yes
+the top quark's count in the trough's law, 6 where 2 belongs (check of version 7)	Our voxels	T6		yes
+the widest voxel typed as 3.5e-28 m, and nobody names the change (check of version 7)	Our voxels	T1		yes
+the strange quark's weight typed as 99.2 MeV, and nobody names the change (check of version 7)	Smooth space	T1		yes
+A FIND: color tied to the weak force, with a name	Smooth space	none	color's strength is tied, a hit	yes
+NAMED TIES THAT MISS: one sort of part for all particles	Neat rows with depth	none	the tau's weight is tied, a miss, the up quark's weight is tied, a miss, the down quark's weight is tied, a miss, the strange quark's weight is tied, a miss, the charm quark's weight is tied, a miss, the bottom quark's weight is tied, a miss	yes

@@ -1,0 +1,24 @@
+1. mirror rule: exceptions 0 in 2000, gain 1.3e-05 to 0.27 of the energy, middle 0.012
+2. cubic: opposite lies lower in 80 of 80, by 0.0453, 24.8, 668 J a voxel (least, middle, most)
+   with the inner levels not in touch, as in the first test: opposite lower in 0 of 80, -116 to -0.00943 J
+3. cubic: a voxel with both levels, plus against minus, lies below both ways of winding it as a whole in 80 of 80, by 0.16 to 2.76e+03 J
+2. plain four ports: opposite lies lower in 74 of 80, by -80.2, 3.48, 174 J a voxel (least, middle, most)
+   with the inner levels not in touch, as in the first test: opposite lower in 0 of 80, -82.8 to -0.0436 J
+3. plain four ports: a voxel with both levels, plus against minus, lies below both ways of winding it as a whole in 80 of 80, by 0.093 to 3.11e+03 J
+   7 s
+4. cubic, evenly stacked, tie 0.6: pull at no winding 9.1e-16 steps a radian
+4. cubic, evenly stacked, tie 1.0: pull at no winding 2.7e-15 steps a radian
+4. cubic, evenly stacked, tie 2.0: pull at no winding 1.1e-14 steps a radian
+   Kelvin box: 16 voxels, 14 walls each
+   Kelvin, all walls alike, tie 0.3, level 1: pull at no winding +23.4 J a radian on plus, -23.4 on minus; from 4 random starts [32, 32, 32, 32] of 32 levels wound one way (minus against plus); lowest 41.2 J a voxel below no winding, best common way 41.1 J at 112 degrees
+   Kelvin, all walls alike, tie 0.6, level 2: pull at no winding +110 J a radian on plus, -110 on minus; from 4 random starts [32, 32, 32, 32] of 32 levels wound one way (minus against plus); lowest 144 J a voxel below no winding, best common way 132 J at 120 degrees
+   Kelvin, all walls alike, tie 1, level 2: pull at no winding +302 J a radian on plus, -302 on minus; from 4 random starts [32, 32, 32, 32] of 32 levels wound one way (minus against plus); lowest 552 J a voxel below no winding, best common way 529 J at 127 degrees
+   Kelvin, all walls alike, tie 2, level 4: pull at no winding +1.26e+03 J a radian on plus, -1.26e+03 on minus; from 4 random starts [32, 32, 32, 32] of 32 levels wound one way (minus against plus); lowest 2.22e+03 J a voxel below no winding, best common way 2.2e+03 J at 135 degrees
+   Kelvin, by the area of the wall, tie 0.3, level 1: pull at no winding +11.5 J a radian on plus, -11.5 on minus; from 4 random starts [32, 32, 32, 32] of 32 levels wound one way (minus against plus); lowest 62.6 J a voxel below no winding, best common way 62.6 J at 97 degrees
+   Kelvin, by the area of the wall, tie 0.6, level 2: pull at no winding +61 J a radian on plus, -61 on minus; from 4 random starts [32, 32, 32, 32] of 32 levels wound one way (minus against plus); lowest 211 J a voxel below no winding, best common way 211 J at 105 degrees
+   Kelvin, by the area of the wall, tie 1, level 2: pull at no winding +138 J a radian on plus, -138 on minus; from 4 random starts [32, 32, 32, 32] of 32 levels wound one way (minus against plus); lowest 714 J a voxel below no winding, best common way 697 J at 120 degrees
+   Kelvin, by the area of the wall, tie 2, level 4: pull at no winding +482 J a radian on plus, -482 on minus; from 4 random starts [32, 32, 32, 32] of 32 levels wound one way (minus against plus); lowest 2.75e+03 J a voxel below no winding, best common way 2.7e+03 J at 135 degrees
+   46 s
+5. new voxels a second out to 14.5 billion light years 1.65e+147 (cubes of 3.5e-29 m); at 0.2 and 444 J each 3.3e+146 and 7.3e+149 W
+   least price of a voxel wound wrong, 0.05 J, over 15 thousandths of an electron volt: 2.1e+19
+   46 s

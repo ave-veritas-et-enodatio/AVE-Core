@@ -1,0 +1,15 @@
+arrangement                 settings  ties  independent ones   fixed by the ties?
+plane, squares                   3       2         2           no, 1 left free
+plane, hexagons                  3       3         3           yes
+3, cubes (6 ports)               6       3         3           no, 3 left free
+3, centered cubes (8)            6       4         4           no, 2 left free
+3, stacked oranges (12)          6       6         6           yes
+4, cubes (8 ports)              10       4         4           no, 6 left free
+4, D4 (24)                      10      12        10           yes
+8, E8 (240)                     36     120        36           yes
+24, Leech (196560)             300   98280       300           yes, already with 952 of the ties
+  plane, hexagons              the least the log of the share changes, for each unit of turn: -0.2887 (a corner: any turn costs at once)
+  3, stacked oranges (12)      the least the log of the share changes, for each unit of turn: -0.2500 (a corner: any turn costs at once)
+  3, centered cubes (8)        the least the log of the share changes, for each unit of turn: -0.0000 (can be turned at no first-order cost, or gains)
+  3, cubes (6 ports)           the least the log of the share changes, for each unit of turn: -0.0000 (can be turned at no first-order cost, or gains)
+  4, D4 (24)                   the least the log of the share changes, for each unit of turn: -0.5000 (a corner: any turn costs at once)

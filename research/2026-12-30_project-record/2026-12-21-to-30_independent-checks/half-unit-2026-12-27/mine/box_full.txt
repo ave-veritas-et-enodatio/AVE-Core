@@ -1,0 +1,5 @@
+free ends, product of seam signs 1 lowest: none, one, two electrons more -6.28751 -3.56513 -3.14376
+free ends, product of seam signs -1 lowest: none, one, two electrons more -5.46866 -3.43966 -2.41879
+half units at 120, hands (1, 1, 1, 1) Q 0 dim 6589440 [-6.28751118] 677s
+half units at 120, hands (1, 1, 1, 1) Q 2 dim 4100096 [-3.14375559] 371s
+half units at 120, hands (1, 1, 1, -1) Q 0 dim 6589440 [-6.28751118] 446s

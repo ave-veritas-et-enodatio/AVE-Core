@@ -1,0 +1,12 @@
+choke at 1.5 m = 0.75 of the edge; strength 1.2990 = 3 sqrt3/4 = 1.2990
+   just under it the root is there, just over it is gone: -6.7e-05 +6.7e-05
+voxels cross the edge at 0.325 c
+ten suns: from the edge to the choke 1.187 GM/c^3 = 5.85e-05 s by a voxel's own clock; edge 29.53 km; takes in 1.07e+18 m^3 a second
+our galaxy's hole, 4.30e6 suns: from the edge to the choke 1.187 GM/c^3 = 25.1 s by a voxel's own clock; edge 1.27e+07 km; takes in 1.97e+29 m^3 a second
+room grows by 0.577 light seconds of length a second at the choke
+what is left of the difference falls by e in 1.837 GM/c^3 = 90.5 microseconds for ten suns
+
+The whirl round the turning Earth
+  at the equator 2.140e-07 m/s; missed beats once round if voxels stood still: 9.54e-17 s = 8.2e+20 beats
+An Earth gathered from twice as far out draws in 3.39e+12 m^3 = 3393 cubic kilometers
+u at the ground 6.96e-10; at 370 km/s voxels go along at 0.90 mm/s beside and 1.03 before and behind

@@ -1,0 +1,32 @@
+[
+{
+"shape": "iso 100 60",
+"freed": 2.11,
+"climb": 0.41
+},
+{
+"shape": "iso 40 40",
+"freed": 2.25,
+"climb": 0.51
+},
+{
+"shape": "nfw 2 4",
+"freed": 2.09,
+"climb": 0.39
+},
+{
+"shape": "nfw 3 6",
+"freed": 2.3,
+"climb": 0.53
+},
+{
+"shape": "nfw 4 5",
+"freed": 2.4,
+"climb": 0.59
+},
+{
+"shape": "nfw 6 8",
+"freed": 2.72,
+"climb": 0.82
+}
+]

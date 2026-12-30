@@ -1,0 +1,19 @@
+# Question for a blind second reader (question 157, the flip rule and what a vacuum picks). 2026-12-26, 19:37Z. None of my numbers is in here
+
+**Setting.** The corners of a foam at rest: four seams at every corner, unit directions n that add up to nought. Half units of turning and their footprints run along the seams (section 9CW). *State:* each seam dark or lit; at each corner at most one end of each of four sorts, electron up, electron down, positron up, positron down; at every corner lit seams plus ends are even in number. *Moves:* each flips its seam, dark to lit or back. An electron steps along a seam (strength t, keeps its half unit), a positron steps (strength t), a pair is made or goes with one end at each end of the seam (strength 1, spin matrix n·σ times iσ_y, n from electron to positron, so it turns over with the direction). Each end costs a price x. A lit seam costs nothing. So the products round closed rings ("ring signs") stay as they are for good, and the lowest over all of them is meant. *Light electron:* t = 0.75, x = 3. *Costly electron:* x large.
+
+**A way to count** is three signs for two ends that trade places: (a) at two corners, (b) of one charge at one corner (one up, one down), (c) an electron and a positron at one corner. Never two of one sort at one corner, in all of them. (- - -) is exclusion.
+
+**Part 1, by hand.** Which of the eight ways can a vacuum have that looks alike in all directions? If "never two alike at one corner" is to hold whichever way is up, what does that say about b? Is the list of eight complete, if a rule may only depend on which two ends trade? (I take an electron with a positron at *different* corners as no choice of its own, and two positrons like two electrons.) A positron may step with the electron's sign or with the other one.
+
+**Part 2, it decides.** Compare the lowest level of the vacuum for the ways that are left, everything else alike:
+- costly electron: the first power of 1/x at which they differ on a net without rings of three, and by how much for one corner, as a function of t. Does the answer hang on the net?
+- light electron: at least one endless net (net of four ports, corners of Kelvin's foam) and one closed piece of your choice. Which way lies lowest, and how far is the next one?
+
+**Part 3.** *Grant's* words: "if it flips one they all flip". Take it as eight switches at a corner (four seams, four end states); a crossing flips two at each of its corners and counts a minus for each switch that is on and stands between them in some fixed order. Is that exactly exclusion, for any number of electrons? And in place of counting: a thing at the corner that each crossing turns by an angle φ about its seam, forward if the number of ends there was even, else back, and that comes home after two full turns, with b = c = -1. At which φ do all ring moves have definite signs, and where does the vacuum's energy lie lowest over φ, costly electron by hand, light one by numbers?
+
+**Part 4, if you like.** Room for one end only at a corner in place of "never two of one sort": which way lies lowest then, costly electron by hand, and on the net of four ports by numbers?
+
+**Is the question itself fair?** A corner's way to count is fixed for as long as it lives. What does it mean to compare vacua with different ones?
+
+Please say what you find before you look at the branch. My test notes hold my reasons and my guesses, better read them last: `research/2026-12-26_` with `does-a-vacuum-of-half-units-settle…`, `by-what-angle…`, `what-may-two-ends-do…`, `what-electron-comes-out…`, `why-a-third-of-a-turn…`, `does-the-vacuum-itself-choose-corners…` (the last one has two slips of mine in its first half, put right in its section 8). The pictures in this folder and the result note (section 9CX, soon) show my answers.

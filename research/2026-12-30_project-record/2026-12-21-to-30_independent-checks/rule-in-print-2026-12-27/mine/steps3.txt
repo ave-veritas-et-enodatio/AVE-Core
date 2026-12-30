@@ -1,0 +1,7 @@
+five flips at one corner all count a minus against each other: True
+both spins up                                              |L| 8.000 |R| 8.000 |L+R| 0.000 |L-R| 16.000
+both spins dn                                              |L| 8.000 |R| 8.000 |L+R| 0.000 |L-R| 16.000
+spins free, one end at j and one at l                      |L| 16.000 |R| 16.000 |L+R| 16.000 |L-R| 27.713
+the same, the two spins put back after R                   |L| 16.000 |R| 16.000 |L+R| 0.000 |L-R| 32.000
+an end already at i, spins free (then i can hold two)      |L| 16.000 |R| 16.000 |L+R| 16.000 |L-R| 27.713
+   all states                                              |L| 64.000 |R| 64.000 |L+R| 64.000 |L-R| 110.851

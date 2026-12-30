@@ -1,0 +1,22 @@
+C4_same_box.lean:16:55: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  Real.exp (?x + ?y)
+in the target expression
+  1 -
+      torZ (haarSU n) (wilson n β) 1 (L + L) (L + L) (L + L) (L + L) /
+        torZ (haarSU n) (wilson n β) 1 L (L + L) (L + L) (L + L) ^ 2 =
+    1 -
+      torZ (haarSU n) (wilson n β) 1 (L + L) (L + L) (L + L) (L + L) /
+        Real.exp (2 * Real.log (torZ (haarSU n) (wilson n β) 1 L (L + L) (L + L) (L + L)))
+
+n : ℕ
+inst✝ : NeZero n
+β : ℝ
+L : ℕ
+h1 : 0 < torZ (haarSU n) (wilson n β) 1 L (2 * L) (2 * L) (2 * L)
+h2 : 0 < torZ (haarSU n) (wilson n β) 1 (2 * L) (2 * L) (2 * L) (2 * L)
+⊢ 1 -
+      torZ (haarSU n) (wilson n β) 1 (L + L) (L + L) (L + L) (L + L) /
+        torZ (haarSU n) (wilson n β) 1 L (L + L) (L + L) (L + L) ^ 2 =
+    1 -
+      torZ (haarSU n) (wilson n β) 1 (L + L) (L + L) (L + L) (L + L) /
+        Real.exp (2 * Real.log (torZ (haarSU n) (wilson n β) 1 L (L + L) (L + L) (L + L)))

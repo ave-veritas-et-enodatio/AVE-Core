@@ -1,0 +1,22 @@
+swap: 15 ways through, 6 get a seam and a corner more, 3 one less, 6 stay
+voxel: 6 ways through, 6 get a seam and a corner more, 0 one less, 0 stay
+swap, one end: seam -1 corner -1 -> goes by without a trace; seam -1 corner +1 -> leaves a trace; seam +1 corner -1 -> leaves a trace; seam +1 corner +1 -> goes by without a trace
+swap, two unlike ends at once, seams count minus: of 8 rules (two corners, one corner, second end's step) these leave no trace: [(-1, -1, 1)]
+voxel, one end: seam -1 corner -1 -> goes by without a trace; seam -1 corner +1 -> leaves a trace; seam +1 corner -1 -> leaves a trace; seam +1 corner +1 -> goes by without a trace
+voxel, two unlike ends at once, seams count minus: of 8 rules (two corners, one corner, second end's step) these leave no trace: [(-1, -1, 1)]
+flip rule, all rings plain: the place weighs 8e-15 pairs over the number of corners
+a trace at one new voxel: 3 different weights among 64 ways: 0.974, 1.064, 1.121 pairs over the number of corners  [2 s]
+the same with very strong new seams: 1.684; a corner that is shut for good, by hand 4 x 0.75/1.79288 = 1.6733
+a trace at one swap, all seams alike: 9 different weights among 64 ways, 1.588 to 2.038 pairs over the number of corners; without a trace 2e-14  [6 s]
+6.0 corners a voxel, voxels come in at 6.81e-18 of all a second (4.7 billion years for each): an electron's own weight again in 24 to 42 s; 1.1e-18 of all corners a second
+6.77 corners a voxel, voxels come in at 6.81e-18 of all a second (4.7 billion years for each): an electron's own weight again in 27 to 47 s; 1.0e-18 of all corners a second
+one pair is 2.16e+16 electron weights; clocks: 44e-18 a year at the most, a trace 6.7e+05 a year
+six foams of my own, 24 voxels, 151 to 162 corners: one kind's flicker lies 1.509 to 1.636 pairs a corner under none, 9.49 to 11.04 a voxel  [24 s]
+24 swaps that open a wall, at the shortest seams: lower by 2.89 to 5.23, 3.89 in the middle pairs = 5,107 to 9,255 J, 6,874
+  with the seam and the three new ones as short wires: off by 9e-03 pairs at the most for a step of 3,000, 9e-05 for 300,000
+  one new seam of the wrong sign costs 0.27 to 0.71, 0.57 in the middle pairs = 475 to 1,260 J
+42 new voxels at corners: lower by 8.24 to 19.26, 9.90 in the middle pairs = 14,583 to 34,065 J, 17,510
+  with the six new seams as short wires: off by 4e-02 and 4e-04 pairs at the most (12 voxels); one of the six with the wrong sign costs 2.45 to 4.40, 3.03 in the middle pairs = 4,327 to 7,792 J  [24 s]
+Kelvin's even foam, 324 corners: 1.329 pairs a corner, 7.97 a voxel = 14,102 J
+three foams as they fell, 64 voxels: 10.13 to 10.49 pairs a voxel = 17,921 to 18,560 J. Light's noise there: 10,523 J a voxel, the other way (worked here before)  [27 s]
+24 kinds: 338,457 to 445,448 J a voxel; new voxel at a corner, in the middle 420,241 J; swap 122,556 to 222,110 J

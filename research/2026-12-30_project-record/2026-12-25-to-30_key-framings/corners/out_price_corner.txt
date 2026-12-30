@@ -1,0 +1,9 @@
+A speed over light 0.6 draw 0 | right minus random, a corner 0.2138 pairs of its own = 631 J a corner, 3783 J a voxel, 1.283 a voxel 4s
+A speed over light 0.6 draw 1 | right minus random, a corner 0.2325 pairs of its own = 686 J a corner, 4115 J a voxel, 1.395 a voxel 8s
+A speed over light 0.6 draw 2 | right minus random, a corner 0.2425 pairs of its own = 715 J a corner, 4290 J a voxel, 1.455 a voxel 11s
+B speed over light 1.0 draw 0 | right minus random, a corner 0.1071 pairs of its own = 190 J a corner, 1137 J a voxel, 0.643 a voxel 4s
+B speed over light 1.0 draw 1 | right minus random, a corner 0.1157 pairs of its own = 205 J a corner, 1229 J a voxel, 0.694 a voxel 8s
+B speed over light 1.0 draw 2 | right minus random, a corner 0.1212 pairs of its own = 214 J a corner, 1286 J a voxel, 0.727 a voxel 11s
+C speed over light 1.0 draw 0 | right minus random, a corner 0.0808 pairs of its own = 143 J a corner, 858 J a voxel, 0.485 a voxel 4s
+C speed over light 1.0 draw 1 | right minus random, a corner 0.0874 pairs of its own = 155 J a corner, 928 J a voxel, 0.524 a voxel 8s
+C speed over light 1.0 draw 2 | right minus random, a corner 0.0912 pairs of its own = 161 J a corner, 968 J a voxel, 0.547 a voxel 11s

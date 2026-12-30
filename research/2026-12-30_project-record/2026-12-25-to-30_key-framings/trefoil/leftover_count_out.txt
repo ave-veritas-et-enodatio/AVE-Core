@@ -1,0 +1,2 @@
+two corners, four seams: states of the switches 1024, electrons that exclude 128 times ring signs 8 = 1024; with a half unit at each corner 4096, that's 4 times too many
+three corners, six seams: states of the switches 32768, electrons that exclude 2048 times ring signs 16 = 32768; with a half unit at each corner 262144, that's 8 times too many

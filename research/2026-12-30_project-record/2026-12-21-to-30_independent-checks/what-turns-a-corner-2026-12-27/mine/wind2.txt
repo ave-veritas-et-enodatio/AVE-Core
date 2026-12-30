@@ -1,0 +1,18 @@
+box either hand | nearly none | -1.57188(21) -1.57188(24) -1.57188(26) -1.57188(21) | exclude -1.57188
+box either hand | by lot | -1.57188(21) -1.57188(21) -1.57188(21) -1.57188(21) | exclude -1.57188
+box either hand | nearly none, corners in twos | -1.57188(21) -1.57188(21) -1.57188(36) -1.57188(21) | exclude -1.57188
+box hand fixed by the rings | nearly none | -1.57188(25) -1.57188(22) -1.57188(21) -1.57188(30) | exclude -1.57188
+box hand fixed by the rings | by lot | -1.57188(21) -1.42443(21) -1.57188(21) -1.57188(21) | exclude -1.57188
+box hand fixed by the rings | nearly none, corners in twos | -1.57188(33) -1.57188(21) -1.57188(30) -1.57188(21) | exclude -1.57188
+five either hand | nearly none | -1.34071(38) -1.34071(54) -1.20642(153)* -1.20642(167)* | exclude -1.34071
+five either hand | by lot | -1.34071(21) -1.34071(21) -1.34071(21) -1.34071(21) | exclude -1.34071
+five either hand | nearly none, corners in twos | -1.11578(144)* -1.15294(180) -1.34071(26) -1.34071(27) | exclude -1.34071
+five hand fixed by the rings | nearly none | -1.30602(67) -1.34071(61) -1.30602(51) -1.34071(42) | exclude -1.34071
+five hand fixed by the rings | by lot | -1.34071(21) -1.34071(21) -1.29650(21) -1.34071(42) | exclude -1.34071
+five hand fixed by the rings | nearly none, corners in twos | -1.34071(30) -1.30452(31) -1.29650(65) -1.30602(50) | exclude -1.34071
+eight either hand | nearly none | -1.42443(21) -1.42443(21) -1.42443(22) -1.42443(24) | exclude -1.42443
+eight either hand | by lot | -1.42443(21) -1.42443(21) -1.42443(21) -1.42443(21) | exclude -1.42443
+eight either hand | nearly none, corners in twos | -1.42443(24) -1.42443(28) -1.42443(21) -1.42443(24) | exclude -1.42443
+eight hand fixed by the rings | nearly none | -1.42443(24) -1.42443(27) -1.42443(34) -1.42443(27) | exclude -1.42443
+eight hand fixed by the rings | by lot | -1.42443(21) -1.42443(21) -1.42443(21) -1.42443(21) | exclude -1.42443
+eight hand fixed by the rings | nearly none, corners in twos | -1.42443(28) -1.31507(72) -1.42443(29) -1.42443(21) | exclude -1.42443

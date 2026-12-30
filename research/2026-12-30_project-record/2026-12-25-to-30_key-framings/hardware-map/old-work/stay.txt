@@ -1,0 +1,25 @@
+hole of 67.9 suns, parts 1e-31 m wide
+   250 Hz                 2.2e+13 years (7.94e+15 days)
+   visible light, 2.3 eV  1.3e+05 years (4.66e+07 days)
+   1 keV                  2.2e+03 years (8.12e+05 days)
+   an electron at rest    35 years (1.27e+04 days)
+   a proton at rest       0.23 years (84.7 days)
+hole of 67.9 suns, parts 1.616e-35 m wide
+   250 Hz                 7.3e+15 years (2.68e+18 days)
+   visible light, 2.3 eV  4.3e+07 years (1.57e+10 days)
+   1 keV                  7.5e+05 years (2.74e+08 days)
+   an electron at rest    1.2e+04 years (4.28e+06 days)
+   a proton at rest       78 years (2.86e+04 days)
+hole of 4300000.0 suns, parts 1e-31 m wide
+   250 Hz                 1.4e+18 years (5.03e+20 days)
+   visible light, 2.3 eV  8.1e+09 years (2.95e+12 days)
+   1 keV                  1.4e+08 years (5.14e+10 days)
+   an electron at rest    2.2e+06 years (8.05e+08 days)
+   a proton at rest       1.5e+04 years (5.37e+06 days)
+hole of 4300000.0 suns, parts 1.616e-35 m wide
+   250 Hz                 4.6e+20 years (1.7e+23 days)
+   visible light, 2.3 eV  2.7e+12 years (9.95e+14 days)
+   1 keV                  4.7e+10 years (1.73e+13 days)
+   an electron at rest    7.4e+08 years (2.71e+11 days)
+   a proton at rest       5e+06 years (1.81e+09 days)
+least energy of one link in 200,000 draws with a lean of at most 1: 2.74e-04 (never below zero)

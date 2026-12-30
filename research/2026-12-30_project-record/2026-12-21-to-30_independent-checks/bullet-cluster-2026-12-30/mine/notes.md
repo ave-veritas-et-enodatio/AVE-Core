@@ -1,0 +1,11 @@
+# My own notes before opening the readers (15:47Z)
+- Rerun: all eleven runs give the saved numbers (352+32+1848+980+85+468+294+113+411 values, none differs), text files the same.
+- Energy: 8.7e13 suns = 1.6e61 J right. Kinetic with the reduced weight 1.36e14 suns: 0.9 to 3.0e57 J right. "The lens" in the first sentence is the small cluster's lens only.
+- "about 3e55 J by Newton's field formula": inside 250 kpc G M^2 / 2R would be some 1.3e56 for a halo with weight growing as r. Check which shape and which part. Also: borrowed formula, and its sign is negative in Newton's books.
+- The rule's readings: algebraic rule on arrows is not a field equation. Counter-case: the curl-free version (phantom weight). Known in print that MOND's extra pull needn't sit on the matter in uneven geometry.
+- 1.64 as "measured" ratio comes from halos fitted to the measured lens. Is there a direct reading?
+- "Gas is 5 to 10 times the stars even where the galaxies are": Table 2 gives 5.5/0.54 = 10, 2.7/0.58 = 4.7. Fine.
+- "Gone by now, unless it runs exactly as fast as the galaxies".
+- "This cluster can't tell the two apart": particles against loops of current. True as long as loops behave as weight that coasts.
+- "Slowly, as a memory": a memory that relaxes where the galaxies are. Lag under 18 kpc. Lag speed 2600 km/s: 18 kpc / 2600 km/s = 6.8 Myr right.
+- Is "misses" on AVE-Core's rule robust to the reading of kappa from extra pull (borrowed: extra pull bends as weight)? In AVE-Core optical metric with refractive index? Reader on repo.

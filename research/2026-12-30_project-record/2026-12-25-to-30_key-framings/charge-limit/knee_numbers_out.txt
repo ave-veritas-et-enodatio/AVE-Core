@@ -1,0 +1,19 @@
+one over light's strength: 114.5 at the widest voxel, 112.3 at 8.9e-31 m, 128.7 at 1e-18 m
+ball of 8.9e-31 m: electron pair at 117.8 charges (thread 117.5); with 1/137 throughout 137.4
+ball of 3.5e-29 m: electron pair at 120.0 charges (thread 119.7); with 1/137 throughout 137.5
+ball of 1e-24 m: electron pair at 126.1 charges (thread 125.8); with 1/137 throughout 138.0
+ball of 1e-18 m: electron pair at 138.0 charges (thread 137.7); with 1/137 throughout 141.0
+ball of 1e-15 m: electron pair at 152.5 charges (thread 152.5); with 1/137 throughout 153.1
+ball of 9 fm: electron pair at 169.4 charges (thread 169.4); with 1/137 throughout 169.7
+a beat 903 J; one charge 0.0195 beats; squared up: 49438 J at 53 and 88972 J at 71 charges for a plain capacitor (thread 48,400 and 85,000, its store grows 9 to 14 percent)
+test 6 had 10.5 to 11.1 J with 1/137 and the walls alone; with the strength close in 12.6 to 13.3 J, times 0.359/0.283 16.9 J
+on a voxel of 8.9e-31 m: 1.90e+06 and 3.34e+06 J; the cage's 3.7e6 J at 86 charges was 94086 J at the widest
+offset 0.17: clocks at 0.81
+offset 0.4: clocks at 0.45
+offset 0.5: clocks at 0.00
+limit moves by 0.0013 a unit of offset: 3.2e+04 times 4e-8
+limit moves by 0.05 a unit of offset: 1.2e+06 times 4e-8
+1/137 moves by 1.6e-06: 40 times what clocks allow
+1/137 moves by 0.00097: 2.42e+04 times what clocks allow
+own offset at the first pair, rim of a ball with a voxel's room: 86 times (Planck length over width) squared
+own offset at the first pair, rim of a ball with a voxel's room: 152 times (Planck length over width) squared

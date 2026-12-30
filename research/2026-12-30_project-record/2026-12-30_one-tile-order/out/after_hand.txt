@@ -1,0 +1,16 @@
+{"seed": 1, "wide": 2, "strengths": "free", "hand_axis": 0.000203085, "hand_face": 0.000205988, "hand_body": 0.000206902, "mean": 0.00020532476613837288, "single_direction_spread": 0.003528002015985565}
+{"seed": 1, "wide": 2, "strengths": "tied", "hand_axis": 0.0, "hand_face": 0.0, "hand_body": -0.0, "mean": 2.0103896649252732e-11, "single_direction_spread": 0.0021985272414543045}
+{"seed": 1, "wide": 4, "strengths": "free", "hand_axis": -0.000100525, "hand_face": -0.000100097, "hand_body": -9.9942e-05, "mean": -0.00010018812096090374, "single_direction_spread": 0.0020811981453552294}
+{"seed": 1, "wide": 4, "strengths": "tied", "hand_axis": 0.0, "hand_face": -0.0, "hand_body": 0.0, "mean": -4.4144804570133274e-12, "single_direction_spread": 0.00029702742314113417}
+{"seed": 2, "wide": 2, "strengths": "free", "hand_axis": -0.000151206, "hand_face": -0.000146941, "hand_body": -0.000145606, "mean": -0.00014791755815497524, "single_direction_spread": 0.0021656371920098544}
+{"seed": 2, "wide": 2, "strengths": "tied", "hand_axis": -0.0, "hand_face": -0.0, "hand_body": 0.0, "mean": 7.887015241568826e-12, "single_direction_spread": 0.0005421868172902143}
+{"seed": 2, "wide": 4, "strengths": "free", "hand_axis": -0.000306488, "hand_face": -0.000303436, "hand_body": -0.000302421, "mean": -0.00030411507036151456, "single_direction_spread": 0.0007760010692153277}
+{"seed": 2, "wide": 4, "strengths": "tied", "hand_axis": -0.0, "hand_face": -0.0, "hand_body": 0.0, "mean": -1.240199041899989e-12, "single_direction_spread": 0.00013443537977110982}
+{"seed": 3, "wide": 2, "strengths": "free", "hand_axis": 5.6892e-05, "hand_face": 5.803e-05, "hand_body": 5.849e-05, "mean": 5.7804050928693795e-05, "single_direction_spread": 0.0011977387188134214}
+{"seed": 3, "wide": 2, "strengths": "tied", "hand_axis": 5.295e-06, "hand_face": 5.074e-06, "hand_body": 4.999e-06, "mean": 5.1225852216293315e-06, "single_direction_spread": 0.00018663774927935197}
+{"seed": 3, "wide": 4, "strengths": "free", "hand_axis": -0.000409407, "hand_face": -0.000412779, "hand_body": -0.0004139, "mean": -0.0004120288899852613, "single_direction_spread": 0.0008202654476904051}
+{"seed": 3, "wide": 4, "strengths": "tied", "hand_axis": 2.218e-06, "hand_face": 2.131e-06, "hand_body": 2.102e-06, "mean": 2.1502444006700766e-06, "single_direction_spread": 0.0003935975543673466}
+{"seed": 2, "wide": 8, "strengths": "free", "hand_axis": -0.00064395, "hand_face": -0.000643277, "hand_body": -0.000643053, "mean": -0.0006434265720717962, "single_direction_spread": 0.0003536895544073632}
+{"seed": 2, "wide": 8, "strengths": "tied", "hand_axis": -0.0, "hand_face": 0.0, "hand_body": 0.0, "mean": -1.0870562368252095e-13, "single_direction_spread": 7.954367260876912e-05}
+{"seed": 3, "wide": 8, "strengths": "free", "hand_axis": 0.000337134, "hand_face": 0.000337168, "hand_body": 0.00033718, "mean": 0.00033716062504023005, "single_direction_spread": 0.00010074030266851436}
+{"seed": 3, "wide": 8, "strengths": "tied", "hand_axis": 6.8e-08, "hand_face": 6.5e-08, "hand_body": 6.3e-08, "mean": 6.532992264544362e-08, "single_direction_spread": 9.494737004521455e-05}

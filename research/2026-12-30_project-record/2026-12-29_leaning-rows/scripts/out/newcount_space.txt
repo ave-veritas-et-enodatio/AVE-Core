@@ -1,0 +1,17 @@
+space round     W=  24 rho    3.0  new count 0.2891 at beat 0.00 | old count 0.2072
+space round     W=  28 rho    3.7  new count 0.2549 at beat 0.00 | old count 0.1857
+space round     W=  34 rho    4.9  new count 0.1865 at beat 0.00 | old count 0.1610
+space round     W=  42 rho    6.7  new count 0.1330 at beat 0.00 | old count 0.1372
+space round     W=  50 rho    8.8  new count 0.1942 at beat 0.00 | old count 0.1197
+space round     W=  60 rho   11.9  new count 0.1874 at beat 0.00 | old count 0.1034
+space round     W=  70 rho   15.3  new count 0.1205 at beat 0.00 | old count 0.0910
+space round     W=  85 rho   21.2  new count 0.1271 at beat 0.00 | old count 0.0773
+space round     W= 100 rho   28.0  new count 0.1340 at beat 0.00 | old count 0.0672
+space mirrors   W=  24 rho   10.7  new count 0.2463 at beat 0.00 | old count 0.1090
+space mirrors   W=  30 rho   15.6  new count 0.2600 at beat 0.00 | old count 0.0902
+space mirrors   W=  36 rho   21.4  new count 0.0957 at beat 0.00 | old count 0.0770
+space lopsided  W=  12 rho   16.0  new count 0.0577 at beat 1.30 | old count 0.0890
+space lopsided  W=  14 rho   21.5  new count 0.0596 at beat 1.60 | old count 0.0768
+space lopsided  W=  17 rho   31.1  new count 0.0308 at beat 1.60 | old count 0.0638
+space lopsided  W=  20 rho   42.6  new count 0.1668 at beat 0.00 | old count 0.0545
+space lopsided  W=  24 rho   60.7  new count 0.2006 at beat 0.00 | old count 0.0457

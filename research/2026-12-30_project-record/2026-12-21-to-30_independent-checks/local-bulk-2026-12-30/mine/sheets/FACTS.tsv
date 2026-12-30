@@ -1,0 +1,92 @@
+line	kind	what is known
+1	smooth	No resistance is put in anywhere
+1	ours	Told: each voxel, wall and seam loses nothing. As space grows new voxels come in, told to the bulk, and nobody pays for their noise
+1	rows	Told: each part and link loses nothing. For new rows as space grows nobody has a rule
+1	flashes	Flashes that are really there jolt whatever crosses them, so energy comes from nowhere (by hand). How hard isn't fixed. Measured on one electron in a trap: 4.0e-9 eV a second at most, 6.4e-28 J (by hand, from how rarely one jumped). In the simplest picture of old neutrinos: a neutrino's weight since the beginning at most
+1	readings	OPEN (nobody has shown it). Whether waves get from cell to cell at all is shown in a simplified version only, and in one version matter loses a little energy to the grain of space
+1	links	The best-worked case is an ordinary quantum system at its edge, and that loses nothing
+1	strings	Built in
+2	smooth	Light's field is told, with one number, 1/137
+2	ours	Told: walls are capacitors sized by area over gap, coils sit round the seams, one pace runs all of a voxel, walls stand square. One wall alone carries a signal straight across. In bulk two sideways waves come out, one pace, 377 ohms. 1/137 is a number put in
+2	rows	Told: a phase on each link, an energy for each square of links. In bulk two sideways waves come out, one pace for long waves. Or plain switches with one rule, which know nothing of light. 1/137 is a number put in
+2	flashes	OPEN (nobody has shown it). A plain wave from far off keeps its beat on paper. Light itself has only been written down
+2	readings	OPEN (nobody has shown it). In some versions light's pace hangs on its color. Measurements leave little room for that where it grows with the color, and much where it grows with the square
+2	links	Forces like light live inside the best-worked case
+2	strings	Light is one of a string's notes
+3	smooth	The law is built that way
+3	ours	Lasting parts can be counted, so there is a state of rest. Directions even out for long waves. One top speed for light and electrons is set by hand, and so is the pace of gravity's waves
+3	rows	Lasting parts can be counted, so there is a state of rest. On cubes all directions are alike for long waves. One top speed for light and electrons is set by hand, or by one rule that ties a part to its last beat as to a neighbor
+3	flashes	Flashes thrown at random show no state of rest. With walls between them that only holds inside a sum over all the ways they could fall
+3	readings	OPEN (nobody has shown it). On paper everybody reads the same steps at any speed. That's disputed: a sum over nets doesn't get rid of a state of rest if each net fits large things badly for some observers. For light it isn't settled, either
+3	links	In the best-worked case somebody picks an edge that has the symmetry, and space takes it over. The version with electron-like waves picks a direction in time at every point
+3	strings	Built in
+4	smooth	Told: a full turn of the phase is no turn
+4	ours	Told on each wall: a full turn of the phase is no turn
+4	rows	Told on each link: a full turn of the phase is no turn. If the parts are plain switches, they have whole steps by being switches
+4	flashes	OPEN (nobody has shown it). Nobody has shown it. There's no force on an electron there yet
+4	readings	Once light's field is kept as loops, charge comes in whole steps. That follows from the same rule as elsewhere, that a full turn of the phase is no turn. How big a step is stays free
+4	links	In the best-worked case charge has to come in whole steps, and every whole charge has to exist
+4	strings	Put in by picking a version without loose parts of a charge. Many versions have them, and then they have to be heavy. In the quadrillion below none is light, as far as the check could see
+5	smooth	The half unit is put in by the kind of field. Never two alike follows by a textbook theorem
+5	ours	Told at each corner: a rule that makes half a unit of turning sit there. That no two electrons share a state then follows
+5	rows	Put on the net, or out of plain switches that follow Levin and Wen's rule
+5	flashes	OPEN (nobody has shown it). Not at a single flash (by hand): a fixed number of switches for half a unit of turning asks for a state of rest, and a random throw has none to give. On the steps from flash to flash nobody has tried. Ideas in print are unfinished, one has chances under zero
+5	readings	An electron is the loose end of a line in the net, and it takes a simple rule
+5	links	Put in. In one version electron-like waves are what the links are made of
+5	strings	Half units of turning come with the kind of string that's used
+6	smooth	For charge it comes with light. For gravity one number is trimmed by hand
+6	ours	Told to the bulk: gravity reads only changes from a level. A foam doesn't do it by itself. For charge: comes with light
+6	rows	OPEN (nobody has shown it). For charge yes. Gravity isn't there yet
+6	flashes	The leftover has about the right size by itself, but it wobbles, and its middle is put at zero
+6	readings	One number, set so that it fits what's seen
+6	links	CONFLICTS TODAY. The best-worked version has the wrong sign: its empty space pulls together. Only toys have our sign so far, and five ways around are open (step 10, checked 2026-12-29 01:34 UTC)
+6	strings	OPEN (nobody has shown it). Whether our sign is possible at all is disputed
+7	smooth	How a wave with a weight moves follows from lines 3 and 10. The weight is a number
+7	ours	An electron steps from corner to corner along seams; for long waves that gives E^2 = (pc)^2 + (mc^2)^2. The weight is a number, trimmed to 19 digits. What keeps the two halves apart is told to each voxel
+7	rows	With a stack of some 60 to 90 stages behind each place, and one share for the electron's weight, an electron stays light without a trim (with light's force and color only, no reason known for the stages). Without the stack its weight has to be trimmed to 19 digits
+7	flashes	OPEN (nobody has shown it). A wave without spin has weight: on the average exact in two directions, in four only when flashes lie dense against the wave. An electron doesn't yet
+7	readings	A weight can be written in at a knot. That an electron then moves as it should isn't shown
+7	links	Put in
+7	strings	OPEN (nobody has shown it). Nobody has got the measured weights out. In single versions the couplings behind them can be computed by now
+8	smooth	Calculated from lines 2, 4 and 7
+8	ours	The first step of the magnet and hydrogen's 13.6 eV follow from lines 2, 4 and 7
+8	rows	The electron's magnet has been calculated on a grid, within some 15 percent at each of the first three steps. Hydrogen hasn't been looked up
+8	flashes	OPEN (nobody has shown it). Can't be asked yet, because there's no force on an electron there
+8	readings	OPEN (nobody has shown it). Hangs on lines 2 and 7, and nobody has it
+8	links	OPEN (nobody has shown it). An atom inside matches the edge's books for a whole class of edges, but the pull is put in from inside, and no edge holds our electron
+8	strings	For long waves a string is an ordinary particle, so this follows once lines 2 and 7 are right. No version has both
+9	smooth	Einstein's law is told
+9	ours	Einstein's law is told to the bulk. How voxels flow has a rule of its own. The pace of gravity's waves is set by hand
+9	rows	OPEN (nobody has shown it). Waves of the right kind may turn up in one model, and its authors say that needs confirming. All of Einstein's law can't come out of such parts exactly (Marolf). With links that carry alike both ways gravity is out, because the Earth's turning turns a gyroscope. With links that lean it's open with three bills (step 11, old-work/result.md, checked 2026-12-29 07:30 UTC)
+9	flashes	OPEN (nobody has shown it). The law is there as an average, if the flashes already look like space. That they do so by themselves is shown in part
+9	readings	Built from gravity's law. Whether it comes back for long waves is shown for weak fields in one model
+9	links	Einstein's law follows from how linked the parts are, for small ripples and to second order for one class of edges, in an empty space that pulls together. For our kind of empty space only where space and a balance are put in (step 10).
+9	strings	A wave just like gravity's is among a string's notes. Nobody put it in
+10	smooth	Told: the whole has one state
+10	ours	Told: no voxel has a state of its own, only the whole has one
+10	rows	Told: only the whole has one state
+10	flashes	OPEN (nobody has shown it). The rule for chances with links isn't found yet
+10	readings	Built in
+10	links	The edge is a quantum system whose parts are linked, and this kind starts from there
+10	strings	Built in
+11	smooth	The grip on left halves, the weak force's waves and the 174 GeV are told
+11	ours	CONFLICTS TODAY. A left half told to a corner or a voxel brings its twin along: this line conflicts today
+11	rows	OPEN (nobody has shown it). On a plain net each left half brings a right one, on rows too. Ahead of the other kinds with parts: a recipe with a running clock for color, the weak force and hypercharge, without the Higgs, so the 174 GeV are missing. Proven is that the unwanted twins stay heavy, at a force of 10^-424 and a reach of 8 x 10^44 steps. The practical version is an estimate. With time as a row, too, one construction is proven for all cases without net magnetic flux
+11	flashes	OPEN (nobody has shown it). Nobody has shown it, no force on an electron there at all
+11	readings	OPEN (nobody has shown it). One sum finds the twin again, another sees it fade, with no light in it. On nets at random the twin fades for a lone electron and comes back once light is on (flat, by computer)
+11	links	OPEN (nobody has shown it). One group gets a force on left halves only, with eight kinds of three families each put in, and only for plain fields. Its smallest size picks a direction in time at every point, so it hasn't got line 3. Since July 2026 it claims forces of the weak force's sort in full quantum form, without left halves
+11	strings	At least a quadrillion versions have the right one-sided particles. The 174 GeV hasn't been shown
+12	smooth	The eight waves are told. That a third is never loose comes out by computer
+12	ours	Charges in thirds and two of the eight color waves come out at a seam. The rest is told to the bulk
+12	rows	The eight waves are told to each link, quarks to each place. That a third is never loose comes out by computer, and so does most of the proton's weight
+12	flashes	OPEN (nobody has shown it). Only written down
+12	readings	OPEN (nobody has shown it). On paper such forces can follow from the electrons on the net
+12	links	OPEN (nobody has shown it). In one version, with the families put in
+12	strings	In the same versions
+13	smooth	Three times over, with 19 numbers
+13	ours	Copies can be written in, one more set of switches at each corner for each kind of particle. That they run with their weights isn't shown
+13	rows	Copies are put in, up to about 16 light kinds of quark. Neutrinos with left halves only fall under line 11
+13	flashes	OPEN (nobody has shown it). Nobody has shown it
+13	readings	Copies can be written in. That they run with their weights isn't shown
+13	links	OPEN (nobody has shown it). No version has them beside lines 9 and 10, so the line stays open. In the version with left halves three families go in as a number that is needed, and nobody has the weights
+13	strings	Three families by picking a flux and a shape for the rolled-up directions. The weights are open, and the line asks for them, too

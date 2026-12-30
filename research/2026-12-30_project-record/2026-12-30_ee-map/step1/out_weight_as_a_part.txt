@@ -1,0 +1,79 @@
+rest beat 1.23559e+20 Hz, reduced wavelength 386.159 fm
+
+1. OFFSETS IN THE TWO ARMS:  Z' = j(w+a), Y' = j(w+b)
+ok    half the sum acts as a voltage (it only shifts the beat), half the difference as weight: k^2 = (w+u)^2 - m^2
+   electron on a 377 ohm line: constant reactance 0.976 ohm per fm = one line impedance every 386.2 fm in the series arm,
+   and minus 2.654 mS every 386.2 fm in the shunt arm.  Only the ratio to the line's own impedance counts.
+
+2. THE SAME WITH RESISTORS (Heaviside): Z' = jw+R, Y' = jw+G
+ok    k^2 = w^2 + ((R-G)/2)^2 after taking out the common loss: weight squared with the wrong sign
+   Equal offsets (R/L = G/C) is Heaviside's line without distortion.  Light is that line.  Weight is the lossless mismatch.
+ok    coil to ground, capacitor in line and opposite offsets all give beat^2 = push^2 + weight^2
+   the line's own impedance at beat 1.7: coil 1.237, capacitor 0.809, opposite offsets 1.964; same law, three different loads
+   386 fm of the electron's line send back 0.500 of a wave at the rest beat, 0.580 in the middle of the stop band
+ok    one reduced wavelength of it turns half of a wave round
+
+3. HYDROGEN'S SECOND SHELL (spread in GHz): ordinary coil to ground against the tie
+   tie 10.944 (with light's small load on the magnet 10.969 measured), coil 29.19, ratio 2.6669 (8/3 = 2.6667)
+ok    plain coil misses hydrogen by a factor 8/3
+
+4. COUNTER-CASE: a coil PLUS a part that turns the spin in step with the field (the tie's equation squared)
+   coil plus spin part 10.944 GHz
+ok    the plain coil fails; a coil plus a spin-turning part passes (same equation, squared)
+
+5. STEP IN VOLTAGE beyond twice the weight: reflected share
+   beat 1.2, step 0.1: tie 0.0257, coil 0.0334
+   beat 1.2, step 1.0: tie 1.0000, coil 1.0000
+   beat 1.2, step 2.5: tie 0.6458, coil 79.7091
+   beat 1.2, step 4.0: tie 0.4307, coil 2.8212
+ok    tie never sends back more than it gets
+ok    coil gives back more than it gets beyond twice the weight (the supply pays)
+
+6. BUILT FROM REAL PARTS: ring of coils and capacitors in two phases, a gyrator between the phases in every arm
+ok    every number in the circuit is real and the store is constant (matrix is exactly antisymmetric)
+ok    its tones obey beat^2 = push^2 + weight^2 (cell-size corrections only)
+   at rest: all voltage turns at +0.150, all current turns at -0.150 (weight 0.15)
+ok    rest beat of one kind is all voltage, of the other all current, turning opposite ways
+   same offset in both arms: slowest tones [0.045328 0.045328 0.045328] -> no stop band around 0.15, it is a voltage
+ok    same offset in both arms leaves a line with no weight
+
+7. ONE PHASE ONLY (no second vector): is a constant reactance possible?
+   ordinary parts have X(-w) = -X(w), so one that never changes would have to be zero: no, except
+   (a) inside a narrow band round a fast carrier; (b) as a steady taper of the line, in one direction.
+ok    (b) a line whose impedance climbs by exp(2mx) has the same law with one phase
+       for the electron it would climb by a factor e every 193 fm, so by 10^2249 in a nanometer, and only one way.
+   (a) neighbors unequal by 0.01: weight/carrier 5.00e-03, law holds to 2.8e-03 of the weight
+   (a) neighbors unequal by 0.001: weight/carrier 5.00e-04, law holds to 2.8e-04 of the weight
+   (a) neighbors unequal by 0.0001: weight/carrier 5.00e-05, law holds to 2.8e-05 of the weight
+
+8. SLOW ELECTRON: Kelvin's telegraph cable with a j on its resistor
+   cable: R'C' = 1/D.  Electron: X'C' = 2m/hbar = 1.7276e+04 s/m^2, D = hbar/2m = 5.7884e-05 m^2/s
+ok    series constant reactance 2w0L' with a plain capacitor to ground gives the slow electron's law
+
+9. ROW OF STAGES (Grant's isolation transformer): does it build this part, or fight it?
+   tie of the electron: 2.935e-06 of the 174 GeV supply = -110.6 dB
+   28 links of 4 dB: tie -116.4 dB of a stage's own weight; 40 % of the light half sits in the stages
+   22 links of 5 dB: tie -113.3 dB of a stage's own weight; 32 % of the light half sits in the stages
+   18 links of 6 dB: tie -110.5 dB of a stage's own weight; 25 % of the light half sits in the stages
+   11 links of 10 dB: tie -110.9 dB of a stage's own weight; 10 % of the light half sits in the stages
+   6 links of 20 dB: tie -120.1 dB of a stage's own weight; 1 % of the light half sits in the stages
+ok    from outside, the row is exactly one constant tie: beat^2 = push^2 + weight^2 at every push
+
+10. THE BIAS (nonlinear part): weight goes as bias^n, so the measured pull of its ripple on each particle is n
+   tau     0.95 +- 0.12: one stage on the supply is 0.4 off, two stages 8.8 off
+   bottom  0.97 +- 0.12: one stage on the supply is 0.3 off, two stages 8.6 off
+   muon    1.14 +- 0.25: one stage on the supply is 0.6 off, two stages 3.4 off
+ok    a saturating core alike both ways gives 2 % more saliency for 1 % more bias, a mixer 1 %
+   W and Z: a coil's 1/L may go with the square of the bias, because the weight is the root of it. One again.
+
+11. THREE WEIGHTS AS ONE THREE-PHASE SET: amplitude = root of the weight, power = weight
+   electron, muon, tau: 50.0002 % +- 0.0004 in the common (zero-sequence) part, the rest in the two rotating parts
+   down, strange, bottom 45.6 %, up, charm, top 39.3 % (weights as quoted, at different rates)
+ok    electron, muon and tau: half common, half rotating, within the tau's error
+
+12. HOW MANY VECTORS: one point of the electron as a quaternion with complex parts
+   eight real numbers, tones [-1.224745 -1.224745 -1.224745 -1.224745  1.224745  1.224745  1.224745  1.224745]
+ok    eight numbers, all at +-root(push^2+weight^2)
+   light on the same axes: three electric and three magnetic parts, six of the eight; both scalar places are empty.
+
+18 of 18 checks pass

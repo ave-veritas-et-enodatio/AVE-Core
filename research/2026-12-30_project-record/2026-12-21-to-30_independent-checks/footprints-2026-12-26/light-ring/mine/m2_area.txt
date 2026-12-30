@@ -1,0 +1,7 @@
+area  flywheel 1.065 | bare 10.656 (level at other mu 0.034) | mu/hop 0.440 and 0.704 | <L2> 4.91 and 4.58 | RINGS -33.26 and -33.02 | DARK -29.42 | LEAD 3.84 and 3.60
+area  m 0.0 | bare 10.715 (level at other mu -0.068) | mu/hop 0.433 and 0.668 | <L2> 5.07 and 4.70 | RINGS -25.26 and -25.05 | DARK -22.88 | LEAD 2.38 and 2.17
+area  m 0.5 | bare 10.761 (level at other mu -0.027) | mu/hop 0.410 and 0.661 | <L2> 5.11 and 4.72 | RINGS -27.11 and -26.88 | DARK -24.11 | LEAD 3.00 and 2.77
+area  m 1.0 | bare 10.805 (level at other mu -0.005) | mu/hop 0.391 and 0.646 | <L2> 5.16 and 4.77 | RINGS -28.66 and -28.43 | DARK -25.23 | LEAD 3.43 and 3.20
+area  m 2.0 | bare 10.894 (level at other mu 0.017) | mu/hop 0.358 and 0.598 | <L2> 5.30 and 4.93 | RINGS -31.01 and -30.81 | DARK -27.01 | LEAD 3.99 and 3.79
+area  m 4.0 | bare 11.060 (level at other mu 0.028) | mu/hop 0.303 and 0.484 | <L2> 5.61 and 5.32 | RINGS -33.87 and -33.75 | DARK -29.15 | LEAD 4.72 and 4.60
+area  m 8.0 | bare 11.298 (level at other mu 0.019) | mu/hop 0.223 and 0.319 | <L2> 6.15 and 5.98 | RINGS -36.50 and -36.47 | DARK -30.96 | LEAD 5.54 and 5.51

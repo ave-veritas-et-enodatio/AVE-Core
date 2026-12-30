@@ -1,0 +1,23 @@
+1. 3 + 1 directions, 16 points, mean of three directions. Gap = half of the difference between the hands, both as a share of the pace
+   draw 1: 31 boxes long: gap 1.0e-04, mean miss -1.8e-03; 63 boxes long: gap 4.9e-05, mean miss -4.6e-04; 126 boxes long: gap 2.4e-05, mean miss -1.1e-04; 251 boxes long: gap 1.2e-05, mean miss -2.9e-05. At 2.3e15 eV and 1e-31 m a gap of 1.1e-12
+   draw 2: 31 boxes long: gap 6.1e-05, mean miss -1.1e-03; 63 boxes long: gap 2.5e-05, mean miss -2.8e-04; 126 boxes long: gap 1.1e-05, mean miss -6.9e-05; 251 boxes long: gap 5.4e-06, mean miss -1.7e-05. At 2.3e15 eV and 1e-31 m a gap of 5.0e-13
+   draw 3: 31 boxes long: gap 8.1e-05, mean miss -1.7e-03; 63 boxes long: gap 3.7e-05, mean miss -4.2e-04; 126 boxes long: gap 1.8e-05, mean miss -1.0e-04; 251 boxes long: gap 8.7e-06, mean miss -2.6e-05. At 2.3e15 eV and 1e-31 m a gap of 8.1e-13
+2. 2 + 1 directions, one part in each unit of room, eight draws (fewer for the largest)
+   room 3 x 3, stretch of time 2: p = 0.44 +- 0.04, p x stretch = 0.87
+   room 3 x 3, stretch of time 3: p = 0.27 +- 0.03, p x stretch = 0.80
+   room 3 x 3, stretch of time 4: p = 0.17 +- 0.02, p x stretch = 0.68
+   room 3 x 3, stretch of time 6: p = 0.11 +- 0.02, p x stretch = 0.68
+   room 3 x 3, stretch of time 8: p = 0.09 +- 0.01, p x stretch = 0.70
+   room 2 x 2, stretch of time 4: p = 0.17 +- 0.05, p x stretch = 0.67
+   room 4 x 4, stretch of time 4: p = 0.21 +- 0.02, p x stretch = 0.84
+   room 5 x 5, stretch of time 4: p = 0.23 +- 0.01, p x stretch = 0.90
+3. By hand
+   8 links along an edge : light misses by 0.0833, the plainest electron by 0.3333 (k link)^2. Light of 3.05e15 eV breaks up above 6.1e-32 m
+   8 links along a face  : light misses by 0.0625, the plainest electron by 0.2500 (k link)^2. Light of 3.05e15 eV breaks up above 7.1e-32 m
+   8 links along the body: light misses by 0.0556, the plainest electron by 0.2222 (k link)^2. Light of 3.05e15 eV breaks up above 7.5e-32 m
+   24 links with folds in time, body's diagonal (light 0.033/L by the check, the electron 0.261/L): at least 7e+08 layers at 1.6e-27 m and 1e+09 at 2.1e-27 m, by the same test
+   The Crab's glow at 1e8 eV from electrons that lag by 0.25/L (k link)^2: 2e+10 layers in a field of 0.6 mG, 5e+11 in 0.11 mG, at 1.6e-27 m. If a third of that beat is enough: 2e+09 and 5e+10
+   Light into three: a carrier with weight falls apart at 17 a^4 / (2^7 3^6 5^3 pi^3) = 1.333e-16 (0807.3279). 5e-14 in print for light that runs ahead is 375 times more. With 4.4e-17 instead 1.6e-27 m becomes 2.27e-27
+   Light's noise in a cube of 1e-31 m: 754848 J with a clock that runs, 632214 J with a step in time like a step in space
+   Noise on the electron's weight, plain rows: 51.43 / (16 pi^2) x 4 pi / 137 = 0.0299 of a step (the number is in textbooks), 1.2e+17 electron weights at 1e-31 m
+Energy: free waves, nothing in or out. Light's noise is paid by nobody.

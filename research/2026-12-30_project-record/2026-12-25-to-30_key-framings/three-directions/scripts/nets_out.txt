@@ -1,0 +1,251 @@
+All runs: Kelvin's foam wrapped round in three directions as the start (or a crumpled start, 'after 400 free rounds'), voxels fixed, corners held near 6 a voxel by a soft well, swaps only.
+One round = one try for each corner. 'mean way' = walls crossed between two voxels, on average. Flat Kelvin foam (exact): 128:2.47 250:3.10 432:3.73 686:4.36 1024:4.98 2000:6.24 3456:7.49 5488:8.74 8192:9.99
+
+A. FREE SWAPS (all nets alike)
+eq_4_0_0.txt  voxels 128 corners/voxel 5.927 neighbors 13.85 most 48 mean way 2.217 (first half 2.233 second half 2.202, scatter 0.073)
+fs_4_0_400_41.txt  voxels 128 corners/voxel 5.934 neighbors 13.87 most 48 mean way 2.210 (first half 2.208 second half 2.212, scatter 0.076)
+eq_5_0_0.txt  voxels 250 corners/voxel 5.992 neighbors 13.98 most 65 mean way 2.454 (first half 2.449 second half 2.459, scatter 0.065)
+fs_5_0_400_41.txt  voxels 250 corners/voxel 5.993 neighbors 13.99 most 65 mean way 2.467 (first half 2.463 second half 2.471, scatter 0.064)
+eq_6_0_0.txt  voxels 432 corners/voxel 6.005 neighbors 14.01 most 82 mean way 2.629 (first half 2.636 second half 2.621, scatter 0.069)
+fs_6_0_400_41.txt  voxels 432 corners/voxel 6.006 neighbors 14.01 most 83 mean way 2.629 (first half 2.618 second half 2.641, scatter 0.068)
+fs_7_0_400_41.txt  voxels 686 corners/voxel 6.010 neighbors 14.02 most 99 mean way 2.741 (first half 2.751 second half 2.731, scatter 0.063)
+eq_8_0_0.txt  voxels 1024 corners/voxel 6.010 neighbors 14.02 most 119 mean way 2.854 (first half 2.867 second half 2.841, scatter 0.076)
+fs_8_0_400_41.txt  voxels 1024 corners/voxel 6.010 neighbors 14.02 most 120 mean way 2.853 (first half 2.850 second half 2.855, scatter 0.061)
+eq_10_0_0.txt  voxels 2000 corners/voxel 6.006 neighbors 14.01 most 147 mean way 3.024 (first half 3.019 second half 3.029, scatter 0.062)
+fs_10_0_400_41.txt  voxels 2000 corners/voxel 6.007 neighbors 14.01 most 150 mean way 2.996 (first half 3.012 second half 2.980, scatter 0.060)
+eq_12_0_0.txt  voxels 3456 corners/voxel 6.005 neighbors 14.01 most 176 mean way 3.150 (first half 3.181 second half 3.120, scatter 0.076)
+fs_12_0_400_41.txt  voxels 3456 corners/voxel 6.005 neighbors 14.01 most 198 mean way 3.127 (first half 3.141 second half 3.112, scatter 0.063)
+fs_14_0_0_42.txt  voxels 5488 corners/voxel 6.003 neighbors 14.01 most 222 mean way 3.245 (first half 3.257 second half 3.233, scatter 0.067)
+
+B. PRICE b*(sides - 5.1043)^2 on each wall
+ b = 0.2
+eq_4_0.2_0.txt  voxels 128 corners/voxel 5.897 neighbors 13.79 most 41 mean way 2.384 (first half 2.391 second half 2.376, scatter 0.111)
+fs_4_0.2_0_42.txt  voxels 128 corners/voxel 5.877 neighbors 13.75 most 41 mean way 2.468 (first half 2.427 second half 2.508, scatter 0.171)
+fs_4_0.2_400_41.txt  voxels 128 corners/voxel 5.852 neighbors 13.70 most 41 mean way 2.461 (first half 2.479 second half 2.444, scatter 0.143)
+eq_5_0.2_0.txt  voxels 250 corners/voxel 5.947 neighbors 13.89 most 50 mean way 2.921 (first half 2.943 second half 2.900, scatter 0.158)
+fs_5_0.2_0_42.txt  voxels 250 corners/voxel 5.925 neighbors 13.85 most 47 mean way 3.301 (first half 3.314 second half 3.288, scatter 0.290)
+fs_5_0.2_400_41.txt  voxels 250 corners/voxel 5.928 neighbors 13.86 most 50 mean way 2.987 (first half 2.976 second half 2.998, scatter 0.204)
+eq_6_0.2_0.txt  voxels 432 corners/voxel 5.967 neighbors 13.93 most 59 mean way 3.280 (first half 3.226 second half 3.335, scatter 0.157)
+fs_6_0.2_0_42.txt  voxels 432 corners/voxel 5.958 neighbors 13.92 most 62 mean way 3.520 (first half 3.562 second half 3.477, scatter 0.225)
+fs_6_0.2_400_41.txt  voxels 432 corners/voxel 5.960 neighbors 13.92 most 59 mean way 3.243 (first half 3.315 second half 3.171, scatter 0.172)
+fs_7_0.2_400_41.txt  voxels 686 corners/voxel 5.972 neighbors 13.94 most 72 mean way 3.575 (first half 3.589 second half 3.561, scatter 0.167)
+eq_8_0.2_0.txt  voxels 1024 corners/voxel 5.990 neighbors 13.98 most 74 mean way 3.573 (first half 3.559 second half 3.586, scatter 0.117)
+fs_8_0.2_0_42.txt  voxels 1024 corners/voxel 5.984 neighbors 13.97 most 85 mean way 3.704 (first half 3.658 second half 3.749, scatter 0.219)
+fs_8_0.2_400_41.txt  voxels 1024 corners/voxel 5.983 neighbors 13.97 most 68 mean way 4.190 (first half 4.191 second half 4.189, scatter 0.245)
+eq_10_0.2_0.txt  voxels 2000 corners/voxel 5.997 neighbors 13.99 most 72 mean way 3.992 (first half 4.040 second half 3.944, scatter 0.106)
+fs_10_0.2_0_42.txt  voxels 2000 corners/voxel 5.992 neighbors 13.98 most 89 mean way 4.018 (first half 4.024 second half 4.012, scatter 0.133)
+fs_10_0.2_400_41.txt  voxels 2000 corners/voxel 5.992 neighbors 13.98 most 83 mean way 4.188 (first half 4.152 second half 4.224, scatter 0.193)
+eq_12_0.2_0.txt  voxels 3456 corners/voxel 5.998 neighbors 14.00 most 69 mean way 4.526 (first half 4.572 second half 4.481, scatter 0.110)
+fs_12_0.2_0_42.txt  voxels 3456 corners/voxel 5.996 neighbors 13.99 most 80 mean way 4.370 (first half 4.405 second half 4.334, scatter 0.108)
+fs_12_0.2_400_41.txt  voxels 3456 corners/voxel 5.995 neighbors 13.99 most 82 mean way 4.446 (first half 4.424 second half 4.467, scatter 0.164)
+ b = 0.4
+eq_4_0.4_0.txt  voxels 128 corners/voxel 6.034 neighbors 14.07 most 34 mean way 2.311 (first half 2.297 second half 2.325, scatter 0.061)
+eq_5_0.4_0.txt  voxels 250 corners/voxel 6.053 neighbors 14.11 most 34 mean way 2.729 (first half 2.736 second half 2.723, scatter 0.057)
+eq_6_0.4_0.txt  voxels 432 corners/voxel 6.029 neighbors 14.06 most 44 mean way 3.127 (first half 3.128 second half 3.125, scatter 0.078)
+eq_7_0.4_0.txt  voxels 686 corners/voxel 6.014 neighbors 14.03 most 40 mean way 3.508 (first half 3.512 second half 3.505, scatter 0.065)
+eq_8_0.4_0.txt  voxels 1024 corners/voxel 6.018 neighbors 14.04 most 36 mean way 3.864 (first half 3.874 second half 3.854, scatter 0.062)
+eq_8_0.4_400.txt  voxels 1024 corners/voxel 6.004 neighbors 14.01 most 58 mean way 3.783 (first half 3.753 second half 3.813, scatter 0.110)
+eq_10_0.4_0.txt  voxels 2000 corners/voxel 6.006 neighbors 14.01 most 35 mean way 4.753 (first half 4.803 second half 4.704, scatter 0.073)
+eq_10_0.4_400.txt  voxels 2000 corners/voxel 6.004 neighbors 14.01 most 63 mean way 4.169 (first half 4.156 second half 4.183, scatter 0.106)
+lg_10_0.4_0.txt  voxels 2000 corners/voxel 6.005 neighbors 14.01 most 56 mean way 4.367 (first half 4.387 second half 4.347, scatter 0.098)
+lg_10_0.4_400.txt  voxels 2000 corners/voxel 6.003 neighbors 14.01 most 61 mean way 4.403 (first half 4.388 second half 4.418, scatter 0.111)
+eq_12_0.4_0.txt  voxels 3456 corners/voxel 6.005 neighbors 14.01 most 30 mean way 5.795 (first half 5.859 second half 5.731, scatter 0.082)
+eq_12_0.4_400.txt  voxels 3456 corners/voxel 6.003 neighbors 14.01 most 60 mean way 4.582 (first half 4.568 second half 4.595, scatter 0.096)
+lg_12_0.4_0.txt  voxels 3456 corners/voxel 6.005 neighbors 14.01 most 46 mean way 5.067 (first half 5.071 second half 5.062, scatter 0.082)
+lg_12_0.4_400.txt  voxels 3456 corners/voxel 6.002 neighbors 14.00 most 55 mean way 5.018 (first half 4.954 second half 5.082, scatter 0.157)
+ b = 0.6
+eq_4_0.6_0.txt  voxels 128 corners/voxel 5.931 neighbors 13.86 most 23 mean way 2.337 (first half 2.336 second half 2.338, scatter 0.032)
+eq_4_0.6_400.txt  voxels 128 corners/voxel 6.128 neighbors 14.26 most 32 mean way 2.354 (first half 2.338 second half 2.370, scatter 0.065)
+eq_5_0.6_0.txt  voxels 250 corners/voxel 5.979 neighbors 13.96 most 27 mean way 2.825 (first half 2.831 second half 2.819, scatter 0.034)
+eq_5_0.6_400.txt  voxels 250 corners/voxel 6.062 neighbors 14.12 most 43 mean way 2.767 (first half 2.725 second half 2.809, scatter 0.092)
+eq_6_0.6_0.txt  voxels 432 corners/voxel 5.961 neighbors 13.92 most 24 mean way 3.357 (first half 3.362 second half 3.352, scatter 0.025)
+eq_6_0.6_400.txt  voxels 432 corners/voxel 6.062 neighbors 14.12 most 58 mean way 3.060 (first half 3.047 second half 3.073, scatter 0.093)
+eq_8_0.6_0.txt  voxels 1024 corners/voxel 5.985 neighbors 13.97 most 22 mean way 4.377 (first half 4.395 second half 4.359, scatter 0.033)
+eq_8_0.6_400.txt  voxels 1024 corners/voxel 6.037 neighbors 14.07 most 67 mean way 3.537 (first half 3.516 second half 3.558, scatter 0.104)
+ b = 1 and 2: not one swap in 3,000 rounds (1,024 voxels)
+
+C. WISH g*(neighbors - 14)^2 at each voxel
+ g = 0.1
+nb_4_0.1_0.txt  voxels 128 corners/voxel 5.893 neighbors 13.79 most 20 mean way 4.231 (first half 4.171 second half 4.291, scatter 0.258)
+nb_6_0.1_0.txt  voxels 432 corners/voxel 5.939 neighbors 13.88 most 21 mean way 8.123 (first half 8.395 second half 7.851, scatter 0.570)
+nb_8_0.1_0.txt  voxels 1024 corners/voxel 5.987 neighbors 13.97 most 23 mean way 7.299 (first half 6.620 second half 7.979, scatter 0.815)
+nb_10_0.1_0.txt  voxels 2000 corners/voxel 6.012 neighbors 14.02 most 25 mean way 5.920 (first half 5.582 second half 6.258, scatter 0.443)
+ g = 0.3
+nb_6_0.3_0.txt  voxels 432 corners/voxel 6.184 neighbors 14.37 most 19 mean way 4.449 (first half 4.209 second half 4.690, scatter 0.362)
+nb_8_0.3_0.txt  voxels 1024 corners/voxel 6.181 neighbors 14.36 most 19 mean way 4.423 (first half 4.416 second half 4.430, scatter 0.036)
+nb_10_0.3_0.txt  voxels 2000 corners/voxel 6.118 neighbors 14.24 most 19 mean way 5.437 (first half 5.438 second half 5.436, scatter 0.028)
+ g = 0.5
+nb_6_0.5_0.txt  voxels 432 corners/voxel 6.254 neighbors 14.51 most 18 mean way 3.392 (first half 3.399 second half 3.385, scatter 0.026)
+nb_8_0.5_0.txt  voxels 1024 corners/voxel 6.175 neighbors 14.35 most 18 mean way 4.456 (first half 4.454 second half 4.458, scatter 0.032)
+nb_10_0.5_0.txt  voxels 2000 corners/voxel 6.118 neighbors 14.24 most 18 mean way 5.505 (first half 5.509 second half 5.500, scatter 0.024)
+ g = 1
+nb_4_1_0.txt  voxels 128 corners/voxel 6.243 neighbors 14.49 most 16 mean way 2.336 (first half 2.346 second half 2.326, scatter 0.018)
+nb_6_1_0.txt  voxels 432 corners/voxel 6.200 neighbors 14.40 most 16 mean way 3.441 (first half 3.441 second half 3.440, scatter 0.020)
+nb_8_1_0.txt  voxels 1024 corners/voxel 6.149 neighbors 14.30 most 16 mean way 4.491 (first half 4.500 second half 4.482, scatter 0.020)
+nb_8_1_100.txt  voxels 1024 corners/voxel 6.151 neighbors 14.30 most 16 mean way 4.486 (first half 4.488 second half 4.483, scatter 0.019)
+nb_10_1_0.txt  voxels 2000 corners/voxel 6.105 neighbors 14.21 most 17 mean way 5.561 (first half 5.562 second half 5.560, scatter 0.016)
+nb_10_1_100.txt  voxels 2000 corners/voxel 6.105 neighbors 14.21 most 17 mean way 5.554 (first half 5.557 second half 5.551, scatter 0.017)
+nb_12_1_0.txt  voxels 3456 corners/voxel 6.075 neighbors 14.15 most 17 mean way 6.619 (first half 6.622 second half 6.617, scatter 0.015)
+nb_16_1_0.txt  voxels 8192 corners/voxel 6.040 neighbors 14.08 most 17 mean way 8.749 (first half 8.754 second half 8.744, scatter 0.018)
+ g = 2
+nb_6_2_0.txt  voxels 432 corners/voxel 6.133 neighbors 14.27 most 16 mean way 3.452 (first half 3.453 second half 3.450, scatter 0.009)
+nb_8_2_0.txt  voxels 1024 corners/voxel 6.106 neighbors 14.21 most 16 mean way 4.531 (first half 4.531 second half 4.531, scatter 0.014)
+nb_10_2_0.txt  voxels 2000 corners/voxel 6.076 neighbors 14.15 most 16 mean way 5.635 (first half 5.642 second half 5.629, scatter 0.014)
+
+C2. From threads (12,000 or 10,000 rounds at g = 0.1), then the stronger wish
+hy_6_0.2.txt  voxels 432 corners/voxel 5.945 neighbors 13.89 most 19 mean way 8.228 (first half 8.148 second half 8.308, scatter 0.463)
+hy_6_0.3.txt  voxels 432 corners/voxel 5.953 neighbors 13.91 most 18 mean way 7.586 (first half 7.512 second half 7.659, scatter 0.480)
+hy_6_0.5.txt  voxels 432 corners/voxel 5.975 neighbors 13.95 most 17 mean way 10.096 (first half 10.224 second half 9.969, scatter 0.631)
+hy_6_1.txt  voxels 432 corners/voxel 5.990 neighbors 13.98 most 16 mean way 8.747 (first half 8.774 second half 8.721, scatter 0.470)
+hy_8_0.3.txt  voxels 1024 corners/voxel 5.973 neighbors 13.95 most 18 mean way 13.295 (first half 13.350 second half 13.240, scatter 0.782)
+hy_8_0.5.txt  voxels 1024 corners/voxel 5.981 neighbors 13.96 most 17 mean way 12.892 (first half 12.831 second half 12.953, scatter 0.614)
+hy_8_1.txt  voxels 1024 corners/voxel 5.987 neighbors 13.97 most 16 mean way 13.356 (first half 13.732 second half 12.979, scatter 0.735)
+
+C3. How long the three-dimensional state lasts (rounds until the mean way passes 3.2 for 128 voxels, 4.6 for 432; six or four dice seeds)
+128 voxels, g = 0.15: 4200 3900 6100 4000 4700 4500
+128 voxels, g = 0.2: 5400 5200 7700 4800 4500 4600
+128 voxels, g = 0.3: 14800 9000 8100 14800 6700 10100
+128 voxels, g = 0.4: 9500 17900 25300 29800 43200 9500
+128 voxels, g = 0.5: 39600 15700 24500 139500 29300 94000
+128 voxels, g = 0.6: 182400 145200 121900 184300 49600 12800
+128 voxels, g = 0.7: 157500 >300000 >300000 >300000 139200 124100
+432 voxels, g = 0.2: 7700 9800 6600 9600
+432 voxels, g = 0.3: 14100 14800 18200 13300
+432 voxels, g = 0.4: 25200 18500 28200 22400
+432 voxels, g = 0.5: 23500 >60000 24900 25900
+
+D. Pinches forbidden (four voxels with all four seams but no corner)
+np_4_0.1_2_a.txt ways: 2.28 2.32 2.43 3.08 4.59 4.25 4.57 4.19 4.08 4.19 4.03 4.35 |  voxels 128 corners/voxel 5.894 neighbors 13.79 most 20 mean way 4.677 (first half 4.617 second half 4.737, scatter 0.258)
+np_4_0.3_2_a.txt ways: 2.32 2.30 2.29 2.34 2.30 2.30 3.54 4.47 4.77 5.28 5.00 5.17 |  voxels 128 corners/voxel 5.985 neighbors 13.97 most 18 mean way 4.892 (first half 4.947 second half 4.838, scatter 0.232)
+np_4_0_2_a.txt ways: 2.21 2.23 2.17 2.24 2.21 2.19 2.18 2.21 2.20 2.27 2.26 2.24 |  voxels 128 corners/voxel 6.023 neighbors 14.05 most 50 mean way 2.206 (first half 2.206 second half 2.206, scatter 0.063)
+np_5_0.1_2_a.txt ways: 2.87 2.83 2.79 3.45 5.99 6.61 6.18 6.09 6.58 6.11 6.73 6.85 |  voxels 250 corners/voxel 5.921 neighbors 13.84 most 20 mean way 6.622 (first half 6.556 second half 6.687, scatter 0.389)
+np_5_0.3_2_a.txt ways: 2.88 2.85 2.82 2.82 2.84 2.89 2.90 3.82 5.19 7.89 9.09 8.04 |  voxels 250 corners/voxel 5.952 neighbors 13.90 most 18 mean way 8.815 (first half 8.725 second half 8.905, scatter 0.430)
+np_5_0_2_a.txt ways: 2.73 2.47 2.48 2.47 2.43 2.55 2.42 2.46 2.48 2.43 2.46 2.45 |  voxels 250 corners/voxel 6.034 neighbors 14.07 most 67 mean way 2.448 (first half 2.442 second half 2.453, scatter 0.061)
+np_6_0.1_2_a.txt ways: 3.40 3.30 3.26 3.46 3.99 6.68 8.24 8.77 9.40 11.48 11.01 10.14 |  voxels 432 corners/voxel 5.948 neighbors 13.90 most 21 mean way 10.124 (first half 10.219 second half 10.029, scatter 0.644)
+np_6_0.3_2_a.txt ways: 3.47 3.40 3.39 3.37 3.38 3.39 3.49 3.89 8.47 13.24 13.89 14.49 |  voxels 432 corners/voxel 5.963 neighbors 13.93 most 18 mean way 14.223 (first half 14.511 second half 13.934, scatter 0.787)
+np_6_0_2_a.txt ways: 3.34 2.91 2.60 2.66 2.68 2.63 2.76 2.69 2.68 2.65 2.66 2.64 |  voxels 432 corners/voxel 6.025 neighbors 14.05 most 84 mean way 2.652 (first half 2.641 second half 2.664, scatter 0.071)
+np_8_0.1_2_a.txt ways: 4.63 4.47 4.36 4.29 4.19 4.22 4.61 6.11 8.68 11.39 12.77 11.19 |  voxels 1024 corners/voxel 5.972 neighbors 13.94 most 22 mean way 10.588 (first half 10.657 second half 10.518, scatter 0.522)
+np_8_0.3_2_a.txt ways: 4.68 4.51 4.46 4.45 4.42 4.43 4.40 4.41 4.42 4.46 4.40 4.53 |  voxels 1024 corners/voxel 6.164 neighbors 14.33 most 19 mean way 4.578 (first half 4.511 second half 4.646, scatter 0.124)
+np_8_0_2_a.txt ways: 4.58 4.28 3.43 3.14 3.04 2.97 2.90 2.89 2.86 2.95 2.97 2.92 |  voxels 1024 corners/voxel 6.013 neighbors 14.03 most 119 mean way 2.921 (first half 2.910 second half 2.933, scatter 0.069)
+
+E. Test of the program against print: voxels come and go, corners held near 3,000, reward k for each voxel. Print has the jump near 3.8 (hep-lat/9807026)
+k = 0:  voxels 191 corners/voxel 17.299 neighbors 36.60 most 80 mean way 1.914 (first half 1.938 second half 1.891, scatter 0.054)
+k = 2:  voxels 353 corners/voxel 9.744 neighbors 21.49 most 84 mean way 2.398 (first half 2.392 second half 2.405, scatter 0.062)
+k = 3:  voxels 579 corners/voxel 5.825 neighbors 13.65 most 93 mean way 2.762 (first half 2.780 second half 2.743, scatter 0.077)
+k = 3.5:  voxels 822 corners/voxel 4.192 neighbors 10.38 most 104 mean way 3.151 (first half 3.179 second half 3.124, scatter 0.087)
+k = 3.8:  voxels 1010 corners/voxel 3.494 neighbors 8.99 most 94 mean way 4.307 (first half 4.005 second half 4.610, scatter 0.395)
+k = 4:  voxels 1050 corners/voxel 3.355 neighbors 8.71 most 83 mean way 5.570 (first half 5.808 second half 5.332, scatter 0.437)
+k = 4.5:  voxels 1116 corners/voxel 3.242 neighbors 8.48 most 133 mean way 4.987 (first half 4.469 second half 5.505, scatter 0.592)
+k = 6:  voxels 1183 corners/voxel 3.122 neighbors 8.24 most 90 mean way 5.982 (first half 5.850 second half 6.115, scatter 0.351)
+
+F. BOTH TOGETHER: wish g*(neighbors-14)^2 and price b*(sides-5.1043)^2. Program nets.c (net5 = net4 with one more stop, STOPLOW)
+ F1. From the flat foam: how far apart (average of 40 looks)
+  size_8_0.1_0.3.txt  voxels 1024 corners/voxel 6.143 neighbors 14.29 most 22 mean way 4.286 (first half 4.284 second half 4.287, scatter 0.030)
+  size_10_0.1_0.3.txt  voxels 2000 corners/voxel 6.089 neighbors 14.18 most 21 mean way 5.278 (first half 5.276 second half 5.279, scatter 0.024)
+  size_12_0.1_0.3.txt  voxels 3456 corners/voxel 6.055 neighbors 14.11 most 21 mean way 6.275 (first half 6.283 second half 6.266, scatter 0.026)
+  size_6_0.1_0.3.txt  voxels 432 corners/voxel 6.264 neighbors 14.53 most 22 mean way 3.289 (first half 3.294 second half 3.285, scatter 0.036)
+  size_8_0.1_0.4.txt  voxels 1024 corners/voxel 6.102 neighbors 14.20 most 20 mean way 4.346 (first half 4.352 second half 4.340, scatter 0.024)
+  size_10_0.1_0.4.txt  voxels 2000 corners/voxel 6.059 neighbors 14.12 most 21 mean way 5.374 (first half 5.382 second half 5.366, scatter 0.030)
+  size_12_0.1_0.4.txt  voxels 3456 corners/voxel 6.037 neighbors 14.07 most 22 mean way 6.388 (first half 6.395 second half 6.382, scatter 0.022)
+  size_6_0.1_0.4.txt  voxels 432 corners/voxel 6.171 neighbors 14.34 most 21 mean way 3.314 (first half 3.315 second half 3.312, scatter 0.027)
+  size_8_0.3_0.2.txt  voxels 1024 corners/voxel 6.191 neighbors 14.38 most 19 mean way 4.374 (first half 4.366 second half 4.382, scatter 0.025)
+  size_10_0.3_0.2.txt  voxels 2000 corners/voxel 6.120 neighbors 14.24 most 18 mean way 5.412 (first half 5.416 second half 5.408, scatter 0.022)
+  size_12_0.3_0.2.txt  voxels 3456 corners/voxel 6.077 neighbors 14.15 most 18 mean way 6.454 (first half 6.463 second half 6.446, scatter 0.023)
+  size_6_0.3_0.2.txt  voxels 432 corners/voxel 6.307 neighbors 14.61 most 18 mean way 3.341 (first half 3.345 second half 3.336, scatter 0.024)
+  size_8_0.5_0.1.txt  voxels 1024 corners/voxel 6.220 neighbors 14.44 most 18 mean way 4.409 (first half 4.401 second half 4.417, scatter 0.028)
+  size_10_0.5_0.1.txt  voxels 2000 corners/voxel 6.146 neighbors 14.29 most 18 mean way 5.446 (first half 5.445 second half 5.447, scatter 0.023)
+  size_12_0.5_0.1.txt  voxels 3456 corners/voxel 6.098 neighbors 14.20 most 18 mean way 6.506 (first half 6.506 second half 6.505, scatter 0.021)
+  size_6_0.5_0.1.txt  voxels 432 corners/voxel 6.332 neighbors 14.66 most 18 mean way 3.358 (first half 3.361 second half 3.355, scatter 0.019)
+ F2. From a crumpled ball (400 free rounds first); NOT settled, still growing
+  fromball_10_0.1_0.3.txt  voxels 2000 corners/voxel 6.040 neighbors 14.08 most 34 mean way 5.355 (first half 5.262 second half 5.449, scatter 0.215)
+  fromball_10_0.1_0.4.txt  voxels 2000 corners/voxel 6.045 neighbors 14.09 most 43 mean way 4.817 (first half 4.854 second half 4.780, scatter 0.171)
+  fromball_10_0.5_0.1.txt  voxels 2000 corners/voxel 6.154 neighbors 14.31 most 53 mean way 4.972 (first half 4.974 second half 4.970, scatter 0.184)
+  fromball_8_0.1_0.3.txt  voxels 1024 corners/voxel 6.078 neighbors 14.16 most 27 mean way 5.214 (first half 5.173 second half 5.256, scatter 0.206)
+  fromball_8_0.1_0.4.txt  voxels 1024 corners/voxel 6.086 neighbors 14.17 most 38 mean way 4.389 (first half 4.356 second half 4.423, scatter 0.174)
+  fromball_8_0.5_0.1.txt  voxels 1024 corners/voxel 6.232 neighbors 14.46 most 41 mean way 4.669 (first half 4.667 second half 4.671, scatter 0.220)
+ F3. How long the laid-out state lasts, 128 voxels, up to 200,000 rounds (g b seed)
+  0.1 0.1 1 LEFT after 9100 rounds, way 3.32
+  0.1 0.1 2 LEFT after 12000 rounds, way 3.24
+  0.1 0.1 3 LEFT after 26200 rounds, way 3.21
+  0.1 0.1 4 LEFT after 22500 rounds, way 3.44
+  0.1 0.2 1 LEFT after 95200 rounds, way 3.26
+  0.1 0.2 2 LEFT after 149800 rounds, way 3.27
+  0.1 0.2 3 LEFT after 68100 rounds, way 3.20
+  0.1 0.2 4 LEFT after 55700 rounds, way 3.26
+  0.1 0.3 1 STILL THERE after 200000 rounds, way 2.27
+  0.1 0.3 2 STILL THERE after 200000 rounds, way 2.23
+  0.1 0.3 3 STILL THERE after 200000 rounds, way 2.28
+  0.1 0.3 4 STILL THERE after 200000 rounds, way 2.20
+  0.2 0.1 1 LEFT after 62100 rounds, way 3.44
+  0.2 0.1 2 LEFT after 32700 rounds, way 3.47
+  0.2 0.1 3 LEFT after 16900 rounds, way 3.23
+  0.2 0.1 4 LEFT after 36400 rounds, way 3.40
+  0.2 0.2 1 LEFT after 123000 rounds, way 3.38
+  0.2 0.2 2 STILL THERE after 200000 rounds, way 2.26
+  0.2 0.2 3 STILL THERE after 200000 rounds, way 2.26
+  0.2 0.2 4 STILL THERE after 200000 rounds, way 2.42
+  0.3 0.05 1 LEFT after 76600 rounds, way 3.23
+  0.3 0.05 2 LEFT after 30200 rounds, way 3.21
+  0.3 0.05 3 LEFT after 26600 rounds, way 3.33
+  0.3 0.05 4 LEFT after 61300 rounds, way 3.29
+  0.3 0.1 1 LEFT after 113000 rounds, way 3.24
+  0.3 0.1 2 LEFT after 154800 rounds, way 3.25
+  0.3 0.1 3 LEFT after 75500 rounds, way 3.21
+  0.3 0.1 4 LEFT after 18000 rounds, way 3.20
+  0.3 0.2 1 LEFT after 38500 rounds, way 3.28
+  0.3 0.2 2 STILL THERE after 200000 rounds, way 2.29
+  0.3 0.2 3 LEFT after 102600 rounds, way 3.24
+  0.3 0.2 4 STILL THERE after 200000 rounds, way 2.28
+  0.5 0.1 1 STILL THERE after 200000 rounds, way 2.33
+  0.5 0.1 2 STILL THERE after 200000 rounds, way 2.33
+  0.5 0.1 3 LEFT after 99100 rounds, way 3.32
+  0.5 0.1 4 STILL THERE after 200000 rounds, way 2.39
+ F4. The same up to 600,000 rounds (128 voxels) and 300,000 (432 voxels)
+  0.1 0.3 1 STILL THERE after 600000 rounds, way 2.32
+  0.1 0.3 2 STILL THERE after 600000 rounds, way 2.32
+  0.1 0.4 1 STILL THERE after 600000 rounds, way 2.30
+  0.1 0.4 2 STILL THERE after 600000 rounds, way 2.23
+  0.3 0.3 1 STILL THERE after 600000 rounds, way 2.29
+  0.3 0.3 2 STILL THERE after 600000 rounds, way 2.33
+  0.3 0.4 1 STILL THERE after 600000 rounds, way 2.38
+  0.3 0.4 2 STILL THERE after 600000 rounds, way 2.30
+  432 0.3 0.2 1 LEFT after 127800 rounds, way 5.09
+  432 0.1 0.3 1 LEFT after 295600 rounds, way 4.72
+  432 0.1 0.4 1 STILL THERE after 300000 rounds, way 3.27
+  432 0.3 0.4 1 STILL THERE after 300000 rounds, way 3.38
+ F5. From threads (12,000 rounds at g = 0.1), 128 voxels: back under a mean way of 2.45 within 600,000 rounds? (g b seed)
+  0 0.4 1 BACK after 10800 rounds, way 2.43
+  0 0.4 2 BACK after 1800 rounds, way 2.44
+  0.1 0.3 1 STILL IN THREADS after 600000 rounds, way 2.85
+  0.1 0.3 2 STILL IN THREADS after 600000 rounds, way 2.69
+  0.1 0.4 1 STILL IN THREADS after 600000 rounds, way 2.87
+  0.1 0.4 2 BACK after 369400 rounds, way 2.41
+  0.1 0.5 1 STILL IN THREADS after 600000 rounds, way 2.75
+  0.1 0.5 2 STILL IN THREADS after 600000 rounds, way 2.84
+  0.3 0.3 1 STILL IN THREADS after 600000 rounds, way 3.22
+  0.3 0.3 2 STILL IN THREADS after 600000 rounds, way 2.80
+  0.3 0.4 1 STILL IN THREADS after 600000 rounds, way 2.89
+  0.3 0.4 2 STILL IN THREADS after 600000 rounds, way 2.65
+ F6. The same with 432 voxels: back under 3.45 within 1,000,000 rounds?
+  432 0 0.4 1 BACK after 46200 rounds, way 3.43
+  432 0.3 0.4 1 STILL IN THREADS after 1000000 rounds, way 6.46
+  432 0.1 0.4 1 STILL IN THREADS after 1000000 rounds, way 5.32
+  432 0.1 0.3 1 STILL IN THREADS after 1000000 rounds, way 7.33
+ F7. Threads, step by step, 16,000 to 60,000 rounds
+  back_4_0.1_0.3_7.txt ways: 3.51 3.39 3.21 3.02 3.09 2.82 | average 2.786 
+  back_4_0.1_0.4_7.txt ways: 3.51 3.37 3.16 3.32 3.09 3.00 | average 3.196 
+  back_4_0.1_0.5_7.txt ways: 3.45 3.24 3.29 2.97 3.01 2.78 | average 2.783 
+  back_4_0.3_0.1_7.txt ways: 3.58 3.57 3.76 3.42 3.18 3.36 | average 3.510 
+  back_4_0.3_0.2_7.txt ways: 3.64 3.69 3.50 3.60 3.58 3.60 | average 3.474 
+  back_4_0.3_0.4_7.txt ways: 3.44 3.25 3.22 3.24 3.10 3.32 | average 3.222 
+  back_6_0.1_0.2_7.txt ways: 7.00 7.08 6.42 6.44 6.34 6.80 | average 6.879 
+  back_6_0.1_0.3_7.txt ways: 6.61 5.95 5.72 6.07 6.52 6.16 | average 6.129 
+  back_6_0.1_0.4_7.txt ways: 6.33 6.25 6.83 5.77 5.57 5.36 | average 5.316 
+  back_6_0.1_0.5_7.txt ways: 6.52 6.63 6.22 6.23 6.15 6.06 | average 6.125 
+  back_6_0.1_0.6_7.txt ways: 6.47 6.17 6.15 6.19 6.26 5.72 | average 5.710 
+  back_6_0.3_0.1_7.txt ways: 7.40 7.46 7.25 7.57 7.34 7.28 | average 7.307 
+  back_6_0.3_0.2_7.txt ways: 6.83 6.38 7.83 8.47 7.95 7.63 | average 7.541 
+  back_6_0.3_0.3_7.txt ways: 6.90 6.99 6.44 6.46 6.41 6.17 | average 6.170 
+  back_6_0.3_0.4_7.txt ways: 7.01 6.42 7.01 6.32 6.59 5.79 | average 5.981 
+  back_6_0.3_0.5_7.txt ways: 6.58 6.82 6.59 6.19 6.05 5.94 | average 6.054 
+  back_6_0_0.3_7.txt ways: 5.75 5.02 4.41 4.24 4.20 4.34 | average 4.418 

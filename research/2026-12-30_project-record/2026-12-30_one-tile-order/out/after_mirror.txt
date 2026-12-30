@@ -1,0 +1,42 @@
+1 + 1 directions, 40 points, draw 1: walls times distances fill the box but for 1e-16. 6 links cross the mirror between repeats, each to its own mirror image: True
+   plain wave, wall law                                   4 waves, farthest from a real z above nought: 1.4e-13
+   long waves (31 boxes long), pace in three directions: plain wave 0.99998 0.99998 0.99998
+   plain wave, alike links to all within 1.6 spacings     2 waves, farthest from a real z above nought: 2.0e+00
+1 + 1 directions, 40 points, draw 2: walls times distances fill the box but for 2e-16. 5 links cross the mirror between repeats, each to its own mirror image: True
+   plain wave, wall law                                   5 waves, farthest from a real z above nought: 2.7e-12
+   long waves (31 boxes long), pace in three directions: plain wave 0.99998 0.99998 0.99998
+   plain wave, alike links to all within 1.6 spacings     3 waves, farthest from a real z above nought: 5.9e-08
+1 + 1 directions, 40 points, draw 3: walls times distances fill the box but for 4e-16. 4 links cross the mirror between repeats, each to its own mirror image: True
+   plain wave, wall law                                   4 waves, farthest from a real z above nought: 1.8e-12
+   long waves (31 boxes long), pace in three directions: plain wave 0.99997 0.99997 0.99997
+   plain wave, alike links to all within 1.6 spacings     4 waves, farthest from a real z above nought: 1.5e-11
+2 + 1 directions, 28 points, draw 1: walls times distances fill the box but for 7e-16. 8 links cross the mirror between repeats, each to its own mirror image: True
+   plain wave, wall law                                   8 waves, farthest from a real z above nought: 1.1e-13
+   light, wall law                                       11 waves, farthest from a real z above nought: 2.4e-09
+   long waves (31 boxes long), pace in three directions: plain wave 0.99983 0.99979 0.99983; light 0.99984 0.99977 0.99984
+   plain wave, alike links to all within 1.6 spacings     6 waves, farthest from a real z above nought: 2.0e+00
+2 + 1 directions, 28 points, draw 2: walls times distances fill the box but for 6e-16. 8 links cross the mirror between repeats, each to its own mirror image: True
+   plain wave, wall law                                   7 waves, farthest from a real z above nought: 1.1e-12
+   light, wall law                                       10 waves, farthest from a real z above nought: 1.6e-09
+   long waves (31 boxes long), pace in three directions: plain wave 0.99987 0.99986 0.99988; light 0.99992 0.99990 0.99991
+   plain wave, alike links to all within 1.6 spacings     8 waves, farthest from a real z above nought: 2.0e+00
+2 + 1 directions, 28 points, draw 3: walls times distances fill the box but for 3e-16. 10 links cross the mirror between repeats, each to its own mirror image: True
+   plain wave, wall law                                   9 waves, farthest from a real z above nought: 4.5e-12
+   light, wall law                                       12 waves, farthest from a real z above nought: 4.9e-08
+   long waves (31 boxes long), pace in three directions: plain wave 0.99973 0.99970 0.99971; light 0.99973 0.99974 0.99971
+   plain wave, alike links to all within 1.6 spacings     6 waves, farthest from a real z above nought: 2.0e+00
+3 + 1 directions, 16 points, draw 1: walls times distances fill the box but for 6e-16. 8 links cross the mirror between repeats, each to its own mirror image: True
+   plain wave, wall law                                   8 waves, farthest from a real z above nought: 3.0e-11
+   light, wall law                                       30 waves, farthest from a real z above nought: 5.8e-09
+   long waves (31 boxes long), pace in three directions: plain wave 0.99979 0.99961 0.99970; light 0.99978/0.99985 0.99963/0.99970 0.99969/0.99982
+   plain wave, alike links to all within 1.6 spacings     9 waves, farthest from a real z above nought: 2.0e+00
+3 + 1 directions, 16 points, draw 2: walls times distances fill the box but for 1e-15. 6 links cross the mirror between repeats, each to its own mirror image: True
+   plain wave, wall law                                   6 waves, farthest from a real z above nought: 1.7e-11
+   light, wall law                                       23 waves, farthest from a real z above nought: 1.7e-09
+   long waves (31 boxes long), pace in three directions: plain wave 0.99962 0.99991 0.99962; light 0.99956/0.99962 0.99983/0.99991 0.99963/0.99966
+   plain wave, alike links to all within 1.6 spacings     8 waves, farthest from a real z above nought: 2.0e+00
+3 + 1 directions, 16 points, draw 3: walls times distances fill the box but for 6e-16. 6 links cross the mirror between repeats, each to its own mirror image: True
+   plain wave, wall law                                   6 waves, farthest from a real z above nought: 1.5e-13
+   light, wall law                                       29 waves, farthest from a real z above nought: 2.8e-09
+   long waves (31 boxes long), pace in three directions: plain wave 0.99958 0.99952 0.99961; light 0.99966/0.99972 0.99962/0.99968 0.99969/0.99975
+   plain wave, alike links to all within 1.6 spacings     8 waves, farthest from a real z above nought: 2.0e+00

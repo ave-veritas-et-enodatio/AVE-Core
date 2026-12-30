@@ -1,0 +1,1 @@
+Added 26 December 2026 to `motor-biquaternion-2026-12-25/mine/zigzag.md`, step 5: "climbs without bound" is not enough for a cut-off. The impedance has to climb at a steady rate, exp(2ax), for good; then the cut-off is a c. (1+x)^2 climbs without bound and has none. Found by a second reader (`challenge-window/CHALLENGE.md`).

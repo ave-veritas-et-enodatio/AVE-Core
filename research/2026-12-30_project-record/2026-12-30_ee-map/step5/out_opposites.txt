@@ -1,0 +1,39 @@
+a. CESIUM AGAINST RUBIDIUM: does any one extra part on the electron bring both in line?
+   the two readings differ by 5.5 uncertainties, 1.17e-09 of 1/137. An extra part in the electron's magnet, in its weight or in the first tone moves both by the same amount.
+   best such part: 1/137 = 137.035999183, still chi2 30 for 1 (odds 4e-08). To part them it would have to act on one atom and not on the other,
+   by 2.3e-09 of the atom's weight, where the weights are read to some 1e-10. So no part of this board does it.
+
+b. POSITRONIUM 2S TO 2P0: which part moves that line and not its sister 2S to 2P2?
+   the line is 2.77 MHz too high (1.15e-14 MeV). Only a thing without spin that a pair of the P0 kind can turn into (0++) moves P0 alone.
+   size of the pair's wave there |R'(0)|^2 = 9.39e-16 MeV^5; needed: pull^2 / (weight^2 - (2 me)^2) = 2.22 per MeV^2
+   weight    1.1 MeV: pull^2 = 0.37, the electron's magnet would move by 1.2e-03, read and summed to 1e-12: 1e+09 times too much
+   weight    2.0 MeV: pull^2 = 6.6, the electron's magnet would move by 1.1e-02, read and summed to 1e-12: 1e+10 times too much
+   weight   10.0 MeV: pull^2 = 2.2e+02, the electron's magnet would move by 3.5e-02, read and summed to 1e-12: 4e+10 times too much
+   weight  100.0 MeV: pull^2 = 2.2e+04, the electron's magnet would move by 6.9e-02, read and summed to 1e-12: 7e+10 times too much
+   it gets by only if its weight is within 6e-11 MeV of the pair's own 1.022 MeV, that is 15.4 GHz. Nothing asks for that. The sister line passes twice: +1.3 and -0.2 uncertainties.
+   the group that read it wrote in 2023 (PRA 107, 042810) that microwaves thrown back by the chamber's walls can explain it. Nobody has read the line anew.
+
+c. A FOURTH NEUTRAL LINE for LSND, MiniBooNE and gallium together
+   gallium (0.78 of the rate) asks for a share x = 0.126 of the electron's neutral in it, LSND (0.264 %) then for y = 0.0105 of the muon's
+   reactors would lose the same 22 % at any distance beyond some meters; the older, higher sum for reactors is 5 to 6 % above the reading, the newest reanalyses find 2.2 uncertainties or less
+   the early universe counts 2.990 +- 0.070 kinds: a fourth, warmed like the others, would make it 4.04, 15 uncertainties off
+   MicroBooNE, in the same beam as MiniBooNE plus a second one: leaves out all of LSND's 99 % region and most of MiniBooNE's at 95 % (arXiv 2512.07159). So one more line doesn't meet the three.
+
+d. IF CDF'S W IS RIGHT and the others are wrong
+   CDF in place of the mean   one extra uneven pull of 1.32 +- 0.17 in 1,000: chi2 69.6 -> 9.8 for 13 rows; W 80.4306, angle 0.23110
+   the mean without CDF       one extra uneven pull of 0.18 +- 0.15 in 1,000: chi2 12.9 -> 11.4 for 13 rows; W 80.3663, angle 0.23148
+   so one extra part would do for CDF, and the lepton rows' angle (0.23113 against 0.23154) leans the same way by 2 uncertainties. But ATLAS, CMS, LHCb and LEP read the W without it, and with the mean the extra part is small.
+
+e. THE BOARD ABOVE THE PION, cut so that it closes
+   tau     15 rows, 13 of them need nothing from outside (single doors, ratios of doors, spreads, noughts), 12 of those pass closed
+   filter  38 rows, 10 of them need nothing from outside (single doors, ratios of doors, spreads, noughts), 10 of those pass closed
+   Higgs    6 rows,  0 of them need nothing from outside (single doors, ratios of doors, spreads, noughts),  0 of those pass closed
+   whole table: 78 of 120 rows need nothing from outside; 71 pass
+
+f. THE MUON'S MAGNET with other readings of the outside
+   lattice sum of 2025 (2505.21476)           116592033.5 +- 62: reading is +0.6 uncertainties off
+   older pairs-to-hadrons readings, 2020 sum  116591810.0 +- 43: reading is +5.8 uncertainties off
+   turned round: the muon's magnet asks for a color load of 7170 +- 18, where the outside says 7,132 +- 61 (computed) or 6,931 +- 40 (older readings)
+
+g. THE TAU'S LIGHT DOOR: BaBar worked up anew with the next order in the sum (1705.03782): 1.704 +- 0.050 against 1.645, +1.1 uncertainties
+h. THE TWO POSITRONIUM SPLITS differ by 2.6 uncertainties; W without and with CDF by 5.8; the newer split group measured what the older ones had left out: 10 +- 2 parts in a million = 2.0 of the 3.0 MHz

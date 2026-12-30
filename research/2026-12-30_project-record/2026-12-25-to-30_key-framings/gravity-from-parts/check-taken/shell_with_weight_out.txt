@@ -1,0 +1,50 @@
+check against the exact case c = 0: known limits 1.438 (m = M, no growth)
+    loses the far away: M = 1.000, K M = 3e-06, furthest in 1.439 M
+c_theta = -1
+   start: age 10000, radius 10, speed 0 -> loses the far away: M = 0.950, K M = 0.00028, furthest in 1.490 M
+   start: age 100, radius 10, speed 0 -> loses the far away: M = 0.955, K M = 0.016, furthest in 1.523 M
+   start: age 20, radius 5, speed 0 -> loses the far away: M = 0.931, K M = 0.039, furthest in 1.525 M
+   start: age 5, radius 3, speed 0 -> flies apart
+   start: age 2, radius 2, speed 0 -> flies apart
+   start: age 1, radius 1, speed 0.3 -> flies apart
+   start: age 0.3, radius 0.5, speed 0.5 -> the slice at the first test runs into r = 0 (R = 0.31 M)
+c_theta = -0.3
+   start: age 10000, radius 10, speed 0 -> loses the far away: M = 0.950, K M = 0.00028, furthest in 1.490 M
+   start: age 100, radius 10, speed 0 -> loses the far away: M = 0.955, K M = 0.016, furthest in 1.522 M
+   start: age 20, radius 5, speed 0 -> loses the far away: M = 0.931, K M = 0.039, furthest in 1.512 M
+   start: age 5, radius 3, speed 0 -> flies apart
+   start: age 2, radius 2, speed 0 -> flies apart
+   start: age 1, radius 1, speed 0.3 -> flies apart
+   start: age 0.3, radius 0.5, speed 0.5 -> flies apart
+c_theta = 0.012
+   start: age 10000, radius 10, speed 0 -> loses the far away: M = 0.950, K M = 0.00028, furthest in 1.490 M
+   start: age 100, radius 10, speed 0 -> loses the far away: M = 0.955, K M = 0.016, furthest in 1.522 M
+   start: age 20, radius 5, speed 0 -> loses the far away: M = 0.931, K M = 0.039, furthest in 1.506 M
+   start: age 5, radius 3, speed 0 -> loses the far away: M = 0.999, K M = 3.5e-05, furthest in 1.488 M
+   start: age 2, radius 2, speed 0 -> flies apart
+   start: age 1, radius 1, speed 0.3 -> flies apart
+   start: age 0.3, radius 0.5, speed 0.5 -> flies apart
+c_theta = 0.3
+   start: age 10000, radius 10, speed 0 -> loses the far away: M = 0.950, K M = 0.00028, furthest in 1.490 M
+   start: age 100, radius 10, speed 0 -> loses the far away: M = 0.955, K M = 0.016, furthest in 1.522 M
+   start: age 20, radius 5, speed 0 -> loses the far away: M = 0.931, K M = 0.039, furthest in 1.501 M
+   start: age 5, radius 3, speed 0 -> loses the far away: M = 0.998, K M = 0.0003, furthest in 1.474 M
+   start: age 2, radius 2, speed 0 -> flies apart
+   start: age 1, radius 1, speed 0.3 -> flies apart
+   start: age 0.3, radius 0.5, speed 0.5 -> flies apart
+c_theta = 1
+   start: age 10000, radius 10, speed 0 -> loses the far away: M = 0.950, K M = 0.00028, furthest in 1.490 M
+   start: age 100, radius 10, speed 0 -> loses the far away: M = 0.955, K M = 0.016, furthest in 1.521 M
+   start: age 20, radius 5, speed 0 -> loses the far away: M = 0.930, K M = 0.039, furthest in 1.488 M
+   start: age 5, radius 3, speed 0 -> loses the far away: M = 0.994, K M = 0.0014, furthest in 1.497 M
+   start: age 2, radius 2, speed 0 -> flies apart
+   start: age 1, radius 1, speed 0.3 -> flies apart
+   start: age 0.3, radius 0.5, speed 0.5 -> flies apart
+c_theta = 5
+   start: age 10000, radius 10, speed 0 -> loses the far away: M = 0.950, K M = 0.00028, furthest in 1.490 M
+   start: age 100, radius 10, speed 0 -> loses the far away: M = 0.955, K M = 0.016, furthest in 1.517 M
+   start: age 20, radius 5, speed 0 -> loses the far away: M = 0.928, K M = 0.04, furthest in 1.493 M
+   start: age 5, radius 3, speed 0 -> loses the far away: M = 0.974, K M = 0.01, furthest in 1.452 M
+   start: age 2, radius 2, speed 0 -> flies apart
+   start: age 1, radius 1, speed 0.3 -> flies apart
+   start: age 0.3, radius 0.5, speed 0.5 -> flies apart

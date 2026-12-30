@@ -1,0 +1,3 @@
+# The questions this check answers
+From the thread "Examine neat rows with leaning links", 2026-12-29: is `leaning-rows/result.md` right, and is `leaning-rows/momentum/result.md`? Least sure, in its words: the proof that rows have no local momentum (all directions, swinging parts); the hole that moves; the momentum half of the 2014 proof; whether there's a solid whose stiffness doesn't show; "rows that slip have melted". At 18:33 UTC also: does the way out of bill 3 hold, a beat that reads only the stretched turn and goes flat? The hole that moves was asked for by the thread that keeps the hardware map, too.
+The blind sheets are in `readers/blind-1` and `readers/blind-2`.

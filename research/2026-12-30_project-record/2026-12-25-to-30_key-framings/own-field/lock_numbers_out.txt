@@ -1,0 +1,14 @@
+a beat 903 J, the electron's weight 8.187e-14 J = 9.064e-17 beats
+held count 0.011588 beats = 10.47 J = 1.28e+14 electron weights (thread 10.47 J); with light's strength 1/114: 12.6 J
+no exclusion: 0.2503 beats = 226 J = 2.8e+15 electron weights (thread 0.2503, 226 J)
+cubes: mean square of a voxel's count 1.000000; field of the flicker 7.02 J a voxel (thread 7.02)
+cubes: definite with our tie: strength 0.5: 0.730, strength 1: 0.884 (thread 0.730 and 0.884)
+foam, 12 boxes of 64: halves apart: an electron at rest keeps at most 3e-15 of the own voxel's bill; one half alone 0.029 (thread 0.030); mean square of the count 0.9992, least 0.982 (thread 0.9991, 0.988)
+foam: definite with our tie 0.79 and 0.90 (thread 0.79 and 0.90)
+row: whole matrices against the closed form, 60 random waves, 1 to 9 stages: differ by at most 6e-15 of themselves
+push of the own field on the weight, by stages: 1: 31 J (thread 31) = 3.8e+14 weights; 2: 2.18 J (thread 2.2) = 2.7e+13 weights; 4: 0.151 J (thread 0.15) = 1.8e+12 weights; 8: 0.00171 J (thread 0.0017) = 2.1e+10 weights; 12: 3.6e-05 J (thread 3.6e-05) = 4.4e+08 weights; 28: 7.16e-11 J (thread 7.2e-11) = 8.7e+02 weights; 36: 1.61e-13 J = 2 weights; 37: 7.59e-14 J (thread 7.6e-14) = 0.93 weights; 44: 4.08e-16 J (thread 4.1e-16) = 0.005 weights
+3 alpha/2 pi = 0.3484 % for each factor of 2.718, 0.80 % for each factor of ten; 36.94 factors from one voxel to 3.86e-13 m: 12.9 %; with the thread's net end 1.44: 13.4 % = 1.09e-14 J; steady field two thirds
+lift uneven by 2.0e-06 beats a voxel: 2.3 PeV flies 0.33 mm at the widest voxel, 715 m at the Planck length; 98 GeV 182 km
+lift uneven by 6.9e-06 beats a voxel: 2.3 PeV flies 0.028 mm at the widest voxel, 60.1 m at the Planck length; 98 GeV 15.3 km
+allowed for one radius of 7e14 m: 1.4e-15 beats; our tie: its 31 J have to be set off to 1 part in 3.8e+14 to leave one electron weight
+4 s

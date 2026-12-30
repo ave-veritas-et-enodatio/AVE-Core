@@ -1,0 +1,25 @@
+(a) NOISE ON A CAPACITOR. Color's own sideways waves shake the capacitor between two charges: 1/C becomes (1+x)^-2/C with x of mean nought.
+   noise from     10 to    100 times the wave number read: the voltage rises by 0.11660 x g^2 x colors, which is 3.9983 in the units of color's law (it has 4 there)
+   noise from    100 to   1000 times the wave number read: the voltage rises by 0.11665 x g^2 x colors, which is 4.0000 in the units of color's law (it has 4 there)
+   noise from   1000 to  10000 times the wave number read: the voltage rises by 0.11665 x g^2 x colors, which is 4.0000 in the units of color's law (it has 4 there)
+   in plain numbers: shake a capacitor by +- 10 % (up as often as down) and the mean voltage goes UP by 0.0314 = 3 x 0.1^2: the slack side gives more than the stiff side takes
+(b) LITTLE MAGNETS. Energy of the noise in a steady field, by the usual sum over orbits: each sway with a magnet of m units gives 4 m^2 - 1/3 (lining up minus eddy currents):
+   a sway with no magnet        summed -0.3333, by the formula 4 m^2 - 1/3 = -0.3333: it shades
+   an electron, half a unit     summed 0.6667, by the formula 4 m^2 - 1/3 = 0.6667: sign turned by exclusion: it shades
+   a wave of color, one unit    summed 3.6657, by the formula 4 m^2 - 1/3 = 3.6667: it strengthens
+(c) A CAPACITOR WITH A THRESHOLD: it carries nothing until the field gets to E0. Energy stored: E0 x D + D^2/2. Two charges +Q, -Q apart by R, on a grid round their axis (E0 = 1, Q = 4 pi, so a lone charge reaches E0 at length 1)
+   R =    5: energy   98.667; flux through the middle 1.0000 of Q; half of it within 1.68, nine tenths within 2.76   [14677 steps, 16 s]
+   R =    7: energy  129.299; flux through the middle 1.0000 of Q; half of it within 2.00, nine tenths within 3.23   [8169 steps, 26 s]
+   R =    9: energy  158.530; flux through the middle 1.0000 of Q; half of it within 2.28, nine tenths within 3.64   [10792 steps, 41 s]
+   R =   11: energy  186.935; flux through the middle 1.0000 of Q; half of it within 2.53, nine tenths within 4.01   [10564 steps, 57 s]
+   pull = energy per length: 1.219, 1.163, 1.130 of charge x threshold. It settles at 1: the pull doesn't fall off
+   a plain capacitor at the same distances: 0.029, 0.016, 0.010: it dies as 1/R^2
+   why: field lines can't cost less than E0 each per meter, and the shortest road is straight. That's exact at every distance: energy >= Q x E0 x R
+   a softer capacitor, energy as D^1.10 (volts as D^0.10): energy grows as R^0.8, the pull as R^-0.2
+   a softer capacitor, energy as D^1.25 (volts as D^0.25): energy grows as R^0.5, the pull as R^-0.5
+   a softer capacitor, energy as D^1.40 (volts as D^0.40): energy grows as R^0.2, the pull as R^-0.8
+   a softer capacitor, energy as D^1.50 (volts as D^0.50): energy grows as R^0.0, the pull as R^-1.0
+   a softer capacitor, energy as D^1.75 (volts as D^0.75): energy grows as R^-0.5, the pull as R^-1.5
+   a softer capacitor, energy as D^2.00 (volts as D^1.00): energy grows as R^-1.0, the pull as R^-2.0
+   color's numbers: pull 0.18 GeV^2, strength 0.5, charge^2 = 4 pi x 0.5 x 4/3: a two-state medium (dark or lit) needs 0.21 GeV for its fourth root and gives a string 0.76 fm in radius
+57 s

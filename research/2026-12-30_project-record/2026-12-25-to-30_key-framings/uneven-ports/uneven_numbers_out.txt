@@ -1,0 +1,38 @@
+one beat 903.3 J; a step is half a beat on the cubic net 452 J, three quarters on four ports 677 J
+
+1. Joules from steps
+   wall, four ports                    0.05560 steps =    37.67 J
+   slanting walls, cubic               0.04900 steps =    22.13 J
+   slanting walls, cubic               0.10100 steps =    45.62 J
+   walls, threads through the voxel    0.00025 steps =     0.17 J
+   walls, threads through the voxel    0.03000 steps =    20.32 J
+   left wave tied to its twin          0.57000 steps =   386.16 J
+   left wave tied to its twin         12.70000 steps =  8603.87 J
+
+2. What the sky bears: (0.93 MeV)^3
+   3.31e+12 J on a square meter, 4.1e-45 J a contact if one contact takes a voxel's width squared
+   0.17 J a contact is 4.2e+43 times that
+   38 J a contact is 9.4e+45 times that
+   45 J a contact is 1.1e+46 times that
+
+3. Copying: fewer than one miss in 1e28 at today's temperature
+   a miss has to cost 15.1 thousandths of an electron volt at 2.725 K
+
+4. Trim of the tie, against a neutrino under 0.45 eV
+   390 J down to 0.45 eV is 1 part in 5.4e+21
+   8600 J down to 0.45 eV is 1 part in 1.2e+23
+
+5. A lean of 2e-16 to 2e-12 of a beat
+   2e-16 beat = 1.13 MeV
+   2e-12 beat = 1.13e+04 MeV
+
+6. Patches, if hands froze by themselves when the vacuum cooled through the cost of a miss
+   a miss costs 1 beat: age 7.4e-33 s, a patch of twice c times the age is 319 m across today
+   a miss costs 0.01 beat: age 7.4e-29 s, a patch of twice c times the age is 31941 m across today
+
+7. The two speeds told against the told rule for where the slow one stops, g^2 sin(2 chi) = E0 u/4
+   by the rule the slow one is 0.36 of the way to a stop; (1.54-0.72)/(1.54+0.72) = 0.363
+
+8. Signs of a voxel's hand, the product of the six differences
+   turns over in a mirror: 10000; stays if all four biases turn over: 10000
+   hand times the net bias turns over in the trade: 10000; stays under both: 10000  (of 10000)

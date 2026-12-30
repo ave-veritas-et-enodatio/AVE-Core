@@ -1,0 +1,14 @@
+x from JUNO: 0.17160 +- 0.00127 (0.74 %); the rule: 0.171573, so 0.020 uncertainties off
+as (1+x)/(1-x): 1.4143 +- 0.0037, root of 2 is 1.4142; as 4-term ratio (D21+D31)/(sum of roots)^2: 0.74997, rule 0.75
+in the lab's words: 17.16 % of the volts and 2.94 % of the watts come back, load over line 1.4143, tan of 22.502 degrees squared
+
+family: 35 values, 7 forms, 59 different x between 0.01 and 1 (of them 19 between 0.1 and 0.3)
+LUCK, line as in step 3 (at least one uncertainty): 17.3 % of the throws have some rule of the family within 1.00 uncertainty
+the same for as close as the real one, 0.020 uncertainties: 0.36 %; but a true rule would lie that close only 1.6 % of the time, so that closeness says nothing for it
+only throws near the real x (0.12 to 0.25): 19.7 %
+rules of the family within two uncertainties of the real x: [('(1+x)/(1-x)', 1.4142, np.float64(0.171573), np.float64(-0.02))]
+one rule fixed beforehand, a window of one uncertainty each side: 0.32 % of the throws
+
+WHEN COULD IT SINK? JUNO after six years (2204.13249): x to 0.18 % instead of 0.74 %
+if the rule is false and the truth lies as today's reading says, six years of JUNO sink it (3 uncertainties) in 47 of 100 cases; and luck of the family then falls to 5 %
+what it would give today: first split from the second 7.386 +- 0.077, second from the first 251.0 +- 2.6 (1e-5 eV2)

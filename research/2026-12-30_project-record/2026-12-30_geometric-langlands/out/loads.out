@@ -1,0 +1,16 @@
+m=0.5 dir=[1. 0. 0.]  re-zero 4e-15  conv 2e-06  ring-side add/bare 0.00142 its split/(kd) +0.3465   contact-side add 0.19038 its split/(kd) +0.3370
+m=0.5 dir=[0.58 0.58 0.58]  re-zero 3e-15  conv 1e-06  ring-side add/bare 0.00142 its split/(kd) +0.3471   contact-side add 0.19051 its split/(kd) +0.3386
+m=0.5 dir=[0.71 0.71 0.  ]  re-zero 5e-15  conv 9e-07  ring-side add/bare 0.00142 its split/(kd) +0.3474   contact-side add 0.19048 its split/(kd) +0.3384
+m=0.5 dir=[0.3  0.5  0.81]  re-zero 4e-15  conv 1e-06  ring-side add/bare 0.00142 its split/(kd) +0.3471   contact-side add 0.19047 its split/(kd) +0.3383
+m=1.0 dir=[1. 0. 0.]  re-zero 2e-15  conv 3e-10  ring-side add/bare 0.00044 its split/(kd) +0.1603   contact-side add 0.06355 its split/(kd) +0.0432
+m=1.0 dir=[0.58 0.58 0.58]  re-zero 3e-15  conv 1e-09  ring-side add/bare 0.00044 its split/(kd) +0.1605   contact-side add 0.06355 its split/(kd) +0.0434
+m=1.0 dir=[0.71 0.71 0.  ]  re-zero 3e-15  conv 3e-10  ring-side add/bare 0.00044 its split/(kd) +0.1606   contact-side add 0.06355 its split/(kd) +0.0434
+m=1.0 dir=[0.3  0.5  0.81]  re-zero 4e-15  conv 5e-11  ring-side add/bare 0.00044 its split/(kd) +0.1605   contact-side add 0.06355 its split/(kd) +0.0434
+m=2.0 dir=[1. 0. 0.]  re-zero 2e-15  conv 2e-10  ring-side add/bare 0.00003 its split/(kd) +0.0351   contact-side add 0.01630 its split/(kd) +0.0018
+m=2.0 dir=[0.58 0.58 0.58]  re-zero 2e-15  conv 8e-10  ring-side add/bare 0.00003 its split/(kd) +0.0351   contact-side add 0.01630 its split/(kd) +0.0018
+m=2.0 dir=[0.71 0.71 0.  ]  re-zero 1e-15  conv 4e-10  ring-side add/bare 0.00003 its split/(kd) +0.0351   contact-side add 0.01630 its split/(kd) +0.0018
+m=2.0 dir=[0.3  0.5  0.81]  re-zero 2e-15  conv 7e-10  ring-side add/bare 0.00003 its split/(kd) +0.0351   contact-side add 0.01630 its split/(kd) +0.0018
+m=4.0 dir=[1. 0. 0.]  re-zero 6e-16  conv 2e-08  ring-side add/bare 0.00000 its split/(kd) +0.0037   contact-side add 0.00309 its split/(kd) +0.0000
+m=4.0 dir=[0.58 0.58 0.58]  re-zero 1e-15  conv 4e-09  ring-side add/bare 0.00000 its split/(kd) +0.0037   contact-side add 0.00309 its split/(kd) +0.0000
+m=4.0 dir=[0.71 0.71 0.  ]  re-zero 5e-16  conv 1e-08  ring-side add/bare 0.00000 its split/(kd) +0.0037   contact-side add 0.00309 its split/(kd) +0.0000
+m=4.0 dir=[0.3  0.5  0.81]  re-zero 1e-15  conv 4e-09  ring-side add/bare 0.00000 its split/(kd) +0.0037   contact-side add 0.00309 its split/(kd) +0.0000

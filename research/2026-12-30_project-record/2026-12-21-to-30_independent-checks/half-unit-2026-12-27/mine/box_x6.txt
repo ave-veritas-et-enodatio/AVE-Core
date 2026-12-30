@@ -1,0 +1,1 @@
+price 6.0 at most 4 ends more; dims {0: 434688, 1: 921600, 2: 1247232}

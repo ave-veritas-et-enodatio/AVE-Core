@@ -1,0 +1,20 @@
+stack with m5 = 0.5: smallest B = +0.111 positive
+stack with m5 = 0.9: smallest B = +0.024 positive
+stack with m5 = 1.0: smallest B = +0.000 not shown this way
+stack with m5 = 1.5: smallest B = -0.143 not shown this way
+wave (radians per row)   light E/p    electron on the wall E/p   there?
+    0.3 (1, 0, 0)   0.992582974   0.971265161   True
+    0.3 (1, 1, 1)   0.995051744   0.980793888   True
+    0.1 (1, 0, 0)   0.999167706   0.996683209   True
+    0.1 (1, 1, 1)   0.999445092   0.997788081   True
+   0.03 (1, 0, 0)   0.999925008   0.999700135   True
+   0.03 (1, 1, 1)   0.999950005   0.999800084   True
+   0.01 (1, 0, 0)   0.999991667   0.999966668   True
+   0.01 (1, 1, 1)   0.999994445   0.999977779   True
+  0.003 (1, 0, 0)   0.999999250   0.999997000   True
+  0.003 (1, 1, 1)   0.999999500   0.999998000   True
+electrons faster than light: with share 0.042 the rows have to be finer than 2.9e-31 m
+electrons faster than light: with share 0.333 the rows have to be finer than 1.0e-31 m
+light faster than electrons: with share 0.042 the rows have to be finer than 5.6e-31 m
+light faster than electrons: with share 0.333 the rows have to be finer than 2.0e-31 m
+grips for the square of the beat, by distance in rows: +1.6449, -0.7726, -0.0452, -0.0042, -0.0005, -0.0001, -0.0000, -0.0000

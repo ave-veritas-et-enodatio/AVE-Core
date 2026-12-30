@@ -1,0 +1,13 @@
+* particle-neutrino.txt   the heaviest of the three, at the least weight it can have (0.05 eV). Limit measured on earth: 0.45 eV
+* Numbers from /ee-map/template/particles.tsv
+.param MeV=5e-8               ; weight. Not measured: the least it can be, from the swaps
+.param charge=0               ; no port on light's line. A count, put in by hand
+.param half_units=1           ; half units of turning. A count, put in by hand
+.param swap_sign=-1           ; two alike. A count, put in by hand
+.param SLOW=1e13              ; time runs 1e13 times slower than real
+.param f0={MeV*1e6*Qe/Pl}     ; rest rate, 1.209e13 Hz
+.param width={Cl/(TwoPi*f0)}  ; 3.9465e-6 m
+.param dx={width/4}           ; one stretch of line in the bench. A shortcut
+.param ftest={1.25*f0}        ; 5/4 of the rest rate. No real neutrino has been seen this slow
+.param Vunit={MeV*1e6}        ; volts, for the scale of the step only: a neutral doesn't feel it
+.param UNIT={MeV*1e6*Qe}      ; joules shown as 1 V on the energy meters: one weight

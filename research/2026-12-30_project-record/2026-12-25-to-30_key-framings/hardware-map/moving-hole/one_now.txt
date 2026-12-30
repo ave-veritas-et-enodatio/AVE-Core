@@ -1,0 +1,10 @@
+exponent near the end, F ~ N^p: p = 1.414
+r/M  1.51  rows' clock N 0.009  share of the boost f 0.147
+r/M  1.60  rows' clock N 0.087  share of the boost f 0.369
+r/M  1.75  rows' clock N 0.193  share of the boost f 0.511
+r/M  2.00  rows' clock N 0.325  share of the boost f 0.632
+r/M  2.50  rows' clock N 0.493  share of the boost f 0.746
+r/M  3.00  rows' clock N 0.595  share of the boost f 0.804
+r/M  5.00  rows' clock N 0.776  share of the boost f 0.894
+r/M 10.00  rows' clock N 0.895  share of the boost f 0.950
+r/M 50.00  rows' clock N 0.980  share of the boost f 0.990

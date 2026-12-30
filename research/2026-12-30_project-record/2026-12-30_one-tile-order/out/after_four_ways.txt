@@ -1,0 +1,12 @@
+A. spread of the sum of (link x direction)^power over 4,000 directions, as a share of its mean
+  cubes in four directions, 8 links  2: 1.0e-15 4: 1.5e+00 6: 3.0e+00 8: 4.5e+00 10: 6.1e+00 12: 7.8e+00 | first shows at the power 4
+  the densest grid (D4), 24 links    2: 8.9e-16 4: 2.2e-15 6: 3.9e-01 8: 9.9e-01 10: 1.7e+00 12: 2.3e+00 | first shows at the power 6
+  the 600-cell, 120 links            2: 9.5e-16 4: 1.9e-15 6: 2.8e-15 8: 3.6e-14 10: 1.2e-13 12: 9.9e-03 | first shows at the power 12
+B. real time: share by which the beat misses pace times k, k in units of one over the length of a link, lowest and highest of five directions in space
+  cubes in four directions, 8 links  k = 0.4: -0.0131 to -0.00873, k = 0.2: at most 0.00332 | falls with the power 1.98 of k
+  the densest grid (D4), 24 links    k = 0.4: -8.47e-8 to 3.16e-5, k = 0.2: at most 1.98e-6 | falls with the power 4.00 of k
+  the 600-cell, 120 links            k = 0.4: -1.01e-13 to -3.4e-14, k = 0.2: at most 9.85e-17 | falls with the power 10.00 of k
+C. a light half of an electron: share by which its pace misses light's at the same k (lowest and highest of the five directions)
+  cubes in four directions, 8 links  k = 0.4: light ahead by 0.0244 to 0.0364 | falls with the power 1.90 of k
+  the densest grid (D4), 24 links    k = 0.4: light ahead by -0.000158 to 5.93e-7 | falls with the power 4.00 of k
+  the 600-cell, 120 links            k = 0.4: light ahead by 3.73e-13 to 1.11e-12 | falls with the power 10.00 of k

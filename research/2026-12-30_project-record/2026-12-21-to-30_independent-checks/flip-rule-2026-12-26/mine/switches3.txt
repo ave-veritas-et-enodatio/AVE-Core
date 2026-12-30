@@ -1,0 +1,30 @@
+== two-coloured {'same step': (3696, np.float64(-3.41961)), 'other step': (3696, np.float64(-3.59284)), 'i along': (3696, np.float64(-3.59284))}
+  ends first                             with the quarter cycle, bare positron step +1:  same step 2.4e-13 other step 4.8e-01 i along 4.8e-01  lowest -3.41961
+  ends first                             with the quarter cycle, bare positron step -1:  same step 4.8e-01 other step 2.5e-13 i along 2.5e-13  lowest -3.59284
+  seams first                            with the quarter cycle, bare positron step +1:  same step 2.7e-13 other step 4.8e-01 i along 4.8e-01  lowest -3.41961
+  seams first                            with the quarter cycle, bare positron step -1:  same step 4.8e-01 other step 3.1e-13 i along 3.2e-13  lowest -3.59284
+  two seams, ends, two seams             with the quarter cycle, bare positron step +1:  same step 1.0e-01 other step 4.6e-01 i along 4.6e-01  lowest -3.41961
+  two seams, ends, two seams             with the quarter cycle, bare positron step -1:  same step 5.3e-01 other step 1.7e-01 i along 1.7e-01  lowest -3.59284
+  a seam between up and down             with the quarter cycle, bare positron step +1:  same step 8.9e-01 other step 8.4e-01 i along 8.4e-01  lowest -2.90299
+  a seam between up and down             with the quarter cycle, bare positron step -1:  same step 8.9e-01 other step 8.1e-01 i along 8.1e-01  lowest -3.05775
+  a seam between electron and positron   with the quarter cycle, bare positron step +1:  same step 1.0e+00 other step 8.1e-01 i along 8.1e-01  lowest -2.95296
+  a seam between electron and positron   with the quarter cycle, bare positron step -1:  same step 9.6e-01 other step 7.9e-01 i along 7.9e-01  lowest -2.91124
+  a seam after the first end             with the quarter cycle, bare positron step +1:  same step 8.4e-01 other step 8.1e-01 i along 8.1e-01  lowest -3.16951
+  a seam after the first end             with the quarter cycle, bare positron step -1:  same step 8.2e-01 other step 7.9e-01 i along 7.9e-01  lowest -3.26171
+  taking turns                           with the quarter cycle, bare positron step +1:  same step 8.7e-01 other step 8.2e-01 i along 8.2e-01  lowest -3.07007
+  taking turns                           with the quarter cycle, bare positron step -1:  same step 9.0e-01 other step 8.1e-01 i along 8.1e-01  lowest -3.05811
+== with a ring of three {'same step': (3696, np.float64(-2.82239)), 'other step': (3696, np.float64(-2.94164)), 'i along': (3696, np.float64(-2.93326))}
+  ends first                             with the quarter cycle, bare positron step +1:  same step 3.1e-13 other step 7.6e-01 i along 6.5e-01  lowest -2.82239
+  ends first                             with the quarter cycle, bare positron step -1:  same step 7.6e-01 other step 3.9e-13 i along 9.1e-01  lowest -2.94164
+  seams first                            with the quarter cycle, bare positron step +1:  same step 2.3e-13 other step 7.6e-01 i along 6.5e-01  lowest -2.82239
+  seams first                            with the quarter cycle, bare positron step -1:  same step 7.6e-01 other step 2.8e-13 i along 9.1e-01  lowest -2.94164
+  two seams, ends, two seams             with the quarter cycle, bare positron step +1:  same step 4.6e-01 other step 7.4e-01 i along 7.0e-01  lowest -2.71343
+  two seams, ends, two seams             with the quarter cycle, bare positron step -1:  same step 8.0e-01 other step 3.2e-01 i along 1.0e+00  lowest -2.86460
+  a seam between up and down             with the quarter cycle, bare positron step +1:  same step 8.9e-01 other step 7.1e-01 i along 5.5e-01  lowest -2.76974
+  a seam between up and down             with the quarter cycle, bare positron step -1:  same step 7.2e-01 other step 8.1e-01 i along 6.1e-01  lowest -2.85263
+  a seam between electron and positron   with the quarter cycle, bare positron step +1:  same step 9.0e-01 other step 7.8e-01 i along 9.6e-01  lowest -2.60678
+  a seam between electron and positron   with the quarter cycle, bare positron step -1:  same step 9.8e-01 other step 7.7e-01 i along 8.2e-01  lowest -2.59396
+  a seam after the first end             with the quarter cycle, bare positron step +1:  same step 6.7e-01 other step 6.6e-01 i along 4.9e-01  lowest -2.76138
+  a seam after the first end             with the quarter cycle, bare positron step -1:  same step 6.5e-01 other step 6.1e-01 i along 6.2e-01  lowest -2.87004
+  taking turns                           with the quarter cycle, bare positron step +1:  same step 8.9e-01 other step 7.1e-01 i along 6.7e-01  lowest -2.84603
+  taking turns                           with the quarter cycle, bare positron step -1:  same step 8.8e-01 other step 8.3e-01 i along 7.1e-01  lowest -2.78496

@@ -1,0 +1,13 @@
+all right, every number of ends -10.65786, next -10.23900
+at most 4 ends, all right -8.42305
+at most 4 ends, chir 1 thirds -8.30931 rest -8.18926
+at most 4 ends, chir -1 thirds -8.42305 rest -8.18926
+right at most 4 ends, eta 1 states 146570 25 s
+  J 0.100 at rest -8.16580, right corner -8.28830 37 s
+    round 0 E -8.16579 pull 0.000088 turns [5. 5. 5. 5.] gears [0.985 0.015] cap 0.120
+    round 5 E -8.16580 pull 0.000003 turns [0. 0. 0. 0.] gears [0.985 0.015] cap 0.008
+  J 0.100 ends at -8.16580, turns [0 0 0 0], largest overlap 1.000, gears [0.985 0.015], 7 rounds | 80 s
+  J 0.120 at rest -8.16555, right corner -8.26834 92 s
+    round 0 E -8.16553 pull 0.000093 turns [5. 5. 5. 5.] gears [0.989 0.011] cap 0.120
+    round 5 E -8.16555 pull 0.000003 turns [0. 0. 0. 0.] gears [0.989 0.011] cap 0.015
+  J 0.120 ends at -8.16555, turns [0 0 0 0], largest overlap 1.000, gears [0.989 0.011], 8 rounds | 136 s

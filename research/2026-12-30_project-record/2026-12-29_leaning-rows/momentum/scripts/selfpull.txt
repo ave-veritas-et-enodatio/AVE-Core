@@ -1,0 +1,4 @@
+norm of the falling watcher: -1
+energy as the hole counts it x r^2/2 = (2*r*Derivative(v(r), r) + v(r))*v(r)/2    m' = (2*r*Derivative(v(r), r) + v(r))*v(r)/2    same: True
+it is rho - v j: True
+N'/N from the momentum: r j/(2 v) = Derivative(N(r), r)/N(r)

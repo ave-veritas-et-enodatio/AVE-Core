@@ -1,0 +1,71 @@
+1. ONE PROTOTYPE, SCALED BY THE BEAT
+  rest beat 1.235590e+20 Hz, one turn of the tie 386.159 fm, tie per meter 2.5896e+12
+                             beat Hz      width m  pair step V    field V/m     magnet T
+  neutrino, 0.05 eV       1.2090e+13   3.9465e-06   1.0000e-01   1.2669e+04   4.2260e-05
+  electron                1.2356e+20   3.8616e-13   1.0220e+06   1.3233e+18   4.4140e+09
+  muon                    2.5548e+22   1.8676e-15   2.1132e+08   5.6575e+22   1.8871e+14
+  tau                     4.2966e+23   1.1105e-16   3.5539e+09   1.6001e+25   5.3374e+16
+  proton, from outside    2.2687e+23   2.1031e-16   1.8765e+09   4.4614e+24   1.4882e+16
+2. SMITH CHART
+  beat 1.0001, speed 0.014 c: G = 0.9860, Z/Z0 = 141.4249
+  beat 1.1547, speed 0.500 c: G = 0.5774, Z/Z0 = 3.7321
+  beat 2.2940, speed 0.900 c: G = 0.2294, Z/Z0 = 1.5955
+  beat 7.0888, speed 0.990 c: G = 0.0709, Z/Z0 = 1.1526
+  ok   fast electron, G at 0.9 c = sqrt((1-b)/(1+b)): 0.2294157339 (wanted 0.2294157339)
+  ok   Z/Z0 = sqrt((E+1)/(E-1)) at 1.25: 3 (wanted 3)
+  ok   mid stop band: a pure reactance of +j Z0: 1 (wanted 1)
+  ok     and no resistance: 0 (wanted 0)
+  ok   whole stop band sits on the rim: |G| at 0.3: 1 (wanted 1)
+  ok   positron at rest, G: -0.999985858 (wanted -1)
+3. A LINE WITH A VOLTAGE ON IT: march V and I through any profile
+  ok   step of 0.417 weights: passed: 0 (wanted 0)
+  ok      books: passed + back: 1 (wanted 1)
+  ok   step of 1.000 weights: passed: 0 (wanted 0)
+  ok      books: passed + back: 1 (wanted 1)
+  ok   step of 2.000 weights: passed: 0 (wanted 0)
+  ok      books: passed + back: 1 (wanted 1)
+  ok   step of 2.500 weights: passed: 0.36 (wanted 0.36)
+  ok      books: passed + back: 1 (wanted 1)
+  ok   step of 3.000 weights: passed: 0.5051372265 (wanted 0.5051372265)
+  ok      books: passed + back: 1 (wanted 1)
+  ok   SPICE bench 3 at 2.5 weights: 0.36 (wanted 0.36)
+  ok   SPICE bench 3 at 3 weights: 0.5051372265 (wanted 0.50514)
+  blocked while the step lies between 0.128 and 1.150 MV for this electron: a window of 1.022 MV
+4. BREAKDOWN IN A STEADY FIELD: a ramp of voltage, no law typed in
+  field 1.0: passed 0.04382, Zener law exp(-pi/F) 0.04321, books 1.000000000
+  ok      ratio at 1.0: 1.014001661 (wanted 1)
+  field 0.7: passed 0.01138, Zener law exp(-pi/F) 0.01124, books 1.000000000
+  ok      ratio at 0.7: 1.011866906 (wanted 1)
+  field 0.5: passed 0.00187, Zener law exp(-pi/F) 0.00187, books 1.000000000
+  ok      ratio at 0.5: 0.9998507468 (wanted 1)
+  critical field 1.3233e+18 V/m
+5. MAGNET: the tied halves in a magnetic field, levels by brute force
+  ok   field 0.001: lowest level stays at the rest beat: 1 (wanted 1)
+  ok      next pair at sqrt(1+2B): 1.0009995 (wanted 1.0009995)
+     levels [1.       1.       1.001    1.001    1.001998 1.001998] : spin and orbit tones fall on each other, so the magnet is 1 (g = 2)
+  ok   field 0.3: lowest level stays at the rest beat: 1 (wanted 1)
+  ok      next pair at sqrt(1+2B): 1.264911064 (wanted 1.264911064)
+     levels [1.       1.       1.264911 1.264911 1.48324  1.48324 ] : spin and orbit tones fall on each other, so the magnet is 1 (g = 2)
+  light's load, my sum: rubidium 1/137 -> 0.00115965218019 ; cesium -> 0.00115965218154 ; measured 0.00115965218059(13)
+  ok      rubidium sum against the published 0.00115965218023(9): 1159652180 (wanted 1159652180)
+   first load alone alpha/2pi 0.00116141 = 100.15 % of the whole
+   in the trap: orbit tone 149 GHz at 5.32 T, difference tone 172.8 MHz
+6. SLOW ELECTRON: Kelvin's cable with a j on its resistor
+  X'C' = 2m/hbar = 1.7276e+04 s/m^2
+  speed 0.0073 c: tone over the rest beat 2.66267407e-05, cable gives 2.66270952e-05, off by 1.3e-05
+  speed 0.0100 c: tone over the rest beat 5.00037503e-05, cable gives 5.00050005e-05, off by 2.5e-05
+  speed 0.1000 c: tone over the rest beat 5.03781526e-03, cable gives 5.05050505e-03, off by 2.5e-03
+7. ITS FIELD, ITS LOAD, ITS SIZE
+  ok   field energy beyond one width, share of the weight: 0.003648676282 (wanted 0.003648676282)
+  all of the weight sits beyond 1.4090 fm; no size seen above 2.8e-19 m, where the field alone would weigh 5032 electrons
+  light's load on the weight up to the rate of a voxel 1e-31 m: 15.0 %
+  light's load on the weight up to the rate of a voxel 3.5e-29 m: 13.0 %
+  light's load on the weight up to the rate of a Planck: 18.0 %
+  contact forces: none up to 8.2 TeV, that is 2.4e-20 m
+8. LIFE AND TIE
+  over 6.6e28 years: Q above 1.6e+57
+  tie to the bias 2.9350e-06 = -110.65 dB
+  Higgs into electron pairs expected 5.23e-09, seen under 3.0e-4: the tie could be up to 239 times what the weight says
+9. LINKED PAIRS: electron spins 2.42 +- 0.20, 2.1 uncertainties over 2; superconducting circuits 2.0747 +- 0.0033, 23
+
+27 of 27 checks pass

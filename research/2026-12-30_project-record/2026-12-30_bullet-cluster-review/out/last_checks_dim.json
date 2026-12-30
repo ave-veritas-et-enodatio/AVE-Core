@@ -1,0 +1,189 @@
+[
+{
+"count": "listed",
+"p": 2,
+"N_c": 8,
+"big": 0.262,
+"small": 0.172,
+"small_gal_over_gas": 1.14,
+"big_gal_over_gas": 1.27,
+"small_within_250": 8.4,
+"ratios_match": false
+},
+{
+"count": "listed",
+"p": 4,
+"N_c": 6,
+"big": 0.242,
+"small": 0.181,
+"small_gal_over_gas": 1.4,
+"big_gal_over_gas": 1.47,
+"small_within_250": 8.6,
+"ratios_match": false
+},
+{
+"count": "listed",
+"p": 4,
+"N_c": 8,
+"big": 0.302,
+"small": 0.185,
+"small_gal_over_gas": 1.14,
+"big_gal_over_gas": 1.32,
+"small_within_250": 9.0,
+"ratios_match": false
+},
+{
+"count": "listed",
+"p": 8,
+"N_c": 6,
+"big": 0.268,
+"small": 0.186,
+"small_gal_over_gas": 1.45,
+"big_gal_over_gas": 1.74,
+"small_within_250": 8.8,
+"ratios_match": false
+},
+{
+"count": "listed",
+"p": 8,
+"N_c": 8,
+"big": 0.335,
+"small": 0.187,
+"small_gal_over_gas": 1.08,
+"big_gal_over_gas": 1.29,
+"small_within_250": 9.1,
+"ratios_match": false
+},
+{
+"count": "listed and the faint tail",
+"p": 1,
+"N_c": 4,
+"big": 0.266,
+"small": 0.17,
+"small_gal_over_gas": 1.09,
+"big_gal_over_gas": 1.25,
+"small_within_250": 8.9,
+"ratios_match": false
+},
+{
+"count": "listed and the faint tail",
+"p": 1,
+"N_c": 5,
+"big": 0.292,
+"small": 0.181,
+"small_gal_over_gas": 1.07,
+"big_gal_over_gas": 1.25,
+"small_within_250": 9.5,
+"ratios_match": false
+},
+{
+"count": "listed and the faint tail",
+"p": 1,
+"N_c": 6,
+"big": 0.313,
+"small": 0.19,
+"small_gal_over_gas": 1.06,
+"big_gal_over_gas": 1.25,
+"small_within_250": 9.9,
+"ratios_match": false
+},
+{
+"count": "listed and the faint tail",
+"p": 1,
+"N_c": 8,
+"big": 0.346,
+"small": 0.203,
+"small_gal_over_gas": 1.04,
+"big_gal_over_gas": 1.25,
+"small_within_250": 10.6,
+"ratios_match": false
+},
+{
+"count": "listed and the faint tail",
+"p": 2,
+"N_c": 5,
+"big": 0.287,
+"small": 0.211,
+"small_gal_over_gas": 1.35,
+"big_gal_over_gas": 1.39,
+"small_within_250": 10.7,
+"ratios_match": false
+},
+{
+"count": "listed and the faint tail",
+"p": 2,
+"N_c": 6,
+"big": 0.329,
+"small": 0.222,
+"small_gal_over_gas": 1.26,
+"big_gal_over_gas": 1.37,
+"small_within_250": 11.4,
+"ratios_match": false
+},
+{
+"count": "listed and the faint tail",
+"p": 2,
+"N_c": 8,
+"big": 0.391,
+"small": 0.236,
+"small_gal_over_gas": 1.14,
+"big_gal_over_gas": 1.32,
+"small_within_250": 12.2,
+"ratios_match": false
+},
+{
+"count": "listed and the faint tail",
+"p": 4,
+"N_c": 5,
+"big": 0.278,
+"small": 0.241,
+"small_gal_over_gas": 1.75,
+"big_gal_over_gas": 1.71,
+"small_within_250": 11.9,
+"ratios_match": true
+},
+{
+"count": "listed and the faint tail",
+"p": 4,
+"N_c": 6,
+"big": 0.358,
+"small": 0.249,
+"small_gal_over_gas": 1.45,
+"big_gal_over_gas": 1.59,
+"small_within_250": 12.5,
+"ratios_match": false
+},
+{
+"count": "listed and the faint tail",
+"p": 4,
+"N_c": 8,
+"big": 0.456,
+"small": 0.254,
+"small_gal_over_gas": 1.12,
+"big_gal_over_gas": 1.37,
+"small_within_250": 13.1,
+"ratios_match": false
+},
+{
+"count": "listed and the faint tail",
+"p": 8,
+"N_c": 5,
+"big": 0.265,
+"small": 0.255,
+"small_gal_over_gas": 2.12,
+"big_gal_over_gas": 2.38,
+"small_within_250": 12.4,
+"ratios_match": false
+},
+{
+"count": "listed and the faint tail",
+"p": 8,
+"N_c": 6,
+"big": 0.399,
+"small": 0.256,
+"small_gal_over_gas": 1.5,
+"big_gal_over_gas": 1.91,
+"small_within_250": 12.9,
+"ratios_match": false
+}
+]

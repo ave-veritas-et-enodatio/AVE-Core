@@ -1,0 +1,10 @@
+diamond3 54 fifteen new, seams between new ones 14 to old ones 32
+k=0.000 level -1.2136 | start +19.613 end +0.1460 turns 87-141 new-new 14 of 14 lit new-old -1.00-1.00 (200) | start +19.550 end +0.2871 turns 87-139 new-new 14 of 14 lit new-old -1.00-1.00 (812)
+k=0.010 level -1.1937 | start +19.425 end +1.4417 turns 0-119 new-new 12 of 14 lit new-old -1.00-1.00 (1499) | start +19.175 end +0.2795 turns 119-119 new-new 14 of 14 lit new-old -1.00-1.00 (1499)
+k=0.030 level -1.1548 | start +18.492 end +2.2634 turns 0-117 new-new 10 of 14 lit new-old -1.00-1.00 (1499) | start +18.348 end +4.3577 turns 0-118 new-new 6 of 14 lit new-old -1.00-1.00 (1024)
+k=0.100 level -1.0264 | start +16.214 end +5.0832 turns 0-112 new-new 3 of 14 lit new-old -1.00-1.00 (302) | start +16.554 end +4.9950 turns 0-112 new-new 3 of 14 lit new-old -1.00-1.00 (249)
+k=0.200 level -0.8630 | start +14.023 end +3.7320 turns 0-105 new-new 3 of 14 lit new-old -0.98-0.98 (99) | start +13.848 end +3.9008 turns 0-105 new-new 3 of 14 lit new-old -0.98-0.99 (103)
+k=0.300 level -0.7216 | start +11.246 end +2.6242 turns 0-98 new-new 3 of 14 lit new-old -0.97-0.96 (83) | start +10.894 end +2.9715 turns 0-98 new-new 3 of 14 lit new-old -0.97-0.97 (86)
+k=0.400 level -0.6008 | start +8.986 end +1.6847 turns 0-91 new-new 3 of 14 lit new-old -0.93-0.95 (60) | start +9.022 end +1.8044 turns 0-91 new-new 3 of 14 lit new-old -0.95-0.93 (55)
+k=0.500 level -0.4997 | start +6.910 end +1.2640 turns 0-77 new-new 3 of 14 lit new-old -0.92-0.94 (59) | start +6.424 end +1.3867 turns 0-77 new-new 3 of 14 lit new-old -0.93-0.93 (54)
+k=0.600 level -0.4178 | start +4.973 end +0.4259 turns 0-67 new-new 3 of 14 lit new-old -0.91-0.91 (49) | start +4.939 end +0.4632 turns 0-72 new-new 3 of 14 lit new-old -0.91-0.95 (62)

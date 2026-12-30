@@ -1,0 +1,19 @@
+Kelvin: pull 1.6836930724640595 seam 0.44544935907016975
+kelvin law 1 corners 96 | in 100 corners: (--+) below 0.0 (+--) below 0.0 all four positron signs turned below 0.0 | in 100 seams: turning this one alone gains 38.5 
+   mean lead a corner, times x^3: over (+-+) 6.000 over (--+) 12.000 ; mean v^2 0.0000 h 2.250 | best set of turned seams gives flip rule -0.0000, (--+) lies at 12.000 share turned 0.172 
+   pulls [1. 1. 1. 1. 1.] step over pull [0.75 0.75 0.75 0.75 0.75] longest wave gives back 3.0
+kelvin law 2 corners 96 | in 100 corners: (--+) below 0.0 (+--) below 0.0 all four positron signs turned below 0.0 | in 100 seams: turning this one alone gains 49.0 
+   mean lead a corner, times x^3: over (+-+) 6.000 over (--+) 12.000 ; mean v^2 0.0000 h 2.250 | best set of turned seams gives flip rule -0.0000, (--+) lies at 12.000 share turned 0.172 
+   pulls [1. 1. 1. 1. 1.] step over pull [0.75 0.75 0.75 0.75 0.75] longest wave gives back 3.0
+evened law 1 corners 12943 | in 100 corners: (--+) below 0.20860696901800202 (+--) below 0.10044039249014912 all four positron signs turned below 2.27 | in 100 seams: turning this one alone gains 43.0 
+   mean lead a corner, times x^3: over (+-+) 23.138 over (--+) 42.446 ; mean v^2 3.8299 h 12.538 | best set of turned seams gives flip rule -6.2470, (--+) lies at 41.259 share turned 0.291 
+   pulls [0.766 0.902 1.122 1.536 2.486] step over pull [0.75 0.75 0.75 0.75 0.75] longest wave gives back 3.341
+evened law 2 corners 12943 | in 100 corners: (--+) below 35.81858919879472 (+--) below 31.082438383682298 all four positron signs turned below 45.14 | in 100 seams: turning this one alone gains 35.5 
+   mean lead a corner, times x^3: over (+-+) 23.138 over (--+) -31454.505 ; mean v^2 31500.7807 h 27523.415 | best set of turned seams gives flip rule -36349.1306, (--+) lies at -31722.953 share turned 0.299 
+   pulls [0.766 0.902 1.122 1.536 2.486] step over pull [ 0.315  0.413  0.812  4.031 37.51 ] longest wave gives back 19.557
+fell law 1 corners 13098 | in 100 corners: (--+) below 0.3359291494884715 (+--) below 0.175599328141701 all four positron signs turned below 3.43 | in 100 seams: turning this one alone gains 43.2 
+   mean lead a corner, times x^3: over (+-+) 26.771 over (--+) 49.189 ; mean v^2 4.3527 h 14.477 | best set of turned seams gives flip rule -7.0287, (--+) lies at 47.770 share turned 0.295 
+   pulls [0.773 0.915 1.144 1.609 2.815] step over pull [0.75 0.75 0.75 0.75 0.75] longest wave gives back 3.403
+fell law 2 corners 13098 | in 100 corners: (--+) below 36.60100778744847 (+--) below 31.317758436402503 all four positron signs turned below 45.03 | in 100 seams: turning this one alone gains 35.7 
+   mean lead a corner, times x^3: over (+-+) 26.771 over (--+) -103962.867 ; mean v^2 104016.4083 h 78970.227 | best set of turned seams gives flip rule -130890.9495, (--+) lies at -104510.485 share turned 0.303 
+   pulls [0.773 0.915 1.144 1.609 2.815] step over pull [ 0.305  0.406  0.831  4.39  45.74 ] longest wave gives back 21.202

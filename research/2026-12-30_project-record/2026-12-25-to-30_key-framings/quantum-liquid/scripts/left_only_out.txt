@@ -1,0 +1,44 @@
+s = +1 (phase A, both spins)
+   near p_z = +1, first step of the ladder 0.0141:
+      p_z = +0.991  levels in the middle: -0.0062
+      p_z = +0.994  levels in the middle: -0.0034
+      p_z = +0.997  levels in the middle: -0.0006
+      p_z = +1.000  levels in the middle: +0.0023
+      p_z = +1.003  levels in the middle: +0.0052
+      p_z = +1.006  levels in the middle: +0.0081
+      p_z = +1.009  levels in the middle: +0.0111
+      one branch, slope +0.960, crosses zero at p_z = +0.998
+   near p_z = -1, first step of the ladder 0.0141:
+      p_z = -1.009  levels in the middle: -0.0111
+      p_z = -1.006  levels in the middle: -0.0081
+      p_z = -1.003  levels in the middle: -0.0052
+      p_z = -1.000  levels in the middle: -0.0023
+      p_z = -0.997  levels in the middle: +0.0006
+      p_z = -0.994  levels in the middle: +0.0034
+      p_z = -0.991  levels in the middle: +0.0062
+      one branch, slope +0.960, crosses zero at p_z = -0.998
+s = -1 (the other spin of the planar phase)
+   near p_z = +1, first step of the ladder 0.0141:
+      p_z = +0.991  levels in the middle: +0.0062
+      p_z = +0.994  levels in the middle: +0.0034
+      p_z = +0.997  levels in the middle: +0.0006
+      p_z = +1.000  levels in the middle: -0.0023
+      p_z = +1.003  levels in the middle: -0.0052
+      p_z = +1.006  levels in the middle: -0.0081
+      p_z = +1.009  levels in the middle: -0.0111
+      one branch, slope -0.960, crosses zero at p_z = +0.998
+   near p_z = -1, first step of the ladder 0.0141:
+      p_z = -1.009  levels in the middle: +0.0111
+      p_z = -1.006  levels in the middle: +0.0081
+      p_z = -1.003  levels in the middle: +0.0052
+      p_z = -1.000  levels in the middle: +0.0023
+      p_z = -0.997  levels in the middle: -0.0006
+      p_z = -0.994  levels in the middle: -0.0034
+      p_z = -0.991  levels in the middle: -0.0062
+      one branch, slope -0.960, crosses zero at p_z = -0.998
+largest entry of  t1 H*(-p) t1 + H(p)  in 2,000 random places: 0.0e+00
+nought means: what sits at one point is the antiparticle of what sits at the other (with the other spin)
+
+real	0m16.774s
+user	1m6.106s
+sys	0m0.823s

@@ -1,0 +1,4 @@
+# The question (asked by the project's coordinator, 2026-12-30, 17:00 UTC)
+Check the thread "Prove color confinement in Lean 4" and its page https://claude.ai/artifact/FWiNjU4FqdPGb7t2zc5yn9 before the order from one shape, since it carries the strongest claim made that day.
+What it most wanted checked: that the Lean build really passes with no sorry and no added axioms; that the definitions say what the plain-words claim says (a proved toy must not be reported as the real statement, so what "box", "leak test", "held" and "color" are in the code, and for which group and grid); and its survey claim that the fine-grid limit was built in Lean this autumn for every compact simple group, which it took from statements only. And the standing section on baked-in assumptions and borrowed results.
+The author added four files at 17:41 UTC and asked for a hard look at `Refinement.lean`: are its hypotheses stated fairly, and could they be empty or false for color?

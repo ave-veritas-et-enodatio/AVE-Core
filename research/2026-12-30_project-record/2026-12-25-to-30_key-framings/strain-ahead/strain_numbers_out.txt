@@ -1,0 +1,19 @@
+G(0) 0.25273 (known 0.25273), next voxel's voltage 0.341 of the count's own
+field of one count 0.0116 beats = 10.5 J = 1.28e+14 electron weights; share in its own six walls 0.66; outside them 3.6 J
+outside a ball of one voxel's width as radius 3.3 J = 4.0e+13 weights
+saved on a step 0.0153 beats = 13.8 J; the step 0.5 beats = 452 J; ratio 32.7
+tie 1: bare b 0.0833, change for a wave e times longer 0.00077
+tie 0.5: bare b 0.2708, change for a wave e times longer 0.00312
+tie 0: bare b 0.3333, change for a wave e times longer 0.00390
+2.3 PeV wave: 1.54e+07 widest voxels long; strain's share in b 0.0127 = 15 % of the lag; voxels wider by 1.087
+  at 3.8e-32 m 22 % and wider by 1.129 (told 1.13)
+asked for: 372 to 1842 times
+round in the Crab, radius 6.85e+14 m
+spread 0.0019 beats = 1.7 J: way at the widest voxel 3.7e-10 m, at the Planck length 0.79 mm, widest voxel for one round 2e-53 m
+spread 0.0101 beats = 9.1 J: way at the widest voxel 1.3e-11 m, at the Planck length 0.028 mm, widest voxel for one round 7e-55 m
+spread allowed for one round: 1.4e-15 beats at the widest voxel, 2.0e-12 at the Planck length
+LEP, 104.5 GeV, spread 0.0019: way 18 cm at the widest voxel, 384 km at the Planck length
+LEP, 104.5 GeV, spread 0.0101: way 0.63 cm at the widest voxel, 13.6 km at the Planck length
+LEP: 11245 laps a second, one hour is 1.1e+12 m; widest voxel for one hour, spread 0.0019: 6e-42 m
+field straight ahead of 2.3 PeV: 4.9e-20 of the one at rest; front one voxel ahead after 1.4e-09 m
+weight that the strain adds: 0.0343 beats = 31 J, 0.048 to 0.050 = 43 to 45 J; an electron's weight is 1 part in 3.8e+14

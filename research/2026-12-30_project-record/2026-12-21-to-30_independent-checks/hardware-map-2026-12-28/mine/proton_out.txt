@@ -1,0 +1,3 @@
+hbar c / a: M=1.97e+15 GeV, 2.9e+33 years, over the limit 0.12; with growth 2.5: 0.019
+pi hbar c / a (shortest wave a net carries): M=6.2e+15 GeV, 2.8e+35 years, over the limit 12; with growth 2.5: 1.9
+2 pi hbar c / a (a wave one part long, as in the 316,000 J): M=1.24e+16 GeV, 4.6e+36 years, over the limit 1.9e+02; with growth 2.5: 30

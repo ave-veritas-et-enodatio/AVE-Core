@@ -1,0 +1,53 @@
+* M2-burst-through-forty-voxels.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* M2-burst-through-forty-voxels.asc
+XB1 N001 N002 BURST
+XM1 N001 N002 N003 N004 net1 METER
+X10 N003 N004 N005 N006 ROW10 from=0
+X11 N005 N006 N007 N008 ROW10 from=10
+X12 N007 N008 N009 N010 ROW10 from=20
+X13 N009 N010 N011 N012 ROW10 from=30
+XE1 N011 N012 E1 F1 ENDS
+XE2 N013 N014 E2 F2 ENDS
+X20 N013 N014 N015 N016 ROW10 from=0
+X21 N015 N016 N017 N018 ROW10 from=10
+X22 N017 N018 N019 N020 ROW10 from=20
+X23 N019 N020 N021 N022 ROW10 from=30
+XM2 N023 N024 N021 N022 net2 METER
+XB2 N023 N024 BURST
+XB3 N025 N026 BURST
+XM3 N026 N025 N027 N028 net3 METER
+X30 N027 N028 N029 N030 ROW10 from=0
+X31 N029 N030 N031 N032 ROW10 from=10
+X32 N031 N032 N033 N034 ROW10 from=20
+X33 N033 N034 N035 N036 ROW10 from=30
+XE3 N035 N036 E3 F3 ENDS
+B11 thru1 0 V=V(E1)*{one}
+B12 other1 0 V=V(F1)*{one}
+B13 back1 0 V=1-V(net1)*{one}
+B14 gap1 0 V=(V(net1)-V(E1)-V(F1))*{one}
+B21 thru2 0 V=V(E2)*{one}
+B22 other2 0 V=V(F2)*{one}
+B23 back2 0 V=1-V(net2)*{one}
+B24 gap2 0 V=(V(net2)-V(E2)-V(F2))*{one}
+B31 thru3 0 V=V(F3)*{one}
+B32 other3 0 V=V(E3)*{one}
+B33 back3 0 V=1-V(net3)*{one}
+B34 gap3 0 V=(V(net3)-V(E3)-V(F3))*{one}
+.include medium.lib
+.include material-rows.txt
+.param Tb={20*width/Cl*SLOW}      ; one beat of the burst: 20 voxels to a wave
+.param Tend={18*Tb} Tmid={6.75*Tb} Tsmooth={2*Tb}
+.param Esent={Tb*0.75*sqrt(TwoPi/2)/Zpart/SLOW}      ; joules in one burst of 1 V
+.param one={1/Esent}
+.tran 0 {Tend} 0 {Tb/200} uic
+.options method=trap reltol=1e-6 plotwinsize=0
+.meas tran s1 INTEG V(thru1)+V(other1)
+.meas tran e1 FIND V(thru1)+V(other1) AT={0.9999*Tend}
+.meas tran late1 PARAM (Tend-s1/e1-Tmid)/Tsmooth
+.meas tran s2 INTEG V(thru2)+V(other2)
+.meas tran e2 FIND V(thru2)+V(other2) AT={0.9999*Tend}
+.meas tran late2 PARAM (Tend-s2/e2-Tmid)/Tsmooth
+.meas tran s3 INTEG V(thru3)+V(other3)
+.meas tran e3 FIND V(thru3)+V(other3) AT={0.9999*Tend}
+.meas tran late3 PARAM (Tend-s3/e3-Tmid)/Tsmooth
+.end

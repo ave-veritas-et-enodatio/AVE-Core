@@ -1,0 +1,4 @@
+phase on a link spread by 0.0 rad, 3 draws: lowest number over the largest -3.6e-16, not its own mirror by 3e-16
+phase on a link spread by 0.3 rad, 3 draws: lowest number over the largest -4.7e-16, not its own mirror by 4e-16
+phase on a link spread by 1.0 rad, 3 draws: lowest number over the largest -4.4e-16, not its own mirror by 2e-16
+phase on a link spread by 3.0 rad, 3 draws: lowest number over the largest -7.9e-16, not its own mirror by 2e-16

@@ -1,0 +1,3 @@
+10 1.5 1 fastest 0.3485 at 0.58 growing 10 found 70 reach 1.48 n=20583 13s no symmetry
+10 1.5 2 fastest 0.3739 at 0.58 growing 10 found 70 reach 1.51 n=20576 13s no symmetry
+10 1.5 3 fastest 0.3811 at 0.58 growing 10 found 70 reach 1.52 n=20580 14s no symmetry

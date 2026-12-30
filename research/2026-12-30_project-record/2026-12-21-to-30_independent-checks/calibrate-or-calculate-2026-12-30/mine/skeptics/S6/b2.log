@@ -1,0 +1,12 @@
+   48.3 s  graded
+  202.3 s  combined, tested
+build f8cc79cb6f71 in 202.3 s; 0 tests failed []
+  moved: Smooth space bias c f
+  moved: Smooth space f_w from alpha, bias, weak from alpha, me, weak
+  moved: Smooth space f_z from alpha, bias, weak from alpha, me, weak
+  moved: Smooth space f_muonlife from bias, mu from me, mu
+  moved: Links laid on a space that's there bias c f
+  moved: Links laid on a space that's there f_w from alpha, bias, weak from alpha, me, weak
+  moved: Links laid on a space that's there f_z from alpha, bias, weak from alpha, me, weak
+  moved: Links laid on a space that's there f_muonlife from bias, mu from me, mu
+  THE PAGE SAYS SOMETHING THIS BUILD DOES NOT BEAR OUT: No set of the 26 gives another one of them

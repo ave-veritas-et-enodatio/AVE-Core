@@ -1,0 +1,301 @@
+[
+{
+"case": "ceiling out to where 3e+12 suns reach it, then 1/r",
+"big": 0.24,
+"small": 0.167,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.23
+],
+"big": [
+12,
+198,
+1.21
+]
+},
+"P": true,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.14,
+"big_gal_over_gas": 1.1,
+"small_within_250": 7.3
+},
+{
+"case": "ceiling out to where 7e+12 suns reach it, then 1/r",
+"big": 0.242,
+"small": 0.192,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.27
+],
+"big": [
+12,
+198,
+1.21
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.19,
+"big_gal_over_gas": 1.09,
+"small_within_250": 8.3
+},
+{
+"case": "ceiling out to where 1e+13 suns reach it, then 1/r",
+"big": 0.244,
+"small": 0.201,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.26
+],
+"big": [
+12,
+198,
+1.2
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.18,
+"big_gal_over_gas": 1.09,
+"small_within_250": 8.9
+},
+{
+"case": "ceiling out to where 2e+13 suns reach it, then 1/r",
+"big": 0.248,
+"small": 0.218,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.19
+],
+"big": [
+12,
+198,
+1.2
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.13,
+"big_gal_over_gas": 1.08,
+"small_within_250": 10.3
+},
+{
+"case": "ceiling out to where 3e+13 suns reach it, then 1/r",
+"big": 0.25,
+"small": 0.228,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.17
+],
+"big": [
+12,
+198,
+1.19
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.11,
+"big_gal_over_gas": 1.07,
+"small_within_250": 11.0
+},
+{
+"case": "ceiling, and an edge at 80 kpc",
+"big": 0.235,
+"small": 0.122,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.14
+],
+"big": [
+12,
+198,
+1.23
+]
+},
+"P": true,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.0,
+"big_gal_over_gas": 1.12,
+"small_within_250": 5.8
+},
+{
+"case": "ceiling, and an edge at 120 kpc",
+"big": 0.235,
+"small": 0.153,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.28
+],
+"big": [
+12,
+198,
+1.23
+]
+},
+"P": true,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.19,
+"big_gal_over_gas": 1.12,
+"small_within_250": 6.2
+},
+{
+"case": "ceiling, and an edge at 140 kpc",
+"big": 0.235,
+"small": 0.162,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.33
+],
+"big": [
+12,
+198,
+1.23
+]
+},
+"P": true,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.23,
+"big_gal_over_gas": 1.12,
+"small_within_250": 6.4
+},
+{
+"case": "ceiling, and an edge at 160 kpc",
+"big": 0.235,
+"small": 0.169,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.36
+],
+"big": [
+12,
+198,
+1.23
+]
+},
+"P": true,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.26,
+"big_gal_over_gas": 1.12,
+"small_within_250": 6.7
+},
+{
+"case": "ceiling, and an edge at 180 kpc",
+"big": 0.235,
+"small": 0.176,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.36
+],
+"big": [
+12,
+198,
+1.23
+]
+},
+"P": true,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.26,
+"big_gal_over_gas": 1.12,
+"small_within_250": 7.0
+},
+{
+"case": "ceiling, and an edge at 200 kpc",
+"big": 0.235,
+"small": 0.181,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.31
+],
+"big": [
+12,
+198,
+1.23
+]
+},
+"P": true,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.25,
+"big_gal_over_gas": 1.12,
+"small_within_250": 7.4
+},
+{
+"case": "ceiling, and an edge at 250 kpc",
+"big": 0.235,
+"small": 0.193,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.23
+],
+"big": [
+12,
+198,
+1.23
+]
+},
+"P": true,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.19,
+"big_gal_over_gas": 1.12,
+"small_within_250": 8.5
+},
+{
+"case": "ceiling, and an edge at 300 kpc",
+"big": 0.235,
+"small": 0.202,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.2
+],
+"big": [
+12,
+198,
+1.23
+]
+},
+"P": true,
+"S": false,
+"L": true,
+"small_gal_over_gas": 1.14,
+"big_gal_over_gas": 1.12,
+"small_within_250": 9.3
+}
+]

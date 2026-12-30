@@ -1,0 +1,40 @@
+* 16b-color-three-ends.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* 16b-color-three-ends.asc
+VP push 0 PWL(0 0 1m 1 1 1 1.001 0 2 0 2.001 -1 3 -1 3.001 0)
+BI1 0 r1 I=1*V(push)
+BI2 0 g1 I=-0.5*V(push)
+BI3 0 g2 I=0.8660254038*V(push)
+BI4 0 b1 I=-0.5*V(push)
+BI5 0 b2 I=-0.8660254038*V(push)
+XS1 r1 r2 g1 g2 b1 b2 0 0 STAR37
+BJ 0 joules I=V(push)*(V(r1)-0.5*V(g1)+0.8660254038*V(g2)-0.5*V(b1)-0.8660254038*V(b2))
+CJ joules 0 1
+RJ joules 0 1e12
+IH1 back1 0 PWL(0 0 1m 1 1 1 1.001 0)
+RH1 back1 0 5000
+VE1 0 N001 0
+XS2 N001 NC_01 NC_02 NC_03 NC_04 NC_05 NC_06 NC_07 STAR37
+BE1 0 in1 I=I(VE1)
+CE1 in1 0 1
+RE1 in1 0 1e12
+BF1 0 jo1 I=-I(VE1)*V(back1)
+CF1 jo1 0 1
+RF1 jo1 0 1e12
+IH2 back2 0 PWL(0 0 1m 1 1 1 1.001 0)
+RH2 back2 0 5000
+VE2 0 N002 0
+XS3 N002 NC_08 NC_09 NC_10 NC_11 NC_12 back2 back2 STAR37
+BE2 0 in2 I=I(VE2)
+CE2 in2 0 1
+RE2 in2 0 1e12
+BF2 0 jo2 I=-I(VE2)*V(back2)
+CF2 jo2 0 1
+RF2 jo2 0 1e12
+.include color.lib
+.param price=180                  ; MeV a step for one unit of flux. Told: 0.9 GeV a femtometer, a step is 0.2 fm. 0 = ordinary walls
+.param Cw=1 soft=0.001 drag=0.1   ; as on sheet 16
+.param full=1                      ; 1: two colors that cross in one voxel are both charged in full. 0: the plain root, a rebate where they cross
+.step param full list 1 0
+.options method=gear reltol=1e-4 abstol=1e-7 vntol=1e-5 chgtol=1e-7 plotwinsize=0
+.tran 0 3.2 0 5m
+.end

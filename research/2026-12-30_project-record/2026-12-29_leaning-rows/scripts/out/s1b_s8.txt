@@ -1,0 +1,8 @@
+S1b. 100 random makers kept at a fixed heat: 0 lean with the momentum anywhere. 100 random makers held at their TOP level: 0 lean against it anywhere.
+
+S8. Rows shaking as a wave along z, parts shifted by u sin(kz): light sees the stretch h_ij = d_i u_j + d_j u_i
+   sideways, along x  stretch-and-squeeze across the way (Einstein's two): 0.0, 0.0; slants along the way (xz, yz): 1.0, 0.0; along z: 0.0
+   sideways, along y  stretch-and-squeeze across the way (Einstein's two): 0.0, 0.0; slants along the way (xz, yz): 0.0, 1.0; along z: 0.0
+   lengthwise         stretch-and-squeeze across the way (Einstein's two): 0.0, 0.0; slants along the way (xz, yz): 0.0, 0.0; along z: 2.0
+   So shaking rows never make Einstein's two patterns. They make the two slants.
+   Curvature of a stretch that is made only by shifting parts: largest entry 2.8e-17

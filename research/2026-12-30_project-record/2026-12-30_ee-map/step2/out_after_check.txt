@@ -1,0 +1,32 @@
+=== 1. what the 1 % line is worth
+   a true circuit has at least one of the 14 kinds over 1 % in 50 % of all runs (kaons as one mean); without the kaons 43 %
+   2.80 uncertainties by luck, either way: once in 196
+   2.83 uncertainties by luck, either way: once in 215
+   among 14 true kinds at least one lands past 2 uncertainties in 48 % of runs, past 2.8 in 7 %
+=== 2. the corner. Swing through the barrier 1/(1 + Q^2/M^2), power the square of it
+   muon                                       swing 1.73e-06 of the high side, power 3e-12, -115 dB
+   tau                                        swing 0.000489 of the high side, power 2.4e-07, -66 dB
+   neutron: the energy that crosses           swing 2.59e-10 of the high side, power 6.7e-20, -192 dB
+   neutron: its own beat (not what crosses)   swing 0.000137 of the high side, power 1.9e-08, -77 dB
+   muon: of the 1/Q of 1 in 3.5e17 the barrier's power makes 11.5 factors of ten; beats in a life 5.6e16 = 16.7 factors of ten
+   tau: leak with the corner 1.000293, no corner 1, corner at half its place 1.001173
+   muon: leak with the corner 1.000001, no corner 1, corner at half its place 1.000004
+   electrons fired at protons at 173 GV: power down by a factor 32 against no corner
+   HERA: bend alone 80.62 +- 0.79 (0.3 off the W read directly), strength told 82.05 +- 0.77 (2.2)
+=== 3. neutral kaons
+   whole lives 571, into two pions alone 201824 times, -53.0 dB
+   one way against the other: 1.33 +- 0.33 % more often
+   different coils would need a gap of 4.5 parts in 1e17 in tune, or 9.1 in loss
+   with both left free: tune 0.4 +- 0.3, loss -0.7 +- 0.7 parts in 1e17
+=== 4. the latch, one try for each beat
+   edge over noise 38.6. The muon's life in two solids is alike to 2.1e-06, so the noise has to be alike to 5.5e-08 (with the edge of 3.85 that I ran: 5.5e-07)
+   for the fast muon: life right to 1e-3, so the noise to 2.6e-05
+=== 5. the muon's electron with light shaken off, one count, light not counted with the electron (Kinoshita, Sirlin 1959)
+   life: light changes the leak by -0.42 % (known: -0.42)
+   mean energy bare 36.98 MeV, with light shaken off 36.58 MeV
+=== 6. the neutron, read three ways: life = 878.76 s at 1.2753
+   which way its electrons go, PDG's list             1.2757(6): 878.3 +- 0.7 s
+   angle between electron and neutrino, aSPECT 2023   1.2668(27): 888.6 +- 3.1 s
+   the same, aCORN 2021                               1.2796(62): 873.9 +- 7.0 s
+=== 7. an electron held inside a neutron, 0.84 fm across the middle: motion 235 MeV, light pulls with 1.7 MeV
+=== 8. decibels: 0.0082 of right halves in the swing is -42 dB, 0.005 is -46 dB, 0.029 is -31 dB; 1.5e-13 of the leaks is -128 dB

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The tetrahedron in the net</title>
+<meta name="claude:search" content="An interactive 3D sketch in three figures: a net of small coloured spheres with a walk round one face of a tetrahedron frame, a tetrahedron frame with clock hands on its corners and buttons for half-turns and third-turns that show a change of sign, and a stack of ten touching spheres for comparison. A dark blueprint-style page with canvases, readouts, two small tables and tagged claims.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* One visual world, kept in both themes: a cyanotype plate. Deep blue ground, chalk linework,
+     brass for spin arrows, coral for strain, aqua for waves. Status tags use their own colours and shapes.
+     Layout: one column on a phone; from 940px each figure sits beside its notes. */
+  --ground:#0b2032;
+  --panel:#0f2a40;
+  --rule:#27485f;
+  --chalk:#edf3f6;
+  --dim:#a6bdcc;
+  --brass:#ecc05f;
+  --coral:#ff8562;
+  --aqua:#88e2d3;
+  --ok:#9be0b2;
+  --guess:#c2bdff;
+  --bad:#ffa3b0;
+  --bad-bg:#4b1c2b;
+  --display:"Old Standard TT","Iowan Old Style",Georgia,serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--chalk);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0}
+p{margin:0}
+a{color:var(--aqua)}
+
+/* ---------- header */
+.top{padding:34px 0 26px;border-bottom:1px solid var(--rule)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+h1{font-size:clamp(38px,9vw,64px);line-height:1.02;margin-top:10px;font-style:italic}
+.lead{max-width:62ch;margin-top:16px;font-size:17px;color:var(--chalk)}
+.fine{max-width:62ch;margin-top:10px;font-size:14px;color:var(--dim)}
+.legend{display:grid;grid-template-columns:1fr;gap:8px;margin:22px 0 0;padding:0;list-style:none;max-width:70ch}
+.news{margin-top:24px;max-width:70ch;background:var(--panel);border:1px solid var(--brass);border-radius:6px;padding:14px 16px 16px}
+.news h2{font-family:var(--body);font-weight:600;font-size:15px}
+.news ul{margin:8px 0 0;padding-left:18px;display:grid;gap:6px;font-size:14.5px}
+.marks{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:5px;font-size:13px;color:var(--dim)}
+.marks b{display:inline-block;min-width:1.4em;font-family:var(--mono);font-weight:500}
+.part{padding:30px 0 0}
+.part h2{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);font-weight:400}
+.legend li{display:grid;grid-template-columns:104px 1fr;gap:12px;align-items:baseline;font-size:14px;color:var(--dim)}
+
+/* ---------- status tags: colour plus a mark, so they read without colour */
+.tag{display:inline-flex;align-items:center;gap:6px;justify-self:start;font-family:var(--mono);font-size:11.5px;font-weight:500;
+  letter-spacing:.04em;text-transform:uppercase;padding:3px 8px 3px 7px;border-radius:3px;border:1px solid transparent;white-space:nowrap;line-height:1.35}
+.tag::before{font-size:11px}
+.tag.ruled{background:var(--chalk);color:var(--ground)}
+.tag.ruled::before{content:"\25A0"}
+.tag.checked{border-color:var(--ok);color:var(--ok)}
+.tag.checked::before{content:"\2713"}
+.tag.guess{border:1px dashed var(--guess);color:var(--guess)}
+.tag.guess::before{content:"\25C7"}
+.tag.failed{background:var(--bad-bg);color:var(--bad);border-color:var(--bad)}
+.tag.failed::before{content:"\2715"}
+.tag.open{border-color:var(--dim);color:var(--dim)}
+.tag.open::before{content:"?"}
+
+/* ---------- figures */
+.fig{padding:38px 0 34px;border-bottom:1px solid var(--rule)}
+.fig-head .eyebrow{color:var(--brass)}
+.fig h2{font-size:clamp(27px,6.2vw,38px);line-height:1.1;margin-top:6px}
+.fig-intro{max-width:62ch;margin-top:12px;color:var(--chalk)}
+.fig-body{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:20px}
+.stage{min-width:0}
+.plate{position:relative;background:var(--panel);border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+canvas{display:block;width:100%;touch-action:pan-y;cursor:grab}
+canvas.flat{cursor:default}
+.plate.sq canvas{aspect-ratio:1/1;max-height:560px}
+.plate.wide canvas{aspect-ratio:3/2}
+.plate.band canvas{aspect-ratio:2/1}
+.plate.strip{margin-top:14px}
+.plate.strip canvas{height:72px}
+.hint{position:absolute;right:10px;top:8px;font-family:var(--mono);font-size:11px;color:var(--dim);pointer-events:none}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:13px;color:var(--dim)}
+.key span{display:inline-flex;align-items:center;gap:7px}
+.sw{width:18px;height:0;border-top:3px solid var(--chalk);display:inline-block}
+.sw.brass{border-color:var(--brass)}.sw.coral{border-color:var(--coral)}.sw.aqua{border-color:var(--aqua)}
+.sw.dot{width:10px;height:10px;border:0;border-radius:50%;background:var(--coral)}
+.sw.ring{width:11px;height:11px;border:2px dashed var(--chalk);border-radius:50%}
+.sw.pin{width:8px;height:8px;border:0;background:var(--chalk)}
+
+.controls{display:grid;gap:12px;margin-top:14px}
+.row{display:grid;gap:6px}
+.row>label,.row>.lab{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+button{font:inherit;color:var(--chalk);background:transparent;border:1px solid var(--rule);border-radius:4px;padding:9px 13px;min-height:42px;font-size:14.5px;cursor:pointer}
+button:hover{border-color:var(--dim)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--aqua);outline-offset:2px}
+button[aria-pressed="true"]{background:var(--chalk);color:var(--ground);border-color:var(--chalk);font-weight:600}
+button.go{border-color:var(--brass);color:var(--brass);font-weight:600}
+button.go:hover{background:rgba(236,192,95,.12)}
+button:disabled{opacity:.45;cursor:default}
+input[type=range]{width:100%;accent-color:var(--brass);height:32px;margin:0}
+.read{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:1px;background:var(--panel);border:1px solid var(--rule);border-radius:6px;overflow:hidden;margin-top:14px}
+.read div{background:var(--panel);padding:10px 12px;box-shadow:0 0 0 1px var(--rule)}
+.read dt{font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.read dd{margin:3px 0 0;font-family:var(--mono);font-size:19px;font-variant-numeric:tabular-nums;color:var(--chalk)}
+.read dd small{font-size:12px;color:var(--dim)}
+.read dd sup,.row sup{font-size:.62em;line-height:0}
+.status{margin-top:10px;font-size:14.5px;color:var(--brass);min-height:1.55em}
+
+.claims{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.claims li{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding-top:14px;border-top:1px solid var(--rule)}
+.claims li:first-child{border-top:0;padding-top:0}
+.claims p{font-size:15px;max-width:62ch;color:var(--chalk)}
+.claims q,.board q{font-family:var(--display);font-style:italic;font-size:1.08em;quotes:"\201C" "\201D"}
+.claims .src{color:var(--dim);font-size:13.5px}
+
+/* ---------- board */
+.board{padding:38px 0 30px}
+.board h2{font-size:clamp(27px,6.2vw,38px);line-height:1.1}
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:20px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:16px 16px 18px;min-width:0}
+.card h3{font-family:var(--body);font-weight:600;font-size:15px;margin:10px 0 8px}
+.card ul{margin:0;padding-left:18px;display:grid;gap:7px;font-size:14.5px;color:var(--chalk)}
+.card p{font-size:14.5px}
+.card.goal{border-color:var(--brass)}
+.card.slot{border-style:dashed}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+footer{padding:8px 0 44px;color:var(--dim);font-size:13px}
+footer p{max-width:70ch}
+footer p+p{margin-top:8px}
+
+@media (min-width:940px){
+  .fig-body{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px;align-items:start}
+  .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .legend{grid-template-columns:1fr 1fr;column-gap:36px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+.tbl{overflow-x:auto;margin-top:18px;border:1px solid var(--rule);border-radius:6px;background:var(--panel)}
+.tbl table{border-collapse:collapse;font-size:12.5px;min-width:100%}
+.tbl th,.tbl td{padding:7px 7px;border-bottom:1px solid var(--rule);text-align:left;white-space:nowrap}
+.tbl th{white-space:normal;vertical-align:bottom;line-height:1.3}
+.tbl th{font-family:var(--mono);font-size:10px;letter-spacing:.03em;text-transform:uppercase;color:var(--dim);font-weight:400}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td.num{font-family:var(--mono)}
+.tbl tr.on td{color:var(--brass)}
+.said{margin:18px 0 0;padding:12px 14px;border-left:2px solid var(--brass);background:var(--panel)}
+.said q{font-family:var(--display);font-style:italic;font-size:18px}
+.said p{margin:0}.said p+p{margin-top:6px;color:var(--dim);font-size:14px}
+.tbl.two td,.tbl.two th{white-space:normal;vertical-align:top}
+.tbl.two td:first-child{color:var(--dim)}
+.tbl.two tr.on td:first-child{color:var(--brass)}
+.claims sup{font-size:.7em;line-height:0}
+.tbl caption{caption-side:top;text-align:left;padding:9px 8px 6px;font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.read div.full{grid-column:1/-1}
+.read.two{grid-template-columns:1fr 1fr}
+.read dd.words{font-size:15px;line-height:1.35}
+.sw.k0{background:#ecc05f}.sw.k1{background:#ff8562}.sw.k2{background:#88e2d3}.sw.k3{background:#c2bdff}
+.sw.up{background:#f0a63c}.sw.down{background:#2f8fd6}
+.sw.hand{border-color:var(--chalk)}.sw.twin{border-top:2px dashed var(--dim)}
+.note{max-width:62ch;margin-top:10px;font-size:13.5px;color:var(--dim)}
+.two-things{margin-top:22px;max-width:70ch;background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:14px 16px 16px}
+.two-things h2{font-family:var(--body);font-weight:600;font-size:15px}
+.two-things p{margin-top:8px;font-size:14.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">AVE-Core &middot; spherical voxels &middot; 22 December 2026</p>
+  <h1>The tetrahedron in the net</h1>
+  <p class="lead">The srs net of the branch's medium repeats after four spheres, and the way those four connect is the frame of a tetrahedron. One wave of the net threads a quarter turn of phase through each face of that frame. Walk round a face, turn the frame by halves and by thirds, and watch two half-turns and three third-turns land on the same change of sign.</p>
+  <p class="fine">A standalone sketch computed in your browser from the sphere positions. Nothing here runs or edits the AVE-Core engine.</p>
+  <div class="said">
+    <p>You asked: <q>How can a trapped wave in a tetrahedron have a bulk phase space of (2,3)?</q> and then <q>Let&rsquo;s see a sim of the tetrahedron when you&rsquo;re ready to</q>.</p>
+    <p>The branch note's answer in one sentence: a wave on a tetrahedron's frame has two-valued turns, and with them the (2,3) relation, exactly when an odd number of whole turns of phase passes through the frame.</p>
+  </div>
+  <div class="two-things">
+    <h2>Two things are called the tetrahedron here</h2>
+    <p><b>The frame</b> is how the net's four kinds of sphere connect: four corners, six edges. It is a wiring diagram. No four spheres of the net sit in a clump. Figs. 1 and 2.</p>
+    <p><b>The stack of ten</b> is a real clump of ten touching spheres in the shape of a tetrahedron. It is not part of the net. Fig. 3.</p>
+    <p><b>Two-valued</b> means the wave comes back with its sign reversed after one whole turn, and comes right only after two. <b>The (2,3) relation</b> is that two half-turns and three third-turns each give that same &minus;1.</p>
+  </div>
+  <ul class="legend" aria-label="What the tags mean">
+    <li><span class="tag checked">Checked</span><span>Worked out on the branch or on this page from fixed positions and small tables of numbers. Un-audited.</span></li>
+    <li><span class="tag guess">Hypothesis</span><span>A reading or a working guess. Not ruled and not tested.</span></li>
+    <li><span class="tag failed">Failed</span><span>A test that did not pass.</span></li>
+    <li><span class="tag open">Open</span><span>Waiting on a ruling or a test.</span></li>
+  </ul>
+</header>
+
+<main>
+<section class="fig" id="net">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 1</p>
+    <h2>The net repeats after four spheres</h2>
+    <p class="fig-intro">Colour marks the four kinds of sphere. Every sphere touches three others, one of each other colour. Join four dots the same way and you have the frame of a tetrahedron, drawn small in the corner. In the net the frame never closes on the spot. Walk three contacts round a face and you arrive on the next sphere of your starting colour, one step of the net away. The wave of Fig. 2 has turned a quarter of a turn over that step. That is what a quarter turn of phase through a face means.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate sq"><canvas id="c1" aria-label="A piece of the srs net with its four kinds of sphere in four colours, and a walk of three contacts round one face of the frame"></canvas><span class="hint">drag sideways to look round</span></div>
+      <div class="key"><span><i class="sw dot k0"></i><i class="sw dot k1"></i><i class="sw dot k2"></i><i class="sw dot k3"></i>the four kinds of sphere</span><span><i class="sw"></i>the walk</span><span><i class="sw coral" style="border-top-style:dashed"></i>one step of the net</span></div>
+      <p class="note">Spheres are drawn small so the contacts show. In the model they touch.</p>
+      <div class="controls">
+        <div class="row"><span class="lab">Walk round</span>
+          <div class="seg" id="face">
+            <button data-v="0" aria-pressed="true">Face 1</button>
+            <button data-v="1" aria-pressed="false">Face 2</button>
+            <button data-v="2" aria-pressed="false">Face 3</button>
+            <button data-v="3" aria-pressed="false">Face 4</button>
+          </div></div>
+        <div class="row"><div class="seg"><button id="walk" class="go">Walk it again</button></div></div>
+      </div>
+      <dl class="read two">
+        <div><dt>Kinds of sphere</dt><dd id="r1a"></dd></div>
+        <div><dt>Contacts on each, one to each other kind</dt><dd id="r1b"></dd></div>
+        <div><dt>Round a face you land</dt><dd id="r1c"></dd></div>
+        <div><dt>The wave's phase over that step</dt><dd id="r1d"></dd></div>
+        <div><dt>Through all four faces</dt><dd id="r1e" style="font-size:16px"></dd></div>
+        <div><dt>Shortest closed loop in the net</dt><dd>10 <small>spheres</small></dd></div>
+      </dl>
+      <p class="status" id="st1"></p>
+    </div>
+    <ul class="claims">
+      <li><span class="tag checked">Checked</span><p>The net's repeating unit is the frame of a tetrahedron. It has four spheres, and each touches each of the other three once: four corners, six edges.</p></li>
+      <li><span class="tag checked">Checked</span><p>A wave on the net is a wave on that frame with phase through its faces. With every sphere in step there is none. For the wave with half a wavelength to the cube side along each of x, y and z, it is a quarter turn through each of the four faces, one whole turn through the closed frame.</p></li>
+      <li><span class="tag checked">Checked</span><p>No four spheres of the net form a tetrahedron in space. Every sphere has three contacts and the shortest closed loop has ten spheres. The frame says how the kinds connect. Each walk round a face ends 2.45 d from where it began, half the long diagonal of the net's cube.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="fig" id="turns">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 2</p>
+    <h2>Turn the frame, watch the sign</h2>
+    <p class="fig-intro">Each corner is one kind of sphere, and its clock shows the wave there: the hand's length is the strength and its angle is the phase. The white arrow in the middle marks which member of the pair is present. It leans toward the corners where the wave is strong, and it turns with the frame. The turns are the net's own, and each lands the net on itself. They are tests made on the wave. Nothing in the model is spinning.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate sq"><canvas id="c2" aria-label="The frame of a tetrahedron with a clock hand on each corner and an arrow in the middle"></canvas><span class="hint">drag sideways to look round</span></div>
+      <div class="key"><span><i class="sw hand"></i>the wave now</span><span><i class="sw twin"></i>the wave had it been left alone</span><span><i class="sw aqua" style="border-top-style:dashed"></i>the axis of the last turn</span></div>
+      <div class="controls">
+        <div class="row"><span class="lab">Turn the frame</span>
+          <div class="seg">
+            <button id="tx" class="go">Half-turn about x</button>
+            <button id="ty" class="go">Half-turn about y</button>
+            <button id="ts" class="go">Third-turn</button>
+          </div></div>
+        <div class="row"><div class="seg"><button id="tloop">x, y, then undo both</button><button id="treset">Start again</button></div></div>
+        <div class="row"><span class="lab">Which pair</span>
+          <div class="seg" id="lev">
+            <button data-v="up" aria-pressed="true">Level +&radic;3</button>
+            <button data-v="low" aria-pressed="false">Level &minus;&radic;3</button>
+          </div></div>
+      </div>
+      <dl class="read two">
+        <div class="full"><dt>Turns made</dt><dd id="r2a" class="words"></dd></div>
+        <div><dt>Every sphere back in place</dt><dd id="r2b"></dd></div>
+        <div><dt>Wave against the start</dt><dd id="r2c" style="font-size:16px"></dd></div>
+        <div class="full"><dt>Phase through each face, and through the whole frame</dt><dd id="r2d"></dd></div>
+      </dl>
+      <p class="status" id="st2"></p>
+      <p class="note">Each turn is counted as turns are counted for any wave of this kind, with the turn's own overall phase set aside. The branch's check does the same. The last button needs no such choice: x, y, then both undone leaves &minus;1 however the phases are set.</p>
+      <div class="tbl two"><table>
+        <caption>The same test on three waves of the net</caption>
+        <thead><tr><th>Wave</th><th>Phase through each face</th><th>Levels, in hops</th><th>x then y against y then x</th></tr></thead>
+        <tbody>
+          <tr><td>Every sphere in step</td><td>none</td><td class="num">3, and &minus;1 three alike</td><td class="num" id="of0"></td></tr>
+          <tr><td>One wave to the cube side along x</td><td>half a turn</td><td class="num">&minus;3, and 1 three alike</td><td class="num" id="ofH"></td></tr>
+          <tr class="on"><td>Half a wave to the cube side along x, y and z</td><td>a quarter turn</td><td class="num">+&radic;3 a pair, &minus;&radic;3 a pair</td><td class="num" id="ofP"></td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <ul class="claims">
+      <li><span class="tag checked">Checked</span><p>The levels of this wave are +&radic;3 and &minus;&radic;3 hops, and each is a pair. A hop is the rate at which the wave passes from one sphere to the next.</p></li>
+      <li><span class="tag checked">Checked</span><p>The net has 24 turns. Twelve keep this wave: no turn, three half-turns and eight third-turns. That is a tetrahedron's set. On each pair two half-turns give &minus;1 and three third-turns give &minus;1, and together the turns make 24 distinct results: the two-valued form of the tetrahedron's turns.</p></li>
+      <li><span class="tag checked">Checked</span><p>That is the (2,3) relation. The loops that can be drawn round a (2,3) knot obey one rule: two of one kind equal three of the other. The tetrahedron's two-valued turns obey that rule, with further rules added. The knot fact is quoted on the branch from memory.</p></li>
+      <li><span class="tag checked">Checked</span><p>Half-turns about x and about y, done in the two orders, differ by exactly &minus;1 on both pairs. For the other two waves in the table they agree. Done in the two orders the turns land the net one cube side apart, and this wave has half a wavelength in a cube side. The sign is that half wavelength. Nothing is turning in space.</p></li>
+      <li><span class="tag checked">Checked</span><p>It is weak evidence. Any half-turn squared and any third-turn cubed give &minus;1 on any two-valued wave, about any two axes. The cube's and the icosahedron's turns obey it as the tetrahedron's do. The frame permits the relation. It does not single it out, and its symmetry does not hold a (2,3) winding in place.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p>The two places where the spin step found a half unit are one piece of mathematics: a wave on a tetrahedron's frame with one whole turn of phase through it. For a charge near a pole the turn comes from the pole inside. Here it comes from the wave's own wavelength, and no pole is needed.</p></li>
+      <li><span class="tag failed">Failed</span><p>These paired waves are not yet the electron's spin. The four tests of the spin step still fail for them. They are not the charge's lowest states. Each level has one hand only. Their speed equals light's only by choice, and then other waves of the same charge go at twice the speed of light. Nothing stops two units sharing one state.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="fig" id="stack">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 3</p>
+    <h2>The free stack of ten, for comparison</h2>
+    <p class="fig-intro">Ten touching spheres stacked as a tetrahedron: four at the corners, ringed in the four colours, and six along the edges. It has the same twelve turns as the frame. A plain wave on it also has a pair of equal levels. The picture is a snapshot of one member of that pair: warm spheres are up, cool ones down, and the corners carry none of it. Turn the stack and compare.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate sq"><canvas id="c3" aria-label="Ten touching spheres stacked as a tetrahedron, with fixed x, y and z axes"></canvas><span class="hint">drag sideways to look round</span></div>
+      <div class="key"><span><i class="sw dot up"></i>wave up</span><span><i class="sw dot down"></i>wave down</span><span><i class="sw ring" style="border:2px solid #ecc05f"></i><i class="sw ring" style="border:2px solid #ff8562"></i><i class="sw ring" style="border:2px solid #88e2d3"></i><i class="sw ring" style="border:2px solid #c2bdff"></i>corner spheres</span></div>
+      <div class="controls">
+        <div class="row"><span class="lab">Turn the stack</span>
+          <div class="seg">
+            <button id="ux" class="go">Half-turn about x</button>
+            <button id="us" class="go">Third-turn</button>
+            <button id="ureset">Start again</button>
+          </div></div>
+      </div>
+      <dl class="read two">
+        <div class="full"><dt>Turns made</dt><dd id="r3a" class="words"></dd></div>
+        <div><dt>Every sphere back in place</dt><dd id="r3b"></dd></div>
+        <div><dt>Wave against the start</dt><dd id="r3c" style="font-size:16px"></dd></div>
+        <div><dt>Contacts</dt><dd id="r3d"></dd></div>
+        <div><dt>Spread about the centre</dt><dd id="r3e"></dd></div>
+        <div class="full"><dt>Level of this pair</dt><dd id="r3f"></dd></div>
+      </dl>
+      <p class="status" id="st3"></p>
+      <div class="tbl two"><table>
+        <caption>Side by side</caption>
+        <thead><tr><th></th><th>Frame in the net</th><th>Free stack of ten</th></tr></thead>
+        <tbody>
+          <tr><td>What it is</td><td>how four kinds of sphere connect</td><td>ten touching spheres</td></tr>
+          <tr><td>Contacts</td><td>6 kinds</td><td>24</td></tr>
+          <tr><td>A clump in space</td><td>no</td><td>yes</td></tr>
+          <tr><td>Its turns</td><td>12, some with a shift of the net</td><td>12 plain turns</td></tr>
+          <tr><td>Phase through the faces</td><td>a quarter turn each</td><td>none, with nothing inside</td></tr>
+          <tr><td>Two half-turns</td><td class="num" id="cf2"></td><td class="num">+1</td></tr>
+          <tr><td>Three third-turns</td><td class="num" id="cf3"></td><td class="num">+1</td></tr>
+          <tr><td>x, y, then undo both</td><td class="num" id="cfo"></td><td class="num">+1</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <ul class="claims">
+      <li><span class="tag checked">Checked</span><p>The stack has 24 contacts, three on each corner sphere and six on each edge sphere. Its spread about the centre is 9.000, the same in every direction. Of the tens compared on the branch it is the only one with no preferred axis. It is 3.45 d across, and the hole at its centre is 0.41 d.</p></li>
+      <li><span class="tag checked">Checked</span><p>It is not the tightest ten by either published measure. The least spread known is 7.957, for two staggered rings of four with a cap on each end (Sloane, Hardin, Duff and Conway, 1995). The most contacts is 25, in three clusters that are pieces of hexagonal close packing (Arkus, Manoharan and Brenner, 2011).</p></li>
+      <li><span class="tag checked">Checked</span><p>A plain wave on the free stack has a pair of equal levels too. It is an ordinary pair. A half-turn leaves it exactly as it was, and three third-turns bring it back times +1. No sign appears. <span class="src">Worked out for this page from the stack's 24 contacts. It is not on the branch.</span></p></li>
+      <li><span class="tag guess">Hypothesis</span><p>So the shape does not make the sign. The phase through the faces does. On a free cage that phase means a pole inside. With the paired wave inside, a cage whose spheres are alike could rotate only with half-whole spin: one half, three halves and so on, never zero. That is a real route to spin one half, and the pole is its cost.</p></li>
+      <li><span class="tag failed">Failed</span><p>With a pole inside, the charge and the pole make an electric dipole of at least 2.5&nbsp;&times;&nbsp;10<sup>&minus;26</sup> e&nbsp;cm at the largest allowed grain. The measured limit is 4.1&nbsp;&times;&nbsp;10<sup>&minus;30</sup> e&nbsp;cm, a figure quoted on the branch from memory. That is at least 6,000 times too large. With no pole inside, the tetrahedron's three half-turn axes forbid a dipole altogether.</p></li>
+      <li><span class="tag open">Open</span><p>Weight. Every object on the branch at this size weighs of the order of the grain's energy. The electron's is 1.3&nbsp;&times;&nbsp;10<sup>&minus;15</sup> of that at the largest allowed grain, and the magnetic moment follows the weight. Nothing in the stack supplies exclusion or a heavier partner either.</p></li>
+      <li><span class="tag open">Open</span><p>Held in step. The simplest estimate puts the stack's locking edge 1.6 to 2 times below the bulk's, against the lone ring's six to twelve times above. It has not been worked out exactly.</p></li>
+      <li><span class="tag open">Open</span><p>The corpus holds both pieces, the two-valued tetrahedral turns for spin and the (2,3) label for the winding, and records both selections as imported. A search for a line joining them found none, and the search was not exhaustive. The finding here does not select either. It shows where the structure lives.</p></li>
+      <li><span class="tag open">Open</span><p>The free cage steps off the branch's net. Whether to work it on paper is yours to choose. It is one of the options on the next-step card in the branch thread.</p></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>The numbers are recomputed in your browser from the net's sphere positions and agree with the branch thread's scripts. The statements are taken from two notes of 22 December on branch analysis/voxel-pitch-kill-tests: the note on ten spheres, a trapped sphere, the tetrahedron and (2,3), which is at hypothesis level, and the spin one-half result. Nobody has audited either.</p>
+  <p>Companion pages: <a href="https://claude.ai/artifact/M3xHjqHmK1oeKFUovXqH3Y">The voxel lock so far</a> and <a href="https://claude.ai/artifact/QUvjT5Zv67RaupTfzrHuyS">A cage around a trapped voxel</a>.</p>
+</footer>
+</div>
+<script src="core.js"></script>
+<script src="tetra.js"></script>
+<script src="tetra-app.js"></script>
+</body>
+</html>

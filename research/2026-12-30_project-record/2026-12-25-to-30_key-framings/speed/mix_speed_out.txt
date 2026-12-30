@@ -1,0 +1,13 @@
+cut 22 swing 0.10: p 0.99942  speed 0.999807 / 0.999807  law 0.999807  short of full by 1.93e-04 = 0.0193 s^2   hand 35.4 dB  speed 40.2 dB
+cut 22 swing 0.25: p 0.99640  speed 0.998799 / 0.998799  law 0.998799  short of full by 1.20e-03 = 0.0192 s^2   hand 27.4 dB  speed 32.2 dB
+cut 22 swing 0.50: p 0.98571  speed 0.995236 / 0.995236  law 0.995237  short of full by 4.76e-03 = 0.0191 s^2   hand 21.4 dB  speed 26.2 dB
+cut 22 swing 1.00: p 0.94480  speed 0.981586 / 0.981586  law 0.981600  short of full by 1.84e-02 = 0.0184 s^2   hand 15.5 dB  speed 20.3 dB
+cut 22 swing 2.00: p 0.80613  speed 0.935176 / 0.935176  law 0.935376  short of full by 6.48e-02 = 0.0162 s^2   hand 9.7 dB  speed 14.7 dB
+cut 22 swing 4.00: p 0.48703  speed 0.827203 / 0.827203  law 0.829008  short of full by 1.73e-01 = 0.0108 s^2   hand 4.6 dB  speed 10.2 dB
+cut 26 swing 0.10: p 0.99942  speed 0.999807 / 0.999807  law 0.999807  short of full by 1.93e-04 = 0.0193 s^2   hand 35.4 dB  speed 40.2 dB
+cut 26 swing 0.25: p 0.99640  speed 0.998799 / 0.998799  law 0.998799  short of full by 1.20e-03 = 0.0192 s^2   hand 27.4 dB  speed 32.2 dB
+cut 26 swing 0.50: p 0.98571  speed 0.995236 / 0.995236  law 0.995237  short of full by 4.76e-03 = 0.0191 s^2   hand 21.4 dB  speed 26.2 dB
+cut 26 swing 1.00: p 0.94481  speed 0.981588 / 0.981588  law 0.981603  short of full by 1.84e-02 = 0.0184 s^2   hand 15.5 dB  speed 20.3 dB
+cut 26 swing 2.00: p 0.80622  speed 0.935208 / 0.935208  law 0.935407  short of full by 6.48e-02 = 0.0162 s^2   hand 9.7 dB  speed 14.8 dB
+cut 26 swing 4.00: p 0.48775  speed 0.827481 / 0.827481  law 0.829250  short of full by 1.73e-01 = 0.0108 s^2   hand 4.6 dB  speed 10.3 dB
+bare hop 1.00479 times as strong gives speed 1.0

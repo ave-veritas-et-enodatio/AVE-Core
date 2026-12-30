@@ -1,0 +1,5 @@
+rung      0: k < 4.4e-46 GeV^3, energy picked up < 2.6e-09 eV/s
+rung    100: k < 2.2e-48 GeV^3, energy picked up < 1.3e-11 eV/s
+rung  10000: k < 2.2e-50 GeV^3, energy picked up < 1.3e-13 eV/s
+rung 100000: k < 2.2e-51 GeV^3, energy picked up < 1.3e-14 eV/s
+free-space fall from the first rung: 10.84 per s (a trap's walls slow it down)

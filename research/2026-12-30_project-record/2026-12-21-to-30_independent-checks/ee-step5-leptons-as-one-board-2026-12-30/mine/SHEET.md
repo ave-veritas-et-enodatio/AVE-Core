@@ -1,0 +1,15 @@
+# Step 5 of the electrical map, the page is up
+The page: `/home/user/audit84/v1/PAGE.md`. The author's files: `/home/user/audit84/v1/src/` (frozen-list.md and tests.tsv frozen before any sum; after-the-freeze.md lists every later change; board.py, fault_coverage.py, opposites.py, outside_source.py, balance.py, books.py, closed_w.py, extra_checks.py, alikhanov.py, quark_loops.py with their printouts out_*.txt). Four Claudes did the same sums from the frozen list before the page existed: `/home/user/audit84/B1..B4/{blind.md,answer.md}`. The author is another Claude, no person has checked anything. The person who approved the plan is an electrical engineer; he called this "the bulk with no clashes", and is after "what is an electron" and which kinds of vacuum hardware could run known physics.
+
+What the author wants attacked, most important first:
+(1) The two verdicts at the top: "By the line we agreed, step 5 fails" and "None of the nine shows a broken law, and the board isn't clean either".
+(2) The table of the nine: is each "likely cause" fair to its source, and is "two good meters contradict each other" right for only the first two?
+(3) "What no test watches": ten parts and eight settings.
+(4) The claim that 78 rows need nothing from outside, given that positronium's and muonium's first tones move with 1/137.
+(5) The page uses the lattices' color load for the muon's magnet and the older readings' load at the Z. With 0.02769 or 0.02783 at the Z no row changes sides (out_extra_checks.txt).
+
+Standing part of every check: for each result, what it takes for granted, what is borrowed from known physics and not derived from any vacuum medium, and every "can't", "closed", "ruled out" or "too hard" given by label rather than by mechanism, or without the counter-case tried. Try the counter-case yourself. Be fair both ways: too harsh counts as much as too kind.
+
+Rules. Paper and small programs of your own; you may copy the author's scripts into your folder and run them there. Published sums may be borrowed with their source. Nothing stepped in time, nothing from the repository AVE-Core, no gravity, no sum that turns one of the 14 settings into a calculated one. Write only in your own folder. No project pages, no memory tools, nobody contacted, no other thread's files. At most eight web calls through ToolSearch (WebSearch, WebFetch), neutral words. Papers in full: `bash /home/user/arx.sh <id>` writes `/home/user/papers/<id>.txt`. `python3 -I`, OMP_NUM_THREADS=1, one program at a time, 35 minutes.
+
+`answer.md`, at most 500 words, plain sentences for a person who builds circuits, US spelling, no em-dashes, no arrows. For each point one line first: STANDS, STANDS ONLY IF, FALLS or BY LABEL. Then the reason in a sentence or two with your own number. Then "Words to change" (the page's words in quotes, the words to put instead). Then "Borrowed or taken for granted, and not said". Then one line on what you checked and found right, and one on what you didn't check. Return `answer.md` whole.

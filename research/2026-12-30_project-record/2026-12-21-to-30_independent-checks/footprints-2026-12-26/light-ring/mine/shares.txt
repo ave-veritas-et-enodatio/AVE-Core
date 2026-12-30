@@ -1,0 +1,15 @@
+shares none, here only, there only, both: [0.   0.25 0.25 0.5 ]
+shares none, here only, there only, both: [0.   0.25 0.25 0.5 ]
+shares none, here only, there only, both: [0.   0.25 0.25 0.5 ]
+alike old law | one wall, old shares -24.80, right shares -24.49 (+0.32) | turning together, two walls at most: -0.016 and -0.020; all: old -0.17, so right about -0.22 | dark goes up by 0.28
+alike m 0 | one wall, old shares -18.41, right shares -16.99 (+1.42) | turning together, two walls at most: -0.226 and -0.391; all: old -0.89, so right about -1.54 | dark goes up by 0.77
+alike m 1 | one wall, old shares -20.45, right shares -19.53 (+0.91) | turning together, two walls at most: -0.190 and -0.278; all: old -0.91, so right about -1.33 | dark goes up by 0.49
+alike m 2 | one wall, old shares -22.15, right shares -21.57 (+0.58) | turning together, two walls at most: -0.138 and -0.182; all: old -0.78, so right about -1.03 | dark goes up by 0.33
+alike m 4 | one wall, old shares -24.35, right shares -24.09 (+0.26) | turning together, two walls at most: -0.065 and -0.077; all: old -0.46, so right about -0.55 | dark goes up by 0.18
+alike m 8 | one wall, old shares -26.17, right shares -26.08 (+0.09) | turning together, two walls at most: -0.018 and -0.020; all: old -0.17, so right about -0.18 | dark goes up by 0.07
+area  old law | one wall, old shares -29.38, right shares -29.10 (+0.28) | turning together, two walls at most: -0.016 and -0.019; all: old -0.20, so right about -0.24 | dark goes up by 0.24
+area  m 0 | one wall, old shares -21.73, right shares -20.29 (+1.44) | turning together, two walls at most: -0.264 and -0.440; all: old -1.20, so right about -2.00 | dark goes up by 0.64
+area  m 1 | one wall, old shares -24.16, right shares -23.26 (+0.90) | turning together, two walls at most: -0.214 and -0.305; all: old -1.18, so right about -1.69 | dark goes up by 0.40
+area  m 2 | one wall, old shares -26.17, right shares -25.61 (+0.56) | turning together, two walls at most: -0.152 and -0.196; all: old -0.99, so right about -1.28 | dark goes up by 0.27
+area  m 4 | one wall, old shares -28.73, right shares -28.49 (+0.25) | turning together, two walls at most: -0.069 and -0.081; all: old -0.57, so right about -0.66 | dark goes up by 0.15
+area  m 8 | one wall, old shares -30.82, right shares -30.74 (+0.08) | turning together, two walls at most: -0.019 and -0.020; all: old -0.20, so right about -0.22 | dark goes up by 0.06

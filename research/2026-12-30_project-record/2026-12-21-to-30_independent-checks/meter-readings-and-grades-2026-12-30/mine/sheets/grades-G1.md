@@ -1,0 +1,4 @@
+# G1 and G2. Grade blind
+Open only /home/user/audit71/blindpack/ (RULE.md, KINDS.md, lines-as-measured.tsv). Don't open /home/user/audit71/src or anything of another reader. Grade every one of the 56 readings on every one of the seven kinds by the rule (marks: itself, in, hand, open, fails, or "line N" where a reading can't be asked). Then derive the 16 boxes for each kind by R3.
+Write marks.tsv (columns: id, line, smooth, ours, rows, flashes, readings, links, strings) and boxes.tsv (line and the seven kinds), then answer.md: the table of boxes; the ten closest calls with the reason; every place where the rule didn't tell you what to do or where two graders could read it differently (exact words of the rule); at most 800 words. Return answer.md whole.
+Spend your web budget on links, strings, readings and flashes, lines 3, 7, 9, 13 and 14.

@@ -1,0 +1,33 @@
+waves of my own on the grid: 55  wall tie 0.7029, steps put in 0.6326 and 0.2582
+one place more than  4 gives off 5.0566 beats, 4568 J
+one place more than 10 gives off 5.0566 beats, 4568 J
+one place more than 20 gives off 5.0566 beats, 4568 J
+one place more than 28 gives off 5.0566 beats, 4568 J
+traffic 0.1648 on the strong step, -0.0032 on the weak. Pull that fits 2.2283 beats, even tie given 0.2653
+N 14 start 0: middle steps 0.2589 and 0.6319, ends 0.3367 and 0.5415, least level 0.00194 beats = 54.2 dB under a beat (1452 rounds)
+N 14 start 1: middle steps 0.2589 and 0.6319, ends 0.3367 and 0.5415, least level 0.00194 beats = 54.2 dB under a beat (1601 rounds)
+N 14 start 2: middle steps 0.2589 and 0.6319, ends 0.3367 and 0.5415, least level 0.00194 beats = 54.2 dB under a beat (1730 rounds)
+N 14 start 3: middle steps 0.6319 and 0.2589, ends 0.5415 and 0.3367, least level 0.00194 beats = 54.2 dB under a beat (1631 rounds)
+N 28 start 0: middle steps 0.6326 and 0.2582, ends 0.5415 and 0.3366, least level 3.67e-06 beats = 108.7 dB under a beat (1982 rounds)
+N 28 start 1: middle steps 0.2582 and 0.6326, ends 0.3366 and 0.5415, least level 3.67e-06 beats = 108.7 dB under a beat (1759 rounds)
+N 28 start 2: middle steps 0.3117 and 0.5771, ends 0.3366 and 0.5415, least level 0.000707 beats = 63.0 dB under a beat (3999 rounds)
+N 28 start 3: middle steps 0.6326 and 0.2582, ends 0.5415 and 0.3366, least level 3.67e-06 beats = 108.7 dB under a beat (1555 rounds)
+pull x 0.9900: least level 0.00028 beats, 71.1 dB, nan of the one that fits
+pull x 1.0000: least level 3.67e-06 beats, 108.7 dB, 1 of the one that fits
+pull x 1.0034: least level 9.79e-07 beats, 120.2 dB, 0.267 of the one that fits
+pull x 1.0100: least level 8.16e-08 beats, 141.8 dB, 0.0223 of the one that fits
+1 percent more pull makes the row's leak 45 times smaller
+one voxel alone: steps left to right [2.483 0.482 2.472 0.485 2.472 0.485] right to left [2.483 0.482 2.472 0.485 2.472 0.485] least level 2 beats
+pull 2.1169 (x 0.950): middle steps 0.4290, 0.4290
+pull 2.1615 (x 0.970): middle steps 0.4350, 0.4350
+pull 2.1838 (x 0.980): middle steps 0.4381, 0.4381
+pull 2.1949 (x 0.985): middle steps 0.5084, 0.3711
+pull 2.2060 (x 0.990): middle steps 0.5626, 0.3206
+color pulls 37 times too weakly
+light pulls 156 times too weakly
+
+real	5m10.642s
+user	5m11.141s
+sys	0m0.036s
+
+[exited with code 0]

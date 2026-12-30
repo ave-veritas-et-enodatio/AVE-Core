@@ -1,0 +1,5 @@
+corners 5 seams 10 walls 6
+price 3.0 positrons 1 | frame from the left: lowest -1.34071 highest -0.91559 | carried straight: lowest -1.38698 highest -1.09181
+price 3.0 positrons -1 | frame from the left: lowest -1.24787 highest -1.07878 | carried straight: lowest -1.23420 highest -1.10537
+price 6.0 positrons 1 | frame from the left: lowest -0.69728 highest -0.55969 | carried straight: lowest -0.72500 highest -0.55993
+price 6.0 positrons -1 | frame from the left: lowest -0.65540 highest -0.62135 | carried straight: lowest -0.65312 highest -0.62717

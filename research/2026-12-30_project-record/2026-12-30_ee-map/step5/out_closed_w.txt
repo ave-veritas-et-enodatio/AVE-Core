@@ -1,0 +1,5 @@
+one loop, Higgs 100: leptons 0.03306, quarks -0.00810, so bosons 0.00338 (table total 0.02834). The audit's reader has 0.03306, -0.00808, 0.00336 (0.00329 by a sum of their own)
+check of the conventions: the table's full sum 0.035557 gives W 80.3816, published 80.380
+closed W: one loop only 80.3561, with the leptons' load twice 80.3393, and leptons times bosons 80.3336. Taken: 80.3365 +- 0.0049 GeV (4 MeV for what is left out, a guess)
+full sum 80.3562, so the outside as a whole moves the W by +20 MeV
+but it is two big pieces that nearly cancel: color's load on light's line alone -0.50 GeV (published derivative), the top's uneven pull alone +0.53 GeV (first order)

@@ -1,0 +1,8 @@
+closed form, 1/137 over 6 pi: 3.8714e-04
+cut at    30 p, sharp: 3.8715e-04   smooth: 3.8715e-04
+cut at   100 p, sharp: 3.8715e-04   smooth: 3.8715e-04
+cut at   300 p, sharp: 3.8715e-04   smooth: 3.8715e-04
+cut at  1000 p, sharp: 3.8715e-04   smooth: 3.8715e-04
+electrons would give off light above 18 million eV
+electrons of 1.0e+14 eV that do not: at most 1.3e-17 faster, so 13 digits by hand
+electrons of 1.1e+15 eV that do not: at most 1.1e-19 faster, so 16 digits by hand

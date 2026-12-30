@@ -1,0 +1,26 @@
+nearest neighbors                              grid  48: along the rows +7.12e-01, slantwise +7.72e-01 hbar c/s^4
+nearest neighbors                              grid  72: along the rows +7.12e-01, slantwise +7.72e-01 hbar c/s^4
+nearest neighbors                              grid  96: along the rows +7.12e-01, slantwise +7.72e-01 hbar c/s^4
+flat top tied to the rows                      grid  48: along the rows +3.81e-02, slantwise +3.81e-02 hbar c/s^4
+flat top tied to the rows                      grid  72: along the rows +3.81e-02, slantwise +3.81e-02 hbar c/s^4
+flat top tied to the rows                      grid  96: along the rows +3.81e-02, slantwise +3.81e-02 hbar c/s^4
+flat top read in stretched length, round       grid  48: along the rows +1.91e-05, slantwise +1.02e-06 hbar c/s^4
+flat top read in stretched length, round       grid  72: along the rows +2.18e-06, slantwise +2.63e-07 hbar c/s^4
+flat top read in stretched length, round       grid  96: along the rows +2.95e-08, slantwise -1.03e-08 hbar c/s^4
+the same, uneven, short waves outrun light     grid  48: along the rows -1.66e-04, slantwise -3.38e-05 hbar c/s^4
+the same, uneven, short waves outrun light     grid  72: along the rows +1.50e-05, slantwise -3.43e-06 hbar c/s^4
+the same, uneven, short waves outrun light     grid  96: along the rows -2.73e-07, slantwise -1.19e-06 hbar c/s^4
+if a share 1e-01 of the rows' own way is left: +7.12e-02 hbar c/s^4, that is 0.71 times the share
+if a share 1e-02 of the rows' own way is left: +7.12e-03 hbar c/s^4, that is 0.71 times the share
+if a share 1e-03 of the rows' own way is left: +7.12e-04 hbar c/s^4, that is 0.71 times the share
+stretch by 2 percent: noise changes by +2.5e-11 of itself, nearest neighbors by +6.0e-05
+stretch by 10 percent: noise changes by +9.9e-11 of itself, nearest neighbors by +1.5e-03
+stretch by 20 percent: noise changes by +2.6e-10 of itself, nearest neighbors by +6.0e-03
+  link to the  1th neighbor along a row: 1.2e-01
+  link to the  2th neighbor along a row: 5.2e-02
+  link to the  4th neighbor along a row: 6.7e-03
+  link to the  8th neighbor along a row: 5.0e-04
+  link to the 12th neighbor along a row: 2.0e-05
+  link to the 16th neighbor along a row: 5.0e-06
+  link to the 20th neighbor along a row: 6.8e-07
+  link to the 24th neighbor along a row: 2.7e-08

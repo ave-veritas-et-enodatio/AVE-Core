@@ -1,0 +1,8 @@
+shift by one part goes round 1 time(s)
+1 wave(s) per part, 200 random local generators: go round -0 to 0 times; the shift goes round 1
+2 wave(s) per part, 200 random local generators: go round -0 to 0 times; the shift goes round 2
+3 wave(s) per part, 200 random local generators: go round -0 to 0 times; the shift goes round 3
+links reach  1: true to 1 percent up to 0.25, to 1e-9 up to 0.0001 turn per part; at half a turn (k = pi) it is 1.2e-16 instead of 3.14
+links reach  2: true to 1 percent up to 0.75, to 1e-9 up to 0.013 turn per part; at half a turn (k = pi) it is 2e-16 instead of 3.14
+links reach  4: true to 1 percent up to 1.34, to 1e-9 up to 0.17 turn per part; at half a turn (k = pi) it is 3.3e-16 instead of 3.14
+links reach  8: true to 1 percent up to 1.84, to 1e-9 up to 0.6 turn per part; at half a turn (k = pi) it is 5e-16 instead of 3.14

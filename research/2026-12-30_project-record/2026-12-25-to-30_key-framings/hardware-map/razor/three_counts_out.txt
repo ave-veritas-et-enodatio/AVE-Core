@@ -1,0 +1,13 @@
+kind      numbers   rules in   owed       in all    without owed owed/gap         (first count, mended, R1, R2)
+smooth    26        18         2          46        44           - - -            (43, 46, 46, 46)
+links_on  26        18 to 19   2 to 3     46 to 48  44 to 45     50% - -          (45, 48, 46, 46)
+strings   27        15 to 18   4          46 to 49  42 to 45     67% - 200%       (45, 49, 46, 47)
+readings  28        18         6 to 9     52 to 55  46           78% 67% 78%      (53, 55, 52, 55)
+rows      30        20         5          55        50           33% 33% 33%      (54, 55, 55, 55)
+flashes   29        17         8 to 11    54 to 57  46           80% 75% 82%      (54, 56, 54, 57)
+ours      30        18 to 23   5 to 6     53 to 58  48 to 53     25% 43% 44%      (57, 58, 53, 55)
+a kind nobody ever looked at: 58
+digits of the trims (3.3 bits each): {'smooth': '55 digits, 183 bits', 'links_on': '55 digits, 183 bits', 'strings': None, 'readings': None, 'rows': None, 'flashes': None, 'ours': '196 digits, 651 bits'}
+one shape: 10^500 = 1661 bits, 10^272000 = 903564 bits; the 26 numbers as measured 262 to 781 bits
+strings with the shape found: [23, 20, 21]
+rows out of plain parts with whole-number steps: {'mended': 53, 'R1': 53, 'R2': 53}

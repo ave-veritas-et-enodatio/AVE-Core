@@ -1,0 +1,7 @@
+the light has run 1.3e+26 m = 13.74 billion years
+one kind cut: each wall loses its lines once in 6.87 billion years (or less often)
+  electric lines: a leak of 4.08e-29 siemens for each meter, across the capacitors
+  magnetic lines: 5.80e-24 ohm for each meter, in series with the coils
+both kinds cut alike: once in 13.74 billion years
+check, height left after D by the full law: 0.367879, wanted 0.367879
+a wall of 1e-31 m: capacitor 8.9e-43 F, beside it a leak of 4.1e-60 S

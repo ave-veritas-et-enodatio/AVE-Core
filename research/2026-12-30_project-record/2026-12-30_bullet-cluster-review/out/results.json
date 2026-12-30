@@ -1,0 +1,193 @@
+{
+ "positions_kpc": {
+  "main_gal": [
+   -522.7,
+   -116.1
+  ],
+  "main_gas": [
+   -333.6,
+   -26.0
+  ],
+  "sub_gal": [
+   192.8,
+   -22.5
+  ],
+  "sub_gas": [
+   0.0,
+   0.0
+  ]
+ },
+ "gal_to_gas_kpc": {
+  "sub": 194.1,
+  "main": 209.4
+ },
+ "a0_kms2_per_kpc": 3307.5748277315747,
+ "model_of_the_visible_matter": {
+  "gas_fit_1e12": {
+   "main_gal": 5.3,
+   "main_gas": 7.12,
+   "sub_gal": 2.52,
+   "sub_gas": 5.83
+  },
+  "stars_fit_1e12": {
+   "main_gal": 0.614,
+   "main_gas": 0.217,
+   "sub_gal": 0.58,
+   "sub_gas": 0.12
+  },
+  "main_gas_total": 405221837344179.7,
+  "bullet_gas_total": 2670642706104.02,
+  "stars_total": [
+   0.0,
+   3575572870338.72,
+   243017571152.0161,
+   1444850791096.6885
+  ]
+ },
+ "cases": {
+  "newton": {
+   "kappa_100kpc": {
+    "main_gal": 0.0607,
+    "main_gas": 0.0753,
+    "sub_gal": 0.0318,
+    "sub_gas": 0.0611
+   },
+   "peak_sub": {
+    "to_galaxies_kpc": 196.9,
+    "to_gas_kpc": 3.5,
+    "kappa": 0.088
+   },
+   "peak_main": {
+    "to_galaxies_kpc": 193.0,
+    "to_gas_kpc": 16.5,
+    "kappa": 0.078
+   },
+   "left_over": {
+    "main_gas": 0.0118,
+    "sub_gas": 0.0144
+   },
+   "P_place": false,
+   "S_strength": false,
+   "L_left_over": true,
+   "PASS": false
+  },
+  "all": {
+   "kappa_100kpc": {
+    "main_gal": 0.1855,
+    "main_gas": 0.2352,
+    "sub_gal": 0.1171,
+    "sub_gas": 0.1819
+   },
+   "peak_sub": {
+    "to_galaxies_kpc": 204.3,
+    "to_gas_kpc": 10.3,
+    "kappa": 0.236
+   },
+   "peak_main": {
+    "to_galaxies_kpc": 206.7,
+    "to_gas_kpc": 9.0,
+    "kappa": 0.249
+   },
+   "left_over": {
+    "main_gas": 0.0396,
+    "sub_gas": 0.0303
+   },
+   "P_place": false,
+   "S_strength": false,
+   "L_left_over": true,
+   "PASS": false
+  },
+  "all_4": {
+   "kappa_100kpc": {
+    "main_gal": 0.2319,
+    "main_gas": 0.2741,
+    "sub_gal": 0.17,
+    "sub_gas": 0.2457
+   },
+   "peak_sub": {
+    "to_galaxies_kpc": 196.9,
+    "to_gas_kpc": 3.5,
+    "kappa": 0.309
+   },
+   "peak_main": {
+    "to_galaxies_kpc": 203.0,
+    "to_gas_kpc": 6.5,
+    "kappa": 0.288
+   },
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.0464
+   },
+   "P_place": false,
+   "S_strength": false,
+   "L_left_over": true,
+   "PASS": false
+  },
+  "stars": {
+   "kappa_100kpc": {
+    "main_gal": 0.1023,
+    "main_gas": 0.0972,
+    "sub_gal": 0.0693,
+    "sub_gas": 0.0768
+   },
+   "peak_sub": {
+    "to_galaxies_kpc": 2.5,
+    "to_gas_kpc": 193.5,
+    "kappa": 0.104
+   },
+   "peak_main": {
+    "to_galaxies_kpc": 28.6,
+    "to_gas_kpc": 180.8,
+    "kappa": 0.113
+   },
+   "left_over": {
+    "main_gas": 0.0128,
+    "sub_gas": 0.0142
+   },
+   "P_place": true,
+   "S_strength": false,
+   "L_left_over": true,
+   "PASS": false
+  },
+  "control": {
+   "kappa_100kpc": {
+    "main_gal": 0.36,
+    "main_gas": 0.1859,
+    "sub_gal": 0.2,
+    "sub_gas": 0.1441
+   },
+   "peak_sub": {
+    "to_galaxies_kpc": 2.5,
+    "to_gas_kpc": 193.5,
+    "kappa": 0.279
+   },
+   "peak_main": {
+    "to_galaxies_kpc": 3.0,
+    "to_gas_kpc": 207.6,
+    "kappa": 0.497
+   },
+   "left_over": {
+    "main_gas": 0.0117,
+    "sub_gas": 0.0144
+   },
+   "P_place": true,
+   "S_strength": true,
+   "L_left_over": true,
+   "PASS": true
+  },
+  "control_halos_Msun": [
+   401084950222430.7,
+   105690105873020.14
+  ]
+ },
+ "pull_of_visible_matter_over_a0": {
+  "largest_in_the_plane": 0.674,
+  "share_of_the_plane_with_gN_over_a0_above_1": 0.0,
+  "median_within_250_kpc_of_the_four_spots": {
+   "main_gal": 0.341,
+   "main_gas": 0.264,
+   "sub_gal": 0.362,
+   "sub_gas": 0.367
+  }
+ }
+}

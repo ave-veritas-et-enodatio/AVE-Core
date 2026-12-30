@@ -1,0 +1,19 @@
+* 0b-one-stretch-drawn-open.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* 0b-one-stretch-drawn-open.asc
+CA a 0 {Cx}
+XT1 a 0 b N001 WIND n={tie+port}
+LB b N001 {Lx} Rser=1u Rpar=1e15
+CB b 0 {Cx}
+LA a N002 {Lx} Rser=1u Rpar=1e15
+XT2 b 0 a N002 WIND n={tie-port}
+X1 a_block b_block a_block b_block LINE1 volts={volts}
+RJ Jstore 0 1
+.include vacuum.lib
+.include particle-electron.txt
+.param volts=0       ; light's voltage, real volts. Try {0.2*Vunit}
+.param tie={TwoPi*f0*dx/Cl} port={TwoPi*Qe*charge*volts*dx/(Pl*Cl)}
+.param Lx={dx*Zown/Cl*SLOW} Cx={dx/(Zown*Cl)*SLOW}
+.ic V(a)={sqrt(2*UNIT*SLOW/Cx)} V(a_block)={sqrt(2*UNIT*SLOW/Cx)}
+.tran 0 {12*SLOW/f0} 0 {SLOW/f0/400} uic
+.options method=trap reltol=1e-6 plotwinsize=0
+.end

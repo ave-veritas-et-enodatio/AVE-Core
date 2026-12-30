@@ -1,0 +1,4 @@
+rotor speed/half split 0 max share handed over 1.0000 1/(1+r^2) 1.0000
+rotor speed/half split 0.75 max share handed over 0.6411 1/(1+r^2) 0.6400
+rotor speed/half split -0.75 max share handed over 0.6397 1/(1+r^2) 0.6400
+rotor speed/half split 2.0 max share handed over 0.2000 1/(1+r^2) 0.2000

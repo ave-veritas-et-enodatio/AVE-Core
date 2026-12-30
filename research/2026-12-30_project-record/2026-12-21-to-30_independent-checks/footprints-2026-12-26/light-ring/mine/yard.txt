@@ -1,0 +1,10 @@
+alike m 0.0 two ways differ 1.93; second -21.10 rounds -19.18 best -17.72; LEAD by second 2.51, by rounds 0.58, best -0.88
+alike m 1.0 two ways differ 1.74; second -24.82 rounds -23.07 best -21.73; LEAD by second 4.14, by rounds 2.39, best 1.05
+alike m 2.0 two ways differ 1.35; second -27.02 rounds -25.67 best -24.59; LEAD by second 4.65, by rounds 3.30, best 2.22
+alike m 4.0 two ways differ 0.68; second -29.35 rounds -28.67 best -28.06; LEAD by second 4.86, by rounds 4.18, best 3.57
+alike m 8.0 two ways differ 0.18; second -31.50 rounds -31.32 best -31.11; LEAD by second 5.22, by rounds 5.04, best 4.83
+area  m 0.0 two ways differ 2.08; second -26.77 rounds -24.69 best -23.06; LEAD by second 4.80, by rounds 2.72, best 1.08
+area  m 1.0 two ways differ 1.90; second -30.38 rounds -28.48 best -26.97; LEAD by second 5.92, by rounds 4.02, best 2.51
+area  m 2.0 two ways differ 1.49; second -32.52 rounds -31.03 best -29.78; LEAD by second 6.07, by rounds 4.58, best 3.33
+area  m 4.0 two ways differ 0.77; second -34.72 rounds -33.94 best -33.22; LEAD by second 5.82, by rounds 5.05, best 4.32
+area  m 8.0 two ways differ 0.22; second -36.73 rounds -36.51 best -36.26; LEAD by second 5.82, by rounds 5.61, best 5.35

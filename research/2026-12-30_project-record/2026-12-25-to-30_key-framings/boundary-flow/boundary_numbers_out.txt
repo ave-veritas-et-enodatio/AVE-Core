@@ -1,0 +1,17 @@
+critical density 7.73e-10 J/m3, dark energy 5.32e-10 J/m3
+c^5/G = 3.63e+52 W
+where space recedes at light's speed   R= 14.5 Gly  dark energy needs 3.75e+52 W = 1.03 c^5/G ; noise needs 1.68e+151 W = 4.62e+98
+event horizon                          R= 16.6 Gly  dark energy needs 5.66e+52 W = 1.56 c^5/G ; noise needs 2.53e+151 W = 6.97e+98
+farthest light in view                 R= 46.1 Gly  dark energy needs 1.22e+54 W = 33.5 c^5/G ; noise needs 5.44e+152 W = 1.5e+100
+1.5 x share of dark energy = 1.03335
+work of the pull at the edge, p x area x c = 3.749e+52 W (same as above: 3.749e+52)
+flow through the edge 0.16 W/m2 ; oldest light 3.13e-06 W/m2, ratio 5.1e+04; density of oldest light 4.17e-14 J/m3, dark energy / it 1.28e+04
+radiation's share of all energy today (photons+light neutrinos if massless) 9.1e-05
+under way straight in, R/4: 0.75 times the dark energy inside
+under way from any point of the edge, 6R/5: 3.60 times the dark energy inside
+stellar, 5e7 Msun/Mpc3: share 0.00039; emptied, pays 2.75e+06 yr of growth; if built up over 1e10 yr, inflow is short by 3.63e+03
+supermassive, 4e5 Msun/Mpc3: share 3.1e-06; emptied, pays 2.2e+04 yr of growth; if built up over 1e10 yr, inflow is short by 4.54e+05
+Fukugita-Peebles stellar 7e-5 of critical: share 7e-05; emptied, pays 4.89e+05 yr of growth; if built up over 1e10 yr, inflow is short by 2.04e+04
+Hawking power of a 10-sun hole 9e-31 W
+room per voxel: 2.28e-95 J; noise 10,200 J is 4.47e+98 times that; one new voxel for each old one in 4.82 billion years
+new voxels per second out to there: 1.64e+147

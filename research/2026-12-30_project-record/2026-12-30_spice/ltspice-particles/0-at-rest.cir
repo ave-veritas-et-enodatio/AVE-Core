@@ -1,0 +1,18 @@
+* 0-at-rest.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* 0-at-rest.asc
+C1 electron 0 {Cown}
+X1 electron 0 N001 0 WIND n={1+grip}
+L1 N001 0 {Lown} Rser=1u Rpar=1e15
+C2 positron 0 {Cown}
+X2 positron 0 N002 0 WIND n={1-grip}
+L2 N002 0 {Lown} Rser=1u Rpar=1e15
+.include vacuum.lib
+.include particle-electron.txt
+.param volts=0       ; light's voltage where it sits, real volts. Try {0.2*Vunit}
+.param grip={charge*volts/Vunit}
+.param Lown={Zown/(TwoPi*f0)*SLOW}   Cown={SLOW/(Zown*TwoPi*f0)}
+.param Vtop={sqrt(2*UNIT*SLOW/Cown)}
+.ic V(electron)={Vtop} V(positron)={Vtop}
+.tran 0 {12*SLOW/f0} 0 {SLOW/f0/400} uic
+.options method=trap reltol=1e-6 plotwinsize=0
+.end

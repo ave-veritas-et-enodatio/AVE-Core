@@ -1,0 +1,22 @@
+1. THE FIELD THE WELD LEAVES BEHIND, against Coulomb's, 300 random directions
+  wavelength    30 bars: mean of the two kinds of ball off by 9.5e-03 at most, the two kinds apart by 8.5e-02
+  wavelength   100 bars: mean of the two kinds of ball off by 8.5e-04 at most, the two kinds apart by 2.6e-02
+  wavelength  1000 bars: mean of the two kinds of ball off by 8.5e-06 at most, the two kinds apart by 2.6e-03
+  ok   Coulomb's field, and the difference falls as the square of the wavelength: 1 part in 1175 at 100 bars, power 2.00
+  already 6 to 10 bars from a line of 16 bars the field is within 10 % of Coulomb's
+2. THE PULL BETWEEN THE ENDS. Weld shaped to the net: each flywheel is set to the turn its own ball has when the channel wall is turned. Line 3 bars wide, energy left at each length against Coulomb's in the same box:
+   4 bars: 0.01200, Coulomb 0.01193, ratio 1.0065
+   8 bars: 0.03434, Coulomb 0.03421, ratio 1.0038
+  12 bars: 0.05084, Coulomb 0.05078, ratio 1.0012
+  16 bars: 0.06022, Coulomb 0.06025, ratio 0.9996
+  20 bars: 0.06560, Coulomb 0.06568, ratio 0.9988
+  ok   the ends pull as + and - do, and the line itself is free: worst 0.6 %, over the last 4 bars the line costs -1.3e-05 a bar more than Coulomb's
+   Set both kinds of ball alike instead and the line costs a little for each bar, less and less as it gets wider:
+  width 1.5 bars: 3.84e-03 a bar
+  width 3.0 bars: 2.28e-04 a bar
+  ok   that falls about as the fourth power of the width: power 4.07
+3. IT IS ALL OF MAXWELL, long waves: speed of the balls = magnetic, twist left over = electric, ends = charge, moving ends = current. Two lines of algebra:
+   density x shift'' = -curl(stiffness x e)/2 ; e' = curl(shift')/2 - t' ; so div e = -div t is kept, and t' is the current
+4. PRICES: nothing here says how big one twist is, so charge isn't whole. And the field is a steady twist: flywheels give in after 2 H/(stiffness x tilt), later the more spin they carry
+
+3 of 3 checks pass

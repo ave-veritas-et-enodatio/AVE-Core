@@ -1,0 +1,16 @@
+h/e^2 = 25812.807 ohm, Z0 = 376.7303 ohm, ratio = 68.5180, 1/(2a) = 68.5180
+bias = 174.104 GeV, electron = 510.9990 keV, grip = 2.9350e-06 = 1 in 340712
+at the Z: 1/(2a) = 63.98
+d=1e-18 m: mu=197 GeV, 1/a=127.5, half of it=63.8; color 1/(2a3)=4.7
+d=3.5e-29 m: mu=5.64e+12 GeV, 1/a=113.5, half of it=56.7; color 1/(2a3)=18.1
+d=1e-31 m: mu=1.97e+15 GeV, 1/a=110.0, half of it=55.0; color 1/(2a3)=21.3
+d=1.62e-35 m: mu=1.22e+19 GeV, 1/a=104.9, half of it=52.5; color 1/(2a3)=26.2
+d=3.5e-29 m: beat=903.3 J = 5.64e+12 GeV, electron per beat=9.06e-17, bias per beat=3.09e-11
+d=1e-31 m: beat=3.162e+05 J = 1.97e+15 GeV, electron per beat=2.59e-19, bias per beat=8.82e-14
+d=7e-32 m: beat=4.516e+05 J = 2.82e+15 GeV, electron per beat=1.81e-19, bias per beat=6.18e-14
+d=1.62e-35 m: beat=1.956e+09 J = 1.22e+19 GeV, electron per beat=4.19e-23, bias per beat=1.43e-17
+gravity between two electrons over Coulomb: 2.40e-43
+Planck length 1.6163e-35 m; G*(1 beat at 3.5e-29)... 
+light faster, photon 1.4 PeV intact: 2.7e-19
+light faster, photon 2.5 PeV intact: 8.4e-20
+electron faster, 2.3 PeV: 2.5e-20

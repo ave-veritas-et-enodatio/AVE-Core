@@ -1,0 +1,10 @@
+largest growth per pump beat, searched over 20000 pump beats T:
+  ohms swing 10 percent, pace fixed                max growth 1.105263129 per beat, at wave beats per pump beat 1.500
+  pace swings 10 percent, ohms fixed (matched)     max growth 1.000000000 per beat, at wave beats per pump beat 0.214
+  pace swings 50 percent, ohms fixed (matched)     max growth 1.000000000 per beat, at wave beats per pump beat 0.182
+  only the capacitor swings 10 percent             max growth 1.051274282 per beat, at wave beats per pump beat 0.500
+smooth swing d=0.02: rate 0.010001, formula W d/4 = 0.010000
+smooth swing d=0.10: rate 0.050161, formula W d/4 = 0.050000
+swept wave d=0.02 H/w=1e-03: quanta 0.3617, formula 0.3691
+swept wave d=0.05 H/w=1e-03: quanta 6.2572, formula 6.1242
+swept wave d=0.05 H/w=3e-03: quanta 0.9062, formula 0.9242

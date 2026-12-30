@@ -1,0 +1,4 @@
+# For every reader
+A project grades seven kinds of vacuum by 56 meter readings on 16 lines. The rule was written before the grading. The one who graded knew the old marks. You don't.
+Limits: write only in /home/user/audit71/run/<letter>/. Never open /mnt/project-files, project pages, memory tools, GitHub; never run a program of AVE-Core. Web allowed (ToolSearch "select:WebSearch,WebFetch") with neutral queries that name neither the project nor a person of it; the budget is shared, at most 15 searches and 15 page reads each. Say what's from memory. Nothing stepped in time. Don't search for formulas that give a particle's weight or 1/137, and don't work out gravity's strength. At most 30 minutes.
+Plain full sentences, US spelling, no em-dashes, no arrows, "they" for a person. Every "fails", every short "no" and every "nobody": name the mechanism and the counter-case you tried. Say of each if the law was borrowed from known physics.

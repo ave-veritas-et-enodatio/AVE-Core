@@ -1,0 +1,22 @@
+box at most 4 ends cos
+T 0.10 | none over -5.30674 (halves 0.5775 apart), wrong corners in all 0.009 | one over +0.68171 (halves 0.0024 apart), wrong corners in all 1.047, a quick trade then counts -0.476 on the mean
+T 0.30 | none over -4.55982 (halves 0.3533 apart), wrong corners in all 0.148 | one over +0.38235 (halves 0.0022 apart), wrong corners in all 1.471, a quick trade then counts -0.265 on the mean
+T 0.60 | none over -3.83248 (halves 0.0351 apart), wrong corners in all 1.528 | one over +0.04063 (halves 0.0006 apart), wrong corners in all 1.793, a quick trade then counts -0.104 on the mean
+T 1.00 | none over -3.43240 (halves 0.0031 apart), wrong corners in all 1.874 | one over +0.00442 (halves 0.0002 apart), wrong corners in all 1.899, a quick trade then counts -0.051 on the mean
+T 1.50 | none over -3.06780 (halves 0.0001 apart), wrong corners in all 1.940 | one over +0.00044 (halves 0.0001 apart), wrong corners in all 1.944, a quick trade then counts -0.028 on the mean
+T 2.00 | none over -2.77237 (halves 0.0003 apart), wrong corners in all 1.965 | one over +0.00014 (halves 0.0000 apart), wrong corners in all 1.965, a quick trade then counts -0.017 on the mean
+T 3.00 | none over -2.31577 (halves 0.0002 apart), wrong corners in all 1.984 | one over +0.00003 (halves 0.0000 apart), wrong corners in all 1.984, a quick trade then counts -0.008 on the mean
+T 5.00 | none over -1.72700 (halves 0.0001 apart), wrong corners in all 1.995 | one over +0.00000 (halves 0.0000 apart), wrong corners in all 1.995, a quick trade then counts -0.003 on the mean
+five at most 2 ends cos
+T 0.05 | none over -4.21806 (halves 0.1254 apart), wrong corners in all 0.051 | one over +0.12509 (halves 0.0006 apart), wrong corners in all 1.904, a quick trade then counts -0.239 on the mean
+T 0.10 | none over -4.04485 (halves 0.0028 apart), wrong corners in all 2.151 | one over +0.00288 (halves 0.0003 apart), wrong corners in all 2.339, a quick trade then counts -0.065 on the mean
+T 0.20 | none over -3.96935 (halves 0.0000 apart), wrong corners in all 2.435 | one over +0.00004 (halves 0.0001 apart), wrong corners in all 2.438, a quick trade then counts -0.025 on the mean
+T 0.40 | none over -3.83797 (halves 0.0000 apart), wrong corners in all 2.474 | one over +0.00001 (halves 0.0000 apart), wrong corners in all 2.474, a quick trade then counts -0.010 on the mean
+T 0.80 | none over -3.59813 (halves 0.0000 apart), wrong corners in all 2.489 | one over +0.00000 (halves 0.0000 apart), wrong corners in all 2.489, a quick trade then counts -0.004 on the mean
+T 1.50 | none over -3.23347 (halves 0.0000 apart), wrong corners in all 2.495 | one over +0.00000 (halves 0.0000 apart), wrong corners in all 2.495, a quick trade then counts -0.002 on the mean
+T 3.00 | none over -2.63109 (halves 0.0000 apart), wrong corners in all 2.499 | one over +0.00000 (halves 0.0000 apart), wrong corners in all 2.499, a quick trade then counts -0.001 on the mean
+box at most 4 ends sq
+T 0.30 | none over -5.02689 (halves 0.5561 apart), wrong corners in all 0.059 | one over +0.57154 (halves 0.0041 apart), wrong corners in all 1.239, a quick trade then counts -0.381 on the mean
+T 1.00 | none over -3.91509 (halves 0.0510 apart), wrong corners in all 1.508 | one over +0.05317 (halves 0.0012 apart), wrong corners in all 1.827, a quick trade then counts -0.086 on the mean
+T 2.00 | none over -3.37593 (halves 0.0019 apart), wrong corners in all 1.923 | one over +0.00238 (halves 0.0002 apart), wrong corners in all 1.934, a quick trade then counts -0.033 on the mean
+T 4.00 | none over -2.70093 (halves 0.0003 apart), wrong corners in all 1.976 | one over +0.00006 (halves 0.0000 apart), wrong corners in all 1.976, a quick trade then counts -0.012 on the mean

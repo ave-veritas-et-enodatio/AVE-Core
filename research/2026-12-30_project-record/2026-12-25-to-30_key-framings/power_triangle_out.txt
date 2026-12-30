@@ -1,0 +1,23 @@
+speed   S=E     P=pc    Q=mc2   P/S    Q/S   | forward  backward  fwd-back  2sqrt(fb)
+0.00   1.0000   0.0000  1.0000  0.000  1.000 |  0.5000   0.5000   0.0000   1.0000
+0.10   1.0050   0.1005  1.0000  0.100  0.995 |  0.5500   0.4500   0.1000   0.9950
+0.60   1.2500   0.7500  1.0000  0.600  0.800 |  0.8000   0.2000   0.6000   0.8000
+0.80   1.6667   1.3333  1.0000  0.800  0.600 |  0.9000   0.1000   0.8000   0.6000
+0.90   2.2942   2.0647  1.0000  0.900  0.436 |  0.9500   0.0500   0.9000   0.4359
+0.99   7.0888   7.0179  1.0000  0.990  0.141 |  0.9950   0.0050   0.9900   0.1411
+largest miss of S^2 = P^2 + Q^2 over 1000 speeds: 1.4210854715202004e-13
+line with an echo a quarter turn off: P = Pf-Pb, Q = 2 sqrt(Pf Pb), |S| = Pf+Pb, worst miss 1.7763568394002505e-15
+electron at rest, forward share over time: min 0.500000 max 0.500000
+electron at 0.6 c, forward share over time: min 0.800000 max 0.800000
+only the forward half at the start: share swings 0.0000 to 1.0000, period 3.1420 (pi = 3.1416), so 2 m c^2/h
+that is 2.471e+20 Hz; at rest half share in step 0.500, out of step 0.500
+speed 0.00: in the tie Q^2/S = 1.0000, in the motion P^2/S = 0.0000, together 1.0000
+speed 0.60: in the tie Q^2/S = 0.8000, in the motion P^2/S = 0.4500, together 1.2500
+speed 0.99: in the tie Q^2/S = 0.1411, in the motion P^2/S = 6.9477, together 7.0888
+phase lag 0 deg: one phase swings 0.00 to 2.00, three phases together 1.0000 to 1.0000
+phase lag 90 deg: one phase swings -1.00 to 1.00, three phases together -0.0000 to 0.0000
+three phases, 90 deg lag: p -0.0000 to 0.0000, q 1.0000 to 1.0000
+voxel 3.50e-29 m: beat 903.3 J, electron's Q per unit 9.06e-17
+voxel 1.00e-31 m: beat 3.162e+05 J, electron's Q per unit 2.59e-19
+voxel 1.62e-35 m: beat 1.956e+09 J, electron's Q per unit 4.19e-23
+share by which both sag at the ground: 6.961e-10; one meter: 1.092e-16

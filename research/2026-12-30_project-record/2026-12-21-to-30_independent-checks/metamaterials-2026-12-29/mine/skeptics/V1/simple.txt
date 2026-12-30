@@ -1,0 +1,21 @@
+stages at 6 dB: e 61.3 mu 53.6 tau 49.6 top 43.0
+Higgs tie 174 GeV at full strength, right half stages away: 18.0 (0.54: 20.1)
+stack of 61 stages, straight tie left half to its partner: 6.42e+05 eV (0.50), 6.63e+07 eV (0.54)
+stack of 70 stages, straight tie left half to its partner: 1.25e+03 eV (0.50), 2.59e+05 eV (0.54)
+stack of 80 stages, straight tie left half to its partner: 1.22e+00 eV (0.50), 5.46e+02 eV (0.54)
+stack of 82 stages, straight tie left half to its partner: 3.06e-01 eV (0.50), 1.59e+02 eV (0.54)
+stack of 85 stages, straight tie left half to its partner: 3.83e-02 eV (0.50), 2.51e+01 eV (0.54)
+stages for a tie under 0.45 eV: 81.4 at 0.50, 91.5 at 0.54
+stages for a tie under 0.05 eV: 84.6 at 0.50, 95.1 at 0.54
+61.3 stages at 6.02 dB: share off for a quarter 3.68 in 1000; d ln weight/d ln(dB) 42.0; dB off by 3 in 1000 -> weight 13.4 percent; dB off for a quarter 0.53 percent
+73.7 stages at 5.00 dB: share off for a quarter 3.07 in 1000; d ln weight/d ln(dB) 41.9; dB off by 3 in 1000 -> weight 13.4 percent; dB off for a quarter 0.53 percent
+91.8 stages at 4.00 dB: share off for a quarter 2.47 in 1000; d ln weight/d ln(dB) 41.7; dB off by 3 in 1000 -> weight 13.3 percent; dB off for a quarter 0.54 percent
+13 percent more or less loss per stage would change the weight by e^5.5 = 248 times
+ln(part/proton) 35.3
+1/strong strength at the part 42.7; 2pi/(7a) 38.3, 2pi/(9a) with heavy quarks held 29.8
+oldest light part 9.17e-35 m; first minutes (z 3.4e8) 2.9e-40 m, Planck/that 53867
+H c^2 per year 6.22e+06 J/kg
+swap 1e-3 against 1e-21, 1e-20: 18 17 digits
+LEP 1e11 eV: E a/hc=5.9e-14, pace off by +-3.4e-14; light shed if faster by more than m^2/2E^2=1.3e-11
+electrons behind 1 PeV light, 2e15 eV: E a/hc=1.2e-09, pace off by +-6.8e-10; light shed if faster by more than m^2/2E^2=3.3e-20
+hydrogen electron, 3.7 keV: 1.2e-21

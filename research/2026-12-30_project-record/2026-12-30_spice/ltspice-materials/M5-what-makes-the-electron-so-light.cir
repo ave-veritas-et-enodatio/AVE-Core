@@ -1,0 +1,20 @@
+* M5-what-makes-the-electron-so-light.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* M5-what-makes-the-electron-so-light.asc
+V1 in 0 AC 1
+X1 in 0 one 0 WIND n={tie*(1+off)}
+X2 in stack STAGES61 tie={tie} off={off}
+X3 in bucked BUCKED tie={tieb} off={off}
+R1 one 0 1e12
+R2 stack 0 1e12
+R3 bucked 0 1e12
+.include medium.lib
+.param tie=2.5896e-19      ; the winding ratio for one voxel: its width over the electron's 3.86e-13 m. MEASURED weight, width assumed
+.param tieb=1e-9            ; for the pair that bucks: 1e-9 only, because SPICE counts with 16 digits and the real job needs 19
+.param off=0                ; every part wrong by this share
+.step param off list 0 1e-6
+.ac lin 3 0.999u 1.001u     ; the middle one counts. Three, so that .meas has a stretch to read from
+.options meascplxfmt=cartesian
+.meas ac r1 FIND mag(V(one))/tie AT=1u
+.meas ac r2 FIND mag(V(stack))/tie AT=1u
+.meas ac r3 FIND mag(V(bucked))/tieb AT=1u
+.end

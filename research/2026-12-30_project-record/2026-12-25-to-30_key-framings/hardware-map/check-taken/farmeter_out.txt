@@ -1,0 +1,6 @@
+tie   0.01: far meter reads 1.72e-03, its own noise 0.98, pointer size 1.0000, beat 0.05000 instead of 0.05000
+tie   0.10: far meter reads 1.72e-02, its own noise 0.98, pointer size 0.9950, beat 0.04969 instead of 0.05000
+tie   1.00: far meter reads 1.72e-01, its own noise 0.98, pointer size 0.6073, beat 0.01873 instead of 0.05000
+tie  10.00: far meter reads 1.72e+00, its own noise 0.98, pointer size 0.0000, beat -3.07694 instead of 0.05000
+tie 100.00: far meter reads 1.72e+01, its own noise 0.98, pointer size 0.0000, beat -312.64413 instead of 0.05000
+Planck energy 1.956e+09 J; 1 eV is 8.2e-29 of it, squared 6.7e-57; 1 kJ squared 2.6e-13

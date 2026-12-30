@@ -1,0 +1,28 @@
+* 16d-a-star-that-holds-itself.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* 16d-a-star-that-holds-itself.asc
+VP push 0 PWL(0 0 1m 1 1 1 1.001 0 2 0 2.001 -1 3 -1 3.001 0)
+BI1 0 r1 I=V(push)
+BI2 0 g1 I=-0.5*V(push)
+BI3 0 g2 I=0.8660254038*V(push)
+BI4 0 b1 I=-0.5*V(push)
+BI5 0 b2 I=-0.8660254038*V(push)
+BI6 0 t1 I=V(push)
+BI7 0 s1 I=-1*V(push)
+XS1 r1 NC_01 g1 g2 b1 b2 NC_02 NC_03 STAR127 params: arm={arm}
+XS2 t1 NC_04 NC_05 NC_06 NC_07 NC_08 s1 NC_09 STAR127 params: arm={arm}
+BJ3 0 three I=V(push)*(V(r1)-0.5*V(g1)+0.8660254038*V(g2)-0.5*V(b1)-0.8660254038*V(b2))
+CJ3 three 0 1
+RJ3 three 0 1e12
+BJ2 0 two I=V(push)*(V(t1)-V(s1))
+CJ2 two 0 1
+RJ2 two 0 1e12
+RJW Jwalls 0 1
+RJS Jslips 0 1
+.include color.lib
+.param Vc=35.7                    ; volts of each slip part, three at every corner, one between each two colors
+.param Cw=0.749m drag=0.02        ; farads of a wall, ohms in the ring round a corner (only there to help the program)
+.param arm=3                       ; steps from the middle to each end
+.step param arm list 2 3 4
+.options method=gear reltol=1e-4 abstol=1e-7 vntol=1e-5 chgtol=1e-7 plotwinsize=0
+.tran 0 3.2 0 5m
+.end

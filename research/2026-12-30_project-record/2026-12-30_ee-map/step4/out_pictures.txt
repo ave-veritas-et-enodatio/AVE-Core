@@ -1,0 +1,6 @@
+wave number   0.0: beats [1. 1.], law 1.000000; share of the right half [0.5 0.5]
+wave number   0.5: beats [1.118034 1.118034], law 1.118034; share of the right half [0.2764 0.7236]
+wave number   3.0: beats [3.162278 3.162278], law 3.162278; share of the right half [0.0257 0.9743]
+wave number  20.0: beats [20.024984 20.024984], law 20.024984; share of the right half [6.000e-04 9.994e-01]
+balanced mismatch keeps the phase order: True ; an unbalance keeps it: False
+running alone keeps right and left apart: True ; the mismatch does: False

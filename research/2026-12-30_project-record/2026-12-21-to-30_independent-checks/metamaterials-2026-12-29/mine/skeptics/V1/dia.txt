@@ -1,0 +1,22 @@
+only the z weight, plain rule
+    x: weight 2.434e-16 diag [1. 1. 1.] xy 2.50e-05 xz 4.52e-17 yz -2.60e-16
+    y: weight 2.419e-16 diag [1. 1. 1.] xy 2.50e-05 xz 0.00e+00 yz -2.26e-17
+    z: weight 1.000e-04 diag [1. 1. 1.] xy -2.50e-05 xz 1.22e-15 yz 6.31e-15
+only the x weight, plain rule
+    x: weight 1.000e-04 diag [1. 1. 1.] xy -1.13e-16 xz 9.04e-17 yz -2.50e-05
+    y: weight 2.419e-16 diag [1. 1. 1.] xy 4.18e-16 xz 1.13e-17 yz 2.50e-05
+    z: weight 2.533e-16 diag [1. 1. 1.] xy -1.95e-15 xz 1.20e-15 yz 2.50e-05
+c1,c2 plain [ 0.25 -0.25]; with uneven second only [0.5  0.25]; with uneven third only [-3.94766842e+11  1.98042437e+02]
+both nought at eta=0.363636 zeta=0.272727, left [ 1.08702562e-12 -1.86347248e-12]
+electron, muon, tau, biggest 1e-04 of the hop, cured
+    x: weight 2.092e-08 diag [1. 1. 1.] xy -2.20e-14 xz -3.56e-13 yz 1.81e-16
+    y: weight 4.325e-06 diag [1. 1. 1.] xy -2.46e-14 xz 1.67e-15 yz -7.37e-11
+    z: weight 7.273e-05 diag [1. 1. 1.] xy 2.21e-15 xz -3.53e-13 yz -7.37e-11
+electron, muon, tau, biggest 1e-05 of the hop, cured
+    x: weight 2.092e-09 diag [1. 1. 1.] xy -1.90e-15 xz -3.68e-15 yz -3.39e-16
+    y: weight 4.325e-07 diag [1. 1. 1.] xy -3.40e-15 xz 6.89e-16 yz -7.37e-13
+    z: weight 7.273e-06 diag [1. 1. 1.] xy 1.81e-15 xz -4.44e-15 yz -7.38e-13
+hop 8.545e+23 eV; weights/hop [5.980436750008995e-19, 1.2365646383156952e-16, 2.079534379399602e-15]
+limit 1e-21: tau 5.20e-16 -> 5.7 digits; muon 3.09e-17 -> 4.5; electron own 1.50e-19 -> 2.2; largest part light even 1.9e-37 m, light skewed along 3.3e-34 m
+limit 1e-20: tau 5.20e-16 -> 4.7 digits; muon 3.09e-17 -> 3.5; electron own 1.50e-19 -> 1.2; largest part light even 1.9e-36 m, light skewed along 3.3e-33 m
+Planck length 1.616e-35

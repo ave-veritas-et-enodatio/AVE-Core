@@ -1,0 +1,8 @@
+wall of a cube 7.082e-43 F
+leak: over 6.1e+63 ohm, if the oldest light may have lost 1 part in 10,000 (static space, so rough)
+coil across a wall: over 6.1e+47 H
+hand: under 6e-19 of a full one, by light of 100 keV from 1e26 m
+hand: under 1e-19 of a full one, by light of 250 keV from 1e26 m
+hand: under 2e-20 of a full one, by light of 500 keV from 1e26 m
+chance: under 6e-08, if three paths fit in the way
+voxels on the way: oldest light 1e+57 by time, Cygnus X-3 3e+51

@@ -1,0 +1,8 @@
+smooth 43 owed 0 without 43
+links_on 45 owed 1 without 44
+strings 45 owed 2 without 43
+readings 53 owed 5 without 48
+rows 54 owed 4 without 50
+flashes 54 owed 9 without 45
+ours 57 owed 2 without 55
+10^500: 1660.964047443681 10^272000: 903564.4418093625 26 numbers: 262.4323194961016 780.6531022985301

@@ -1,0 +1,19 @@
+i. "NOISE IS NEEDED FOR COLOR'S WEIGHT". The opposite: a net with a spacing of its own, whole units on each link, no noise. A string costs g^2 (4/3)/2 for each link it runs through:
+   strength 0.3: the read pull (0.18 GeV^2) asks for links of 0.74 fm. Protons have been looked into to under 1e-3 fm, and no net showed
+   strength 0.5: the read pull (0.18 GeV^2) asks for links of 0.95 fm. Protons have been looked into to under 1e-3 fm, and no net showed
+   strength 1.0: the read pull (0.18 GeV^2) asks for links of 1.35 fm. Protons have been looked into to under 1e-3 fm, and no net showed
+b. "THE OWN PION WOULD HAVE BEEN SEEN". Swallowed: a new line of strength g takes it up as its third sway. That sway still grips the electron by weight/size:
+   g = 0.001: the new line's waves weigh 0.00043 MeV and the grip stays 1.19; the magnet leaves 1.3e-5. No help
+   g = 0.100: the new line's waves weigh 0.043 MeV and the grip stays 1.19; the magnet leaves 1.3e-5. No help
+   g = 1.000: the new line's waves weigh 0.43 MeV and the grip stays 1.19; the magnet leaves 1.3e-5. No help
+   made heavy by an outside tie d, for contact loads that reach up to a top rate (f and the sum of loads from the same constant weight function, so d/weight = (M/top)^2 x (ln(top^2/weight^2) - 1)):
+      own pion at 0.3 TeV, top    1 TeV: moves the magnet by 1e-12 (1e-12 is left), outside tie 2.5 of the weight (over 1: the tie does the job, not the line); the strength has to sit within 8e-12 of the threshold
+      own pion at 1.0 TeV, top    1 TeV: moves the magnet by 1e-13 (1e-12 is left), outside tie 28 of the weight (over 1: the tie does the job, not the line); the strength has to sit within 8e-12 of the threshold
+      own pion at 1.0 TeV, top   20 TeV: moves the magnet by 1e-13 (1e-12 is left), outside tie 0.085 of the weight; the strength has to sit within 2e-14 of the threshold
+      own pion at 5.0 TeV, top  100 TeV: moves the magnet by 5e-15 (1e-12 is left), outside tie 0.093 of the weight; the strength has to sit within 1e-15 of the threshold
+      own pion at 5.0 TeV, top 1000 TeV: moves the magnet by 4e-15 (1e-12 is left), outside tie 0.001 of the weight; the strength has to sit within 1e-17 of the threshold
+   so this opposite DOES save it, for loads that reach past some 50 TeV. Settings: the strength to 15 digits or more, the top rate, the outside tie: three for one weight. And it still doesn't follow the bias, which rules it out for the tau, the bottom and the muon
+a. "LIGHT'S LINE IS TOO WEAK". One direction only: there any strength starts it, gap = 2 x top x exp(-pi/(2 x strength)) or so. At 1/137: exp(-215). And our electrons move in three
+   graphene: strength 2.19 bare, start expected at 2.85 (1302.2365), no gap over 0.1 meV seen (1104.1396). So a line 300 times stronger than light's still doesn't start by itself there
+c. "A CUTOFF BRINGS A TOWER". Two walls that hold one wave each, apart by L: weight = 2 x own rate x exp(-L x own rate). With walls of 1.22 TeV the electron's weight takes L = 15.4 wall lengths: a row again
+colored heavy partners: the Higgs from two glue waves, read 0.97 +- 0.07 of the amplitude expected (2602.18611): links on the bias left over for heavy colored stages x = -0.03 +- 0.07

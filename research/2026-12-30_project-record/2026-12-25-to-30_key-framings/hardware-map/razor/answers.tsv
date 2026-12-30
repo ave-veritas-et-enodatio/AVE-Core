@@ -1,0 +1,106 @@
+line	kind	answer	words	source
+1	smooth	none	in is stored plus out, one of the 17	tracker
+2	smooth	none	known physics' own rules	tracker
+3	smooth	none	one top speed for everything, one of the 17	tracker
+4	smooth	none	one of the 17	tracker
+5	smooth	none	which particles there are, one of the 17	tracker
+6	smooth	none	gravity reads only changes, one of the 17; its level is one of the 26 numbers	tracker, parameter list
+7	smooth	none	numbers	parameter list
+9	smooth	none	gravity's own law, one of the 17	tracker
+10	smooth	none	only the whole has a state, one of the 17	tracker
+11	smooth	none	the weak force's waves and its grip on left halves, two of the 17	tracker
+12	smooth	none	color's eight waves, one of the 17	tracker
+13	smooth	none	three times over, one of the 17	tracker
+1	strings	none	built in	cells.tsv
+2	strings	none	light is one of a string's notes	cells.tsv
+3	strings	none	built in	cells.tsv
+4	strings	none	comes with the shape that's picked, and the shape is a number on top	cells.tsv
+5	strings	own	the kind of string that has half units of turning; it brings a heavier partner for each particle	cells.tsv, pages result.md
+6	strings	owed	whether empty space can push apart is disputed	cells.tsv (1808.09440)
+7	strings	owed	what holds the settings, and with them the weights and the heavier partners' weights	cells.tsv, pages result.md (2401.01939, 2507.03076)
+9	strings	none	a wave just like gravity's is among the notes, so gravity's own law goes off. That one pace runs everything follows from that law, but it does on smooth space, too, so since the check of 2026-12-30 it stays on (a pick)	cells.tsv (0708.1917)
+10	strings	none	built in	cells.tsv
+11	strings	none	comes with the shape	cells.tsv (1903.00009)
+12	strings	none	comes with the shape	cells.tsv
+13	strings	none	one of the 17 (three times over); the shape picks how many, and the line is open	cells.tsv, settled 2026-12-30, 18:06Z
+1	links_on	owed	where new links come from as space grows	links-up-close/result.md
+2	links_on	none	as smooth space	links-up-close/result.md
+3	links_on	own	only so many links through each patch, and as many for everybody	links-up-close/result.md (W4: put in)
+4	links_on	none	as smooth space	links-up-close/result.md
+5	links_on	none	as smooth space	links-up-close/result.md
+6	links_on	none	as smooth space	links-up-close/result.md
+7	links_on	none	as smooth space	links-up-close/result.md
+9	links_on	own	the balance: a small ball of empty space holds the most links its volume allows	links-up-close/result.md (1505.04753)
+10	links_on	none	as smooth space	links-up-close/result.md
+11	links_on	none	as smooth space	links-up-close/result.md
+12	links_on	none	as smooth space	links-up-close/result.md
+13	links_on	none	as smooth space	links-up-close/result.md
+1	rows	owed	how new rows come in as space grows. The rows that are judged don't grow, and nobody has a rule for new ones	cells.tsv, 2026-12-30, 17:38Z
+2	rows	own	light sits on the links, and its energy on the squares between them. A square reads only differences, so since the check of 2026-12-30 the rule of the 17 that says so (only differences count) goes off in return	cells.tsv (2011.10658)
+3	rows	own	time is treated like the three directions. The rule of the 17 that says the same (one top speed for everything) goes off in return. With a clock that simply runs it is a trim to 19 digits instead	cells.tsv; arXiv 1106.6346, 2611.20084; graded-by-readings/step_like_space.py
+4	rows	none	one of the 17	cells.tsv
+5	rows	own	never two alike is put on the net, or plain parts with whole-number steps follow one rule	cells.tsv (cond-mat/0407140)
+6	rows	none	one of the 17 (gravity reads only changes); that gravity isn't there is charged on line 9	cells.tsv; the check, Z4
+7	rows	own	an electron steps along the links without its unwanted copies, and a stack of stages behind each place keeps it light (one rule at the most is charged; how many stages is a number on top)	cells.tsv; metamaterials check, 2026-12-29 20:01 UTC
+9	rows	owed	links have to lean, and three bills are open	cells.tsv, old-work/result.md
+10	rows	none	one of the 17	cells.tsv
+11	rows	owed	a recipe in print is an estimate and lacks the 174 GeV	cells.tsv (2612.33953)
+12	rows	none	color sits like light, quarks like electrons	cells.tsv (1406.4088)
+13	rows	none	copies	cells.tsv
+1	readings	owed	whether waves get from cell to cell at all is shown in a simplified version only	cells.tsv (2112.03992)
+2	readings	owed	light's pace may hang on its color	cells.tsv
+3	readings	owed	disputed	cells.tsv (gr-qc/0205108, gr-qc/0604040)
+4	readings	none	one of the 17	cells.tsv (hep-th/9703177)
+5	readings	own	an electron is the loose end of a line in the net	cells.tsv
+6	readings	none	one of the 17 (gravity reads only changes); the line is open, because it waits for light	cells.tsv, settled 2026-12-30, 18:06Z
+7	readings	owed	a weight can be written in; that an electron then moves as it should isn't shown	cells.tsv, 2026-12-30, 17:38Z
+9	readings	none	one of the 17 (gravity's own law), told to each cell; summing up all the ways is another one (states add like waves), and which version is a number on top. Until 2026-12-30 the sum was charged once more	pages result.md (1607.05129); local-bulk/result.md
+10	readings	none	built in	cells.tsv
+11	readings	owed	nobody has shown it	cells.tsv
+12	readings	owed	on paper only	cells.tsv
+13	readings	none	one of the 17 (three times over); the line is open	cells.tsv, 2026-12-30, 17:38Z
+1	flashes	none	one of the 17 (in is stored plus out); the line is open, and how hard they jolt is a number on top	cells.tsv, 2026-12-30, 17:38Z
+2	flashes	owed	light has only been written down	cells.tsv
+3	flashes	none	one of the 17 (two of them, back on the list since the line is open: only waves without spin have been shown to run there)	cells.tsv, settled 2026-12-30, 18:06Z
+4	flashes	owed	nobody has shown it	cells.tsv
+5	flashes	owed	not at a single flash, and nobody has tried it on the steps between them	cells.tsv
+6	flashes	none	one of the 17 (gravity reads only changes) puts the middle of the level's wobble at zero; until 2026-12-30 that was charged once more	cells.tsv (0710.1675); local-bulk/result.md
+7	flashes	owed	a wave without spin has weight, an electron doesn't yet	cells.tsv
+9	flashes	owed	what makes flashes look like space	cells.tsv (2405.14059)
+10	flashes	none	one of the 17 (only the whole has a state, states add like waves, odds by the square), told outright. What throws the flashes is charged on line 9	cells.tsv, settled 2026-12-30, 18:06Z
+11	flashes	owed	nobody has shown it	cells.tsv
+12	flashes	owed	only written down	cells.tsv
+13	flashes	none	one of the 17 (three times over); what carries half a turn is charged on line 5	cells.tsv; the check, Z4
+1	ours	owed	space grows by new voxels, and nobody has how each comes in without touching the oldest light	cells.tsv, 2026-12-30, 17:38Z
+2	ours	own	a wall is light's capacitor, and its coil sits around a seam. A capacitor reads only a difference, so since the check of 2026-12-30 the rule of the 17 that says so (only differences count) goes off in return	tracker .3641, .4002
+3	ours	own	a moving voxel hands its light on	tracker .61447
+4	ours	none	one of the 17	cells.tsv
+5	ours	own	half units sit at the corners, by Grant's flip rule	tracker .41253, .41590
+6	ours	own	one favorite size, so the level stays put while space grows	tracker .24807
+7	ours	own	an electron steps along the seams, and its two halves are kept apart	tracker .60474, .83567
+9	ours	own	voxels run into a mass, and as many go out of a place as come in	tracker .21750
+10	ours	none	one of the 17	cells.tsv
+11	ours	owed	an unseen twin is left over	cells.tsv
+12	ours	own	a whole charge sits on a seam, a third on each of its three voxels	tracker .83481, framing 32
+13	ours	none	one of the 17 (three times over); copies can be put in, as on rows	cells.tsv; the check, Z4
+14	smooth	own	its law is written for three directions and time	cells.tsv (line 14 ruled in at 15:40Z on 2026-12-30)
+15	smooth	owed	nobody gets the extra pull out	cells.tsv (starts open on every kind, Grant's pick)
+16	smooth	owed	nobody gets the number out	cells.tsv (starts open on every kind, Grant's pick)
+14	links_on	own	as smooth space	cells.tsv (line 14 ruled in at 15:40Z on 2026-12-30)
+15	links_on	owed	nobody gets the extra pull out	cells.tsv (starts open on every kind, Grant's pick)
+16	links_on	owed	nobody gets the number out	cells.tsv (starts open on every kind, Grant's pick)
+14	strings	own	six of nine directions are rolled up by choice	cells.tsv (line 14 ruled in at 15:40Z on 2026-12-30)
+15	strings	owed	nobody gets the extra pull out	cells.tsv (starts open on every kind, Grant's pick)
+16	strings	owed	nobody gets the number out	cells.tsv (starts open on every kind, Grant's pick)
+14	readings	owed	six links to a point come near three directions on small nets	cells.tsv, 2026-12-30, 17:38Z
+15	readings	owed	nobody gets the extra pull out	cells.tsv (starts open on every kind, Grant's pick)
+16	readings	owed	nobody gets the number out	cells.tsv (starts open on every kind, Grant's pick)
+14	rows	own	laid out in three directions	cells.tsv (line 14 ruled in at 15:40Z on 2026-12-30)
+15	rows	owed	nobody gets the extra pull out	cells.tsv (starts open on every kind, Grant's pick)
+16	rows	owed	nobody gets the number out	cells.tsv (starts open on every kind, Grant's pick)
+14	flashes	owed	the space they are thrown into has three, and nobody has flashes that make one	cells.tsv, 2026-12-30, 17:38Z
+15	flashes	owed	nobody gets the extra pull out	cells.tsv (starts open on every kind, Grant's pick)
+16	flashes	owed	nobody gets the number out	cells.tsv (starts open on every kind, Grant's pick)
+14	ours	owed	a wish for 14 neighbors and a price on crooked walls keep it laid out for a while, and nobody has shown a setting that holds it for good	cells.tsv, 2026-12-30, 17:38Z
+15	ours	owed	nobody gets the extra pull out	cells.tsv (starts open on every kind, Grant's pick)
+16	ours	owed	nobody gets the number out	cells.tsv (starts open on every kind, Grant's pick)

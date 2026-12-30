@@ -1,0 +1,113 @@
+== 1. HOW MANY LINKS THROUGH A SURFACE (if a horizon's entropy, area/4 in Planck units, is all links) ==
+Planck length                                                                             1.61626e-35 m
+Planck area                                                                               2.61228e-70 m2
+area of one link, 4 ln2 Planck areas                                                      7.24278e-70 m2
+  its side                                                                                2.69124e-35 m
+  its side in Planck lengths                                                                  1.66511 
+links per square meter                                                                    1.38069e+69 1/m2
+second way: c^3/(4 hbar G ln2)                                                            1.38069e+69 1/m2
+gravity's strength back from that count, c^3/(4 hbar ln2 n)                                6.6743e-11 m3/kg/s2
+links through a square of side 1e-31 m                                                     1.38069e+7 
+links through a square of side 3.5e-29 m                                                  1.69134e+12 
+links through a proton's cross-section (radius 0.84 fm)                                   3.06058e+39 
+
+== 2. WHAT MATTER DOES TO THE COUNT ==
+an electron at rest, one of its own lengths (hbar/mc) from a cut: 2 pi/ln2 links              9.06472 
+one kilogram, one meter from a cut                                                        2.57691e+43 links
+  as a share of a square meter's links                                                     1.8664e-26 
+  small ball of radius l, energy density rho, everywhere the same. The balance itself holds only for balls smaller than the waves in them;
+  for a big ball the first line is what its energy may count for at most, and the second is how much less surface Einstein's law gives it:
+  water, l=1.0 m: energy counts for (nats)                                                1.49638e+46 
+    same by numerical integral                                                            1.49638e+46 
+    area given up at the same volume (nats) dA/(4 lP^2)                                  -1.49638e+46 
+    sum (should be 0)                                                                     -2.2518e+15 
+    share of the ball's links                                                             1.24427e-24 
+  water, l=0.1 m: energy counts for (nats)                                                1.49638e+42 
+    same by numerical integral                                                            1.49638e+42 
+    area given up at the same volume (nats) dA/(4 lP^2)                                  -1.49638e+42 
+    sum (should be 0)                                                                             0.0 
+    share of the ball's links                                                             1.24427e-26 
+  the area given up, checked with exact round space (curvature k=8 pi G rho/3c^4):
+    ratio exact/first-order at k l^2=0.00838                                                  1.00072 
+    ratio exact/first-order at k l^2=0.000838                                                 1.00007 
+    ratio exact/first-order at k l^2=8.38e-5                                                  1.00001 
+  a round body as a whole: share of the links of a surface round it, 2 pi E R/(hbar c) over area/4 = r_s/R
+    Earth                                                                                  1.39222e-9 
+      r_s/R                                                                                1.39222e-9 
+    Sun                                                                                    4.24626e-6 
+      r_s/R                                                                                4.24626e-6 
+    a black hole of the Sun's weight                                                              1.0 
+      r_s/R                                                                                       1.0 
+  in plain sizes: how much smaller a round body's surface is than its volume would give in flat space (even density), r_s/(5R) of it
+    Earth, share                                                                          2.78443e-10 
+    Earth, area                                                                              142024.0 m2
+    Earth, links                                                                           1.9609e+74 
+  least price of one more link across a cut, for energy x away: k T ln2 with k T = hbar c/(2 pi x)  (from 'no state has more than 2 pi E x/hbar c')
+    x=1 m                                                                                 3.48773e-27 J
+    x=1e-6 m                                                                              3.48773e-21 J
+    x=1e-10 m                                                                             3.48773e-17 J
+    the same rule at the horizon's distance today (compare section 3)                     2.54115e-53 J
+
+== 3. THE HORIZON, OUR UNIVERSE NOW (H0 = 67.4 km/s/Mpc, matter 0.315, level 0.685, flat) ==
+critical energy density                                                                   7.66895e-10 J/m3
+dark energy's level                                                                       5.25323e-10 J/m3
+radius                                                                                     1.3725e+26 m
+links on it                                                                              3.26834e+122 
+its temperature                                                                           2.65535e-30 K
+price of one link there, k T ln2                                                          2.54115e-53 J
+energy that leaves through it                                                             1.71435e+52 W
+new links per second, from the growth of its area                                        6.74634e+104 1/s
+k T times that growth                                                                     1.71435e+52 W
+ratio to the energy that leaves (identity: 1)                                                     1.0 
+links on the last horizon (only the level left)                                           4.7713e+122 
+level back from that count, 3 c^7/(8 hbar G^2 S)                                          5.25323e-10 J/m3
+
+== 4. A CUT, AND GRAVITY'S LIMIT ON IT (needs cut.py for the two pure numbers) ==
+light only, cut cleanly down to 1e-6 m: energy                                            8.49881e-10 J/m2
+   links of light cut                                                                     7.00052e+10 1/m2
+   share of all links                                                                     5.07032e-59 
+light only, cut cleanly down to 1e-7 m: energy                                             8.49881e-7 J/m2
+   links of light cut                                                                     7.00052e+12 1/m2
+   share of all links                                                                     5.07032e-57 
+light only, cut cleanly down to 1e-10 m: energy                                               849.881 J/m2
+   links of light cut                                                                     7.00052e+18 1/m2
+   share of all links                                                                     5.07032e-51 
+light only, cut cleanly down to 2.5e-18 m: energy                                         5.43924e+25 J/m2
+   links of light cut                                                                     1.12008e+34 1/m2
+   share of all links                                                                     8.11252e-36 
+patch of side 1e-6 m: thinnest clean cut before it closes up                              3.03981e-26 m
+   energy in it                                                                           3.02564e+37 J
+   links of light cut, share of all                                                       5.48708e-20 
+   the same if all 118 known kinds of waves are cut, each priced as half of light: share of all    2.13612e-19 
+patch of side 1 m: thinnest clean cut before it closes up                                 3.03981e-24 m
+   energy in it                                                                           3.02564e+43 J
+   links of light cut, share of all                                                       5.48708e-24 
+   the same if all 118 known kinds of waves are cut, each priced as half of light: share of all    2.13612e-23 
+patch of side 6.4e6 m: thinnest clean cut before it closes up                             5.64383e-22 m
+   energy in it                                                                           1.93641e+50 J
+   links of light cut, share of all                                                        1.5918e-28 
+   the same if all 118 known kinds of waves are cut, each priced as half of light: share of all    6.19687e-28 
+
+== 5. A BRIDGE IN FLAT SPACE, KNOWN PARTICLES ONLY (Maldacena, Milekhin, Popov, 1807.04726) ==
+  r_e^2 = pi q^2 lP^2/g^2,  l = 16 r_e^3/(G N q),  open if pi l > d,  energy = r_e^3/(G l^2) - N q/(8 l).
+  q counts whole poles of hypercharge, with the smallest charge (one sixth) called one. So g = g'/6, and N = 54.
+  N, counted here from the charges                                                               54.0 
+  largest distance: hbar c/173 GeV (closer than that all known particles count as weightless)    1.14062e-18 m
+  charge q of a mouth, in smallest poles                                                   2.25533e+6 
+  scale of its magnetic field                                                             2.33585e+14 GeV
+  g'^2 there                                                                                 0.186737 
+  radius of a mouth                                                                        8.9708e-28 m
+  weight of a mouth                                                                             1.208 kg
+  energy of both                                                                          2.17139e+17 J
+  links that join them, the throat's cross-section over 4                                 1.39626e+16 
+  what holds it open, N q/(16 l)                                                             0.662812 J
+    second way, G q^2 N^2/(256 r_e^3)                                                        0.662812 J
+    third way, lowest point of the energy by plain search                                    0.662812 J
+      at a throat length, over the formula's                                                      1.0 
+  largest quantum that fits through, hbar c/r_e                                               35.2424 J
+  the same at a hundredth of the distance: weight of a mouth                                  0.12137 kg
+
+== 6. NOISE IN SPACE (arm 5 m) ==
+disputed version at strength 1: sqrt(l L/4 pi)                                            5.67705e-18 m
+ordinary version: about one Planck length                                                 1.61626e-35 m
+  ratio                                                                                   3.51247e+17 

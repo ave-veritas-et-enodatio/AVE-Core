@@ -1,0 +1,1 @@
+make B, 3 more lines, 150 choices: spins opposite -0.290, alike +0.290 (excluding: +1 and -1); choices that pull the excluding way 50, the sharing way 89, neither 11; size of a trade against an empty voxel's 0.570

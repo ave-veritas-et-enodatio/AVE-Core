@@ -1,0 +1,10 @@
+box held, by the way each bit looks, +0.01: tilt 0.349 eps-1 % [-0.323 -0.323  0.646] mu-1 % [-0.322 -0.322  0.646] pace z % [0.323 0.323] pace x % [-0.161 -0.16 ] 
+    ohms: along z 0.0007 %; along x with E on z -0.482 %, with E on y +0.485 %
+box free: stretch z 0.666 %
+box free, tilt 0.537 eps-1 % [-0.498 -0.498  0.997] mu-1 % [-0.497 -0.497  0.999] pace z % [0.5 0.5] pace x % [-0.247 -0.247] 
+    ohms: along z 0.0008 %; along x with E on z -0.742 %, with E on y +0.749 %
+box held, square z walls by name: tilt 0.27 eps-1 % [ 0.25   0.25  -0.499] mu-1 % [ 0.25  0.25 -0.5 ] pace z % [-0.249 -0.249] pace x % [0.125 0.126] 
+    ohms: along z 0.0004 %; along x with E on z +0.376 %, with E on y -0.374 %
+box free by name: stretch z 1.185 %
+box free by name, tilt 0.059 eps-1 % [-0.055 -0.055  0.11 ] mu-1 % [-0.056 -0.056  0.111] pace z % [0.055 0.055] pace x % [-0.028 -0.027] 
+    ohms: along z -0.0001 %; along x with E on z -0.083 %, with E on y +0.083 %

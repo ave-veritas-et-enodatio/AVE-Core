@@ -1,0 +1,344 @@
+[
+{
+"case": "dimmed by gas, listed, p 2, N_c 8",
+"big": 0.262,
+"small": 0.172,
+"small_gal_over_gas": 1.14,
+"big_gal_over_gas": 1.27,
+"weight_small": [
+1.13,
+0.99
+],
+"weight_big": [
+7.4,
+5.9
+],
+"small_within_250": 8.4,
+"big_within_250": 13.8,
+"matches_the_map": false
+},
+{
+"case": "dimmed by gas, listed, p 4, N_c 6",
+"big": 0.242,
+"small": 0.181,
+"small_gal_over_gas": 1.4,
+"big_gal_over_gas": 1.47,
+"weight_small": [
+1.19,
+0.85
+],
+"weight_big": [
+7.0,
+4.8
+],
+"small_within_250": 8.6,
+"big_within_250": 13.1,
+"matches_the_map": false
+},
+{
+"case": "dimmed by gas, listed, p 4, N_c 8",
+"big": 0.302,
+"small": 0.185,
+"small_gal_over_gas": 1.14,
+"big_gal_over_gas": 1.32,
+"weight_small": [
+1.21,
+1.06
+],
+"weight_big": [
+8.5,
+6.5
+],
+"small_within_250": 9.0,
+"big_within_250": 15.6,
+"matches_the_map": false
+},
+{
+"case": "dimmed by gas, listed, p 8, N_c 6",
+"big": 0.268,
+"small": 0.186,
+"small_gal_over_gas": 1.45,
+"big_gal_over_gas": 1.74,
+"weight_small": [
+1.22,
+0.84
+],
+"weight_big": [
+7.7,
+4.4
+],
+"small_within_250": 8.8,
+"big_within_250": 13.9,
+"matches_the_map": false
+},
+{
+"case": "dimmed by gas, listed, p 8, N_c 8",
+"big": 0.335,
+"small": 0.187,
+"small_gal_over_gas": 1.08,
+"big_gal_over_gas": 1.29,
+"weight_small": [
+1.22,
+1.13
+],
+"weight_big": [
+9.3,
+7.3
+],
+"small_within_250": 9.1,
+"big_within_250": 16.9,
+"matches_the_map": false
+},
+{
+"case": "dimmed by gas, 20, p 1, N_c 4",
+"big": 0.255,
+"small": 0.199,
+"small_gal_over_gas": 1.15,
+"big_gal_over_gas": 1.22,
+"weight_small": [
+1.28,
+1.11
+],
+"weight_big": [
+7.4,
+6.1
+],
+"small_within_250": 10.3,
+"big_within_250": 14.1,
+"matches_the_map": false
+},
+{
+"case": "dimmed by gas, 20, p 1, N_c 5",
+"big": 0.28,
+"small": 0.213,
+"small_gal_over_gas": 1.14,
+"big_gal_over_gas": 1.22,
+"weight_small": [
+1.37,
+1.21
+],
+"weight_big": [
+8.1,
+6.6
+],
+"small_within_250": 11.0,
+"big_within_250": 15.3,
+"matches_the_map": false
+},
+{
+"case": "dimmed by gas, 20, p 1, N_c 6",
+"big": 0.3,
+"small": 0.223,
+"small_gal_over_gas": 1.12,
+"big_gal_over_gas": 1.22,
+"weight_small": [
+1.44,
+1.29
+],
+"weight_big": [
+8.7,
+7.1
+],
+"small_within_250": 11.5,
+"big_within_250": 16.4,
+"matches_the_map": false
+},
+{
+"case": "dimmed by gas, 20, p 1, N_c 8",
+"big": 0.332,
+"small": 0.238,
+"small_gal_over_gas": 1.09,
+"big_gal_over_gas": 1.22,
+"weight_small": [
+1.54,
+1.41
+],
+"weight_big": [
+9.5,
+7.8
+],
+"small_within_250": 12.3,
+"big_within_250": 18.0,
+"matches_the_map": false
+},
+{
+"case": "dimmed by gas, 20, p 2, N_c 5",
+"big": 0.275,
+"small": 0.248,
+"small_gal_over_gas": 1.44,
+"big_gal_over_gas": 1.35,
+"weight_small": [
+1.6,
+1.11
+],
+"weight_big": [
+8.1,
+6.0
+],
+"small_within_250": 12.4,
+"big_within_250": 15.6,
+"matches_the_map": false
+},
+{
+"case": "dimmed by gas, 20, p 2, N_c 6",
+"big": 0.315,
+"small": 0.262,
+"small_gal_over_gas": 1.34,
+"big_gal_over_gas": 1.34,
+"weight_small": [
+1.69,
+1.26
+],
+"weight_big": [
+9.2,
+6.9
+],
+"small_within_250": 13.2,
+"big_within_250": 17.6,
+"matches_the_map": false
+},
+{
+"case": "dimmed by gas, 20, p 2, N_c 8",
+"big": 0.374,
+"small": 0.278,
+"small_gal_over_gas": 1.2,
+"big_gal_over_gas": 1.29,
+"weight_small": [
+1.8,
+1.5
+],
+"weight_big": [
+10.8,
+8.4
+],
+"small_within_250": 14.2,
+"big_within_250": 20.4,
+"matches_the_map": false
+},
+{
+"case": "dimmed by gas, 20, p 4, N_c 5",
+"big": 0.267,
+"small": 0.285,
+"small_gal_over_gas": 1.89,
+"big_gal_over_gas": 1.66,
+"weight_small": [
+1.84,
+0.98
+],
+"weight_big": [
+8.2,
+5.0
+],
+"small_within_250": 13.8,
+"big_within_250": 16.0,
+"matches_the_map": true
+},
+{
+"case": "dimmed by gas, 20, p 4, N_c 6",
+"big": 0.343,
+"small": 0.294,
+"small_gal_over_gas": 1.54,
+"big_gal_over_gas": 1.54,
+"weight_small": [
+1.9,
+1.23
+],
+"weight_big": [
+10.2,
+6.6
+],
+"small_within_250": 14.6,
+"big_within_250": 19.3,
+"matches_the_map": false
+},
+{
+"case": "dimmed by gas, all, p 1, N_c 2",
+"big": 0.266,
+"small": 0.208,
+"small_gal_over_gas": 1.22,
+"big_gal_over_gas": 1.26,
+"weight_small": [
+1.33,
+1.1
+],
+"weight_big": [
+7.9,
+6.2
+],
+"small_within_250": 11.3,
+"big_within_250": 15.2,
+"matches_the_map": false
+},
+{
+"case": "dimmed by gas, all, p 1, N_c 3",
+"big": 0.331,
+"small": 0.248,
+"small_gal_over_gas": 1.2,
+"big_gal_over_gas": 1.28,
+"weight_small": [
+1.59,
+1.32
+],
+"weight_big": [
+9.8,
+7.7
+],
+"small_within_250": 13.4,
+"big_within_250": 18.8,
+"matches_the_map": false
+},
+{
+"case": "dimmed by gas, all, p 1, N_c 4",
+"big": 0.382,
+"small": 0.275,
+"small_gal_over_gas": 1.18,
+"big_gal_over_gas": 1.28,
+"weight_small": [
+1.76,
+1.5
+],
+"weight_big": [
+11.2,
+8.8
+],
+"small_within_250": 14.9,
+"big_within_250": 21.6,
+"matches_the_map": false
+},
+{
+"case": "dimmed by gas, all, p 1, N_c 5",
+"big": 0.423,
+"small": 0.296,
+"small_gal_over_gas": 1.15,
+"big_gal_over_gas": 1.27,
+"weight_small": [
+1.89,
+1.65
+],
+"weight_big": [
+12.4,
+9.7
+],
+"small_within_250": 16.0,
+"big_within_250": 23.8,
+"matches_the_map": false
+},
+{
+"case": "dimmed by gas, all, p 2, N_c 3",
+"big": 0.247,
+"small": 0.265,
+"small_gal_over_gas": 1.77,
+"big_gal_over_gas": 1.44,
+"weight_small": [
+1.7,
+0.96
+],
+"weight_big": [
+7.6,
+5.3
+],
+"small_within_250": 14.0,
+"big_within_250": 15.2,
+"matches_the_map": true
+}
+]

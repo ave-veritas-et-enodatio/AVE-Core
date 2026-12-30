@@ -1,0 +1,1636 @@
+{
+ "visible matter and the gas clouds' own halos": {
+  "main_gal": 0.183,
+  "main_gas": 0.244,
+  "sub_gal": 0.124,
+  "sub_gas": 0.219
+ },
+ "star fits, 1e12 suns": {
+  "narrow, brightest 0e+00": {
+   "main_gal": 0.61,
+   "main_gas": 0.21,
+   "sub_gal": 0.37,
+   "sub_gas": 0.13
+  },
+  "narrow, brightest 3e+11": {
+   "main_gal": 0.81,
+   "main_gas": 0.18,
+   "sub_gal": 0.65,
+   "sub_gas": 0.12
+  },
+  "wide, brightest 0e+00": {
+   "main_gal": 0.33,
+   "main_gas": 0.24,
+   "sub_gal": 0.13,
+   "sub_gas": 0.13
+  },
+  "wide, brightest 3e+11": {
+   "main_gal": 0.6,
+   "main_gas": 0.22,
+   "sub_gal": 0.43,
+   "sub_gas": 0.12
+  }
+ },
+ "rows": [
+  {
+   "stars": "narrow",
+   "brightest_apart": 0.0,
+   "one_galaxy": 3000000000.0,
+   "number": [
+    1186,
+    522
+   ],
+   "star_total_1e12": [
+    3.56,
+    1.57
+   ],
+   "kappa": {
+    "main_gal": 1.217,
+    "main_gas": 1.009,
+    "sub_gal": 0.823,
+    "sub_gas": 0.821
+   },
+   "peak_sub": [
+    189,
+    5
+   ],
+   "peak_main": [
+    19,
+    191
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    6.09,
+    4.23
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 97.9,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 0.0,
+   "one_galaxy": 6000000000.0,
+   "number": [
+    593,
+    261
+   ],
+   "star_total_1e12": [
+    3.56,
+    1.57
+   ],
+   "kappa": {
+    "main_gal": 0.915,
+    "main_gas": 0.785,
+    "sub_gal": 0.618,
+    "sub_gas": 0.645
+   },
+   "peak_sub": [
+    189,
+    5
+   ],
+   "peak_main": [
+    28,
+    182
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    4.62,
+    3.22
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 75.1,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 0.0,
+   "one_galaxy": 10000000000.0,
+   "number": [
+    356,
+    157
+   ],
+   "star_total_1e12": [
+    3.56,
+    1.57
+   ],
+   "kappa": {
+    "main_gal": 0.75,
+    "main_gas": 0.663,
+    "sub_gal": 0.507,
+    "sub_gas": 0.549
+   },
+   "peak_sub": [
+    189,
+    5
+   ],
+   "peak_main": [
+    32,
+    178
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    3.81,
+    2.67
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 62.6,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 0.0,
+   "one_galaxy": 20000000000.0,
+   "number": [
+    178,
+    78
+   ],
+   "star_total_1e12": [
+    3.56,
+    1.57
+   ],
+   "kappa": {
+    "main_gal": 0.585,
+    "main_gas": 0.541,
+    "sub_gal": 0.395,
+    "sub_gas": 0.452
+   },
+   "peak_sub": [
+    189,
+    5
+   ],
+   "peak_main": [
+    41,
+    168
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    3.01,
+    2.11
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 50.1,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 0.0,
+   "one_galaxy": 30000000000.0,
+   "number": [
+    119,
+    52
+   ],
+   "star_total_1e12": [
+    3.56,
+    1.57
+   ],
+   "kappa": {
+    "main_gal": 0.512,
+    "main_gas": 0.487,
+    "sub_gal": 0.346,
+    "sub_gas": 0.41
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    54,
+    155
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    2.65,
+    1.87
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 44.6,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 0.0,
+   "one_galaxy": 50000000000.0,
+   "number": [
+    71,
+    31
+   ],
+   "star_total_1e12": [
+    3.56,
+    1.57
+   ],
+   "kappa": {
+    "main_gal": 0.443,
+    "main_gas": 0.434,
+    "sub_gal": 0.299,
+    "sub_gas": 0.368
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    73,
+    137
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    2.31,
+    1.63
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 39.1,
+   "P": false,
+   "S": true,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 0.0,
+   "one_galaxy": 100000000000.0,
+   "number": [
+    36,
+    16
+   ],
+   "star_total_1e12": [
+    3.56,
+    1.57
+   ],
+   "kappa": {
+    "main_gal": 0.366,
+    "main_gas": 0.378,
+    "sub_gal": 0.247,
+    "sub_gas": 0.324
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    175,
+    34
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    1.94,
+    1.37
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 33.4,
+   "P": false,
+   "S": true,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 0.0,
+   "one_galaxy": 200000000000.0,
+   "number": [
+    18,
+    8
+   ],
+   "star_total_1e12": [
+    3.56,
+    1.57
+   ],
+   "kappa": {
+    "main_gal": 0.311,
+    "main_gas": 0.338,
+    "sub_gal": 0.21,
+    "sub_gas": 0.293
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    184,
+    26
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    1.67,
+    1.19
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 29.5,
+   "P": false,
+   "S": true,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 0.0,
+   "one_galaxy": 400000000000.0,
+   "number": [
+    9,
+    4
+   ],
+   "star_total_1e12": [
+    3.56,
+    1.57
+   ],
+   "kappa": {
+    "main_gal": 0.276,
+    "main_gas": 0.312,
+    "sub_gal": 0.186,
+    "sub_gas": 0.272
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    197,
+    12
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    1.5,
+    1.07
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 26.7,
+   "P": false,
+   "S": true,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 0.0,
+   "one_galaxy": 1000000000000.0,
+   "number": [
+    4,
+    2
+   ],
+   "star_total_1e12": [
+    3.56,
+    1.57
+   ],
+   "kappa": {
+    "main_gal": 0.241,
+    "main_gas": 0.287,
+    "sub_gal": 0.163,
+    "sub_gas": 0.253
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    206,
+    4
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    1.33,
+    0.96
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 24.2,
+   "P": false,
+   "S": true,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 3000000000.0,
+   "number": [
+    996,
+    485
+   ],
+   "star_total_1e12": [
+    2.99,
+    1.45
+   ],
+   "kappa": {
+    "main_gal": 1.086,
+    "main_gas": 0.906,
+    "sub_gal": 0.78,
+    "sub_gas": 0.761
+   },
+   "peak_sub": [
+    8,
+    186
+   ],
+   "peak_main": [
+    9,
+    204
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    5.41,
+    3.94
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 88.4,
+   "P": true,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 6000000000.0,
+   "number": [
+    498,
+    242
+   ],
+   "star_total_1e12": [
+    2.99,
+    1.45
+   ],
+   "kappa": {
+    "main_gal": 0.83,
+    "main_gas": 0.715,
+    "sub_gal": 0.596,
+    "sub_gas": 0.605
+   },
+   "peak_sub": [
+    189,
+    5
+   ],
+   "peak_main": [
+    9,
+    204
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    4.15,
+    3.03
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 68.6,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 10000000000.0,
+   "number": [
+    299,
+    145
+   ],
+   "star_total_1e12": [
+    2.99,
+    1.45
+   ],
+   "kappa": {
+    "main_gal": 0.69,
+    "main_gas": 0.611,
+    "sub_gal": 0.495,
+    "sub_gas": 0.52
+   },
+   "peak_sub": [
+    189,
+    5
+   ],
+   "peak_main": [
+    9,
+    204
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    3.47,
+    2.54
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 57.9,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 20000000000.0,
+   "number": [
+    149,
+    73
+   ],
+   "star_total_1e12": [
+    2.99,
+    1.45
+   ],
+   "kappa": {
+    "main_gal": 0.55,
+    "main_gas": 0.506,
+    "sub_gal": 0.395,
+    "sub_gas": 0.435
+   },
+   "peak_sub": [
+    189,
+    5
+   ],
+   "peak_main": [
+    9,
+    204
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    2.78,
+    2.04
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 47.0,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 30000000000.0,
+   "number": [
+    100,
+    48
+   ],
+   "star_total_1e12": [
+    2.99,
+    1.45
+   ],
+   "kappa": {
+    "main_gal": 0.488,
+    "main_gas": 0.46,
+    "sub_gal": 0.35,
+    "sub_gas": 0.397
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    9,
+    204
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    2.48,
+    1.82
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 42.2,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 50000000000.0,
+   "number": [
+    60,
+    29
+   ],
+   "star_total_1e12": [
+    2.99,
+    1.45
+   ],
+   "kappa": {
+    "main_gal": 0.429,
+    "main_gas": 0.414,
+    "sub_gal": 0.308,
+    "sub_gas": 0.36
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    9,
+    204
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    2.19,
+    1.61
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 37.4,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 100000000000.0,
+   "number": [
+    30,
+    15
+   ],
+   "star_total_1e12": [
+    2.99,
+    1.45
+   ],
+   "kappa": {
+    "main_gal": 0.365,
+    "main_gas": 0.367,
+    "sub_gal": 0.261,
+    "sub_gas": 0.321
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    9,
+    204
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    1.88,
+    1.38
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 32.6,
+   "P": false,
+   "S": true,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 200000000000.0,
+   "number": [
+    15,
+    7
+   ],
+   "star_total_1e12": [
+    2.99,
+    1.45
+   ],
+   "kappa": {
+    "main_gal": 0.318,
+    "main_gas": 0.333,
+    "sub_gal": 0.228,
+    "sub_gas": 0.294
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    9,
+    204
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    1.65,
+    1.22
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 29.1,
+   "P": false,
+   "S": true,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 400000000000.0,
+   "number": [
+    7,
+    4
+   ],
+   "star_total_1e12": [
+    2.99,
+    1.45
+   ],
+   "kappa": {
+    "main_gal": 0.288,
+    "main_gas": 0.31,
+    "sub_gal": 0.206,
+    "sub_gas": 0.275
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    197,
+    12
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    1.5,
+    1.11
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 26.7,
+   "P": false,
+   "S": true,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "narrow",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 1000000000000.0,
+   "number": [
+    3,
+    1
+   ],
+   "star_total_1e12": [
+    2.99,
+    1.45
+   ],
+   "kappa": {
+    "main_gal": 0.259,
+    "main_gas": 0.289,
+    "sub_gal": 0.185,
+    "sub_gas": 0.258
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    206,
+    4
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    1.36,
+    1.01
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 24.5,
+   "P": false,
+   "S": true,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 0.0,
+   "one_galaxy": 3000000000.0,
+   "number": [
+    2331,
+    562
+   ],
+   "star_total_1e12": [
+    6.99,
+    1.69
+   ],
+   "kappa": {
+    "main_gal": 1.246,
+    "main_gas": 1.218,
+    "sub_gal": 0.792,
+    "sub_gas": 0.972
+   },
+   "peak_sub": [
+    209,
+    15
+   ],
+   "peak_main": [
+    82,
+    128
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    7.06,
+    4.7
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 146.9,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 0.0,
+   "one_galaxy": 6000000000.0,
+   "number": [
+    1166,
+    281
+   ],
+   "star_total_1e12": [
+    6.99,
+    1.69
+   ],
+   "kappa": {
+    "main_gal": 0.935,
+    "main_gas": 0.933,
+    "sub_gal": 0.597,
+    "sub_gas": 0.752
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    117,
+    92
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    5.3,
+    3.55
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 109.7,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 0.0,
+   "one_galaxy": 10000000000.0,
+   "number": [
+    699,
+    169
+   ],
+   "star_total_1e12": [
+    6.99,
+    1.69
+   ],
+   "kappa": {
+    "main_gal": 0.766,
+    "main_gas": 0.778,
+    "sub_gal": 0.49,
+    "sub_gas": 0.632
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    162,
+    48
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    4.34,
+    2.92
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 89.5,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 0.0,
+   "one_galaxy": 20000000000.0,
+   "number": [
+    350,
+    84
+   ],
+   "star_total_1e12": [
+    6.99,
+    1.69
+   ],
+   "kappa": {
+    "main_gal": 0.596,
+    "main_gas": 0.622,
+    "sub_gal": 0.383,
+    "sub_gas": 0.511
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    184,
+    26
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    3.38,
+    2.29
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 69.1,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 0.0,
+   "one_galaxy": 30000000000.0,
+   "number": [
+    233,
+    56
+   ],
+   "star_total_1e12": [
+    6.99,
+    1.69
+   ],
+   "kappa": {
+    "main_gal": 0.521,
+    "main_gas": 0.553,
+    "sub_gal": 0.336,
+    "sub_gas": 0.458
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    184,
+    26
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    2.96,
+    2.01
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 60.1,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 0.0,
+   "one_galaxy": 50000000000.0,
+   "number": [
+    140,
+    34
+   ],
+   "star_total_1e12": [
+    6.99,
+    1.69
+   ],
+   "kappa": {
+    "main_gal": 0.447,
+    "main_gas": 0.485,
+    "sub_gal": 0.289,
+    "sub_gas": 0.405
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    197,
+    12
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    2.54,
+    1.74
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 51.1,
+   "P": false,
+   "S": true,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 0.0,
+   "one_galaxy": 100000000000.0,
+   "number": [
+    70,
+    17
+   ],
+   "star_total_1e12": [
+    6.99,
+    1.69
+   ],
+   "kappa": {
+    "main_gal": 0.37,
+    "main_gas": 0.414,
+    "sub_gal": 0.24,
+    "sub_gas": 0.351
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    197,
+    12
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    2.1,
+    1.45
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 41.9,
+   "P": false,
+   "S": true,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 0.0,
+   "one_galaxy": 200000000000.0,
+   "number": [
+    35,
+    8
+   ],
+   "star_total_1e12": [
+    6.99,
+    1.69
+   ],
+   "kappa": {
+    "main_gal": 0.314,
+    "main_gas": 0.364,
+    "sub_gal": 0.206,
+    "sub_gas": 0.312
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    206,
+    4
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    1.79,
+    1.25
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 35.5,
+   "P": false,
+   "S": true,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 0.0,
+   "one_galaxy": 400000000000.0,
+   "number": [
+    17,
+    4
+   ],
+   "star_total_1e12": [
+    6.99,
+    1.69
+   ],
+   "kappa": {
+    "main_gal": 0.277,
+    "main_gas": 0.33,
+    "sub_gal": 0.182,
+    "sub_gas": 0.285
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    206,
+    4
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    1.58,
+    1.11
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 30.9,
+   "P": false,
+   "S": true,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 0.0,
+   "one_galaxy": 1000000000000.0,
+   "number": [
+    7,
+    2
+   ],
+   "star_total_1e12": [
+    6.99,
+    1.69
+   ],
+   "kappa": {
+    "main_gal": 0.242,
+    "main_gas": 0.298,
+    "sub_gal": 0.161,
+    "sub_gas": 0.261
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    206,
+    4
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    1.39,
+    0.98
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 26.9,
+   "P": false,
+   "S": true,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 3000000000.0,
+   "number": [
+    2114,
+    570
+   ],
+   "star_total_1e12": [
+    6.34,
+    1.71
+   ],
+   "kappa": {
+    "main_gal": 1.184,
+    "main_gas": 1.149,
+    "sub_gal": 0.784,
+    "sub_gas": 0.935
+   },
+   "peak_sub": [
+    209,
+    15
+   ],
+   "peak_main": [
+    10,
+    200
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    6.63,
+    4.56
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 138.6,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 6000000000.0,
+   "number": [
+    1057,
+    285
+   ],
+   "star_total_1e12": [
+    6.34,
+    1.71
+   ],
+   "kappa": {
+    "main_gal": 0.899,
+    "main_gas": 0.887,
+    "sub_gal": 0.599,
+    "sub_gas": 0.728
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    10,
+    200
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    5.02,
+    3.47
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 104.1,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 10000000000.0,
+   "number": [
+    634,
+    171
+   ],
+   "star_total_1e12": [
+    6.34,
+    1.71
+   ],
+   "kappa": {
+    "main_gal": 0.743,
+    "main_gas": 0.744,
+    "sub_gal": 0.497,
+    "sub_gas": 0.615
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    10,
+    200
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    4.14,
+    2.87
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 85.3,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 20000000000.0,
+   "number": [
+    317,
+    86
+   ],
+   "star_total_1e12": [
+    6.34,
+    1.71
+   ],
+   "kappa": {
+    "main_gal": 0.588,
+    "main_gas": 0.6,
+    "sub_gal": 0.396,
+    "sub_gas": 0.502
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    10,
+    200
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    3.26,
+    2.28
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 66.4,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 30000000000.0,
+   "number": [
+    211,
+    57
+   ],
+   "star_total_1e12": [
+    6.34,
+    1.71
+   ],
+   "kappa": {
+    "main_gal": 0.519,
+    "main_gas": 0.537,
+    "sub_gal": 0.351,
+    "sub_gas": 0.452
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    184,
+    26
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    2.87,
+    2.01
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 58.1,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 50000000000.0,
+   "number": [
+    127,
+    34
+   ],
+   "star_total_1e12": [
+    6.34,
+    1.71
+   ],
+   "kappa": {
+    "main_gal": 0.451,
+    "main_gas": 0.474,
+    "sub_gal": 0.307,
+    "sub_gas": 0.402
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    193,
+    18
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    2.49,
+    1.75
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 49.7,
+   "P": false,
+   "S": false,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 100000000000.0,
+   "number": [
+    63,
+    17
+   ],
+   "star_total_1e12": [
+    6.34,
+    1.71
+   ],
+   "kappa": {
+    "main_gal": 0.38,
+    "main_gas": 0.409,
+    "sub_gal": 0.261,
+    "sub_gas": 0.351
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    197,
+    12
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    2.09,
+    1.48
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 41.3,
+   "P": false,
+   "S": true,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 200000000000.0,
+   "number": [
+    32,
+    9
+   ],
+   "star_total_1e12": [
+    6.34,
+    1.71
+   ],
+   "kappa": {
+    "main_gal": 0.33,
+    "main_gas": 0.363,
+    "sub_gal": 0.228,
+    "sub_gas": 0.315
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    197,
+    12
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    1.8,
+    1.29
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 35.3,
+   "P": false,
+   "S": true,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 400000000000.0,
+   "number": [
+    16,
+    4
+   ],
+   "star_total_1e12": [
+    6.34,
+    1.71
+   ],
+   "kappa": {
+    "main_gal": 0.295,
+    "main_gas": 0.331,
+    "sub_gal": 0.205,
+    "sub_gas": 0.29
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    206,
+    4
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    1.61,
+    1.16
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 31.0,
+   "P": false,
+   "S": true,
+   "L": true,
+   "PASS": false
+  },
+  {
+   "stars": "wide",
+   "brightest_apart": 300000000000.0,
+   "one_galaxy": 1000000000000.0,
+   "number": [
+    6,
+    2
+   ],
+   "star_total_1e12": [
+    6.34,
+    1.71
+   ],
+   "kappa": {
+    "main_gal": 0.264,
+    "main_gas": 0.302,
+    "sub_gal": 0.185,
+    "sub_gas": 0.267
+   },
+   "peak_sub": [
+    199,
+    5
+   ],
+   "peak_main": [
+    206,
+    4
+   ],
+   "left_over": {
+    "main_gas": 0.039,
+    "sub_gas": 0.047
+   },
+   "within_250kpc_1e14": [
+    1.43,
+    1.04
+   ],
+   "within_2Mpc_of_the_big_one_1e14": 27.3,
+   "P": false,
+   "S": true,
+   "L": true,
+   "PASS": false
+  }
+ ]
+}

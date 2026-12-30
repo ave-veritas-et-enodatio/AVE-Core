@@ -1,0 +1,6 @@
+five most 4 exact everywhere (np.float64(-5.549754717274924), (1, 1, 1, 1, 1, -1, 1, -1, -1, -1)) next -5.54975 chir -1 thirds/back/none [-5.54975 -5.54975 -5.43057]
+states 127560 gears up to 1.5 T 0.05 k 0.005
+J 0.100 no turn -5.40712 thirds -5.42019 (gears [0.17 0.83 0.   0.  ]) | from nearly none: -5.40712, 20 rounds, pull 0.0000, turns [0 1 0 0], largest overlap 1.000, gears [0.98 0.02 0.   0.  ] | 63 s
+J 0.200 no turn -5.40635 thirds -5.39708 (gears [0.98 0.02 0.   0.  ]) | from nearly none: -5.40635, 6 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [1. 0. 0. 0.] | 89 s
+J 0.300 no turn -5.40609 thirds -5.39625 (gears [1. 0. 0. 0.]) | from nearly none: -5.40609, 5 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [1. 0. 0. 0.] | 106 s
+J 0.400 no turn -5.40596 thirds -5.39601 (gears [1. 0. 0. 0.]) | from nearly none: -5.40596, 5 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [1. 0. 0. 0.] | 124 s

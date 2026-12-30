@@ -1,0 +1,27 @@
+* 2-push-with-energy-books.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* 2-push-with-energy-books.asc
+XL N001 N002 DUMMYL
+XM0 N001 N002 N003 N004 Eleft METER
+XS N003 N004 N005 N006 LAUNCH late=56 long=14
+XM1 N005 N006 N007 N008 Egiven METER
+X1 N007 N008 N009 N010 LINE20
+X2 N009 N010 N011 N012 LINE20
+X3 N011 N012 before N013 LINE20
+XM2 before N013 ja jb Estep METER
+X4 ja jb N014 N015 LINE20 volts={jump}
+X5 N014 N015 N016 N017 LINE20 volts={jump}
+X6 N016 N017 after N018 LINE20 volts={jump}
+XM3 after N018 N019 N020 Ethru METER
+XR N019 N020 DUMMYR volts={jump}
+RJ Jstore 0 1
+B1 given 0 V=V(Egiven)-V(Eleft)
+B2 back 0 V=-V(Eleft)
+B3 through 0 V=V(Ethru)
+B4 on_line 0 V=V(Jstore)
+B5 gap 0 V=V(Egiven)-V(Ethru)-V(Jstore)
+.include vacuum.lib
+.include particle-electron.txt
+.param jump={5/12*Vunit}     ; 212.9 kV for the electron: takes it from 0.6 to 0.8 of light's pace
+.tran 0 {230*TICK} 0 {0.08*TICK} uic
+.options method=trap reltol=1e-5 abstol=1e-9 vntol=1e-4 trtol=7 plotwinsize=0
+.end

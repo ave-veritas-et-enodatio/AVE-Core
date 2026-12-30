@@ -1,0 +1,41 @@
+from          MeV      life s         Q     leak A   motion MeV  main door and share
+mu-        105.66   2.197e-06  3.53e+17   7.29e-14       105.15  e- ave vm (100 %), weak
+tau-       1776.9   2.903e-13  7.84e+11   5.52e-07       1776.4  e- ave vt (17.85 %), weak
+n          939.57       878.3  1.25e+27   1.82e-22      0.78233  p e- ave (100 %), weak
+pi-        139.57   2.603e-08  5.52e+15   6.15e-12       33.912  mu- avm (99.99 %), weak
+pi0        134.98    8.43e-17  1.73e+07   1.90e-03       134.98  g g (98.82 %), light
+K-         493.68   1.238e-08  9.29e+15   1.29e-11       388.02  mu- avm (63.56 %), weak
+KS         497.61   8.954e-11  6.77e+13   1.79e-09       218.47  pi+ pi- (69.2 %), weak
+KL         497.61   5.116e-08  3.87e+16   3.13e-12       357.53  pi+ e- ave (20.28 %), weak
+L          1115.7   2.617e-10  4.44e+14   6.12e-10       37.841  p pi- (64.1 %), weak
+S-         1197.4   1.479e-10  2.69e+14   1.08e-09       118.31  n pi- (99.85 %), weak
+S+         1189.4   8.018e-11  1.45e+14   2.00e-09       116.12  p pi0 (51.47 %), weak
+S0         1192.6     7.4e-20  1.34e+05   2.17e+00       76.959  L g (100 %), light
+X-         1321.7   1.639e-10  3.29e+14   9.78e-10       66.457  L pi- (99.89 %), weak
+X0         1314.9     2.9e-10  5.79e+14   5.52e-10         64.2  L pi0 (99.52 %), weak
+Om         1672.5    8.21e-11  2.09e+14   1.95e-09        63.09  L K- (67.7 %), weak
+D++          1232   5.626e-24  1.05e+01   2.85e+04       154.16  p pi+ (99.4 %), color
+rho0       775.26   4.465e-24  5.26e+00   3.59e+04       496.12  pi+ pi- (100 %), color
+t       1.726e+05   4.635e-25  1.22e+02   3.46e+05        88052  W+ b (100 %), weak, above the corner
+doors checked: 53, breaking a rule: 0
+WHERE THEY END, average count of each stable piece (doors listed above, shares scaled to 1):
+   mu-   electrons 1.00, positrons 0.00, neutrinos 2.00, light 0.00, protons 0.00
+   pi+   electrons 0.00, positrons 1.00, neutrinos 3.00, light 0.00, protons 0.00
+   pi0   electrons 0.01, positrons 0.01, neutrinos 0.00, light 1.99, protons 0.00
+   n     electrons 1.00, positrons 0.00, neutrinos 1.00, light 0.00, protons 1.00
+   K+    electrons 0.06, positrons 1.06, neutrinos 3.23, light 0.65, protons 0.00
+   KS    electrons 0.70, positrons 0.70, neutrinos 4.16, light 1.22, protons 0.00
+   KL    electrons 0.81, positrons 0.81, neutrinos 4.01, light 1.42, protons 0.00
+   L     electrons 1.00, positrons 0.00, neutrinos 2.28, light 0.71, protons 1.00
+   S-    electrons 2.00, positrons 0.00, neutrinos 4.00, light 0.00, protons 1.00
+   X-    electrons 2.00, positrons 0.00, neutrinos 5.28, light 0.71, protons 1.00
+   Om    electrons 2.05, positrons 0.05, neutrinos 5.44, light 1.80, protons 1.00
+   tau-  electrons 1.15, positrons 0.15, neutrinos 4.50, light 1.07, protons 0.00
+   D++   electrons 0.00, positrons 1.00, neutrinos 3.00, light 0.00, protons 1.00
+HI-POT: a muon puts 105.66 MV across the barrier, which leaks 72.9 fA on average: 1.45e+21 ohm. The tau: 1777 MV, 0.55 uA, 3.2e+15 ohm
+Q OF THE QUICK ONES: W 37.6, Z 36.5, top 122, Delta 10.5, rho 5.3, f0(500) 0.9 (0.6 to 1.4; 0.5 would be critically damped), Higgs 41710 (measured width) or 30520 (4.1 MeV, the sum)
+positronium: Q 1.94e+11 and 2.21e+14
+NEUTRAL KAONS, two alike coils that share one load (two pions): together they leak 571 times faster than opposite. Out of tune by 3.481e-12 MeV, 1 part in 1.4e+14. The opposite one still reaches the shared load, 2.23e-03 in amplitude (-53 dB)
+PION to electron pace 0.9999732 of light, 1 - pace = 2.681e-05, energy 69.79, neutrino 69.78 MeV
+PION to muon     pace 0.2713847 of light, 1 - pace = 7.286e-01, energy 109.78, neutrino 29.79 MeV
+ok

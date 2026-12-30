@@ -1,0 +1,11 @@
+smallest cosh E over 4 million waves: 1.000167402 (under 1 would be a wave without a real beat)
+same wave seen half a turn off: 1.1068795696773674 -1.1068795696773672
+beat over wave number, less 1 (light on the densest grid, and on the plain one):
+   0.6 -7.72e-06 | -2.87e-02   +5.36e-04 | -2.16e-02   +6.41e-04 | -1.92e-02
+   0.3 -1.21e-07 | -7.42e-03   +3.37e-05 | -5.57e-03   +4.00e-05 | -4.95e-03
+  0.15 -1.88e-09 | -1.87e-03   +2.11e-06 | -1.40e-03   +2.50e-06 | -1.25e-03
+ 0.075 -2.95e-11 | -4.68e-04   +1.32e-07 | -3.51e-04   +1.56e-07 | -3.12e-04
+links: 24  longest reach in time: 1 step  -> none jumps over a mirror laid through the places of one step
+share of the 4th power, largest of three directions: 0.0049
+limit 1.1e-19 at 1.10e+15 eV: rows up to 1.2e-26 m apart, links up to 1.7e-26 m long
+limit 4.2e-19 at 1.12e+15 eV: rows up to 1.7e-26 m apart, links up to 2.4e-26 m long

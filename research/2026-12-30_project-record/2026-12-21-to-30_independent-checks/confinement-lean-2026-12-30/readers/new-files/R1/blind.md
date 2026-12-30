@@ -1,0 +1,22 @@
+# R1 blind view (written from the comment-stripped sources, before the note, the doc comments, C3 or S3)
+
+What the objects are.
+- boxDefect(s,L) = 1 - Z(2L; 2L,2L,2L)/Z(L; 2L,2L,2L)^2. With p_i = exp(-E_i L)/Z the share of state i in a room 2L wide at "time" L it is 1 - sum p_i^2, about twice the total share of all excited states. Passing at 1 percent = excited states hold under half a percent.
+- wilson n b: sum over both orders of a plaquette, so it is the usual b(1 - ReTr/n). twoLoopStep is the standard two-loop formula for SU(3) (b0 g^2 = 33/(8 pi^2 b)): correct.
+- GoodBoxOfFixedSize step: one bound l and for all large b an even L with L*step <= l that passes. This is the open statement for SU(3).
+- Two laws. (A) RefinementLaw reach: all b >= 0, all even passing L, all b' in [b, reach b]: 2L passes at b'. (B) the law inside good_box_of_refinement: b >= b1, b' with slackStep c b <= 2 slackStep c b'. B needs a starting box hbox at b1 >= 1; A starts by itself at b = 0 where D = 0.
+
+View.
+1. Both implications are plain induction plus an intermediate value argument; no trick. Hypotheses are on the partition function, not on color, so nothing is smuggled in.
+2. For SU(3), (B) with c = 0 is false, if ordinary scaling holds: for each even L continuity gives a b with D = exactly 1/100, and there the box at the end of the reach is physically SMALLER than the old one, since true step = two-loop * (1 + 1.1376/b + ...) with 6*0.18960 = 1.1376. Shrink about 0.07 percent at b=30, 1.7 percent at b=6 from three loops alone, but 16 percent at b=6 by the r0 fit of Necco-Sommer (from memory, to check), where D would go from 0.010 to about 0.08 in my level estimate.
+   c needed (reach step): about 29 at 5.7, 13 at 6.0, 8 at 6.2-6.4, tends to 1.14. So one c >= about 30 with b1 = 5.7; any c > 1.14 if b1 may be large. slackStep c has the exact shape of the three-loop correction. a^2 artifacts fall like exp(-2.4 b), much faster than the slack 0.58(c-1.14)/b^2, so c > 1.14 holds asymptotically at the edge.
+3. (A) with b+D: possible for SU(3) only for D < 11 ln2 * 3/(4 pi^2) = 0.579; near b=5.7 true halving takes only 0.35, and the crossover 5.4 to 5.7 may be steeper. So true at best for D up to about 0.3.
+   For n >= 5 (A) should be FALSE for every D > 0: the Wilson action has a first-order bulk transition (Monte Carlo). At that coupling two phases weigh the same, D stays near 1/2 on every large box, and no box passes at all; the conclusion of color_at_every_coupling fails there, so the hypothesis does. Needs flag: "for every n >= 2" is formally right, but empty for n >= 5. n = 1: trivially true, excluded.
+4. Small boxes: at b to infinity with L fixed, Z(2L)/Z(L)^2 goes to 0 as a power of b, so D goes to 1. No small box passes by accident.
+5. Very large L: glueball gas share scales as L^{3/2} exp(-mL), falling; and D(2L) <= 50 D(L)^2 is proved. Edge boxes are the hard case, not large ones.
+6. Not empty: with a passing start box the chain itself produces passing boxes at every later b. If no box passes at b >= b1 then law B is true for free but hbox fails.
+7. Strength: law B + start box implies the open statement; the converse is not shown and not automatic (law speaks about every passing L). So: at least as strong. The Exists-version (if a box passes at b, one passes at b' <= b+D) is the same as "a box passes at every b". So it is the same difficulty cut into equal steps. All of it sits in the reach being the same at every L: with a reach that depends on L the law is true for every group, count of three included (law_with_shrinking_reach).
+8. count_of_three_breaks_the_law: chain from 0 to 5 + lets_go. Two-line corollary. Worth: it shows the law is not true for every group, so any proof must use something that count of three lacks. Does not say what.
+9. Light: compact U(1) in 4D has a free phase above b about 1.01 (Guth, Frohlich-Spencer), there D stays at order one on all boxes (photons with energy pi/L). Then law A breaks for every D > 0 at about 1.01. Not in Lean.
+10. Shrinking reach: from b=0, L=2, reach 1/(1.7e6*16*B); L doubles each time so steps fall by 16: total <= 1.07 times the first, about 4e-8/B. Less than the 4e-6 already proved by box_passes. No help; it's a consistency lemma.
+11. Start box: only proved up to b = 4e-6, b1 >= 1 asked. So hbox is a second open hypothesis, though a mild one (finite, D(2,1) about 1e-7 by strong coupling).

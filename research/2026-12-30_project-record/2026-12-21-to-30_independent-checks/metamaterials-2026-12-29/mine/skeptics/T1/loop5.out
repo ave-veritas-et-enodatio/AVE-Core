@@ -1,0 +1,14 @@
+W=1.50 s2=0.001: corner 1.727980e-11 / exact 1.72798e-11 ; other corner -7.679911e-15 / -7.679911e-15
+W=-0.45 s2=0.020: corner -5.185884e-21 / exact -5.185884e-21 ; other corner 5.121860e-22 / 5.12186e-22
+W=0.90 s2=1.100: corner 1.171556e-28 / exact 1.171556e-28 ; other corner -1.591001e-28 / -1.591001e-28
+W=1.30 s2=0.400: corner 1.157434e-16 / exact 1.157434e-16 ; other corner -2.739488e-17 / -2.739488e-17
+time even M=0.500 N=61: bare 6.42e+05 eV | with light's force 6.5e+07 eV | the same without the straight jumps over half the stack 6.49e+07 eV
+time even M=0.500 N=69: bare 2.51e+03 eV | with light's force 4.69e+05 eV | the same without the straight jumps over half the stack 4.69e+05 eV
+time even M=1.500 N=50: bare 1.31e+09 eV | with light's force 8.32e+08 eV | the same without the straight jumps over half the stack 8.43e+07 eV
+time even M=1.500 N=56: bare 2.05e+07 eV | with light's force 5.31e+07 eV | the same without the straight jumps over half the stack 1.02e+05 eV
+time even M=1.500 N=61: bare 6.42e+05 eV | with light's force 5.72e+06 eV | the same without the straight jumps over half the stack 1.76e+04 eV
+time even M=1.500 N=66: bare 2.01e+04 eV | with light's force 6.4e+05 eV | the same without the straight jumps over half the stack 2.12e+03 eV
+time even M=1.562 N=61: bare 7.32e+08 eV | with light's force 1.67e+07 eV | the same without the straight jumps over half the stack 2.08e+07 eV
+time even M=1.562 N=74: bare 4.08e+05 eV | with light's force 2.92e+05 eV | the same without the straight jumps over half the stack 1.06e+04 eV
+time even M=0.438 N=74: bare 4.08e+05 eV | with light's force 4.96e+07 eV | the same without the straight jumps over half the stack 4.96e+07 eV
+time even M=0.438 N=85: bare 721 eV | with light's force 1.81e+05 eV | the same without the straight jumps over half the stack 1.8e+05 eV

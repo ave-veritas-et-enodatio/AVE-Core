@@ -1,0 +1,26 @@
+2^120/120=1.11e+34  2^120=1.33e+36
+n=1e+23 digits of 2^n/n: 3.01e+22
+n=6.022e+23 digits of 2^n/n: 1.81e+23
+n=1e+58 digits of 2^n/n: 3.01e+57
+changed model, n~=120, n=120: S>>1.11e+34
+changed model, n~=120, n=6.022e+23: S>>2.21e+12
+changed model, n~=120, n=1e+58: S>>1.33e-22
+--- F*2^n/n, and bound log2(1/(1-F))*2^n/n
+Google67       F=0.0015  F2^n/n=3.3e+15  bound=4.77e+15
+Google70       F=0.002  F2^n/n=3.37e+16  bound=4.87e+16
+Google103      F=0.001  F2^n/n=9.85e+25  bound=1.42e+26
+ZCZ83          F=0.00025  F2^n/n=2.91e+19  bound=4.2e+19
+H2 56          F=0.1  F2^n/n=1.29e+14  bound=1.96e+14
+Helios98 est   F=0.0782  F2^n/n=2.53e+26  bound=3.8e+26
+103 whole      F=1  F2^n/n=9.85e+28  bound=nan
+Syc53          F=0.002  F2^n/n=3.4e+11  bound=4.91e+11
+fraction of biggest amplitudes for F=.001: 9.77e-05
+sqrt memory (two halves) 103: 2^52/103=4.37e+13 layers
+circuit text 103*40*3 bits= 12360 per column 120
+columns per cm2 1e+58, log2 192.67
+F 0.5 bits/amp 1.00 qubits in one layer 192.67
+F 0.9 bits/amp 3.32 qubits in one layer 190.94
+F 0.99 bits/amp 6.64 qubits in one layer 189.94
+F 0.999 bits/amp 9.97 qubits in one layer 189.35
+columns in chip volume 1cm2 x .5mm: 5e+85 log2 284.7
+mesh routing 2 sides at light pace: 6.67e-11 s  2.5 cm at c: 8.34e-11 s 300 m at c 1e-06 s

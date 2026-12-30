@@ -1,0 +1,8 @@
+the light one:      weight 2.01e-09 (5 in 100 under 1.02e-15, 5 over 0.000564)  pull -0.994 (5 in 100 under -1.47, 5 over -0.502)
+the next one:       weight 1.15 (5 in 100 under 0.383, 5 over 1.91)  pull 1 (5 in 100 under 0.959, 5 over 1)
+the lightest stage: weight 91.1 (5 in 100 under 24, 5 over 190)
+pull of all but the light one, added up: 1 (5 in 100 under 0.959, 5 over 1)  within 7 parts in 100 of one unit: 96.3 of 100
+double flash with it: one lepton 0.632, three 0.148; for exactly one unit 0.632 and 0.148
+control, no bias in the row: pulls [0. 0. 0.]
+control, one half left over by hand: light one weighs 0.695 (5 in 100 under 0.19, 5 over 1.51)  pull 1 (5 in 100 under 0.999, 5 over 1)  all heavy pulls together 3.29e-05 (5 in 100 under 1.52e-06, 5 over 0.000661)
+   double flash there, one lepton: 1.000

@@ -1,0 +1,16 @@
+   it 0 mu/hop 0.491 ring over mu [-25.329 -25.185 -24.954 -24.673] lvl -0.011 -> bare 10.692
+   it 1 mu/hop 0.433 ring over mu [-25.413 -25.415 -25.378 -25.303] lvl 0.032 -> bare 10.715
+   it 2 mu/hop 0.434 ring over mu [-25.292 -25.319 -25.314 -25.279] lvl -0.000 -> bare 10.715
+area  m 0.0 scale 1.0 | mu 0.434 hop, bare 10.715, E 11.697 (first 0.518 pull -0.020/-0.034 own 0.093) X [0.986 0.95 ] <L2> 5.07 <F> 18.43 F at mean 20.40 | RINGS -25.26 DARK -22.82 (one -21.80 more 0.14 rings -0.01 voxel -1.16) LEAD 2.44
+   it 0 mu/hop 0.681 ring over mu [-29.07  -28.923 -28.717 -28.459] lvl 0.120 -> bare 10.805
+   it 1 mu/hop 0.681 ring over mu [-28.605 -28.462 -28.261 -28.008] lvl 0.000 -> bare 10.805
+area  m 1.0 scale 1.0 | mu 0.681 hop, bare 10.805, E 12.347 (first -0.113 pull 0.590/0.534 own 0.128) X [0.986 0.953] <L2> 4.71 <F> 14.01 F at mean 15.65 | RINGS -28.37 DARK -25.15 (one -24.21 more 0.19 rings -0.01 voxel -1.11) LEAD 3.22
+   it 0 mu/hop 0.634 ring over mu [-31.819 -31.683 -31.496 -31.262] lvl 0.245 -> bare 10.913
+   it 1 mu/hop 0.634 ring over mu [-30.866 -30.741 -30.564 -30.339] lvl -0.000 -> bare 10.913
+area  m 2.0 scale 1.0 | mu 0.634 hop, bare 10.913, E 12.348 (first -0.161 pull 0.569/0.524 own 0.119) X [0.988 0.958] <L2> 4.86 <F> 11.62 F at mean 12.87 | RINGS -30.67 DARK -26.89 (one -26.19 more 0.23 rings -0.03 voxel -0.90) LEAD 3.78
+   it 0 mu/hop 0.511 ring over mu [-35.486 -35.399 -35.27  -35.102] lvl 0.431 -> bare 11.091
+   it 1 mu/hop 0.511 ring over mu [-33.698 -33.618 -33.501 -33.347] lvl -0.001 -> bare 11.091
+area  m 4.0 scale 1.0 | mu 0.511 hop, bare 11.091, E 12.249 (first -0.152 pull 0.433/0.410 own 0.098) X [0.991 0.968] <L2> 5.26 <F> 8.76 F at mean 9.45 | RINGS -33.58 DARK -29.01 (one -28.71 more 0.29 rings -0.09 voxel -0.50) LEAD 4.57
+   it 0 mu/hop 0.219 ring over mu [-39.314 -39.286 -39.238 -39.17 ] lvl 0.628 -> bare 11.298
+   it 1 mu/hop 0.223 ring over mu [-36.497 -36.506 -36.505 -36.496] lvl -0.000 -> bare 11.298
+area  m 8.0 scale 1.0 | mu 0.223 hop, bare 11.298, E 11.802 (first 0.168 pull -0.023/-0.023 own 0.047) X [0.995 0.977] <L2> 6.15 <F> 6.14 F at mean 6.40 | RINGS -36.50 DARK -30.93 (one -30.85 more 0.34 rings -0.26 voxel -0.17) LEAD 5.57

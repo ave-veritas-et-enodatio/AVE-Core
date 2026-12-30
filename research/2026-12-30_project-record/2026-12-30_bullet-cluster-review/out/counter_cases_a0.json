@@ -1,0 +1,44 @@
+[
+{
+"case": "one halo per cluster, all",
+"a0_times": 1.163,
+"big": 0.197,
+"small": 0.124
+},
+{
+"case": "one halo per cluster, stars",
+"a0_times": 1.163,
+"big": 0.106,
+"small": 0.072
+},
+{
+"case": "every galaxy, listed, gas x1.0, core 60",
+"a0_times": 1.163,
+"big": 0.37,
+"small": 0.2,
+"ratio": 0.98,
+"ratio_big": 1.21,
+"P": false,
+"S": true
+},
+{
+"case": "every galaxy, 20, gas x1.0, core 60",
+"a0_times": 1.163,
+"big": 0.543,
+"small": 0.326,
+"ratio": 0.94,
+"ratio_big": 1.18,
+"P": false,
+"S": false
+},
+{
+"case": "every galaxy, all, gas x1.0, core 60",
+"a0_times": 1.163,
+"big": 0.858,
+"small": 0.461,
+"ratio": 0.9,
+"ratio_big": 1.18,
+"P": false,
+"S": false
+}
+]

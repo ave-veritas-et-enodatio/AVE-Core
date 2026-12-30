@@ -1,0 +1,38 @@
+[
+{
+"lens": "James Webb, 8.7e13 suns within 250 kpc",
+"matter": "gas and stars now",
+"suns": 4230000000000.0,
+"freed_J": 1.56e+55
+},
+{
+"lens": "James Webb, 8.7e13 suns within 250 kpc",
+"matter": "with 1.7e13 suns of lost gas",
+"suns": 14500000000000.0,
+"freed_J": 3.02e+55
+},
+{
+"lens": "James Webb, 8.7e13 suns within 250 kpc",
+"matter": "with 3e13",
+"suns": 22400000000000.0,
+"freed_J": 4.14e+55
+},
+{
+"lens": "Bradac, 23e13",
+"matter": "gas and stars now",
+"suns": 4230000000000.0,
+"freed_J": 4.13e+55
+},
+{
+"lens": "Bradac, 23e13",
+"matter": "with 1.7e13 suns of lost gas",
+"suns": 14500000000000.0,
+"freed_J": 8e+55
+},
+{
+"lens": "Bradac, 23e13",
+"matter": "with 3e13",
+"suns": 22400000000000.0,
+"freed_J": 1.1e+56
+}
+]

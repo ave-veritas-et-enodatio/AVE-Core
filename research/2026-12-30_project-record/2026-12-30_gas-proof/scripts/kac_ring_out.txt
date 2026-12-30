@@ -1,0 +1,13 @@
+t   0   surplus of white 1.0000   the law (1-2m)^t 1.0000
+t   5   surplus of white 0.5950   the law (1-2m)^t 0.5963
+t  10   surplus of white 0.3519   the law (1-2m)^t 0.3556
+t  20   surplus of white 0.1197   the law (1-2m)^t 0.1264
+t  30   surplus of white 0.0374   the law (1-2m)^t 0.0449
+t  60   surplus of white -0.0037   the law (1-2m)^t 0.0020
+60 ticks on, 60 ticks back: surplus 1.0000, every ball in its old color: True
+ring of 2000, tick  1000: surplus -0.1220, the law 8.8e-40
+ring of 2000, tick  2000: surplus +1.0000, the law 7.8e-79
+ring of 2000, tick  3000: surplus -0.1220, the law 6.9e-118
+ring of 2000, tick  3980: surplus +0.1480, the law 3.7e-156
+ring of 2000, tick  4000: surplus +1.0000, the law 6.1e-157
+same start, run the other way: surplus t -5: 0.5950 (law 0.5963), t -10: 0.3519 (law 0.3556), t -20: 0.1197 (law 0.1264), t -30: 0.0374 (law 0.0449). It fades on both sides of the start

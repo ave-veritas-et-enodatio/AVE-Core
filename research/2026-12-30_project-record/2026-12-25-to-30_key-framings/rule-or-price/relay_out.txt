@@ -1,0 +1,21 @@
+1. What sharing a corner would have to cost, in joules at the widest voxel
+   9 to 21 pairs (8.9 and 21.4): 15,744 to 37,857 J   (thread: 16,000 to 38,000)
+   by the formula 8x + 3C, x = 3 and 6, and x = 3 with C = 6: 24, 48, 42 pairs   (thread: 24, 48, 42)
+   if every pair pays alike, 57 and 96 pairs: 100,833 and 169,824 J   (thread: 100,000 and 170,000)
+   from my own levels, one and two seams: both vacuums lie level at: 22.6 pairs, 39,918 J   (thread: 15.5 to 21.4 pairs on this net, good to a factor of two on Kelvin's foam)
+   from my own levels, one to three seams: both vacuums lie level at: 22.3 pairs, 39,387 J   (thread: 15.5 to 21.4 pairs on this net, good to a factor of two on Kelvin's foam)
+2. What there is to pay it with
+   two like charges a tenth of a seam apart, a seam of Kelvin's foam, 0.41 of a voxel: 161 J   (thread: 170)
+   they would have to sit within one part of a seam in: 975 to 2345   (thread: 900 to 2,200)
+   two like charges a tenth of a seam apart, a seam as the thread takes it: 170 J   (thread: 170)
+   they would have to sit within one part of a seam in: 926 to 2227   (thread: 900 to 2,200)
+   a voxel apart: 6.6 J   (thread: 7)
+   short by: 93 to 223 times   (thread: 90 to 220)
+3. The algebra: a puts in an electron with its half unit up, b with it down
+   for any a and b: the rule along the second axis is 2(aa - bb), along the third 2(aa + bb): True True
+   a corner with two switches that flip each other: putting the same one in twice gives nothing, for 2,000 ways to call up
+   a corner where they share: twice the same one gives 2.45, and the rule between up and down fails by 6.00
+4. Four ports: each crossing turns the half unit a third of a turn about its seam
+   two that trade places by way of the corner count minus: 24 of 24 orders of three ports   (thread: 24 of 24)
+   states inside, at the least, for 4 and 14 ports: 2 and 64   (thread: 2 and 64)
+   with one state inside the ports can only bring a phase, and the trade always gives plus: off by 2.0 from minus at the best

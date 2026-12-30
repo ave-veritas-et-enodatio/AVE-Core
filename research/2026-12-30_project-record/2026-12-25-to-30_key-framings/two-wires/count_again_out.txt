@@ -1,0 +1,6 @@
+bundles the film leaves as they are (two wires, up to 5 of a sort): 80
+{"line's end excludes": 14, "partner's end excludes": 14, 'neither': 52, 'both': 0}
+smallest with a line's end that excludes: [(4, (-1, -1, 1, -1)), (4, (-1, 1, 1, 1))]
+one wire: own film image and excluding 0 of 54
+a part and its film image see an odd number of turns, two wires: 0 of 28560
+one hop 452 J = 2.82e+12 GeV; 56 to 82 hops = 25292 to 37035 J, 28 to 41 beats, 3.1e+17 to 4.5e+17 electrons

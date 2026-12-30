@@ -1,0 +1,25 @@
+7 walls a voxel
+6 corners a voxel
+walls [0.5155 0.1984 0.5155 0.5155 0.1984 0.5155 0.1984] eps0 [1. 1. 1.] identity 5.319055458923879e-17
+z walls 1
+even film: area a voxel flat 2.657369849985979 settled 2.657369849985979 2.2204460492503128e-11
+ eps True [[1.0, -0.0, 0.0], [-0.0, 1.0, 0.0], [0.0, 0.0, 1.0]]
+ eps False [[1.0, -0.0, -0.0], [-0.0, 1.0, 0.0], [-0.0, 0.0, 1.0]]
+z squares pull +0.01 true area change of eps x,y,z in per cent [ 0.2504  0.2504 -0.4983] off 0.0 g 5.551115123125783e-10
+z squares pull +0.01 seen area change of eps x,y,z in per cent [ 0.2495  0.2495 -0.4991] off 0.0 g 5.551115123125783e-10
+   tilt deg [0.27 0.   0.27 0.27 0.   0.27 0.  ] identity 2.220446049250313e-16
+z squares pull -0.01 true area change of eps x,y,z in per cent [-0.2496 -0.2496  0.5017] off 0.0 g 1.1546319456101628e-09
+z squares pull -0.01 seen area change of eps x,y,z in per cent [-0.2504 -0.2504  0.5009] off 0.0 g 1.1546319456101628e-09
+   tilt deg [0.271 0.    0.271 0.271 0.    0.271 0.   ] identity 4.5328965702064626e-17
+z squares pull +0.05 true area change of eps x,y,z in per cent [ 1.2583  1.2583 -2.4554] off 0.0 g 3.5083047578154943e-09
+z squares pull +0.05 seen area change of eps x,y,z in per cent [ 1.2379  1.2379 -2.4758] off 0.0 g 3.5083047578154943e-09
+   tilt deg [1.338 0.    1.338 1.338 0.    1.338 0.   ] identity 2.220446049250313e-16
+all walls by nz^2 pull +0.01 true area change of eps x,y,z in per cent [ 0.2504  0.2504 -0.4983] off 0.0 g 2.886579864025407e-10
+all walls by nz^2 pull +0.01 seen area change of eps x,y,z in per cent [ 0.2496  0.2496 -0.4991] off 0.0 g 2.886579864025407e-10
+   tilt deg [0.27 0.   0.27 0.27 0.   0.27 0.  ] identity 2.220446049250313e-16
+all walls by nz^2 pull -0.01 true area change of eps x,y,z in per cent [-0.2496 -0.2496  0.5017] off 0.0 g 3.996802888650563e-10
+all walls by nz^2 pull -0.01 seen area change of eps x,y,z in per cent [-0.2504 -0.2504  0.5009] off 0.0 g 3.996802888650563e-10
+   tilt deg [0.271 0.    0.271 0.271 0.    0.271 0.   ] identity 2.220446049250313e-16
+all walls by nz^2 pull +0.05 true area change of eps x,y,z in per cent [ 1.2596  1.2596 -2.4578] off 0.0 g 3.663735981263016e-09
+all walls by nz^2 pull +0.05 seen area change of eps x,y,z in per cent [ 1.2391  1.2391 -2.4783] off 0.0 g 3.663735981263016e-09
+   tilt deg [1.339 0.    1.339 1.339 0.    1.339 0.   ] identity 1.1102230246251565e-16

@@ -1,0 +1,4 @@
+ratio 2: pace^2 0.166666667 spread 5.7e-12; lag 0.013889, spread over directions and polarizations 2.3e-08; term after that 1.914e-05, spread 10.58
+ratio 3: pace^2 0.125000000 spread 5.7e-12; lag 0.015119, spread over directions and polarizations 3.4e-01; term after that -6.522e-06, spread 38.68
+as it is - T9 push: strength 0.9997, power 2.0001 (limits 1e-2)
+2 to 1 in place of 3 to 1 - T9 push: strength 0.9997, power 1.9999 (limits 1e-2)

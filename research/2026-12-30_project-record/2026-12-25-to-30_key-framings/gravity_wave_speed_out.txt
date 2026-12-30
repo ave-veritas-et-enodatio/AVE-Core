@@ -1,0 +1,9 @@
+gravity own inertia 2.679e+25 kg/m, Planck length 1.616e-35 m
+s=3.5e-29 m, k=0.119: share 1.28e-12, lag of the waves 6.38e-13, over the measured 3e-15 by 2.1e+02
+s=3.5e-29 m, k=0.443: share 4.75e-12, lag of the waves 2.37e-12, over the measured 3e-15 by 7.9e+02
+s=1.0e-31 m, k=0.119: share 1.56e-07, lag of the waves 7.81e-08, over the measured 3e-15 by 2.6e+07
+s=1.0e-31 m, k=0.443: share 5.82e-07, lag of the waves 2.91e-07, over the measured 3e-15 by 9.7e+07
+s=2.0e-32 m, k=0.119: share 3.91e-06, lag of the waves 1.95e-06, over the measured 3e-15 by 6.5e+08
+s=2.0e-32 m, k=0.443: share 1.45e-05, lag of the waves 7.27e-06, over the measured 3e-15 by 2.4e+09
+k=0.119: equal at 2.45 Planck lengths; lag under 3e-15 asks for s over 5.10e-28 m
+k=0.443: equal at 4.72 Planck lengths; lag under 3e-15 asks for s over 9.85e-28 m

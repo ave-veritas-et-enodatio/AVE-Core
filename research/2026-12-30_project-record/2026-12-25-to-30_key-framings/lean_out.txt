@@ -1,0 +1,4 @@
+swing  0.25: offset 0.001 along gives weight 9.963959e-04 (share 0.9964);  across (lean) gives 1.000000e-03 (share 1.000000);  both 1.411667e-03, root of squares 1.411667e-03
+swing  1.00: offset 0.001 along gives weight 9.448013e-04 (share 0.9448);  across (lean) gives 1.000000e-03 (share 1.000000);  both 1.375736e-03, root of squares 1.375736e-03
+swing  3.00: offset 0.001 along gives weight 6.391307e-04 (share 0.6391);  across (lean) gives 1.000000e-03 (share 1.000000);  both 1.186797e-03, root of squares 1.186797e-03
+swing 10.00: offset 0.001 along gives weight 1.710875e-04 (share 0.1711);  across (lean) gives 1.000000e-03 (share 1.000000);  both 1.014530e-03, root of squares 1.014530e-03

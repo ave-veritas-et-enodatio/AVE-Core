@@ -1,0 +1,16 @@
+evened 8 voxels 53 corners law 2 price mean 12.0836
+  exclusion exact, alike -0.93836, other sign -0.91618 1 s
+  way mmm+ D 5 -0.85711 252 s
+  way mmm+ D 9 -0.89513 892 s
+  way mmp+ D 5 -0.80760 278 s
+  way mmp+ D 9 -0.82684 755 s
+  way pmp- D 5 -0.81069 120 s
+  way pmp- D 9 -0.83168 276 s
+  way pmp+ D 5 -0.80819 108 s
+  way pmp+ D 9 -0.83594 323 s
+evened 8 voxels 53 corners law 1 price mean 3.9890
+  exclusion exact, alike -1.52126, other sign -1.46069 2 s
+  way mmm+ D 5 -1.41098 181 s
+  way mmm+ D 9 -1.47271 566 s
+  way pmp+ D 5 -1.28352 201 s
+  way pmp+ D 9 -1.31935 470 s

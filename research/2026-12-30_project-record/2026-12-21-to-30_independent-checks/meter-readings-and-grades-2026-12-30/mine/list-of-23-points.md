@@ -1,0 +1,31 @@
+# Draft list: the 16 lines as 56 meter readings, now the pass marks for every kind of vacuum
+Break it from both sides: too hard on the page or too soft. Words in quotes are from page/SPEC.txt or src/measured_1613/lines-as-measured.tsv. Reports: run/A..F/answer.md.
+
+## The last column: what stands between
+R1. "19 come right off a meter, 25 go through a formula and 12 through a whole model" is too kind. By the table's own rule some 7 to 15 are read; clocks_up, sun_depth, flash_for_weight, fall_alike, atoms_neutral, neutron_neutral, proton_weight, electron_life, fast_ions, directions_near, magnet leave "read"; many "formula" rows are fits (galaxies_pull, light_late, swaps, muon_electron). Is a finer scale better than moving labels: "how much would the number move if known physics' law were wrong"? Give one that a grader can use.
+R2. The proton's and the electron's kilograms, the ohms and the magnet hang on one number, 1/137. So they are not separate marks. Hydrogen's line and the electron's weight as well.
+R3. If light, rods, clocks and atoms all shift together, all 56 stay silent. The page doesn't say so in the readings section. Grant's own question of 14:33 was "Universal speed of light vs local?".
+
+## Line by line
+R4. Line 1. "At most 1 to 3 parts in 10,000 of the oldest light can be gone" stands as a ceiling if a loss takes whole quanta of all colors alike and gives none back (proper fit: 1.1 in 10,000 at 95 percent, table from memory). Light given back at the light's own temperature stays black at any share; then the washed-out spots allow some 6 percent. lone_electron tests giving, not loss. by_hand.py takes the scatter of 43 channels for a limit.
+R5. Line 2. "8 parts in 10^18" only if the miss grows in step with energy. "two waves" only for waves that a black wall takes as well as light (a third that grips less than some 3 in 10,000 as well is hidden). "At any frequency" and "nothing comes back" got lost.
+R6. Line 3 lost its sharpest reading: one top speed for light and electrons ("1 part in 10^19 or better"). Add a row from the Crab's electrons (under 5e-20, faster side only, arXiv 2204.02956). Also missing: light isn't turned or split by color (arXiv 2503.18277).
+R7. "Parts with a state of rest pass line 3 if it shows by less than those digits": small parts alone don't hide it, because the particles' own noise carries the frame up to long waves at some parts in 1,000 (weak coupling, cutoff in one frame). Hiding takes a rule or a setting to 1 part in 10^15 or finer.
+R8. Line 4. "An electron lasts for more than 6.6e28 years" holds for one ending (flash and neutrino); for any ending some 6e24 years (memory). Proton plus electron to 1e-21 assumes a neutron is the sum.
+R9. Line 5: 704 +- 38 is from 1975; 716.8 +- 3.8 (1978) is ten times sharper. The Pauli limit rests on a count of close meetings.
+R10. Line 6: "give or take 3 percent" holds with growth rate 67; the two rates in dispute move it by 19 to 28 percent. sun_depth has a four times sharper reading (2301.03433).
+R11. Line 7 has no reading for motion: E2 = (pc)2 + (mc2)2 and pairs from 1,022 keV dropped out.
+R12. Line 9 says six readings, the table has seven; the missing one is gravity_two_waves (pure kinds only).
+R13. Line 10: the light over 1,203 km needs a fair sample as well (64 to 82 dB lost); a plan that may stay silent scores up to 4 on the pairs that arrive. No upper bar: a kind at 4 passes. "Parts like water molecules end at 2" is by label: parts that carry plans made beforehand do, whatever they are made of.
+R14. Line 11: one_sided can't be passed by anything (2.6 errors above the most there can be), and it shows one-sidedness, not left. "No second W below 4.7 TeV" and "no heavy twin below 320 or 1,220 GeV" hold only for particles that grip and decay as assumed. "Our voxels still leave a twin" needs a reading: weightless is out by light_neutrinos; one fed by the bias by how often the 125 GeV ripple is made; a heavy one with its own weight passes.
+R15. Line 12: the bursts tell three colors only if thirds are assumed; W decays (67.41 +- 0.27 percent quarks) give 2.99 +- 0.04 colors without thirds. Eight waves aren't read by "3"; C_F 1.30 +- 0.09 gives 7.8 +- 0.5.
+R16. Line 13: the readings cover 4 of its 19 numbers; "swap" distances hold in empty space; 2.996 counts light neutrinos.
+R17. Line 14: 3.98 with growth rate 67 (4.02 with 73). Line 15: "below" isn't an edge, clusters need some 17 times more, and it's a fit. Line 16: the number counts matter; "more than antimatter" needs the missing flashes.
+R18. No reading at all: the bias's ripple at 125 GeV and its grip in step with weight; quark weights and mixing; the lopsided phase and the neutron's dipole; antimatter's mirror; pairs from light and light on light; 1/137 growing closer in; constants that don't drift; a proton's life; the first helium and the oldest light's spots; black holes; one way in time; electrons all alike. The page says "At least two more things ... have no line". Of 28 numbers that go in, ten have a reading.
+
+## The pass rule
+R19. "Within two errors" isn't in the spec, only in the README, and the errors are mixed (one error, 90, 95 percent). Proposed: a kind first names the numbers it puts in, each uses up one reading, and it's graded on the rest: no miss above 3 errors, and the whole set together by the sum of squares. The rows that only set a number count neither for nor against such a kind.
+R20. "A reading only holds where it was taken ... So a kind of hardware passes within a range that it names": a kind could shrink its range until it passes. The readings name the range.
+R21. "A miss that's trimmed away by hand passes here, too. The razor is there for that": only if the razor charges by fineness (1 part in 10^15 is 50 bits, not one number).
+R22. "At a first look no mark moves": it should move at lines 1 (giving back), 3 and 9 ("can't" becomes "open, and at this price"), 11 (heavy twin), 14.
+R23. "Gravity out of parts passes line 9 ... That it can't hold exactly is no strike any more": the proof meant (Weinberg and Witten) needs an exactly weightless wave and one exact law for all observers; at finite digits it forbids nothing. One jump survives: a wave with the tiniest weight and five motions bends light by 3/4, out by light_late unless something screens it.

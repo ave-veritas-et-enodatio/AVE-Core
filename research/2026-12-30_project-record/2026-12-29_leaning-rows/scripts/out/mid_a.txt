@@ -1,0 +1,4 @@
+12 1.5 1 fastest 0.2370 at 0.16 growing 8 found 40 n=17576 14s mirrors
+12 1.5 2 fastest 0.2226 at 1.36 growing 8 found 40 n=17576 12s mirrors
+12 1.5 3 fastest 0.2263 at 0.14 growing 8 found 40 n=17576 12s mirrors
+12 1.5 4 fastest 0.2739 at 1.33 growing 8 found 40 n=17576 13s mirrors

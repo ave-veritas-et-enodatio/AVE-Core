@@ -1,0 +1,56 @@
+== A. THINNING LINKS INSTEAD OF CUTTING THEM (point W2), AND MAKING NEW ONES (point W5) ==
+   The tie between the two halves of each chain is made weaker (or stiffer); the energy is counted with the true law.
+   one plain wave, a square of the grid: links 0.02404 nats, clean cut costs 0.01342 hbar c/a (s2 has 0.02426 and 0.01344)
+   tie changed by +0.02: links lost    3.87 percent, energy   0.0549 percent of the clean cut's
+   tie changed by +0.10: links lost   18.30 percent, energy   1.2938 percent of the clean cut's
+   tie changed by +0.30: links lost   48.55 percent, energy  10.5073 percent of the clean cut's
+   tie changed by +0.50: links lost   71.84 percent, energy  27.2999 percent of the clean cut's
+   tie changed by +0.70: links lost   88.65 percent, energy  51.1066 percent of the clean cut's
+   tie changed by +0.90: links lost   98.42 percent, energy  81.8938 percent of the clean cut's
+   tie changed by +1.00: links lost  100.00 percent, energy 100.0000 percent of the clean cut's
+   tie changed by -0.02: links lost   -3.98 percent, energy   0.0570 percent of the clean cut's
+   near rest: loss = 0.0465 x eta, energy = 0.0184 x eta^2  ->  loss^2/(4 x energy) = 0.0293 (the checker has 0.034 to 0.036 with the cheapest state)
+   1 m, 3.03e+43 J, light: share of all links lost by thinning, finest wave touched 1 Planck length / 1e-31 m / 1e-23 m: 3.9e-18 / 4.9e-20 / 4.9e-24
+   1 m, 3.03e+43 J, all known kinds, 118: share of all links lost by thinning, finest wave touched 1 Planck length / 1e-31 m / 1e-23 m: 3e-17 / 3.8e-19 / 3.8e-23
+   'Up to' numbers: the finest grid on which the waves' own links just fill area/4 (0.02426 nats a square for each kind):
+     light: grid 0.44 Planck lengths, share lost by thinning 5.9e-18
+     all known kinds, 118: grid 3.38 Planck lengths, share lost by thinning 1.6e-17
+   One MORE link than empty space has, over a square meter of light on a grid of 1e-10 m: net energy (ln2)^2/(4 X x 2 kinds) hbar c a/A = 6.5e-36 J, against kT ln2 at 1 m = 3.5e-27 J
+   An electron at rest 1 m away could count for up to 2.3e+13 links by the bound; linked spins cost it nothing.
+
+== B. THE BRIDGE WHEN ITS MOUTHS AREN'T CLOSE (point W7) ==
+   Each of the N q weightless waves runs a loop: through the throat (pi l) and back outside along its field line (length L_i).
+   E(l) = r_e^3/(G l^2) + N q [ 1/(24 l) - mean of pi/(6 (pi l + L_i)) ];  for L_i << l this is the paper's -N q/(8 l).
+   lengths of lines, in mouth distances, for shares of flux 0.05, 0.5, 0.95: 1.062, 2.236, 26.726
+   distance  0.010 simple throat lengths: throat 1.054 times the simple formula, energy that holds it 0.944 of the simple one, trip/way round 331.12   (all lines straight: 1.008, 0.992)
+   distance  0.100 simple throat lengths: throat 1.312 times the simple formula, energy that holds it 0.731 of the simple one, trip/way round 41.21   (all lines straight: 1.081, 0.924)
+   distance  1.000 simple throat lengths: throat 2.601 times the simple formula, energy that holds it 0.318 of the simple one, trip/way round 8.17   (all lines straight: 1.654, 0.583)
+   distance  3.142 simple throat lengths: throat 4.710 times the simple formula, energy that holds it 0.156 of the simple one, trip/way round 4.71   (all lines straight: 2.678, 0.337)
+   so at my point: throat 4.71 times longer, held by 0.103 J and not 0.663 J, trip 4.71 times the way round
+   they circle and give off waves of their own field: opposite charges, pull 2 G m^2/d^2, time to merge d^3 c^3/(32 G^2 m^2) = 1.9e-10 s;  by gravity's waves alone, with that same double pull, 0.019 s;  one trip 1.8e-26 s
+
+== C. WHERE THE ENERGY IS WHEN B HAS BEEN PAID (point W8) ==
+   after A was read:   A's level +0.7071  B's level -0.0000  the tie -0.0000  all +0.7071
+   after B has acted:  A's level +0.7071  B's level +0.2599  the tie -0.3746  all +0.5924
+
+== D. THE COUNT ON SLANTED CUTS THROUGH OUR CUBES (point W1) ==
+   cut 100: 1.000 walls for each square of a voxel's width, shared count 2.441 nats a square (kept 400 of 400 values) -> 3.12 Planck lengths
+   cut 110: 1.414 walls for each square of a voxel's width, shared count 3.435 nats a square (kept 512 of 512 values) -> 3.71 Planck lengths
+   cut 111: 1.732 walls for each square of a voxel's width, shared count 4.174 nats a square (kept 767 of 768 values) -> 4.09 Planck lengths
+
+== E. THE TIE TO BENDING (point W1): put in after the checker's second reading saw that it was missing here ==
+   One plain wave without weight whose law has a tie xi to how space is bent: -(waves' law) + xi R. Cut off smoothly at eps (sum over s from eps^2 on).
+   1. Gravity's strength. Exact levels on a ball's surface of radius 1 (R = 2): l(l+1) + 2 xi, each 2l+1 times. The part of the sum that goes with R:
+      xi -0.2000: +0.36666666   and 1/6 - xi = +0.36666667
+      xi +0.0000: +0.16666667   and 1/6 - xi = +0.16666667
+      xi +0.1000: +0.06666667   and 1/6 - xi = +0.06666667
+      xi +0.1667: -0.00000000   and 1/6 - xi = +0.00000000
+   2. The count. Flat space has R = 0, so its law and its links don't know xi. The tip of a cone with 1/N of the full turn, by mirror images, against (N - 1/N)/12:
+      N=2: 0.1250000000 / 0.1250000000, N=3: 0.2222222222 / 0.2222222222, N=5: 0.4000000000 / 0.4000000000, N=8: 0.6562500000 / 0.6562500000
+   3. Together, for a cut of area A, with integral of ds/s^2 from eps^2 on = 1/eps^2:
+      count = 0.00663146 A/eps^2 = A/(48 pi eps^2) (0.00663146) for every xi
+      xi -0.2000: 1/(4G) = +0.01458920/eps^2;  count + tie = +0.01458920/eps^2;  1/(4G) over count = +2.2000  (1 - 6 xi = +2.2000)
+      xi +0.0000: 1/(4G) = +0.00663146/eps^2;  count + tie = +0.00663146/eps^2;  1/(4G) over count = +1.0000  (1 - 6 xi = +1.0000)
+      xi +0.1000: 1/(4G) = +0.00265258/eps^2;  count + tie = +0.00265258/eps^2;  1/(4G) over count = +0.4000  (1 - 6 xi = +0.4000)
+      xi +0.1667: 1/(4G) = -0.00000000/eps^2;  count + tie = +0.00000000/eps^2;  1/(4G) over count = -0.0000  (1 - 6 xi = +0.0000)
+   So area/4 = count + tie to bending (+ whatever is put in bare). The count alone fixes the size only if somebody decrees the tie. Which tie a wall of ours has is NOT worked out here.

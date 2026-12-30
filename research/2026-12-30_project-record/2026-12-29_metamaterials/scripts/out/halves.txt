@@ -1,0 +1,22 @@
+m=-2.0 winding 1.000 | halves at rest beat: [1] net +1 | at half the pump's beat: [1, 1, -1, 1, -1, -1, 1] net +1
+m=-1.5 winding 1.000 | halves at rest beat: [1] net +1 | at half the pump's beat: [1, 1, -1, 1, -1, -1, 1] net +1
+m=-2.7 winding 1.000 | halves at rest beat: [1] net +1 | at half the pump's beat: [1, 1, -1, 1, -1, -1, 1] net +1
+
+rows with one direction of depth: copies on one wall
+  m=-3.5 copies 1, hands [1], share kept per layer [0.5]
+  m=-3.0 copies 1, hands [1], share kept per layer [0.0]
+  m=-2.5 copies 1, hands [1], share kept per layer [0.5]
+  m=-1.5 copies 3, hands [-1, -1, -1], share kept per layer [0.5]
+  m=-1.0 copies 3, hands [-1, -1, -1], share kept per layer [0.0]
+  m=-0.5 copies 3, hands [-1, -1, -1], share kept per layer [0.5]
+  m=+0.5 copies 3, hands [1, 1, 1], share kept per layer [0.5]
+  m=+1.0 copies 3, hands [1, 1, 1], share kept per layer [0.0]
+  m=+1.5 copies 3, hands [1, 1, 1], share kept per layer [0.5]
+  m=+2.5 copies 1, hands [-1], share kept per layer [0.5]
+  m=+3.0 copies 1, hands [-1], share kept per layer [0.0]
+  m=+3.5 copies 1, hands [-1], share kept per layer [0.5]
+
+slab written out, m=-1.0-0.5 (three copies) and m=-2.5 (one copy): smallest level at each corner of the zone
+  m=-1.5: {0: ('5.2e-01', 1), 1: ('4.5e-08', 3), 2: ('1.5e+00', 3), 3: ('3.5e+00', 1)}
+  m=-2.5: {0: ('4.5e-08', 1), 1: ('5.2e-01', 3), 2: ('2.5e+00', 3), 3: ('4.5e+00', 1)}
+  weight against depth at m=-2.5 (share per layer 0.5): ['6 layers 1.173e-02', '10 layers 7.324e-04', '14 layers 4.578e-05', '18 layers 2.861e-06']

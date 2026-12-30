@@ -1,0 +1,140 @@
+[
+{
+"case": "fitted to Clowe's strengths, cores 40 and 40 kpc",
+"big": 0.36,
+"small": 0.2,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+1.65
+],
+"big": [
+3,
+208,
+2.25
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.48,
+"big_gal_over_gas": 1.43,
+"small_within_250": 7.4
+},
+{
+"case": "fitted to Clowe's strengths, cores 40 and 20 kpc",
+"big": 0.36,
+"small": 0.2,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+2.02
+],
+"big": [
+3,
+208,
+2.27
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.62,
+"big_gal_over_gas": 1.45,
+"small_within_250": 7.0
+},
+{
+"case": "fitted to Clowe's strengths, cores 40 and 10 kpc",
+"big": 0.36,
+"small": 0.2,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+2.33
+],
+"big": [
+3,
+208,
+2.28
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.7,
+"big_gal_over_gas": 1.45,
+"small_within_250": 6.8
+},
+{
+"case": "fitted to Clowe's strengths, cores 40 and 5 kpc",
+"big": 0.36,
+"small": 0.2,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+2.54
+],
+"big": [
+3,
+208,
+2.28
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.74,
+"big_gal_over_gas": 1.46,
+"small_within_250": 6.7
+},
+{
+"case": "fitted to Clowe's strengths, cores 20 and 20 kpc",
+"big": 0.36,
+"small": 0.2,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+3,
+194,
+2.1
+],
+"big": [
+3,
+208,
+2.97
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.68,
+"big_gal_over_gas": 1.49,
+"small_within_250": 6.8
+},
+{
+"case": "fitted to Clowe's strengths, cores 80 and 80 kpc",
+"big": 0.36,
+"small": 0.2,
+"peak_to_galaxies_to_gas_and_hump_ratio": {
+"small": [
+8,
+186,
+1.22
+],
+"big": [
+3,
+208,
+1.61
+]
+},
+"P": true,
+"S": true,
+"L": true,
+"small_gal_over_gas": 1.21,
+"big_gal_over_gas": 1.32,
+"small_within_250": 8.5
+}
+]

@@ -1,0 +1,21 @@
+1. THE SMOOTH SHEET, 5 cm by 3 cm, closed walls, a tap at 1.5 cm and a drain at 3.5 cm on the middle line
+   middle third 0.4055, each rim 0.2973, sum 1.000000
+2. THE SHEET'S OWN NET, 15 squares, solved as exact fractions
+   middle 9/19 = 0.473684, each rim 5/19 = 0.263158, the whole net counts as 18/19 squares in a row
+3. THE PUMP'S THREE BILLS (0.1 cm3 a second, or 0.0001 cm3 pushed on, gap 1 mm)
+   water: 0.1137 microwatts for as long as it runs
+   a liquid without friction: 0.0006868 microjoules, once
+   jelly: 0.0056842 microjoules, once
+4. TWO WHEELS AT EACH WALL that turn against each other, for walls 1e-31 m apart
+   1 V a meter: one turn in 4.14e+16 s = 1.31e+09 years = 1.15e+13 hours
+   a Bohr radius from a proton: one turn in 8.04e+04 s = 0.00255 years = 22.3 hours
+   with ONE wheel at each wall a capacitor of 1 uF at 1 kV over 10 um would take up a spin of 6.58e+07 J s
+   for comparison: a steel disk, 1 m radius, 5 tons, 1,000 turns a minute: 2.62e+05 J s
+5. A STREAM THAT THE VOXELS GRIP: the grip that light's measured lack of weight leaves (1e-18 eV)
+   beat 0.00152 rad/s, coil across each wall 4.89e+47 H, grip 1.35e-63 A
+6. CONTROL: the lines can't tell, but one thing can. What must the tap deliver in 1,000 seconds?
+   water and the liquid without friction: 100 cm3, and it grows on and on; jelly: 0.0001 cm3, once
+7. DOES SOMETHING HAVE TO MOVE? Nets whose parts only hold strain: capacitors, tied by resistors and ideal windings
+   2,000 random nets: none rings (largest turning part 0.0e+00 of the rate, rounding)
+   why: C v' = -G v with C and G alike both ways and never under nought has only real rates, so it creeps and never swings
+   control, with gyrators between the same capacitors: 1987 of 2,000 ring

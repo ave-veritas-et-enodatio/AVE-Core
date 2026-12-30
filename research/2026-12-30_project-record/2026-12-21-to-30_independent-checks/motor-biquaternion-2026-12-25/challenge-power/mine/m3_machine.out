@@ -1,0 +1,20 @@
+L_delta/L_sum -> cycles to hand over, best backward share, Lq/Ld
+  0.0100 Lq/Ld=1.0202 : 50.0 cycles, backward share 0.9998
+  0.0050 Lq/Ld=1.0101 : 100.0 cycles, backward share 0.9999
+  0.0476 Lq/Ld=1.1000 : 10.5 cycles, backward share 0.9947
+  0.3000 Lq/Ld=1.8571 : 1.6 cycles, backward share 0.7782
+turning rotor at r x half the split, saliency 1 %
+  r=0.00 rotor/ring rate 0.00000 : most handed over 1.0000 ; 1/(1+r^2)=1.0000
+  r=0.75 rotor/ring rate 0.00375 : most handed over 0.6406 ; 1/(1+r^2)=0.6400
+  r=2.00 rotor/ring rate 0.01000 : most handed over 0.1986 ; 1/(1+r^2)=0.2000
+losses: left at hand-over, own run / exp(-pi/(Q sal)) ; volts left; backward share then
+  sal 0.0100 Q 1000 Q*sal 10.00: 50.0 cycles, energy left 7.30e-01 rule 7.30e-01, volts left 0.855, backward share 1.000
+  sal 0.0100 Q  100 Q*sal 1.00: 50.0 cycles, energy left 4.32e-02 rule 4.32e-02, volts left 0.208, backward share 1.000
+  sal 0.0100 Q   30 Q*sal 0.30: 50.0 cycles, energy left 2.85e-05 rule 2.83e-05, volts left 0.005, backward share 0.997
+  sal 0.0476 Q   29 Q*sal 1.38: 10.5 cycles, energy left 1.03e-01 rule 1.03e-01, volts left 0.321, backward share 0.993
+  sal 0.3000 Q   30 Q*sal 9.00: 1.6 cycles, energy left 6.93e-01 rule 7.05e-01, volts left 0.832, backward share 0.782
+  sal 0.3000 Q   10 Q*sal 3.00: 1.6 cycles, energy left 3.41e-01 rule 3.51e-01, volts left 0.584, backward share 0.783
+  sal 0.1000 Q   10 Q*sal 1.00: 5.0 cycles, energy left 4.46e-02 rule 4.32e-02, volts left 0.211, backward share 0.962
+slip pair against boost pair: ratio (1-b)/(1+b) at b=.97: slip 0.015228 boost 0.015228
+  b=0.001: E,cB alike: miss E 0.40 b^2, miss cB 0.80 b | E=b cB as in a motor: miss E 0.00 b^2(of 5e-10), miss cB 0.86 b^2
+  b=0.01: E,cB alike: miss E 0.40 b^2, miss cB 0.79 b | E=b cB as in a motor: miss E 0.01 b^2(of 5e-07), miss cB 0.87 b^2

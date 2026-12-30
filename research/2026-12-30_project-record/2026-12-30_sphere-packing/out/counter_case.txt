@@ -1,0 +1,23 @@
+A. Wall capacitor = area over gap (the bench's foams). Turn the SHAPE only:
+  cubes                                      light's strength 1.000000   capacitance per meter 1.000000   pace 0.999997
+  cubes stretched 1 : 1.2 : 0.8              light's strength 0.999999   capacitance per meter 1.000000   pace 0.999998
+  Kelvin's foam (shape fixed by a proof)     light's strength 0.999997   capacitance per meter 1.000000   pace 1.000000
+  random foam                                light's strength 0.999997   capacitance per meter 1.000000   pace 1.000000
+  another random foam                        light's strength 0.999998   capacitance per meter 1.000000   pace 1.000000
+  evened foam                                light's strength 0.999997   capacitance per meter 1.000000   pace 1.000000
+B. Kelvin's foam with its shape held by the proof. Turn the two overall STRENGTHS (every coil up by x, every capacitor down by x):
+  x = 0.00: pace 1.000000   light's strength 0.999997
+  x = 0.01: pace 1.000000   light's strength 1.009997
+  x = 0.10: pace 1.000000   light's strength 1.099997
+  x = 1.00: pace 1.000000   light's strength 1.999995
+C. Nets whose links all have the SAME capacitor c. Here the share does come in: capacitance per meter = ports x share / pi x c / step
+  srs      counted 0.176776695   ports x share / pi 0.176776695
+  diamond  counted 0.433012702   ports x share / pi 0.433012702
+  cubes    counted 1.000000000   ports x share / pi 1.000000000
+  bcc      counted 1.732050808   ports x share / pi 1.732050808
+  fcc      counted 2.828427125   ports x share / pi 2.828427125
+D. The densest-packing question itself does not see an overall strength: six conductances of fcc, all doubled
+  share 0.740480489693061  doubled 0.7404804896930609
+E. Kelvin's foam by a second program (a shifted lattice with 8 hexagon walls and 6 square walls, nothing taken from the bench)
+  walls 2.657369850 (one voxel's share of wall, times two = 5.314739700), hexagon over square capacitor 3.000000, eps 1.000000000
+  voltage on a held unit x eps x width = 0.28429792;  field energy round one held unit = 1.786297 x alpha hbar c / width

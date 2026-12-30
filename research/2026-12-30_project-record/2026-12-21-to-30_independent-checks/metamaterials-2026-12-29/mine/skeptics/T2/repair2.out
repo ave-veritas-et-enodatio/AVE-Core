@@ -1,0 +1,6 @@
+equal third hop -0.429: leftover with ports+second 4.3e-01, ports+third 4.9e-01, all 4.6e-12
+equal third hop -0.200: leftover with ports+second 2.9e-01, ports+third 4.0e-01, all 1.4e-12
+equal third hop 0.000: leftover with ports+second 2.1e-01, ports+third 2.4e-01, all 1.1e-12
+equal third hop 0.200: leftover with ports+second 1.3e-01, ports+third 2.7e-12, all 1.5e-13
+equal third hop 0.429: leftover with ports+second 1.2e-11, ports+third 2.6e-01, all 9.7e-13
+equal third hop 0.600: leftover with ports+second 9.7e-02, ports+third 4.0e-01, all 3.3e-11

@@ -1,0 +1,16 @@
+Halves with waves finer than a voxel
+  smooth         waves up to 1: mean tie 1.1e-17, tie of the electron / swing^3 = 0.0073, power 2.996, partners 2.2e-14
+  smooth         waves up to 2: mean tie 1.6e-18, tie of the electron / swing^3 = 0.0073, power 2.993, partners 1.2e-13
+  (0.1, 0.18)    waves up to 2: mean tie 7.4e-17, tie of the electron / swing^3 = 0.0107, power 2.981, partners 2.6e-14
+  (0.06, 0.25)   waves up to 2: mean tie 7.9e-17, tie of the electron / swing^3 = 0.0042, power 2.989, partners 3.6e-14
+  by hand, smooth pattern: 1/(sqrt3 K^2) = 0.00731
+One place for each half in a voxel (the wave at rest is alike at every voxel)
+  cube  : largest of the eight at rest, swing 0.07, 1 and 3 beats: 2.2e-17, 5.7e-16, 8.0e-16
+  kelvin: largest of the eight at rest, swing 0.07, 1 and 3 beats: 2.2e-17, 5.7e-16, 8.0e-16
+  moving (k = 0.3, 0.1, -0.2): lowest 0.3698, plain wave 0.3698
+Electron: weight / bias = 2.94e-06 = 111 dB. Swing for 0.0070 to 0.0105: 
+  C=0.007: swing 0.0749 beats, cube 68 dB, geometry 43 dB
+  C=0.0073: swing 0.0738 beats, cube 68 dB, geometry 43 dB
+  C=0.0098: swing 0.0669 beats, cube 70 dB, geometry 40 dB
+  C=0.0105: swing 0.0654 beats, cube 71 dB, geometry 40 dB
+seconds 0.8

@@ -1,0 +1,16 @@
+eta +1 cubes (1, 1, 1) price 3 level a corner -1.19163 gap 0.191 0 s
+eta +1 cubes (1, 1, 1) price 6 level a corner -0.64561 gap 3.152 0 s
+eta +1 cubes (4, 3, 1) price 3 level a corner -1.19163 gap 0.110 | one line, for each cube edge: -0.0521 pairs (flipped 8 seams, lowest state 0.139) 6 s
+eta +1 cubes (4, 3, 1) price 6 level a corner -0.64561 gap 3.087 | one line, for each cube edge: -0.0039 pairs (flipped 8 seams, lowest state 3.109) 12 s
+eta +1 cubes (6, 4, 1) price 3 level a corner -1.19163 gap 0.157 | one line, for each cube edge: -0.0521 pairs (flipped 12 seams, lowest state 0.110) 19 s
+eta +1 cubes (6, 4, 1) price 6 level a corner -0.64561 gap 3.124 | one line, for each cube edge: -0.0039 pairs (flipped 12 seams, lowest state 3.086) 27 s
+eta +1 cubes (8, 4, 1) price 3 level a corner -1.19163 gap 0.145 | one line, for each cube edge: -0.0521 pairs (flipped 16 seams, lowest state 0.095) 52 s
+eta +1 cubes (8, 4, 1) price 6 level a corner -0.64561 gap 3.115 | one line, for each cube edge: -0.0039 pairs (flipped 16 seams, lowest state 3.074) 83 s
+eta -1 cubes (1, 1, 1) price 3 level a corner -1.33035 gap 0.631 83 s
+eta -1 cubes (1, 1, 1) price 6 level a corner -0.66525 gap 3.180 84 s
+eta -1 cubes (4, 3, 1) price 3 level a corner -1.33030 gap 0.479 | one line, for each cube edge: 0.2788 pairs (flipped 8 seams, lowest state 0.435) 92 s
+eta -1 cubes (4, 3, 1) price 6 level a corner -0.66525 gap 3.104 | one line, for each cube edge: 0.0354 pairs (flipped 8 seams, lowest state 3.128) 100 s
+eta -1 cubes (6, 4, 1) price 3 level a corner -1.33033 gap 0.572 | one line, for each cube edge: 0.2834 pairs (flipped 12 seams, lowest state 0.409) 111 s
+eta -1 cubes (6, 4, 1) price 6 level a corner -0.66525 gap 3.148 | one line, for each cube edge: 0.0354 pairs (flipped 12 seams, lowest state 3.102) 122 s
+eta -1 cubes (8, 4, 1) price 3 level a corner -1.33033 gap 0.550 | one line, for each cube edge: 0.2850 pairs (flipped 16 seams, lowest state 0.394) 148 s
+eta -1 cubes (8, 4, 1) price 6 level a corner -0.66525 gap 3.137 | one line, for each cube edge: 0.0354 pairs (flipped 16 seams, lowest state 3.088) 186 s

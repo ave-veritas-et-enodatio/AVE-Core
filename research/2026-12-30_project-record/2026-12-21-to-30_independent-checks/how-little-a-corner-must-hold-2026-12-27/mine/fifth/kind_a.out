@@ -1,0 +1,5 @@
+kind step 0.75 states {0: 2841, 1: 2412}
+k (0.4, 0.4, -0.4) price 3.0 level -0.81414 rest 1.3527 1.3527 next vacuum up 3.779 ends a corner 0.137 0.266
+k (0.4, 0.4, -0.4) price 1.5 level -1.07726 rest 0.3061 0.3061 next vacuum up 1.616 ends a corner 0.226 0.323
+k (0.4, 0.4, -0.4) price 0.5 level -1.36364 rest -0.0777 -0.0777 next vacuum up 0.589 ends a corner 0.363 0.382
+k (0.4, 0.4, -0.4) price 0.0 level -1.56744 rest -0.0548 1.7890 next vacuum up 0.326 ends a corner 0.449 0.419

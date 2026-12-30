@@ -1,0 +1,28 @@
+1. A VOXEL'S SIZE FROM THE HEAVIEST NEUTRINO, 0.0501 eV or more
+   strength 1, no running: 6.05e+14 GeV, 3.26e-31 m
+   strength 1, one-loop running (x1.32): 4.58e+14 GeV, 4.31e-31 m
+   strength 0.3: 1.44e-30 m
+   strength 0.5: 8.62e-31 m
+   strength 2: 2.16e-31 m
+   strength 3: 1.44e-31 m
+   if the strength is the top's own there, squared (0.47^2 = 0.22): 1.95e-30 m
+   the same formula for a voxel of a Planck length: 2.5e-06 eV
+2. WHERE LIGHT AND COLOR FIT, IF A LINE'S FIVE PLACES ARE ALIKE
+   6.77e+14 GeV, 2.91e-31 m. 1/strengths there: 39.7 44.5 41.5, the weak force is off by 7 per cent
+   proton's life if its three lines can go with an electron's: about 1e31 years by size alone, 2.4e34 at least is seen
+3. WHAT THE CRAB WOULD SAY (voxels that stand still: top energy goes as 1 over the root of the size, 2.3 PeV at 3.65e-31 m)
+   3.26e-31 m: top energy 2.4 PeV, 1.9 to 3.4 over all nets
+   4.31e-31 m: top energy 2.1 PeV, 1.6 to 3.0 over all nets
+4. DARK ENERGY BY COUNTING, in units of the measured level
+   voxels of     6.0 Planck lengths: rms 3.8e-01
+   voxels of     7.3 Planck lengths: rms 2.5e-01
+   voxels of    12.2 Planck lengths: rms 9.1e-02
+   voxels of  6187.1 Planck lengths: rms 3.5e-07
+5. WEIGHTS
+   Koide's rule gives a tau of 1776.97 MeV, measured 1776.93 +- 0.09
+   next family only: root of down over strange = 0.2242, measured 0.2251 +- 0.0008
+6. WHERE THE BIAS LOSES ITS STIFFNESS (one loop only, so off by powers of ten; print says 1e10 to 1e11 GeV)
+   1.0e+10 GeV: -0.037, at the Z +0.129
+   1.0e+12 GeV: -0.046, at the Z +0.129
+   2.0e+15 GeV: -0.052, at the Z +0.129
+   1.2e+19 GeV: -0.050, at the Z +0.129

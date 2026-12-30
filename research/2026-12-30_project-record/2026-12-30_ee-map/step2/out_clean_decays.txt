@@ -1,0 +1,54 @@
+TOLD: first quark angle from K_mu2/pi_mu2: Vus/Vud 0.23126(50) -> Vud 0.97428(11), Vus 0.22532(47)
+no   decay                                             circuit        +-     measured        +- unit            c/m      +-   unc.  note
+--- sharp
+1    tau to electron, two neutrinos                    17.7832     0.031        17.85      0.04 %            0.9963  0.0028   -1.3  bare 17.855. needs the tau's life, 290.3(5) fs
+2    tau to muon, two neutrinos                        17.2954      0.03        17.37      0.04 %            0.9957  0.0029   -1.5  bare 17.365. needs the tau's life, 290.3(5) fs
+3    pion: electron door over muon door                 1.2352    0.0001       1.2327    0.0023 1e-4         1.0020  0.0019   +1.1  bare 1.2833. 
+4    kaon: electron door over muon door                  2.477     0.001        2.488      0.01 1e-5         0.9956  0.0040   -1.1  bare 2.569. 
+5    tau to pion, from pion to muon                    10.8988     0.065        10.82      0.05 %            1.0073  0.0076   +1.0  bare 10.879. 
+6    neutron                                           878.762       1.5        878.3       0.4 s            1.0005  0.0018   +0.3  bare 913.76. its 1.2753 told, from which way its electrons go
+7    14 nuclei, 0+ to 0+                               3068.79      0.89      3072.27       1.8 s            0.9989  0.0007   -1.7  with the two nuclear corrections; 1.7 s common error
+8    charged pion to neutral pion                      1.03883   0.00045        1.036     0.006 1e-8         1.0027  0.0058   +0.5  bare 1.0055. 
+9a   K+ to pion0, electron                             477.478       2.6      470.456       2.6 1e-4 (shar   1.0149  0.0079   +1.9  
+9b   K+ to pion0, muon                                 477.478       2.6      470.022       4.3 1e-4 (shar   1.0159  0.0109   +1.5  
+9c   K long to pion, electron                          477.478       2.6      467.424       2.2 1e-4 (shar   1.0215  0.0073   +3.0  
+9d   K long to pion, muon                              477.478       2.6      468.722       2.6 1e-4 (shar   1.0187  0.0079   +2.4  
+9e   K short to pion, electron                         477.478       2.6      470.456       3.5 1e-4 (shar   1.0149  0.0093   +1.6  
+10   W: share of one lepton door                       10.8257    0.0024        10.86      0.09 %            0.9968  0.0083   -0.4  bare 11.111. 
+11   Z: one pair of charged leptons                    83.9669     0.011       83.984     0.086 MeV          0.9998  0.0010   -0.2  bare 83.396. 
+12a  muon's electron: spread of energies, rho             0.75         0      0.74979   0.00026              1.0003  0.0003   +0.8  
+12b  muon's electron: which way it goes, delta            0.75         0      0.75047   0.00034              0.9994  0.0005   -1.4  
+12c  muon's electron: turn, xi                               1         0       1.0009    0.0007              0.9991  0.0007   -1.3  +0.0016 -0.0007
+13a  moving muon (-), life                             64.4309   6.5e-05       64.368     0.029 us           1.0010  0.0005   +2.2  apparent over reactive = 29.327
+13b  moving muon (+), life                             64.4309   6.5e-05       64.419     0.058 us           1.0002  0.0009   +0.2  
+14a  positronium, even twin: two counts                7989.62      0.04       7990.9       1.7 per us       0.9998  0.0002   -0.8  bare 8032.5. 
+14b  positronium, odd twin: three counts               7.03996     2e-05       7.0401    0.0007 per us       1.0000  0.0001   -0.2  bare 7.2112. 
+--- mean
+9    all five together (PDG average)                   477.478       2.6      468.982       1.5 1e-4 (shar   1.0181  0.0064   +2.8  
+--- blunt
+9f   K short to pion, muon                             477.478       2.6      451.562        20 1e-4 (shar   1.0574  0.0471   +1.3  
+15   tau to kaon, from kaon to muon                    7.16451     0.046         6.97       0.1 1e-3         1.0279  0.0162   +1.8  
+16   W: whole width                                    2.09028   0.00075         2.14      0.05 GeV          0.9768  0.0228   -1.0  small loads -0.35 %
+17   top quark, above the corner                       1.31858    0.0073         1.42      0.17 GeV          0.9286  0.1113   -0.6  published third order, arXiv 2309.00762
+19a  Higgs to two taus                                       1         0         0.91      0.09 of the sum   1.0989  0.1087   +1.0  
+19b  Higgs to two bottom quarks                              1         0         0.94      0.11 of the sum   1.0638  0.1245   +0.5  
+19c  Higgs to two muons                                      1         0         1.31      0.29 of the sum   0.7634  0.1690   -1.1  
+--- rough
+20   neutral pion to two counts of light               8.09991      0.11      7.71607      0.12 eV           1.0497  0.0214   +2.4  bare 7.7514. color's own loads +4.5 +- 1.4 %
+21a  Lambda to proton, electron                        7.71638      0.39         8.34      0.14 1e-4         0.9252  0.0488   -1.5  two shape numbers from the turning, no light's load in
+21b  Sigma- to neutron, electron                        9.1395      0.46        10.17      0.34 1e-4         0.8987  0.0542   -1.8  two shape numbers from the turning, no light's load in
+21c  Xi- to Lambda, electron                           4.80385      0.24         5.63      0.31 1e-4         0.8533  0.0635   -2.1  two shape numbers from the turning, no light's load in
+18a  strange charmed meson to muon                    0.542466    0.0082        0.537     0.011 %            1.0102  0.0258   +0.4  light's load known to 1.4 %
+18b  strange charmed meson to tau                      5.28386      0.08         5.39      0.09 %            0.9803  0.0221   -0.9  light's load known to 1.4 %
+22a  D0 (charm) to an electron                         9.89247       3.5         6.49      0.11 %            1.5243  0.5334   +1.0  a quark's weight to the fifth power
+22b  D+ (charm) to an electron                         24.9421       8.7        16.07       0.3 %            1.5521  0.5434   +1.0  a quark's weight to the fifth power
+22c  B0 (bottom) to an electron                        11.5961       1.2        10.33      0.28 %            1.1226  0.1165   +1.1  a quark's weight to the fifth power
+22d  B+ (bottom) to an electron                        12.5588       1.3        10.99      0.28 %            1.1428  0.1181   +1.2  a quark's weight to the fifth power
+RULE CHECK: sharp rows whose sum or reading is worse than 1 %: none
+OVER THE 1 % LINE: K+ to pion0, electron +1.5 % (1.9 unc.); K+ to pion0, muon +1.6 % (1.5 unc.); K long to pion, electron +2.2 % (3.0 unc.); K long to pion, muon +1.9 % (2.4 unc.); K short to pion, electron +1.5 % (1.6 unc.)
+sharp rows: 22, inside 1 %: 17. Worst inside: moving muon (-), life
+NUCLEI, is it one constant? raw ft from 3037 to 3083 s (chi2 per freedom 56), with the two nuclear corrections 3066 to 3078 (0.52). f itself runs from 2.3 to 47,281
+KAON FROM RAW LIVES KLe  measured 7.9261e+06 a second -> strange share x shape 0.2163 ; the circuit (0.21851) gives 8.0886e+06, measured is -2.01 % off
+KAON FROM RAW LIVES Kpe  measured 4.0953e+06 a second -> strange share x shape 0.2167 ; the circuit (0.21851) gives 4.1658e+06, measured is -1.69 % off
+KAON FROM RAW LIVES KSe  measured 7.9741e+06 a second -> strange share x shape 0.2170 ; the circuit (0.21851) gives 8.0886e+06, measured is -1.42 % off
+TOLD ANGLE FROM RAW LIVES: grips x turns 0.27601 with light's load alone (FLAG 0.27599), 0.27679 with the up-down step taken out too (PDG 0.27679)

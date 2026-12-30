@@ -1,0 +1,6 @@
+Asked 18:37Z by the metamaterials thread: line 7 mark. Rows (best in print) vs ours (one design, no stages). Does a stack of 60-90 stages count as "put in" rather than "by hand", given two partners left once the weak label is on? No mark moves until answered. 4 dB: 92 not 93 (I had 91.8 as well).
+
+## 19:20Z after skeptics T2, T3, T4
+- T2: repair true; use 1e-20 and 1e-21 both; two copies fine; face copies 1.26e-3 (6e-4 to 5e-3 by rule), one setting cures it, 17-18 digits; NEW: three copies of one hand on centered cubes at (0,0,0), +-(pi,pi,pi), directions alike, unlike weights (checked by mine/three_check.py): no skew. So N2b speaks against three FACES, not against depth.
+- T3: in step 12 light-seconds but pumped along the whole way; gamma: same beat 60 to 450 times harder, if showers as in smooth space; matched: 1D right, 3D faster than light grows; slow pattern lean: on rows needs patterns longer than 16 to 20 parts, no flaws, skews there-and-back pace (a^2+z^2)/(4(1-b^2)); headline 5 wrong for slow patterns.
+- T4: N4 a,b FALL ("lossless" says it); twist small change; N6: cut at whole turn/m; N7 missing classes FALLS; growth: "out" only if settings stay put (map row!), five dials, parts 2.5e-40 m in first minutes.

@@ -1,0 +1,55 @@
+# Can one small part at each corner of a foam keep electrons apart? One settled list (question 155, section 9CW, lines Q1868 to Q1880)
+
+26 December 2026, 18:17Z, thread "Audit branch results independently". Asked for by the author at 14:58Z, not Grant's pick. I wrote down my own answers (`before.md`, 15:05Z and 15:06Z) before I opened the result. Then four blind readers, who had only the test note of 13:54Z and `QUESTION.md`, and for each a second one who tried to refute the first (`readers/`). Where they differ I follow the second, unless I settled it with a sum of my own (`mine/`). *No person has checked this.* Nothing on the branch was changed, no engine was run, nothing was stepped in time.
+
+*Units:* p = one pair on a seam = 3/4 hbar c over a seam's length = 1,770 J in the widest voxel. K = what the vacuum pays for one ring's sign. A = how firmly a corner keeps to no unit at all. "End" = where a line ends, a particle.
+
+## In short
+1. **The part does what the title says, and exactly so.** With it every level is the level of electrons that exclude each other by decree. This is proved for any net with up to four seams a corner, for any number of electrons, pairs and rings, and *however hard a corner is to turn*. Three separate codes agree to rounding.
+2. **The weak point isn't one.** The five-cornered piece "fails" with exclusion put in by hand, too, draw for draw to the last digit. It is the *test* that ends there, not the rule. The clause "unless a seam is held" can go.
+3. **But the minus is moved, not made.** What two ends of any of the 24 kinds do at *one* corner has to be decreed. A blind reader found that from the test note alone. The author had found it by itself at 16:23Z.
+4. **The vacuum full of footprints lies lower,** by 1.8 pairs a corner, give or take 0.1, at every weight. Nobody found a third state that lies lower. But 1.8 is no margin: the other vacuum doesn't last, it slides down.
+5. **"Never light if the charge stays in its voxel" stands,** by five sums. New: a loose charge that is only *stuck* to a loose half unit doesn't work either. On Kelvin's foam no contact that we tried makes such an electron light. The electron has to be one thing whose charge and half unit move together.
+
+## The list
+| No. | Weight | What is written | What is right |
+|---|---|---|---|
+| C1 | **high**, *in its favor* | Two, three and four electrons keep apart on small pieces | They do on any net with up to four seams a corner, any number of them. H(part) = G (H(exclusion by hand) x 1) G^+, where G turns only the parts and depends only on which seams are lit. 2^V copies for V corners. Neither the turning of the corners nor held seams come into it. The reading rule gives the same with no copies, for any number of seams. Proof in `readers/many/WORK.md`, section 4; read by the second reader and by me, no gap found. All 7,176 levels of a two-cornered net with turning agree to 1e-13 |
+| C2 | **high** | Five corners, four electrons: fails in 10 of 10 unless a seam is held with 3 K. "The signs alone are not enough" | Run again in a second code with the author's own draws (`mine/five/`): it fails in all ten, by up to 0.398 K (theirs 0.40). *And with exclusion decreed and no part at all, it fails by the same amount in every draw.* So the signs are enough. The test asks whether all spins alike lie lowest. At firm corners they can't, since a half unit in a lit seam cancels the electron's own |
+| C3 | **high** | The margin over the vacuum's firmness is one and a half to four | That is no margin of the rule. It says how firm a corner may be before *the electron loses its half unit*. It still matters, since an electron without its half unit is no electron. With halves that cancel the end is at A/K 1.0 to 1.4 (0.6 to 1.0 if only one end may sit at a corner). With half-turned halves nothing breaks, the half unit fades, half gone at 1.4 to 1.9 |
+| C4 | **high,** *found by both* | "Put in: the part" | Also put in: a minus between any two ends at one and the same corner, for all 24 kinds and their opposites. Without it the levels are plainly wrong (-6.4, -7.0, -7.6 K instead of -7.6, -7.0, -6.4). With 9 to 11 ends at a corner "at most one" is no way out. So exclusion shrinks from a law for all space to a rule for one corner. It isn't derived |
+| C5 | **high,** *new* | A contact at the corner has to pull with 1.3 pairs to hold charge and half unit together | Two loose things and a contact don't make a light electron on Kelvin's foam. With some ten ends at every corner a charge can't tell its own half unit from one that passes by. A contact that doesn't count can't do it (proved, if the half costs something). One that counts strictly costs 13 to 17 pairs, and the vacuum fills up with charges first. One that counts softly asks for charge steps 9 to 45 times stronger than the vacuum bears (first order, good to a factor of two). *Not worked by anybody:* the same with steps that charge and half take together |
+| C6 | medium, *new* | The electron's own pairs have both charges in one voxel | Then plus and minus in that voxel add up to nothing. If a voxel's charge is all that counts, that is a pair of bare halves and not an electron and a positron. It is one only if an electron keeps a label, "I belong to voxel V". *Or* the two charges are made in two different voxels. That works as well (C7) |
+| C7 | medium, *new* | Two ways to be light: along with the half, or by itself with 0.64 pairs | A third: pairs with their charges in *neighboring* voxels. If their strengths balance, p1 + 2 p2 = 2 p4 + p5 + c p3, the price is exactly 3(r + u) on any foam, u being the charge's own step, which may be as small as you like. With two thirds of a pair in one voxel and a third for each way with one charge at the seam's end, the electron runs at light's speed and the next state lies 0.42 pairs up. *With no pair at all that has both charges in one voxel* (a third for each of the twelve other ways) it runs at light's speed, too, but only if the charge also steps a little by itself: a second state lies four times that step up, 0.18 pairs at what a bare charge may have (my own sums, `mine/pairs/`). The strengths are set by hand, as in the other two ways |
+| C8 | medium | Along with the half: nothing extra needed | Holds. My own code gives every number of the author's table back. A blind reader came to a way of the same sort: beside the plain steps some 0.2 pairs for each step that both take together, own pairs 1.57, nothing outruns light. The bounds agree, too: the charge's own step has to reach 0.359 of the own pairs for any light state and 0.640 pairs for light's speed; a charge that stays costs 0.713 of the own pairs. That no price helps below 0.2375 of the own pairs is now proved, not only searched |
+| C9 | medium | 1.7 to 2.1 pairs under the other vacuum | 1.8 +- 0.1 under the *average* over all ring signs, by samplings and by strict limits. That average is no second vacuum with 24 kinds. Started there, a sampling freezes in patterns and slides down. Wrong rings are cheap one by one (a square some 5 pairs, a hexagon 1 to 2, the cheapest loop 8 in all), so there are states as close above the full one as you like. The rings lose their order altogether some 0.04 pairs a corner up (*estimate*, 0.03 to 0.06). What keeps the full vacuum is that a ring's sign hardly ever flips by itself, which the author has too (0.6 in 100) |
+| C10 | medium | A third sort? None found | None found here either: uneven seams, partly shut ones, other ring patterns, surplus ends, spins pointing, ends paired up. The empty vacuum with halves that turn against each other, which the author had named as worth trying, comes to -7 pairs a corner with firm corners, still 20 too high. A search, not a proof. A floor is proved, 9 pairs under the full one |
+| C11 | medium | What turns must reach out a third of a seam | That third came from the test of C2. By the vacuum alone it is 0.08 of a seam (0.07 to 0.11). By the electron's half unit (C3) about a tenth, 0.07 to 0.2. So *some tenth of a seam*. No least weight, as written |
+| C12 | medium | 109.47 degrees "at that angle and no other" | Only if all four crossings turn the part *equally far*. What is needed is that any two of the four differ by half a turn. Three half turns about axes at right angles, and none at all on the fourth seam, do it exactly as well. So the foam's angle fits nicely but isn't forced |
+| C13 | low | In: forward. Out: back | Only while at most one end sits at a corner. In general the *count* sets it: forward when the corner's count becomes odd, back when it becomes even, and the ring moves have to go by the count as well. The scripts have it right |
+| C14 | low | Whole units only at a corner, and the part may be a half unit | Then its own half must not count toward the whole. If it does, the match is no longer exact (0.13 K off at A/K 0.3 on a ring of four corners). To be said in section 13 |
+| C15 | low | `co_few.py` ties a footprint so that it cancels | Sections 9PL to 9PO have it half-turned. Nothing hangs on it for the rule (C1 holds for both) nor for the full vacuum with 24 kinds. It moves the test of C2 and the other vacuum at few kinds |
+
+## The fixed lines, by our numbers
+| line | |
+|---|---|
+| Q1868 | holds, to 1e-15; see C12 |
+| Q1869 | holds, now proved for any net with four seams a corner |
+| Q1870, Q1871 | not worked |
+| Q1872 | holds, with C4 |
+| Q1873 | holds. By C1 it could not fail for the part if it holds for exclusion by hand |
+| Q1874 | misses: the sign is never lost |
+| Q1875 | holds, 1.8 at every weight |
+| Q1876 | not worked |
+| Q1877 | holds: 6 (give or take 1) kinds with no weight, some 3 at weight 4, 1 to 2 at weight 8. The author has 6.5, 4.2 and 3.0 |
+| Q1878 | holds, 0.7512 |
+| Q1879, Q1880 | hold as written, for steps alone. With pairs, "one price for any foam" is exact only if seams or walls are weighed by area; alike, the price moves by up to 0.04 pairs from one kind of foam to the next and the speed by some hundredths between directions |
+
+## What it does not show
+That our vacuum has such a part. What the rule at one corner comes from. Whether an electron and a positron are one label or two charges (C6). A foam without order beyond single cases. The vacuum with light's own noise in it. Everything about joint steps in a full vacuum with all pairs coming and going.
+
+## Files
+`QUESTION.md` what the blind readers were given, with the test note. `before.md` my own answers beforehand. `mine/` my own sums: `five/` the five-cornered piece, `pairs/` the ways to pair, the rest question 2 and 3. `readers/` the four readers and the four who tried to refute them; each has a WORK.md or CHALLENGE.md to start from.
+
+## Slips on our side
+One reader stopped other readers' queues by mistake at 16:09Z and 16:20Z. I looked: the lists concerned were run again, and nothing is missing from the numbers used here. A first cap of 0.79 of mine came from a coarse grid. Two readers' numbers were thrown out by the second readers (kinds needed 4.5, firm corners -3.2, "tied steps cure it").

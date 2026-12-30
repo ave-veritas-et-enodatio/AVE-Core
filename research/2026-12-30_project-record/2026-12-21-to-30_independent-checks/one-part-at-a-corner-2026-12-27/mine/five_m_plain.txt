@@ -1,0 +1,5 @@
+plain all alike, best -4.69543 next -4.67283 (1, 1, 1, 1, 1, 1, 1, 1, 1, 1) 2 s
+chir 1 thirds/back/none [-4.87239 -4.87239 -4.69543]
+one right among plain, own best signs -4.87239 (1, 1, 1, 1, -1, 1, -1, -1, 1, -1) 36 s
+J 0.050: ends at -4.79079, right corner -4.78881 (-0.0020 from it), turns [111 112 110 112], overlaps [0.09 0.09 0.09 0.09 0.09 0.09], gears [0.008 0.991 0.002 0.   ], 50 rounds | 119 s
+J 0.100: ends at -4.67198, right corner -4.73933 (0.0673 from it), turns [0 0 0 0], overlaps [1. 1. 1. 1. 1. 1.], gears [0.985 0.015 0.    0.   ], 7 rounds | 128 s

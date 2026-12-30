@@ -1,0 +1,9 @@
+area  F times 0.5 m 0.0 | bare 11.303 (level at other mu -0.002) | mu/hop 0.221 and 0.301 | <L2> 6.23 and 6.07 | RINGS -32.39 and -32.37 | DARK -26.95 | LEAD 5.45 and 5.42
+area  F times 0.5 m 2.0 | bare 11.385 (level at other mu 0.013) | mu/hop 0.192 and 0.276 | <L2> 6.37 and 6.21 | RINGS -35.41 and -35.38 | DARK -29.64 | LEAD 5.76 and 5.74
+area  F times 0.5 m 4.0 | bare 11.466 (level at other mu 0.012) | mu/hop 0.164 and 0.230 | <L2> 6.60 and 6.47 | RINGS -36.99 and -36.97 | DARK -30.98 | LEAD 6.01 and 5.99
+area  F times 1.5 m 0.0 | bare 9.516 (level at other mu 0.500) | mu/hop 0.441 and 1.125 | <L2> 4.90 and 3.98 | RINGS -22.03 and -21.08 | DARK -21.13 | LEAD 0.90 and -0.05
+area  F times 1.5 m 2.0 | bare 10.443 (level at other mu -0.072) | mu/hop 0.512 and 0.953 | <L2> 4.60 and 4.02 | RINGS -27.15 and -26.59 | DARK -24.90 | LEAD 2.25 and 1.69
+area  F times 1.5 m 4.0 | bare 10.690 (level at other mu 0.014) | mu/hop 0.427 and 0.753 | <L2> 4.95 and 4.50 | RINGS -31.13 and -30.79 | DARK -27.62 | LEAD 3.51 and 3.17
+area  F times 2.0 m 0.0 | bare 8.736 (level at other mu 0.538) | mu/hop 0.601 and 1.573 | <L2> 4.43 and 3.30 | RINGS -17.87 and -15.70 | DARK -19.73 | LEAD -1.86 and -4.03
+area  F times 2.0 m 2.0 | bare 10.028 (level at other mu -0.335) | mu/hop 0.652 and 1.335 | <L2> 4.08 and 3.31 | RINGS -23.67 and -22.63 | DARK -23.22 | LEAD 0.46 and -0.58
+area  F times 2.0 m 4.0 | bare 10.352 (level at other mu -0.078) | mu/hop 0.541 and 1.033 | <L2> 4.47 and 3.87 | RINGS -28.64 and -27.98 | DARK -26.28 | LEAD 2.36 and 1.70

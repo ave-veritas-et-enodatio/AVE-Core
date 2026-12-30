@@ -1,0 +1,38 @@
+ratio strong/weak 2.453; leak falls 7.80 dB for two waves, 3.90 dB a wave
+110.65 dB by that rate: 28.4 waves
+
+Whole row, no cut
+  14 waves: ladder that starts strong, lowest level 0.4025 beats; that starts weak, lowest 9.863e-04, next 0.4232; by hand 9.863e-04 = 60.1 dB under a beat
+  26 waves: ladder that starts strong, lowest level 0.3848 beats; that starts weak, lowest 4.522e-06, next 0.3888; by hand 4.522e-06 = 106.9 dB under a beat
+  27 waves: ladder that starts strong, lowest level 0.0000 beats; that starts weak, lowest 9.843e-18, next 0.3858; odd, one end tank only
+  28 waves: ladder that starts strong, lowest level 0.3836 beats; that starts weak, lowest 1.843e-06, next 0.3868; by hand 1.843e-06 = 114.7 dB under a beat
+  30 waves: ladder that starts strong, lowest level 0.3826 beats; that starts weak, lowest 7.512e-07, next 0.3853; by hand 7.512e-07 = 122.5 dB under a beat
+
+Cut in the middle and joined again (the weak force's label changes there)
+  13 + 13 waves
+    ladder that starts weak , joint 1e-03 beats: lowest pairs 1.753e-05, 4.158e+02 of the joint
+    ladder that starts weak , joint 1e-06 beats: lowest pairs 1.753e-05, 4.159e+05 of the joint
+    ladder that starts strong, joint 1e-03 beats: lowest pairs 8.339e-01, 4.159e+02 of the joint
+    ladder that starts strong, joint 1e-06 beats: lowest pairs 8.339e-01, 4.159e+05 of the joint
+  14 + 14 waves
+    ladder that starts weak , joint 1e-03 beats: lowest pairs 6.539e-01, 1.488e+00 of the joint
+    ladder that starts weak , joint 1e-06 beats: lowest pairs 9.859e+02, 9.868e+02 of the joint
+    ladder that starts strong, joint 1e-03 beats: lowest pairs 4.025e+02, 4.026e+02 of the joint
+    ladder that starts strong, joint 1e-06 beats: lowest pairs 4.025e+05, 4.025e+05 of the joint
+  15 + 15 waves
+    ladder that starts weak , joint 1e-03 beats: lowest pairs 2.912e-06, 4.068e+02 of the joint
+    ladder that starts weak , joint 1e-06 beats: lowest pairs 2.912e-06, 4.068e+05 of the joint
+    ladder that starts strong, joint 1e-03 beats: lowest pairs 8.339e-01, 4.068e+02 of the joint
+    ladder that starts strong, joint 1e-06 beats: lowest pairs 8.339e-01, 4.068e+05 of the joint
+
+By hand, 15 + 15: electron 2.912e-06 of the joint = 110.7 dB under it -> 0.507 MeV; partner 0.834 of the joint -> 145 GeV
+Joint counted as strong + weak: partner 0.59 -> 103 GeV, electron 121.5 dB under it
+
+By hand, odd pieces and a joint of 174.1 GeV:
+  11 + 11: 18.368 MeV
+  13 + 13: 3.051 MeV
+  15 + 15: 0.507 MeV
+  17 + 17: 0.084 MeV
+The two couplings are put in, so a match here is a setting and no proof.
+
+Two ends of a row: 0.0524 beats = 47.3 J at 3.5e-29 m

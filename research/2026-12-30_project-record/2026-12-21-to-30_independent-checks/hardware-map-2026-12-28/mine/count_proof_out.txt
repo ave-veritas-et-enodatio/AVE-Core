@@ -1,0 +1,8 @@
+rank 4 of 4; gamma(0.5)= 1.1547005383792517
+slope 0 proper volume of the cap / flat ball 1.0  parts crossing: the same
+slope 0.5 proper volume of the cap / flat ball 0.866  parts crossing: the same
+slope 0.9 proper volume of the cap / flat ball 0.4359  parts crossing: the same
+slope 0.99 proper volume of the cap / flat ball 0.1411  parts crossing: the same
+slope 0.999 proper volume of the cap / flat ball 0.0447  parts crossing: the same
+slope 0.999999 proper volume of the cap / flat ball 0.0014  parts crossing: the same
+farthest reach at t=0 over T: 0.9999974861439241 (claim: never over 1)

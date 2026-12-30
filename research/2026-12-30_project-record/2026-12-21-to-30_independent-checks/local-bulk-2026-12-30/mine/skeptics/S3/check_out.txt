@@ -1,0 +1,13 @@
+1. two flaws in a spring solid at rest: tie energy at distance r (cells) along a row, times r^3 (steady = 1/r^3)
+  alike in all directions        extra bead             ['r=3 0.3213', 'r=4 0.1009', 'r=6 0.0421', 'r=8 0.0227', 'r=12 0.0117']
+  alike in all directions        stretch along the row  ['r=3 1.0413', 'r=4 0.7630', 'r=6 0.6916', 'r=8 0.6673', 'r=12 0.6530']
+  k1=2k2, uneven by direction    extra bead             ['r=3 0.4710', 'r=4 0.3013', 'r=6 0.1757', 'r=8 0.1338', 'r=12 0.1097']
+  k1=2k2, uneven by direction    stretch along the row  ['r=3 1.0535', 'r=4 0.8787', 'r=6 0.7332', 'r=8 0.6863', 'r=12 0.6598']
+  k1=k2/2                        extra bead             ['r=3 0.1645', 'r=4 -0.0269', 'r=6 -0.0385', 'r=8 -0.0465', 'r=12 -0.0516']
+  k1=k2/2                        stretch along the row  ['r=3 0.8607', 'r=4 0.7056', 'r=6 0.6731', 'r=8 0.6598', 'r=12 0.6502']
+  net push held from outside (not allowed in a free solid), W(r)-W(24), x 1/(1/r-1/24): ['-0.052', '-0.053', '-0.052', '-0.052', '-0.052']
+  needles on links with charge at the ends:                 same: ['1.039', '1.017', '0.999', '0.990', '0.976']
+2. free solid, K>=0: push-pull pace over sideways pace at least sqrt(4/3) = 1.1547 ; springs at rest sqrt(3) = 1.732
+   leak of light into push-pull if both couple alike (cT/cL)^3/2 at 5e6 c: 4.0e-21
+3. stretch: today 1e-31 m, first minutes 3e-40 m: ratio 3.33e+08; widest still part 3.7e-31 m then 1.11e-39 m = Planck/14558; Planck-size parts then now 5.4e-27 m, 14559 times over 3.7e-31
+4. gyroscope: 37.2/7.2 = 5.2 sigma

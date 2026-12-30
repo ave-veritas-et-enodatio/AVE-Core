@@ -1,0 +1,11 @@
+symmetry classes (a,b,c) up to 60 that hide the directions alone: none
+cubes: 3002 lengths up to 60 looked at, lengths squared where all links of that length together hide it: none
+centered cubes: 1202 lengths up to 60 looked at, lengths squared where all links of that length together hide it: none
+stacked oranges: 1652 lengths up to 60 looked at, lengths squared where all links of that length together hide it: none
+Kelvin's foam: links through six-sided walls over links through squares must be 2 ; area over gap gives 3.0000000000000004
+  ratio 1: spread at the first step 0.317, at the next 0.839  (order 2 as a check: 1.0e-15)
+  ratio 2: spread at the first step 0.000, at the next 0.412  (order 2 as a check: 1.2e-15)
+  ratio 3: spread at the first step 0.171, at the next 0.331  (order 2 as a check: 1.0e-15)
+cubes - shortest mix of classes of ONE length, all links equally strong, that hides it: none up to length squared 2000 with up to four classes
+centered cubes - shortest mix of classes of ONE length, all links equally strong, that hides it: none up to length squared 2000 with up to four classes
+stacked oranges - shortest mix of classes of ONE length, all links equally strong, that hides it: none up to length squared 2000 with up to four classes

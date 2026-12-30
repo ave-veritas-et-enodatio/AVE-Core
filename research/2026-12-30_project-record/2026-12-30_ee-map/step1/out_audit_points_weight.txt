@@ -1,0 +1,32 @@
+1. ECHO OF 386 fm between matched lines
+  beat 1.0: offsets send back 0.5000, transformers 0.5000
+  ok      same share for both forms: 0.5 (wanted 0.5)
+  ok      books: 1 (wanted 1)
+  ok      share: 0.5 (wanted 0.5)
+  beat 0.0: offsets send back 0.5800, transformers 0.5800
+  ok      same share for both forms: 0.580026 (wanted 0.580026)
+  ok      books: 1 (wanted 1)
+  ok      share: 0.580026 (wanted 0.580026)
+  beat 2.0: offsets send back 0.2451, transformers 0.2451
+  ok      same share for both forms: 0.245135 (wanted 0.245135)
+  ok      books: 1 (wanted 1)
+  joules inside at the rest beat, over an equal empty stretch: 0.833 (offsets), 0.833 (transformers)
+2. THIN SLICE: amplitude back over slice length
+  beat 0.5: offsets 1.000, transformer 1.000, coil to ground 1.000
+  beat 1.0: offsets 1.000, transformer 1.000, coil to ground 0.500
+  beat 2.0: offsets 1.000, transformer 1.000, coil to ground 0.250
+3. THE GYRATORS DO NOT MAKE IT ONE-WAY: slab run from both ends
+  ok      share through, from the left and from the right: 0.704146 (wanted 0.704146)
+4. HYDROGEN WITHOUT SPIN, in units of alpha^4 m = 350.2 GHz
+  tie with spin 10.94 ; coil, textbook rule 29.18 ; coil, every part feels the voltage -14.59 (2p below 2s) ; two arms without spin, mean of the six 2p states 7.30
+5. TWO CORES PREMAGNETIZED AGAINST EACH OTHER
+  ok      percent of weight for a percent of bias: 1 (wanted 1)
+6. ROW OF STAGES, 5 dB links
+  110.6 dB under the bias = one link on the bias and 22.1 links of 5 dB ; lightest partner 0.44 of a stage's weight
+  ok      even row: weight over a stage in dB: -113.302 (wanted -113.302)
+  push uneven by up to 3 % of a stage's weight: the weight itself comes out 0.990 to 1.007 of the even case (middle 90 % of 300 rows), the rest is an extra push
+  push uneven by up to 10 % of a stage's weight: the weight itself comes out 0.894 to 1.085 of the even case (middle 90 % of 300 rows), the rest is an extra push
+  push uneven by up to 20 % of a stage's weight: the weight itself comes out 0.643 to 1.396 of the even case (middle 90 % of 300 rows), the rest is an extra push
+7. ONE PERCENT MORE BIAS costs 5.11 keV an electron
+
+11 of 11 checks pass

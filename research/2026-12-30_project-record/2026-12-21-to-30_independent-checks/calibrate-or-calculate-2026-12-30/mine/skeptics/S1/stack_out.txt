@@ -1,0 +1,14 @@
+stack.check {'slip': 0.0, 'corner': 0.9475967917094683, 'off_by_hand': 4.5449516379081345e-05, 'stages': 12, 'need': 0.32101159059055084, 'need_flipped': 0.803592627693235}
+check against stack.py at 12 stages, w=.5: 0.00018310556424707168 0.00018310556424694504
+share_me share 0.4974  weight/amount needed 1.000000000000   share up 1.143%: weight x 1.9851   GeV at one part 4.671e-04
+share_mu share 0.5436  weight/amount needed 1.000000000000   share up 1.143%: weight x 1.9809   GeV at one part 9.848e-02
+share_tau share 0.5698  weight/amount needed 1.000000000000   share up 1.143%: weight x 1.9781   GeV at one part 1.673e+00
+share_up share 0.4982  weight/amount needed 1.000000000000   share up 1.143%: weight x 1.9850   GeV at one part 5.136e-04
+share_down share 0.5049  weight/amount needed 1.000000000000   share up 1.143%: weight x 1.9845   GeV at one part 1.151e-03
+share_strange share 0.5305  weight/amount needed 1.000000000000   share up 1.143%: weight x 1.9822   GeV at one part 2.276e-02
+share_charm share 0.5524  weight/amount needed 1.000000000000   share up 1.143%: weight x 1.9800   GeV at one part 2.601e-01
+share_bottom share 0.5657  weight/amount needed 1.000000000000   share up 1.143%: weight x 1.9786   GeV at one part 1.090e+00
+share_top share 0.6072  weight/amount needed 1.000000000000   share up 1.143%: weight x 1.9734   GeV at one part 7.552e+01
+share_nu1 share 0.3580  weight/amount needed 1.000000000000   share up 1.143%: weight x 1.9935   GeV at one part 1.049e-12
+share_nu2 share 0.3710  weight/amount needed 1.000000000000   share up 1.143%: weight x 1.9929   GeV at one part 9.205e-12
+share_nu3 share 0.3818  weight/amount needed 1.000000000000   share up 1.143%: weight x 1.9924   GeV at one part 5.268e-11

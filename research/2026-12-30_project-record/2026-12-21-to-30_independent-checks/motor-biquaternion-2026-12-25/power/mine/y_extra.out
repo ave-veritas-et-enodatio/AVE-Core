@@ -1,0 +1,11 @@
+inertia on the line: curvature of the lowest level against F*d etc (c=1)
+ M 0.5 rest rate/d 0.9595 inertia (1/curvature)/d 1.0525 1/F 1.0422
+ M 1.0 rest rate/d 0.8509 inertia (1/curvature)/d 1.1869 1/F 1.1752
+ M 2.0 rest rate/d 0.5514 inertia (1/curvature)/d 1.8316 1/F 1.8134
+one axis v/c 0 mean -0.0 swing 0.5 most negative flow -0.5
+one axis v/c 0.6 mean 0.3 swing 0.5 most negative flow -0.2
+one axis v/c 1.0 mean 0.5 swing 0.5 most negative flow 0.0
+from rest E 1.0 [np.float64(0.06423), np.float64(0.06423), np.float64(0.06423)] exp 0.04321
+from rest E 2.0 [np.float64(0.13694), np.float64(0.13695), np.float64(0.13695)] exp 0.20788
+in at 0.6c, turned, out at 0.6c: E 1.0 0.1611  in at .99c: 0.04363
+in at 0.6c, turned, out at 0.6c: E 2.0 0.29754  in at .99c: 0.2101

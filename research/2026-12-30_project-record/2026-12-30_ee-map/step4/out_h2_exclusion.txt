@@ -1,0 +1,11 @@
+lowest energy in hops. bosons = no rule at all; contact = can't sit on one another; signs = contact plus a minus at each crossing; exclusion = true half-unit things
+   a line of 10 places  2 things: no rule -3.8380 | contact -3.6015 | signs -3.6015 | exclusion -3.6015   contact does 100.0 % of the job
+   a line of 10 places  3 things: no rule -5.7570 | contact -4.9112 | signs -4.9112 | exclusion -4.9112   contact does 100.0 % of the job
+   a line of 10 places  4 things: no rule -7.6759 | contact -5.7420 | signs -5.7420 | exclusion -5.7420   contact does 100.0 % of the job
+   two rails, 2 x 6     2 things: no rule -5.6039 | contact -5.1808 | signs -5.0489 | exclusion -5.0489   contact does 76.2 % of the job
+   two rails, 2 x 6     3 things: no rule -8.4058 | contact -7.0772 | signs -6.4940 | exclusion -6.4940   contact does 69.5 % of the job
+   two rails, 2 x 6     4 things: no rule -11.2078 | contact -8.4768 | signs -7.2959 | exclusion -7.2959   contact does 69.8 % of the job
+   a sheet, 4 x 4       2 things: no rule -6.4721 | contact -6.0156 | signs -5.4721 | exclusion -5.4721   contact does 45.7 % of the job
+   a sheet, 4 x 4       3 things: no rule -9.7082 | contact -8.3797 | signs -7.7082 | exclusion -7.7082   contact does 66.4 % of the job
+   a sheet, 4 x 4       4 things: no rule -12.9443 | contact -10.3512 | signs -8.9443 | exclusion -8.9443   contact does 64.8 % of the job
+so on ONE line hard contact is the whole of it, and in two directions it isn't: things can go round one another, and the swap needs a minus that no contact gives

@@ -1,0 +1,67 @@
+=== 1. light's load, summed up instead of cut at first order
+   light's strength fixed at 1/137        all read at the rate of the tau:            off by +0.172 %, 226 uncertainties; a ring set there puts the tau 20.2 MeV low
+   light's strength fixed at 1/137        all read at the rate of the Z:              off by +0.172 %, 226 uncertainties; a ring set there puts the tau 20.1 MeV low
+   light's strength fixed at 1/137        all read at the rate of a voxel of 1e-31 m: off by +0.172 %, 226 uncertainties; a ring set there puts the tau 20.1 MeV low
+   light's strength growing with the rate all read at the rate of the tau:            off by +0.174 %, 228 uncertainties; a ring set there puts the tau 20.4 MeV low
+   light's strength growing with the rate all read at the rate of the Z:              off by +0.174 %, 228 uncertainties; a ring set there puts the tau 20.3 MeV low
+   light's strength growing with the rate all read at the rate of a voxel of 1e-31 m: off by +0.174 %, 228 uncertainties; a ring set there puts the tau 20.3 MeV low
+   each read at its own rate: ratio 0.6666645, tau 0.00 MeV too high or low. The load is then one common factor: the weights at rest, written another way
+   light's part of the 1,883.1 MeV if it's counted from a voxel up: 219 MeV (fixed strength) to 273 (growing)
+
+=== 2. what a sharper reading would tell. If the ring is luck, the true tau sits anywhere under today's 1,776.93 +- 0.09
+   tau read to +- 0.090 MeV: a lucky ring still lands within two uncertainties 82 % of the time
+   tau read to +- 0.030 MeV: a lucky ring still lands within two uncertainties 44 % of the time
+   tau read to +- 0.020 MeV: a lucky ring still lands within two uncertainties 31 % of the time
+   tau read to +- 0.012 MeV: a lucky ring still lands within two uncertainties 19 % of the time
+   tau read to +- 0.010 MeV: a lucky ring still lands within two uncertainties 16 % of the time
+   history: ring 1776.969 against 1,784.2 +- 3.2 (Koide, arXiv 1809.00425): 2.3 uncertainties; against 1,784 +- 4: 1.8
+
+=== 3. dice among formulas as simple as the ring (yardsticks picked AFTER seeing the ring, so they flatter it)
+   powers 1/2 1 2, fractions up to thirds, plus signs        21 members: 1 in  2837 (all three thrown), 1 in  7018 (the tau alone); questions left 11.5
+   the same, fractions up to quarters                        35 members: 1 in  2162 (all three thrown), 1 in  3333 (the tau alone); questions left 10.8
+   powers 1/3 1/2 1 2 3, up to quarters, plus signs         130 members: 1 in   762 (all three thrown), 1 in   899 (the tau alone); questions left 8.9
+   powers 1/2 1 2, up to twelfths, plus signs               315 members: 1 in   320 (all three thrown), 1 in   310 (the tau alone); questions left 7.6
+   powers 1/2 1 2, up to thirds, one root may be turned      84 members: 1 in  2151 (all three thrown), 1 in  3540 (the tau alone); questions left 9.5
+
+=== 4. the other order of the neutrinos (third line lowest). counter_cases.py had a typed line "it dies if the third line is the lowest". WRONG
+   lightest root turned over, larger spacing 2.511e-03: lightest 2.93e-03 eV, sum 0.1026 eV
+   lightest root turned over, larger spacing 2.486e-03: lightest 2.92e-03 eV, sum 0.1021 eV
+   usual order: sum 0.0591 eV; a weightless lightest one gives 0.0587. Read from the sky: under 0.0592, or under 0.166 if dark energy may change (arXiv 2607.27410)
+
+=== 5. the running wave
+   twist 12.7324 degrees. Leaving [5.110000e-01 1.056580e+02 1.776969e+03] MeV; at every second junction, where the same lines point the other way, [  45.  633. 1205.]
+   +1 degree: the lightest weighs 0.157 MeV, -69 %, -0.354 MeV off
+   -1 degree: the lightest weighs 1.079 MeV, +111 %, 0.568 MeV off
+   one coil goes silent at 15 degrees, so roots taken as sizes hold within 15 of a line, a quarter of all directions (30 of every 120 degrees)
+
+=== 6. the passive limit (no root below nought) at each twist
+   twist  0.0000: ratio at most 1.0000
+   twist 12.7324: ratio at most 0.6953
+   twist 15.0000: ratio at most 0.6667
+   twist 30.0000: ratio at most 0.5556
+   twist 60.0000: ratio at most 0.5000
+
+=== 7. an exact half and an exact 2/9 of a radian
+   told the electron, the muon comes out 105.65941: off by 9.8e-06, or 452 uncertainties
+
+=== 8. the quark rule: tangent = root of (down / strange), by source
+   the reading asks for strange over down = 18.87 +- 0.15
+   tables, 92.9(7) over 4.70(7), 90 %             19.77 +- 0.20: sine 0.2194, 3.6 uncertainties off
+   tables, over the two ratios                    19.98 +- 0.18: sine 0.2183, 4.7 uncertainties off
+   grids, four kinds of quarks (FLAG 2024)        19.94 +- 0.33: sine 0.2185, 2.9 uncertainties off
+   grids, three kinds                             20.36 +- 0.28: sine 0.2164, 4.7 uncertainties off
+   eta decays, Q = 22.1(7) (arXiv 1807.11937)     19.74 +- 0.34: sine 0.2196, 2.3 uncertainties off
+   sine 0.2194 against 0.2243: 2.2 % low. By door: kaons to a muon 4.8, to a pion 3.2
+   a second missing spring among the up quarks (up/charm at the Z's rate, 1.38/638), turn 90 degrees: first angle 0.2238; second over third column reading 0.0465 against 0.0956 +- 0.0050: 9.8 uncertainties
+   a second missing spring among the up quarks (up/charm by the tables at 2 GeV, 2.16/1090), turn 90 degrees: first angle 0.2235; second over third column reading 0.0445 against 0.0956 +- 0.0050: 10.2 uncertainties
+   and |Vtd/Vts| = 0.2249 against 0.207 +- 0.003: 5.6 uncertainties
+
+=== 9. the neutrino rule
+   first angle 0.3180, 2.25 off; the nearest of its turns 1.9 off; both this far out by chance: 1 time in 79
+   JUNO at +- 0.0016: a wrong rule still lands within two uncertainties 1 time in 24
+
+=== 10. how loose is the down quarks' inside-out reading?
+   0.6681 +- 0.0009, 1.6 uncertainties from 2/3; the leptons' reading is 184 times tighter
+
+=== 11. the choke: the most power into a resistor behind a coil
+   at R = 1.000 x the coil's ohms, so both carry the same volts and the power factor is 0.7071. No fraction typed in

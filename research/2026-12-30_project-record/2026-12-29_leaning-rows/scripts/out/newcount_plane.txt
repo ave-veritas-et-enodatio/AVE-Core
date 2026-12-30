@@ -1,0 +1,11 @@
+plane round     W= 160 rho   12.1  new count 0.0892 at beat 0.00 | old count 0.1025
+plane round     W= 226 rho   17.0  new count 0.0793 at beat 0.00 | old count 0.0862
+plane round     W= 320 rho   24.1  new count 0.0713 at beat 0.00 | old count 0.0725
+plane round     W= 452 rho   34.1  new count 0.0651 at beat 0.00 | old count 0.0610
+plane lopsided  W=  20 rho   11.4  new count 0.1034 at beat 0.00 | old count 0.1055
+plane lopsided  W=  28 rho   15.9  new count 0.1177 at beat 0.00 | old count 0.0892
+plane lopsided  W=  40 rho   22.7  new count 0.0659 at beat 0.00 | old count 0.0746
+plane lopsided  W=  56 rho   31.8  new count 0.0900 at beat 0.00 | old count 0.0631
+plane lopsided  W=  80 rho   45.5  new count 0.0772 at beat 0.00 | old count 0.0528
+plane lopsided  W= 113 rho   64.2  new count 0.0645 at beat 0.00 | old count 0.0444
+plane lopsided  W= 160 rho   91.0  new count 0.0578 at beat 0.00 | old count 0.0373

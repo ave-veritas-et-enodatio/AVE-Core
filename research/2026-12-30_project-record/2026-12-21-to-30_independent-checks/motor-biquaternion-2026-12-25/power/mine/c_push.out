@@ -1,0 +1,16 @@
+rest, along   up z  gam 1.0000 P -0.0000 tie 0.9983 (1/g 1.0000) im 0.004975 sin d=im/tie 0.004984 in units E/Ec: 0.4984 | 1/2g^2 0.5000 1/2g 0.5000 1/2 0.5000 | motors im 0.00498 0.00000 Q 0.9983 0.0000
+rest, along   dn z  gam 1.0000 P -0.0000 tie 0.9983 (1/g 1.0000) im 0.004975 sin d=im/tie 0.004984 in units E/Ec: 0.4984 | 1/2g^2 0.5000 1/2g 0.5000 1/2 0.5000 | motors im 0.00000 0.00498 Q 0.0000 0.9983
+rest, along   up x  gam 1.0000 P -0.0000 tie 0.9983 (1/g 1.0000) im 0.004975 sin d=im/tie 0.004984 in units E/Ec: 0.4984 | 1/2g^2 0.5000 1/2g 0.5000 1/2 0.5000 | motors im 0.00249 0.00249 Q 0.4992 0.4992
+rest, along   up y  gam 1.0000 P -0.0000 tie 0.9983 (1/g 1.0000) im 0.004975 sin d=im/tie 0.004984 in units E/Ec: 0.4984 | 1/2g^2 0.5000 1/2g 0.5000 1/2 0.5000 | motors im 0.00249 0.00249 Q 0.4992 0.4992
+0.6c along    up z  gam 1.2500 P 0.5988 tie 0.8001 (1/g 0.8000) im 0.002566 sin d=im/tie 0.003208 in units E/Ec: 0.3208 | 1/2g^2 0.3200 1/2g 0.4000 1/2 0.5000 | motors im 0.00257 0.00000 Q 0.8001 0.0000
+0.6c along    dn z  gam 1.2500 P 0.5988 tie 0.8001 (1/g 0.8000) im 0.002566 sin d=im/tie 0.003208 in units E/Ec: 0.3208 | 1/2g^2 0.3200 1/2g 0.4000 1/2 0.5000 | motors im 0.00000 0.00257 Q 0.0000 0.8001
+0.6c along    up x  gam 1.2500 P 0.5988 tie 0.8001 (1/g 0.8000) im 0.002566 sin d=im/tie 0.003208 in units E/Ec: 0.3208 | 1/2g^2 0.3200 1/2g 0.4000 1/2 0.5000 | motors im 0.00128 0.00128 Q 0.4000 0.4000
+0.6c along    up y  gam 1.2500 P 0.5988 tie 0.8001 (1/g 0.8000) im 0.002566 sin d=im/tie 0.003208 in units E/Ec: 0.3208 | 1/2g^2 0.3200 1/2g 0.4000 1/2 0.5000 | motors im 0.00128 0.00128 Q 0.4000 0.4000
+0.6c against  up z  gam 1.2500 P -0.5988 tie 0.8001 (1/g 0.8000) im 0.002566 sin d=im/tie 0.003208 in units E/Ec: 0.3208 | 1/2g^2 0.3200 1/2g 0.4000 1/2 0.5000 | motors im 0.00000 0.00257 Q 0.0000 0.8001
+0.6c against  dn z  gam 1.2500 P -0.5988 tie 0.8001 (1/g 0.8000) im 0.002566 sin d=im/tie 0.003208 in units E/Ec: 0.3208 | 1/2g^2 0.3200 1/2g 0.4000 1/2 0.5000 | motors im 0.00257 0.00000 Q 0.8001 0.0000
+0.6c against  up x  gam 1.2500 P -0.5988 tie 0.8001 (1/g 0.8000) im 0.002566 sin d=im/tie 0.003208 in units E/Ec: 0.3208 | 1/2g^2 0.3200 1/2g 0.4000 1/2 0.5000 | motors im 0.00128 0.00128 Q 0.4000 0.4000
+0.6c against  up y  gam 1.2500 P -0.5988 tie 0.8001 (1/g 0.8000) im 0.002566 sin d=im/tie 0.003208 in units E/Ec: 0.3208 | 1/2g^2 0.3200 1/2g 0.4000 1/2 0.5000 | motors im 0.00128 0.00128 Q 0.4000 0.4000
+0.6c across   up z  gam 1.2500 P 0.0000 tie 0.7991 (1/g 0.8000) im 0.002552 sin d=im/tie 0.003193 in units E/Ec: 0.3193 | 1/2g^2 0.3200 1/2g 0.4000 1/2 0.5000 | motors im 0.00286 -0.00031 Q 0.8963 0.0972
+0.6c across   dn z  gam 1.2500 P 0.0000 tie 0.7991 (1/g 0.8000) im 0.002552 sin d=im/tie 0.003193 in units E/Ec: 0.3193 | 1/2g^2 0.3200 1/2g 0.4000 1/2 0.5000 | motors im -0.00031 0.00286 Q 0.0972 0.8963
+0.6c across   up x  gam 1.2500 P 0.0000 tie 0.7991 (1/g 0.8000) im 0.002552 sin d=im/tie 0.003193 in units E/Ec: 0.3193 | 1/2g^2 0.3200 1/2g 0.4000 1/2 0.5000 | motors im 0.00144 0.00111 Q 0.4514 0.3477
+0.6c across   up y  gam 1.2500 P 0.0000 tie 0.8011 (1/g 0.8000) im -0.596801 sin d=im/tie -0.745022 in units E/Ec: -74.5022 | 1/2g^2 0.3200 1/2g 0.4000 1/2 0.5000 | motors im -0.29840 -0.29840 Q 0.4995 0.4995

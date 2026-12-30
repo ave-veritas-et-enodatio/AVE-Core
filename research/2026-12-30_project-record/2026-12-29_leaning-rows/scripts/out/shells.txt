@@ -1,0 +1,15 @@
+6 1.5 0 fastest 0.8139 at 0.75 growing 2
+8 1.5 0 fastest 0.5854 at 1.29 growing 3
+10 1.5 0 fastest 0.5525 at 0.00 growing 3
+12 1.5 0 fastest 0.3803 at 0.34 growing 4
+14 1.5 0 fastest 0.3812 at 0.60 growing 4
+17 1.5 0 fastest 0.4412 at 0.00 growing 5
+20 1.5 0 fastest 0.3819 at 0.41 growing 6
+24 1.5 0 fastest 0.3560 at 0.00 growing 6
+28 1.5 0 fastest 0.2351 at 2.01 growing 7
+34 1.5 0 fastest 0.2441 at 0.40 growing 6
+50 1.5 0 fastest 0.3172 at 0.00 growing 7
+100 1.5 0 fastest 0.2122 at 0.28 growing 7
+200 1.5 0 fastest 0.1875 at 0.00 growing 9
+400 1.5 0 fastest 0.2035 at 0.00 growing 10
+800 1.5 0 fastest 0.1643 at 0.00 growing 10

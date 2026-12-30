@@ -1,0 +1,130 @@
+state of each line
+line            smooth             ours             rows          flashes         readings            links          strings
+   1            put in             open   in part 1/4 w9             open             open        open w6,7           put in
+   2            put in           put in   in part 5/6 w9             open             open      in part 5/6in part 3/6 w6,11
+   3            put in          trimmed   in part 6/7 w9             open             open   in part 2/7 w7           put in
+   4            put in  in part 1/5 w12           put in             open       open w7,12       open w7,12      in part 1/5
+   5            put in           put in           put in             open           put in   in part 1/2 w7  in part 1/2 w11
+   6           trimmed          trimmed   in part 1/3 w9             open          open w2        misses w2             open
+   7            put in          trimmed           put in             open             open             open   in part 3/4 w6
+   8         comes out             open        comes out             open             open             open         open w11
+   9            put in          trimmed             open             open      in part 1/7      in part 6/7   in part 2/7 w6
+  10            put in           put in           put in           put in           put in           put in           put in
+  11            put in           misses             open             open             open             open      in part 2/8
+  12            put in      in part 3/7           put in             open             open             open      in part 1/7
+  13            put in  in part 3/6 w11  in part 3/6 w11             open             open             open             open
+  14            put in             open   in part 1/3 w9             open        open w2,9           misses           put in
+  15              open             open             open             open             open             open             open
+  16              open             open             open             open             open             open             open
+
+five numbers for each kind, no order. Open means that nobody has shown it either way. Few misses can mean few tries.
+     kind        met    in part    trimmed     missed       open  readings met (only set a number), open, missed; digits
+   smooth         13          0          1          0          2   68 (11), 2 , 0 ; 55
+     ours          3          3          4          1          5   46 (8), 23 , 1 ; 196
+     rows          6          6          0          0          4   41 (5), 29 , 0 ; not worked out
+  flashes          1          0          0          0         15   4 (0), 66 , 0 ; not worked out
+ readings          2          1          0          0         13   7 (0), 63 , 0 ; not worked out
+    links          1          4          0          2          9   19 (1), 48 , 3 ; not worked out
+  strings          4          7          0          0          5   31 (0), 39 , 0 ; not worked out
+
+what the open readings of each kind wait for
+   smooth {}
+     ours {'wait 12': 5, 'wait 11': 3}
+     rows {'wait 9': 9, 'wait 11': 3}
+  flashes {'wait 9': 1}
+ readings {'wait 12': 4, 'wait 7': 1, 'wait 2': 5, 'wait 9': 2}
+    links {'wait 6': 3, 'wait 7': 8, 'wait 12': 4, 'wait 2': 1}
+  strings {'wait 6': 10, 'wait 11': 14}
+
+in the old five words, moved against the map as it stood until 7:40 on December 30: 36 of 98 (30 of the 91 on lines 1 to 13, 6 of 7 on line 14)
+  line 1 ours: hand -> open
+  line 1 flashes: hand -> open
+  line 1 links: in -> open
+  line 2 rows: in -> in part
+  line 2 links: in -> in part
+  line 2 strings: in -> in part
+  line 3 flashes: itself -> open
+  line 3 links: in -> in part
+  line 4 ours: in -> in part
+  line 4 readings: in -> open
+  line 4 links: itself -> open
+  line 4 strings: in -> in part
+  line 5 links: in -> in part
+  line 5 strings: in -> in part
+  line 6 rows: open -> in part
+  line 6 flashes: hand -> open
+  line 6 readings: hand -> open
+  line 7 readings: hand -> open
+  line 7 links: in -> open
+  line 7 strings: open -> in part
+  line 8 ours: hand -> open
+  line 8 strings: hand -> open
+  line 9 links: itself -> in part
+  line 9 strings: itself -> in part
+  line 10 flashes: open -> put in
+  line 11 strings: in -> in part
+  line 12 strings: in -> in part
+  line 13 rows: in -> in part
+  line 13 readings: hand -> open
+  line 13 strings: hand -> open
+  line 14 ours: hand -> open
+  line 14 rows: in -> in part
+  line 14 flashes: in -> open
+  line 14 readings: hand -> open
+  line 14 links: hand -> misses
+  line 14 strings: hand -> put in
+
+moved against the first grading (8:31): 35 of 112
+  line 1 ours: hand -> open
+  line 1 flashes: hand -> open
+  line 1 links: in -> open
+  line 2 rows: in -> in part
+  line 2 links: in -> in part
+  line 2 strings: in -> in part
+  line 3 flashes: itself -> open
+  line 3 links: in -> in part
+  line 4 ours: in -> in part
+  line 4 readings: in -> open
+  line 4 links: itself -> open
+  line 4 strings: in -> in part
+  line 5 links: in -> in part
+  line 5 strings: in -> in part
+  line 6 rows: open -> in part
+  line 6 flashes: hand -> open
+  line 6 readings: hand -> open
+  line 7 readings: hand -> open
+  line 7 links: in -> open
+  line 8 ours: hand -> open
+  line 8 strings: hand -> open
+  line 9 links: itself -> in part
+  line 9 strings: itself -> in part
+  line 10 flashes: open -> put in
+  line 12 strings: in -> in part
+  line 13 rows: in -> in part
+  line 13 readings: hand -> open
+  line 13 links: in -> open
+  line 13 strings: hand -> open
+  line 14 ours: hand -> open
+  line 14 rows: in -> in part
+  line 14 flashes: in -> open
+  line 14 readings: hand -> open
+  line 14 links: hand -> misses
+  line 14 strings: hand -> put in
+
+changed by the check of 18:06Z: 16 boxes, 10 of them change their word
+  line 1 links: put in 4/4 -> open 0/4
+  line 2 strings: in part 5/6 -> in part 3/6
+  line 3 links: put in 7/7 -> in part 2/7
+  line 4 readings: in part 1/5 -> open 0/5
+  line 4 links: in part 1/5 -> open 0/5
+  line 4 strings: in part 4/5 -> in part 1/5
+  line 6 readings: in part 1/3 -> open 0/3
+  line 6 links: misses 2/3 -> misses 1/3
+  line 7 links: in part 3/4 -> open 0/4
+  line 7 strings: put in 4/4 -> in part 3/4
+  line 9 strings: in part 3/7 -> in part 2/7
+  line 10 flashes: open 0/4 -> put in 4/4
+  line 11 strings: in part 3/8 -> in part 2/8
+  line 12 smooth: trimmed 7/7 -> put in 7/7
+  line 12 strings: in part 2/7 -> in part 1/7
+  line 13 strings: in part 3/6 -> open 0/6

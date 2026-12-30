@@ -1,0 +1,36 @@
+=== R1: a wave running on a flat net, three alike lines at every junction (honeycomb), Kirchhoff at the junctions, lossless
+   628.3 bars to a wavelength: K with phases kept 0.666667 to 0.666667; with the roots taken as sizes 0.409364 to 0.666662; energy out minus in, worst 1e-15
+    20.9 bars to a wavelength: K with phases kept 0.666667 to 0.666667; with the roots taken as sizes 0.407793 to 0.662899; energy out minus in, worst 9e-16
+     7.9 bars to a wavelength: K with phases kept 0.666667 to 0.666667; with the roots taken as sizes 0.397383 to 0.637888; energy out minus in, worst 1e-15
+     4.2 bars to a wavelength: K with phases kept 0.666667 to 0.666667; with the roots taken as sizes 0.359281 to 0.572296; energy out minus in, worst 9e-16
+   travelling 12.73 degrees off a line: powers leaving [5.10000e-01 1.05660e+02 1.77693e+03] MeV, powers arriving [  45.2  632.7 1205.3] MeV (out of 1883.1 both ways)
+   turn the direction by 1 degree and the lightest goes to 0.157 MeV
+   long wave, three lines in a plane             K = 0.6667 to 0.6667, 2/N = 0.6667
+   long wave, four lines in space, as in diamond K = 0.5000 to 0.5000, 2/N = 0.5000
+   long wave, four lines in a plane              K = 0.5000 to 0.5000, 2/N = 0.5000
+   long wave, six lines, a cube                  K = 0.3333 to 0.3333, 2/N = 0.3333
+   three lines can't balance and be alike in all directions of space: best spread of sum (n.e)^2 over directions for any three balanced unit lines is 0 to 1.5, for four 1.333
+
+=== R2: three coils that saturate each by itself. Rest points of sum v^4 at fixed sum v^2
+   K at the rest points: [np.float64(0.333), np.float64(0.5), np.float64(1.0), np.float64(3.0), inf]. Never 0.667
+
+=== R3: the most through a choke: energy ~ -(common x twisted), self terms a and c
+   self terms differ by 0e+00 of the cross term: K = 0.666667
+   self terms differ by 1e-05 of the cross term: K = 0.666660
+   self terms differ by 1e-03 of the cross term: K = 0.666000
+   self terms differ by 1e-02 of the cross term: K = 0.660000
+   self terms differ by 1e-01 of the cross term: K = 0.600000
+   to stay on the reading the two self terms must be alike to about 2e-05
+
+=== R4 passive limit, no coil below nought at any twist: 2B = A, K = 0.5000
+=== R5 a ring that builds itself out of its own filled modes: {'(1, 0, 0)': np.float64(1.0), '(1, 1, 0)': np.float64(0.5), '(1, 1, 1)': np.float64(0.3333), '(1, 0.5, 0)': np.float64(0.5556)}
+=== R6 on/off at half duty: DC power 0.2500, AC power 0.2500, so half and half. Three samples 120 degrees apart: K = [np.float64(0.5), np.float64(1.0)]; with the ground wave alone 0.6035
+=== R7 fed by noise: average K 0.460 (one real amplitude each), 0.396 (two each); within 5e-6 of 2/3 in 2.5e-06 of throws
+=== R8 one phase driven: K = 1.0000. R9 flattest three-coil filter, modes 0, 1, 2: K = 0.5556
+=== R10 a half-turn line used twice: simply squared, 1 + cos: K = 0.5000. Counted, shares 1/4 1/2 1/4: common part 1/2, K = 0.6667
+   2 half turns: 0.5000 of the counts cancel
+   4 half turns: 0.3750 of the counts cancel
+   6 half turns: 0.3125 of the counts cancel
+
+=== where the half and half sits in a ring matrix: coils 3 A^2, links 6 B^2
+   A^2 = 313.85 MeV: in the coils 941.55, in the links 941.55 MeV

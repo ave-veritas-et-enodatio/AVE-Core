@@ -1,0 +1,66 @@
+five right most 4 exact everywhere (np.float64(-7.712939110308195), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1)) next -6.49069 chir -1 thirds/back/none [-7.71294 -6.49069 -6.34729]
+five_right 4 gear 0 [ 0.  0.  0.  0. -0.  0.  0.  0. -0.  0. -0.  0.  0.]
+five_right 4 gear 0.5 [ 0.     -0.2225 -0.4643 -0.7048 -0.9256 -1.1113 -1.2509 -1.3368 -1.3656
+ -1.3374 -1.2557 -1.1268 -0.96  ]
+five_right 4 gear 1 [-0.     -0.2949 -0.576  -0.7707 -0.8336 -0.7537 -0.5534 -0.2812  0.
+ -0.1217 -0.2061 -0.2394 -0.2219]
+five_right 4 gear 1.5 [-0.     -0.3621 -0.6387 -0.7029 -0.5431 -0.3579 -0.8446 -1.2248 -1.3656
+ -1.2276 -0.8618 -0.3898 -0.5635]
+five_right 4 gear 2 [-0.     -0.4219 -0.6477 -0.5479 -0.3722 -0.5632 -0.6332 -0.3989  0.
+ -0.234  -0.3626 -0.4398 -0.5424]
+gear 1 against 1/2: J where they cost the same, by angle [ 0.     0.043  0.067  0.04  -0.055 -0.215 -0.419 -0.633 -0.819 -0.729
+ -0.63  -0.532 -0.443]
+gear 3/2 against 1/2: [ 0.     0.035  0.044 -0.    -0.096 -0.188 -0.102 -0.028  0.    -0.027
+ -0.098 -0.184 -0.099]
+gear 2 against 1/2: [ 0.     0.028  0.026 -0.022 -0.079 -0.078 -0.088 -0.134 -0.195 -0.158
+ -0.128 -0.098 -0.06 ]
+curvature c of gear 1/2 (all four alike, per port) at 15 deg: 0.8116
+box right most 6 exact everywhere (np.float64(-6.1716020757216725), (1, -1, 1, -1, 1, -1, 1, -1)) next -5.71987 chir -1 thirds/back/none [-6.1716  -5.41689 -5.1489 ]
+box_right 6 gear 0 [ 0.  0.  0. -0. -0.  0.  0. -0.  0.  0.  0.  0.  0.]
+box_right 6 gear 0.5 [-0.     -0.1446 -0.3165 -0.4977 -0.6703 -0.8187 -0.9311 -0.9999 -1.0227
+ -1.0013 -0.9415 -0.8522 -0.7436]
+box_right 6 gear 1 [ 0.     -0.2216 -0.4561 -0.6232 -0.6714 -0.5919 -0.4158 -0.1992 -0.
+ -0.1502 -0.2577 -0.3033 -0.2855]
+box_right 6 gear 1.5 [ 0.     -0.3144 -0.5746 -0.6245 -0.4534 -0.4123 -0.6758 -0.9253 -1.0227
+ -0.9327 -0.7187 -0.4852 -0.4873]
+box_right 6 gear 2 [ 0.     -0.3998 -0.6254 -0.5023 -0.3858 -0.5215 -0.5872 -0.3535 -0.
+ -0.2847 -0.4347 -0.4931 -0.5376]
+gear 1 against 1/2: J where they cost the same, by angle [-0.     0.046  0.084  0.075  0.001 -0.136 -0.309 -0.48  -0.614 -0.511
+ -0.41  -0.329 -0.275]
+gear 3/2 against 1/2: [-0.     0.042  0.065  0.032 -0.054 -0.102 -0.064 -0.019  0.    -0.017
+ -0.056 -0.092 -0.064]
+gear 2 against 1/2: [-0.     0.036  0.044  0.001 -0.041 -0.042 -0.049 -0.092 -0.146 -0.102
+ -0.072 -0.051 -0.029]
+curvature c of gear 1/2 (all four alike, per port) at 15 deg: 0.5274
+states 63780 most 4 gears up to 1.5 eta 1 T 0.1 k 0.005
+J 0.180 no turn -2.14512 thirds -2.25420 (gears [0.03 0.97 0.   0.  ]) | from nearly none: -2.25444, 74 rounds, pull 0.0001, turns [117 118 116 118], largest overlap 0.028, gears [0.03 0.97 0.   0.  ] | 76 s
+J 0.210 no turn -2.14463 thirds -2.22529 (gears [0.05 0.95 0.   0.  ]) | from nearly none: -2.22554, 66 rounds, pull 0.0001, turns [118 117 118 116], largest overlap 0.029, gears [0.05 0.95 0.   0.  ] | 167 s
+J 0.240 no turn -2.14427 thirds -2.19732 (gears [0.1 0.9 0.  0. ]) | from nearly none: -2.14427, 9 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [0.99 0.01 0.   0.  ] | 185 s
+J 0.270 no turn -2.14399 thirds -2.17172 (gears [0.22 0.78 0.   0.  ]) | from nearly none: -2.14399, 6 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [0.99 0.01 0.   0.  ] | 198 s
+states 63780 most 4 gears up to 1.5 eta 1 T 0.05 k 0.00125
+J 0.180 no turn -2.16755 thirds -2.28336 (gears [0.01 0.99 0.   0.  ]) | from nearly none: -2.28337, 115 rounds, pull 0.0001, turns [117 123 116 121], largest overlap 0.007, gears [0.01 0.99 0.   0.  ] | 162 s
+J 0.210 no turn -2.16743 thirds -2.25366 (gears [0.01 0.99 0.   0.  ]) | from nearly none: -2.25367, 74 rounds, pull 0.0001, turns [122 120 123 113], largest overlap 0.007, gears [0.01 0.99 0.   0.  ] | 262 s
+J 0.240 no turn -2.16733 thirds -2.22427 (gears [0.03 0.97 0.   0.  ]) | from nearly none: -2.16733, 6 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [1. 0. 0. 0.] | 271 s
+J 0.270 no turn -2.16726 thirds -2.19595 (gears [0.1 0.9 0.  0. ]) | from nearly none: -2.16726, 4 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [1. 0. 0. 0.] | 277 s
+five right most 4 exact everywhere (np.float64(-7.712939110308195), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1)) next -6.49069 chir -1 thirds/back/none [-7.71294 -6.49069 -6.34729]
+states 127560 gears up to 1.5 T 0.05 k 0.005
+J 0.220 no turn -6.32300 thirds -7.45803 (gears [0. 1. 0. 0.]) | from nearly none: -7.45807, 18 rounds, pull 0.0001, turns [119 121 119 119], largest overlap 0.006, gears [0. 1. 0. 0.] | 71 s
+J 0.240 no turn -6.32294 thirds -7.43803 (gears [0. 1. 0. 0.]) | from nearly none: -7.43807, 18 rounds, pull 0.0001, turns [119 120 120 119], largest overlap 0.006, gears [0. 1. 0. 0.] | 131 s
+J 0.260 no turn -6.32289 thirds -7.41803 (gears [0. 1. 0. 0.]) | from nearly none: -6.32289, 9 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [1. 0. 0. 0.] | 172 s
+J 0.280 no turn -6.32285 thirds -7.39803 (gears [0. 1. 0. 0.]) | from nearly none: -6.32285, 6 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [1. 0. 0. 0.] | 213 s
+states 495780 most 6 gears up to 1.5 eta 1 T 0.05 k 0.005
+J 0.050 no turn -2.17465 thirds -2.45492 (gears [0. 1. 0. 0.]) | from nearly none: -2.30714, 19 rounds, pull 0.0046, turns [51 55 49 53], largest overlap 0.813, gears [0.   0.03 0.97 0.  ] | 998 s
+J 0.100 no turn -2.17319 thirds -2.40495 (gears [0. 1. 0. 0.]) | from nearly none: -2.40510, 68 rounds, pull 0.0001, turns [119 118 119 116], largest overlap 0.019, gears [0. 1. 0. 0.] | 1870 s
+J 0.120 no turn -2.17294 thirds -2.38498 (gears [0. 1. 0. 0.]) | from nearly none: -2.17294, 4 rounds, pull 0.0000, turns [0 0 0 0], largest overlap 1.000, gears [0.99 0.01 0.   0.  ] | 1942 s
+five right most 4 exact everywhere (np.float64(-7.712939110308185), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1)) next -6.49069 chir -1 thirds/back/none [-7.71294 -6.49069 -6.34729]
+states 127560 gears up to 1.5 T 0.05 k 0.005
+J 0.020 no turn -6.32884 thirds -7.65804 (gears [0. 1. 0. 0.]) | from nearly none: -7.65808, 22 rounds, pull 0.0002, turns [118 123 118 119], largest overlap 0.007, gears [0. 1. 0. 0.] | 115 s
+J 0.010 no turn -6.33237 thirds -7.66804 (gears [0. 1. 0. 0.]) | from nearly none: -7.63166, 23 rounds, pull 0.0014, turns [91 96 97 90], largest overlap 0.866, gears [0. 0. 0. 1.] | 229 s
+five right most 4 exact everywhere (np.float64(-7.712939110308203), (1, 1, 1, 1, 1, 1, 1, 1, 1, 1)) next -6.49069 chir -1 thirds/back/none [-7.71294 -6.49069 -6.34729]
+states 127560 gears up to 1.5 T 0.05 k 0.005
+J 0.030 no turn -6.32704 thirds -7.64804 (gears [0. 1. 0. 0.]) | from nearly none: -7.64808, 21 rounds, pull 0.0003, turns [121 117 121 118], largest overlap 0.007, gears [0. 1. 0. 0.] | 58 s
+J 0.050 no turn -6.32531 thirds -7.62804 (gears [0. 1. 0. 0.]) | from nearly none: -7.62808, 18 rounds, pull 0.0002, turns [117 123 119 119], largest overlap 0.007, gears [0. 1. 0. 0.] | 98 s
+box right most 6 exact everywhere (np.float64(-6.171602075721669), (1, -1, 1, -1, 1, -1, 1, -1)) next -5.71987 chir -1 thirds/back/none [-6.1716  -5.41689 -5.1489 ]
+states 239100 gears up to 1.5 T 0.05 k 0.005
+J 0.020 no turn -5.13045 thirds -6.11672 (gears [0. 1. 0. 0.]) | from nearly none: -6.11678, 33 rounds, pull 0.0003, turns [118 121 119 120], largest overlap 0.011, gears [0. 1. 0. 0.] | 317 s
+J 0.010 no turn -5.13398 thirds -6.12673 (gears [0. 1. 0. 0.]) | from nearly none: -6.09036, 41 rounds, pull 0.0014, turns [91 93 95 95], largest overlap 0.866, gears [0. 0. 0. 1.] | 708 s

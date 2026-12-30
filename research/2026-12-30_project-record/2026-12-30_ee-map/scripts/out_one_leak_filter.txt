@@ -1,0 +1,17 @@
+corner f = 1.943e+25 Hz
+leak                     E MeV  rate/s meas       pred pred/meas    meas/V2   line E^5   ratio
+muon                     105.1    4.552e+05  4.552e+05     1.000  4.552e+05  4.462e+05    1.02  sets G_F
+tau to electron           1776    6.138e+11  6.126e+11     0.998  6.138e+11  6.142e+11    1.00  
+tau to muon               1671    5.989e+11  5.958e+11     0.995  5.989e+11  4.527e+11    1.32  
+neutron                  1.293     0.001139   0.001091     0.958   0.001201  0.0001256    9.56  f=1.6853, small loop corrections left out
+pion+ to pion0           4.594        0.398     0.3985     1.001     0.4198    0.07101    5.91  two units of isospin, (f+)^2*2
+Lambda to proton         177.4    3.187e+06  2.923e+06     0.917  6.333e+07  6.102e+06   10.38  
+Sigma- to neutron        257.9    6.876e+06  6.125e+06     0.891  1.367e+08   3.96e+07    3.45  
+Xi- to Lambda              206    3.438e+06  2.905e+06     0.845  6.834e+07  1.289e+07    5.30  
+K+ to pion0              358.7    4.096e+06  4.054e+06     0.990   8.14e+07  2.062e+08    0.39  
+D0 (charm) to e           1371    1.582e+11   2.42e+11     1.530  1.664e+11  1.683e+11    0.99  rough: charm taken as 1.50 GeV
+D+ (charm) to e           1372    1.555e+11   2.42e+11     1.556  1.636e+11  1.688e+11    0.97  rough: charm taken as 1.50 GeV
+B0 (bottom) to e          3410    6.835e+10  7.825e+10     1.145  4.046e+13  1.601e+13    2.53  rough: bottom 4.65, charm 1.20 GeV
+B+ (bottom) to e          3415    6.714e+10  7.825e+10     1.166  3.974e+13  1.612e+13    2.47  rough
+top quark to W       9.224e+04    2.157e+24   2.04e+24     0.946  2.161e+24  2.318e+20 9323.42  above the corner; measured +-0.17 GeV or so
+span of rates below the corner: 10^16.5; with top 10^27.3

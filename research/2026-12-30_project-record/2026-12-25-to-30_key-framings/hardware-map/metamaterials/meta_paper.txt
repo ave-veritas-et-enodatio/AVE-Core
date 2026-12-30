@@ -1,0 +1,15 @@
+a part's quantum 1.97e+24 eV
+  electron 371.7 dB; 6 dB a stage: 61.5; 5 dB a stage: 73.7; 4 dB a stage: 91.8
+  muon     325.4 dB; 6 dB a stage: 53.8; 5 dB a stage: 64.4; 4 dB a stage: 80.3
+  tau      300.9 dB; 6 dB a stage: 49.7; 5 dB a stage: 59.5; 4 dB a stage: 74.1
+  74 stages, a loss off by 3 in 1000: weight times 1.248
+diamond net: places where the gap closes on a grid of 120^3: [(np.float64(-1.0), np.float64(-1.0), np.float64(0.0)), (np.float64(-1.0), np.float64(0.0), np.float64(-1.0)), (np.float64(0.0), np.float64(-1.0), np.float64(-1.0))] ; next smallest level near none: 0.091
+  ports off by 4,1,-2,-3 in 1000: weights in 1000ths: [np.float64(10.0), np.float64(4.0), np.float64(2.0)]  (pairs of ports: |4+1+2+3|, |4-1-2+3|... )
+  copy 0: pace-squared alike when ports are alike: [1. 1. 1.] ; a weight of 1/1000 hop on another copy changes it by [-0.00025 -0.       0.00025]
+  copy 1: pace-squared alike when ports are alike: [1. 1. 1.] ; a weight of 1/1000 hop on another copy changes it by [-0.00025  0.       0.00025]
+  tau's weight in hops 2.08e-15 -> pace differs by 5.2e-16
+  electron's weight in hops 5.98e-19 -> pace differs by 1.5e-19
+  electron's own, twice: 3.0e-19 ; limit 1e-21 -> parts under 3.3e-34 m
+dark sky: 8.09e-18 quanta a wave left over -> swing under 8.54e-26 at twice the beat
+pumped at twice the wave's beat: ohms swing 5 percent, growth 0.02502 (formula W d/4 = 0.02500); pace swings 50 percent, ohms still: -2.9e-15
+light above 2.4e-04 Hz ; 10 TeV keeps pace to 8e-17 ; noise trim 108 digits ; reach 9.3e-28 m

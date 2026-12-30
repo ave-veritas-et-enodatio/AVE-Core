@@ -1,0 +1,69 @@
+answers.tsv smooth own 0 owed 0 vs (0, 0, 0)
+answers.tsv links_on own 2 owed 1 vs (2, 1, 1)
+answers.tsv strings own 1 owed 2 vs (1, 2, 2)
+answers.tsv readings own 2 owed 5 vs (2, 5, 0)
+answers.tsv rows own 4 owed 3 vs (4, 3, 1)
+answers.tsv flashes own 0 owed 8 vs (0, 8, 2)
+answers.tsv ours own 8 owed 1 vs (8, 1, 0)
+== as the step has it
+  smooth    all (43, 43, 43) rules (17, 17, 17) owed (0, 0, 0) without (43, 43, 43) level (0, 0, 0) share (None, None, None)
+  links_on  all (45, 43, 43) rules (18, 17, 17) owed (1, 0, 0) without (44, 43, 43) level (2, 0, 0) share (50, None, None)
+  strings   all (45, 43, 44) rules (16, 14, 15) owed (2, 2, 2) without (43, 41, 42) level (2, 0, 1) share (100, None, 200)
+  readings  all (52, 49, 52) rules (19, 18, 18) owed (5, 3, 6) without (47, 46, 46) level (9, 6, 9) share (56, 50, 67)
+  rows      all (53, 52, 52) rules (20, 19, 19) owed (3, 3, 3) without (50, 49, 49) level (10, 9, 9) share (30, 33, 33)
+  flashes   all (52, 50, 53) rules (15, 15, 15) owed (8, 6, 9) without (44, 44, 44) level (9, 7, 10) share (89, 86, 90)
+  ours      all (56, 52, 54) rules (25, 20, 21) owed (1, 2, 3) without (55, 50, 51) level (13, 9, 11) share (8, 22, 27)
+  highest in first ['ours'] 56
+  highest in R1 ['rows', 'ours'] 52
+  highest in R2 ['ours'] 54
+== the check
+  smooth    all (43, 43, 43) rules (17, 17, 17) owed (0, 0, 0) without (43, 43, 43) level (0, 0, 0) share (None, None, None)
+  links_on  all (45, 43, 43) rules (18, 17, 17) owed (1, 0, 0) without (44, 43, 43) level (2, 0, 0) share (50, None, None)
+  strings   all (46, 43, 44) rules (17, 14, 15) owed (2, 2, 2) without (44, 41, 42) level (3, 0, 1) share (67, None, 200)
+  readings  all (52, 49, 52) rules (19, 18, 18) owed (5, 3, 6) without (47, 46, 46) level (9, 6, 9) share (56, 50, 67)
+  rows      all (52, 52, 52) rules (19, 19, 19) owed (3, 3, 3) without (49, 49, 49) level (9, 9, 9) share (33, 33, 33)
+  flashes   all (52, 50, 53) rules (15, 15, 15) owed (8, 6, 9) without (44, 44, 44) level (9, 7, 10) share (89, 86, 90)
+  ours      all (55, 50, 51) rules (24, 18, 19) owed (1, 2, 2) without (54, 48, 49) level (12, 7, 8) share (8, 29, 25)
+  highest in first ['ours'] 55
+  highest in R1 ['rows'] 52
+  highest in R2 ['flashes'] 53
+strings with shape found: [20, 17, 18]
+owed on a line marked in : 1 links_on | where new links come from as space grows
+owed on a line marked hand : 1 rows | how new rows come in as space grows (the line is by hand, but nobody has a rule for it)
+judged 64 boxes 91 91 91
+step-B1 from 51 where 56 both marks 44
+step-B2 from 50 where 53 both marks 41
+B1-B2 from 56 where 61 both marks 53
+toss-ups 33 33
+moves 11
+   (1, 'smooth') fundamental -> emergent | B1 emergent sure | B2 emergent sure
+   (1, 'links') fundamental -> emergent | B1 emergent toss-up | B2 emergent sure
+   (1, 'strings') fundamental -> emergent | B1 emergent toss-up | B2 emergent toss-up
+   (5, 'readings') fundamental -> half | B1 half toss-up | B2 half toss-up
+   (5, 'strings') fundamental -> half | B1 half toss-up | B2 half toss-up
+   (5, 'links') fundamental -> half | B1 fundamental sure | B2 fundamental toss-up
+   (6, 'smooth') fundamental -> half | B1 half sure | B2 half sure
+   (6, 'ours') fundamental -> half | B1 fundamental toss-up | B2 half toss-up
+   (7, 'links') fundamental -> half | B1 fundamental toss-up | B2 emergent toss-up
+   (7, 'readings') half -> fundamental | B1 fundamental toss-up | B2 fundamental toss-up
+   (8, 'strings') emergent -> open | B1 emergent toss-up | B2 emergent toss-up
+both readers off the step, box not moved by the check:
+   (1, 'rows') fundamental | B1 emergent toss-up | B2 emergent toss-up
+   (5, 'rows') emergent | B1 fundamental toss-up | B2 half toss-up
+   (7, 'smooth') half | B1 emergent sure | B2 emergent sure
+where: both readers off the step, same answer: [((1, 'flashes'), 'part', 'bulk'), ((3, 'flashes'), 'bulk', 'whole'), ((4, 'links'), 'bulk', 'edge'), ((4, 'strings'), 'everywhere', 'part'), ((5, 'rows'), 'bulk', 'part'), ((6, 'flashes'), 'bulk', 'whole'), ((9, 'readings'), 'part', 'bulk'), ((12, 'ours'), 'part', 'bulk')]
+put in 39
+was [25, 9, 5, 0]
+    {'smooth': [9, 3, 1, 0, 0], 'ours': [6, 4, 2, 0, 1], 'rows': [4, 3, 3, 3, 0], 'flashes': [0, 2, 1, 10, 0], 'readings': [5, 2, 0, 6, 0], 'links': [5, 0, 3, 4, 1], 'strings': [4, 4, 3, 2, 0]}
+new [18, 13, 8, 0]
+    {'smooth': [7, 4, 2, 0, 0], 'ours': [5, 5, 2, 0, 1], 'rows': [4, 3, 3, 3, 0], 'flashes': [0, 2, 1, 10, 0], 'readings': [5, 2, 0, 6, 0], 'links': [2, 2, 4, 4, 1], 'strings': [2, 5, 3, 3, 0]}
+line 1 told [21, 13, 5, 0]
+    {'smooth': [8, 4, 1, 0, 0], 'ours': [5, 5, 2, 0, 1], 'rows': [4, 3, 3, 3, 0], 'flashes': [0, 2, 1, 10, 0], 'readings': [5, 2, 0, 6, 0], 'links': [3, 2, 3, 4, 1], 'strings': [3, 5, 2, 3, 0]}
+bulk 11 16 14 shared ['c', 'f', 'j', 'm', 'n', 'o', 'o18', 'o22', 'o23'] 9 | g off: 10
+ours at the depth of rows: 17+8 = 25 bulk 9 | rows 20 bulk 4 | after a goes off: ours 24 rows 19 (a told on ours/rows: [('part', 'part')] )
+flat loss a beat 5.31e-58
+3.7 PeV: ka 1.88e-09, share this light loses a beat at most 2.53e-52, strength of the resistor (share at ka=1) 7.19e-35
+2^120/120 1.108e+34; 2^103/103*1e-3 9.846e+25, whole 9.846e+28
+n 1e+23: digits of 2^n/n 3.01e+22
+n 6.02e+23: digits of 2^n/n 1.81e+23
+columns on a square cm 1.0e+58 [192.7, 190.9, 189.9, 189.4]

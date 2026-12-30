@@ -1,0 +1,9 @@
+8 classes [((np.float64(-1.38698), np.float64(-1.10537)), 1), ((np.float64(-1.32682), np.float64(-1.17939)), 10), ((np.float64(-1.31721), np.float64(-1.2342)), 6), ((np.float64(-1.31594), np.float64(-1.20608)), 15), ((np.float64(-1.23573), np.float64(-1.2342)), 6), ((np.float64(-1.19289), np.float64(-1.20608)), 15), ((np.float64(-1.14494), np.float64(-1.17939)), 10), ((np.float64(-1.09181), np.float64(-1.10537)), 1)]
+(1, -1, 1) plain, price 3.0 class (np.float64(-1.38698), np.float64(-1.10537)) level a corner -1.37730
+(1, -1, 1) plain, price 6.0 class (np.float64(-1.38698), np.float64(-1.10537)) level a corner -0.72552
+(1, -1, 1) plain, price 3.0 class (np.float64(-1.32682), np.float64(-1.17939)) level a corner -1.19734
+(1, -1, 1) plain, price 6.0 class (np.float64(-1.32682), np.float64(-1.17939)) level a corner -0.66498
+(-1, -1, -1) plain, price 3.0 class (np.float64(-1.38698), np.float64(-1.10537)) level a corner -1.38698
+(-1, -1, -1) plain, price 6.0 class (np.float64(-1.38698), np.float64(-1.10537)) level a corner -0.72500
+(-1, -1, -1) plain, price 3.0 class (np.float64(-1.32682), np.float64(-1.17939)) level a corner -1.32682
+(-1, -1, -1) plain, price 6.0 class (np.float64(-1.32682), np.float64(-1.17939)) level a corner -0.68760

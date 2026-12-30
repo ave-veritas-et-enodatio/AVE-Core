@@ -1,0 +1,1 @@
+20 1.5 1 fastest 0.2354 at 0.26 growing 12 found 40 n=85184 242s mirrors

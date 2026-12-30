@@ -1,0 +1,6 @@
+[(0, 1), (0, 2), (0, 3), (0, 4), (1, 2), (1, 3), (1, 4), (2, 3), (2, 4), (3, 4)] [[0.577, 0.577, 0.577], [0.577, -0.577, -0.577], [-0.577, 0.577, -0.577], [-0.577, -0.577, 0.577]]
+8 kinds of ring signs
+ring signs (np.int64(6), np.int64(6), np.int64(6), np.int64(6), np.int64(6))
+x 3.0 exclusion lowest [np.float64(-1.3407), np.float64(-1.2479)] (+-+) all rings of three minus: -1.3283
+x 6.0 exclusion lowest [np.float64(-0.6973), np.float64(-0.6554)] (+-+) all rings of three minus: -0.7077
+check by states (---): -1.3045, free -1.3045

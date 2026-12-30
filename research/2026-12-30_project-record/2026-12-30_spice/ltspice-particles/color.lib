@@ -1,0 +1,539 @@
+* color.lib   parts for LTspice: voxels that ask a price for color's flux (sheets 16 and 16b), and corners with slip parts that need no price (16c and 16d). Needs nothing else.
+* Units of these parts: 1 V = 1 MeV for one unit of color's flux, 1 C = one unit of flux, 1 J = 1 MeV. A step (one voxel) is 0.2 fm on the sheets.
+* VOX4M   one flat voxel with four walls (w e n s = the middle of each wall, m = the voxel's middle, where an end can sit). Each half wall is an
+*         ordinary capacitor (2 Cw) in series with a source that reads the charge on the voxel's walls and pushes back with a constant voltage,
+*         whatever the amount: price x direction / 2. Energy in the voxel = price x sqrt(X^2 + Y^2), X = mean of the charge through w and e, Y = through s and n.
+*         Written as a current source across its own small resistor (drag), which is the same thing with half the unknowns.
+*         A source that depends on the charge alone gives back all it took: no loss. Settings: price (volts a step), soft (how little flux still
+*         counts as none), Cw (farads a wall), drag (ohms in each half wall, only there to help the program: burns under a thousandth, or 0.8 % with full = 0),
+*         alone = 1: every wall asks for itself (the counter-case).
+* VOX4    the same without a pin in the middle
+* VOX6P   a voxel with six walls whose flux is a phasor (two parts, a and b): the three colors are 1 at 0, 120 and 240 degrees.
+*         Price x sqrt(|P|^2 + 2 full |Pxa Pyb - Pxb Pya|). full = 1: two colors that cross in one voxel are both charged in full.
+*         full = 0: the plain root, which gives a rebate.
+* STAR37  37 of them, three ends (r, g, b) three steps from the middle, and the middle itself (z), where a neutral wire could go. One unit into r is r1 = 1, r2 = 0;
+*         into g it is -1/2 and 0.866; into b -1/2 and -0.866
+* Known: a price at small fields gives a string ('t Hooft, hep-th/0207179). Where the price comes from isn't told here. CORNER and SLIP at the end of this file get along without one.
+.subckt VOX4M w e n s m
+C1 w c1 {2*Cw}
+R1 w c1 1e12
+RS1 c1 m {drag}
+B1 c1 m I=-(V(ux)+{alone}*{price}*{Cw}*V(w,c1)/sqrt(4*{Cw}*{Cw}*V(w,c1)*V(w,c1)+{soft}*{soft}))/{drag}
+C2 c2 e {2*Cw}
+R2 c2 e 1e12
+RS2 m c2 {drag}
+B2 m c2 I=-(V(ux)+{alone}*{price}*{Cw}*V(c2,e)/sqrt(4*{Cw}*{Cw}*V(c2,e)*V(c2,e)+{soft}*{soft}))/{drag}
+C3 s c3 {2*Cw}
+R3 s c3 1e12
+RS3 c3 m {drag}
+B3 c3 m I=-(V(uy)+{alone}*{price}*{Cw}*V(s,c3)/sqrt(4*{Cw}*{Cw}*V(s,c3)*V(s,c3)+{soft}*{soft}))/{drag}
+C4 c4 n {2*Cw}
+R4 c4 n 1e12
+RS4 m c4 {drag}
+B4 m c4 I=-(V(uy)+{alone}*{price}*{Cw}*V(c4,n)/sqrt(4*{Cw}*{Cw}*V(c4,n)*V(c4,n)+{soft}*{soft}))/{drag}
+BX 0 x I={Cw}*(V(w,c1)+V(c2,e))
+RX x 0 1
+BY 0 y I={Cw}*(V(s,c3)+V(c4,n))
+RY y 0 1
+BR 0 r I=sqrt(V(x)*V(x)+V(y)*V(y)+{soft}*{soft})
+RR r 0 1
+BUX 0 ux I=(1-{alone})*{price}*0.5*V(x)/V(r)
+RUX ux 0 1
+BUY 0 uy I=(1-{alone})*{price}*0.5*V(y)/V(r)
+RUY uy 0 1
+.ends VOX4M
+.subckt VOX4 w e n s
+X1 w e n s m VOX4M
+.ends VOX4
+.subckt VOX6P p1a p1b p2a p2b p3a p3b p4a p4b p5a p5b p6a p6b ma mb
+C1a c1a p1a {2*Cw}
+R1a c1a p1a 1e12
+RS1a ma c1a {drag}
+B1a ma c1a I=-0.5*(1*V(uxa))/{drag}
+C2a c2a p2a {2*Cw}
+R2a c2a p2a 1e12
+RS2a ma c2a {drag}
+B2a ma c2a I=-0.5*(0.5*V(uxa)+0.866025403784*V(uya))/{drag}
+C3a c3a p3a {2*Cw}
+R3a c3a p3a 1e12
+RS3a ma c3a {drag}
+B3a ma c3a I=-0.5*(-0.5*V(uxa)+0.866025403784*V(uya))/{drag}
+C4a c4a p4a {2*Cw}
+R4a c4a p4a 1e12
+RS4a ma c4a {drag}
+B4a ma c4a I=-0.5*(-1*V(uxa))/{drag}
+C5a c5a p5a {2*Cw}
+R5a c5a p5a 1e12
+RS5a ma c5a {drag}
+B5a ma c5a I=-0.5*(-0.5*V(uxa)-0.866025403784*V(uya))/{drag}
+C6a c6a p6a {2*Cw}
+R6a c6a p6a 1e12
+RS6a ma c6a {drag}
+B6a ma c6a I=-0.5*(0.5*V(uxa)-0.866025403784*V(uya))/{drag}
+BXA 0 xa I={Cw}*(1*V(c1a,p1a)+0.5*V(c2a,p2a)-0.5*V(c3a,p3a)-1*V(c4a,p4a)-0.5*V(c5a,p5a)+0.5*V(c6a,p6a))
+RXA xa 0 1
+BYA 0 ya I={Cw}*(0.866025403784*V(c2a,p2a)+0.866025403784*V(c3a,p3a)-0.866025403784*V(c5a,p5a)-0.866025403784*V(c6a,p6a))
+RYA ya 0 1
+C1b c1b p1b {2*Cw}
+R1b c1b p1b 1e12
+RS1b mb c1b {drag}
+B1b mb c1b I=-0.5*(1*V(uxb))/{drag}
+C2b c2b p2b {2*Cw}
+R2b c2b p2b 1e12
+RS2b mb c2b {drag}
+B2b mb c2b I=-0.5*(0.5*V(uxb)+0.866025403784*V(uyb))/{drag}
+C3b c3b p3b {2*Cw}
+R3b c3b p3b 1e12
+RS3b mb c3b {drag}
+B3b mb c3b I=-0.5*(-0.5*V(uxb)+0.866025403784*V(uyb))/{drag}
+C4b c4b p4b {2*Cw}
+R4b c4b p4b 1e12
+RS4b mb c4b {drag}
+B4b mb c4b I=-0.5*(-1*V(uxb))/{drag}
+C5b c5b p5b {2*Cw}
+R5b c5b p5b 1e12
+RS5b mb c5b {drag}
+B5b mb c5b I=-0.5*(-0.5*V(uxb)-0.866025403784*V(uyb))/{drag}
+C6b c6b p6b {2*Cw}
+R6b c6b p6b 1e12
+RS6b mb c6b {drag}
+B6b mb c6b I=-0.5*(0.5*V(uxb)-0.866025403784*V(uyb))/{drag}
+BXB 0 xb I={Cw}*(1*V(c1b,p1b)+0.5*V(c2b,p2b)-0.5*V(c3b,p3b)-1*V(c4b,p4b)-0.5*V(c5b,p5b)+0.5*V(c6b,p6b))
+RXB xb 0 1
+BYB 0 yb I={Cw}*(0.866025403784*V(c2b,p2b)+0.866025403784*V(c3b,p3b)-0.866025403784*V(c5b,p5b)-0.866025403784*V(c6b,p6b))
+RYB yb 0 1
+BD 0 d I=V(xa)*V(yb)-V(xb)*V(ya)
+RD d 0 1
+BSG 0 sg I={full}*V(d)/sqrt(V(d)*V(d)+{soft}*{soft}*{soft}*{soft})
+RSG sg 0 1
+BR 0 r I=sqrt(V(xa)*V(xa)+V(xb)*V(xb)+V(ya)*V(ya)+V(yb)*V(yb)+2*{full}*sqrt(V(d)*V(d)+{soft}*{soft}*{soft}*{soft})+{soft}*{soft})
+RR r 0 1
+BUXA 0 uxa I={price}*(V(xa)+V(sg)*V(yb))/V(r)
+RUXA uxa 0 1
+BUYB 0 uyb I={price}*(V(yb)+V(sg)*V(xa))/V(r)
+RUYB uyb 0 1
+BUXB 0 uxb I={price}*(V(xb)-V(sg)*V(ya))/V(r)
+RUXB uxb 0 1
+BUYA 0 uya I={price}*(V(ya)-V(sg)*V(xb))/V(r)
+RUYA uya 0 1
+.ends VOX6P
+.subckt STAR37 r1 r2 g1 g2 b1 b2 z1 z2
+X1 w1a w1b w2a w2b o1_3a o1_3b o1_4a o1_4b o1_5a o1_5b w3a w3b m1a m1b VOX6P
+X2 w4a w4b w5a w5b o2_3a o2_3b o2_4a o2_4b w2a w2b w6a w6b m2a m2b VOX6P
+X3 w7a w7b w8a w8b o3_3a o3_3b o3_4a o3_4b w5a w5b w9a w9b m3a m3b VOX6P
+X4 w10a w10b o4_2a o4_2b o4_3a o4_3b o4_4a o4_4b w8a w8b w11a w11b g1 g2 VOX6P
+X5 w12a w12b w13a w13b w3a w3b o5_4a o5_4b o5_5a o5_5b w14a w14b m5a m5b VOX6P
+X6 w15a w15b w16a w16b w6a w6b w1a w1b w13a w13b w17a w17b m6a m6b VOX6P
+X7 w18a w18b w19a w19b w9a w9b w4a w4b w16a w16b w20a w20b m7a m7b VOX6P
+X8 w21a w21b w22a w22b w11a w11b w7a w7b w19a w19b w23a w23b m8a m8b VOX6P
+X9 w24a w24b o9_2a o9_2b o9_3a o9_3b w10a w10b w22a w22b w25a w25b m9a m9b VOX6P
+X10 w26a w26b w27a w27b w14a w14b o10_4a o10_4b o10_5a o10_5b w28a w28b m10a m10b VOX6P
+X11 w29a w29b w30a w30b w17a w17b w12a w12b w27a w27b w31a w31b m11a m11b VOX6P
+X12 w32a w32b w33a w33b w20a w20b w15a w15b w30a w30b w34a w34b m12a m12b VOX6P
+X13 w35a w35b w36a w36b w23a w23b w18a w18b w33a w33b w37a w37b m13a m13b VOX6P
+X14 w38a w38b w39a w39b w25a w25b w21a w21b w36a w36b w40a w40b m14a m14b VOX6P
+X15 w41a w41b o15_2a o15_2b o15_3a o15_3b w24a w24b w39a w39b w42a w42b m15a m15b VOX6P
+X16 w43a w43b w44a w44b w28a w28b o16_4a o16_4b o16_5a o16_5b o16_6a o16_6b b1 b2 VOX6P
+X17 w45a w45b w46a w46b w31a w31b w26a w26b w44a w44b w47a w47b m17a m17b VOX6P
+X18 w48a w48b w49a w49b w34a w34b w29a w29b w46a w46b w50a w50b m18a m18b VOX6P
+X19 w51a w51b w52a w52b w37a w37b w32a w32b w49a w49b w53a w53b z1 z2 VOX6P
+X20 w54a w54b w55a w55b w40a w40b w35a w35b w52a w52b w56a w56b m20a m20b VOX6P
+X21 w57a w57b w58a w58b w42a w42b w38a w38b w55a w55b w59a w59b m21a m21b VOX6P
+X22 o22_1a o22_1b o22_2a o22_2b o22_3a o22_3b w41a w41b w58a w58b w60a w60b m22a m22b VOX6P
+X23 w61a w61b w62a w62b w47a w47b w43a w43b o23_5a o23_5b o23_6a o23_6b m23a m23b VOX6P
+X24 w63a w63b w64a w64b w50a w50b w45a w45b w62a w62b w65a w65b m24a m24b VOX6P
+X25 w66a w66b w67a w67b w53a w53b w48a w48b w64a w64b w68a w68b m25a m25b VOX6P
+X26 w69a w69b w70a w70b w56a w56b w51a w51b w67a w67b w71a w71b m26a m26b VOX6P
+X27 w72a w72b w73a w73b w59a w59b w54a w54b w70a w70b w74a w74b m27a m27b VOX6P
+X28 o28_1a o28_1b o28_2a o28_2b w60a w60b w57a w57b w73a w73b w75a w75b m28a m28b VOX6P
+X29 w76a w76b w77a w77b w65a w65b w61a w61b o29_5a o29_5b o29_6a o29_6b m29a m29b VOX6P
+X30 w78a w78b w79a w79b w68a w68b w63a w63b w77a w77b w80a w80b m30a m30b VOX6P
+X31 w81a w81b w82a w82b w71a w71b w66a w66b w79a w79b w83a w83b m31a m31b VOX6P
+X32 w84a w84b w85a w85b w74a w74b w69a w69b w82a w82b w86a w86b m32a m32b VOX6P
+X33 o33_1a o33_1b o33_2a o33_2b w75a w75b w72a w72b w85a w85b w87a w87b m33a m33b VOX6P
+X34 o34_1a o34_1b w88a w88b w80a w80b w76a w76b o34_5a o34_5b o34_6a o34_6b m34a m34b VOX6P
+X35 o35_1a o35_1b w89a w89b w83a w83b w78a w78b w88a w88b o35_6a o35_6b m35a m35b VOX6P
+X36 o36_1a o36_1b w90a w90b w86a w86b w81a w81b w89a w89b o36_6a o36_6b m36a m36b VOX6P
+X37 o37_1a o37_1b o37_2a o37_2b w87a w87b w84a w84b w90a w90b o37_6a o37_6b r1 r2 VOX6P
+.ends STAR37
+
+* ------------------------------------------------------------------------------------------------ sheets 16c and 16d: strings that hold themselves together. No price here
+* SLIP    the new part, two pins. Its volts go as the sine of the charge that has gone through it: V = top x sin(2 pi q). Half a unit through it costs
+*         top/pi joules, a whole unit nothing. It stores and gives back, it burns nothing: a capacitor whose volts repeat. Start it from rest, because it only
+*         knows the charge that went through since then. This is the mirror image of a Josephson junction (there the
+*         amperes go as the sine, and the sum of the volts over time stands in the brackets). One such part exists: a thin cold superconducting
+*         wire, whose volts repeat after each pair of electrons (Mooij and Nazarov, cond-mat/0511535; steps in the current seen in arXiv 2208.05811). No net of them does.
+* CORNER  the place where four voxels of a flat sheet meet. Its four pins are the four WALLS that end there (n e s w), not the voxels: volts on a pin = volts
+*         across that wall, charge on it = flux through that wall. Half of each wall's capacitor sits here, the other half in the next corner. The ring round
+*         the corner goes through n and e forwards and through s and w backwards, by ideal windings, because two rings share every wall. In the ring sit one
+*         slip part and a small resistor (drag) to help the program. What runs round a ring changes no voxel's sum, so an end stays where it is, however the
+*         flux spreads. In the kit for materials the same ring has a coil. Here nothing travels, so it's left out.
+*         Settings: Vc (volts of the slip part), Cw (farads of a wall), drag (ohms). Every corner adds its joules to Jwalls and Jslips (1 V = 1 MeV)
+* HAND6   the hand on sheet 16c. Pushes one unit through six walls, one after the other, a second each, and then back. joules = what it has put in
+.global Jwalls Jslips
+.subckt SLIP p m params: top=1
+V1 p x 0
+F1 0 q V1 1
+C1 q 0 1
+R1 q 0 1e12
+B1 x m V={top}*sin(6.283185307179586*V(q))
+.ends SLIP
+.subckt CORNER n e s w
+CN n 0 {Cw/2}
+CE e 0 {Cw/2}
+CS s 0 {Cw/2}
+CW w 0 {Cw/2}
+RN n 0 1e12
+RE e 0 1e12
+RS s 0 1e12
+RW w 0 1e12
+E1 x1 0 0 n 1
+E2 x2 x1 0 e 1
+E3 x3 x2 s 0 1
+E4 x4 x3 w 0 1
+RD x4 x5 {drag}
+XS x5 x6 SLIP params: top={Vc}
+VR x6 0 0
+FN 0 n VR 1
+FE 0 e VR 1
+FS s 0 VR 1
+FW w 0 VR 1
+FQ 0 q VR 1
+CQ q 0 1
+RQ q 0 1e12
+BJW 0 Jwalls I=0.25*{Cw}*(V(n)*V(n)+V(e)*V(e)+V(s)*V(s)+V(w)*V(w))
+BJS 0 Jslips I={Vc}*(1-cos(6.283185307179586*V(q)))/6.283185307179586
+.ends CORNER
+.subckt HAND6 w1 w2 w3 w4 w5 w6 joules steps
+I1 0 m1 PWL(0 0 0.001 1.25 0.8 1.25 0.801 0 12 0 12.001 -1.25 12.8 -1.25 12.801 0)
+V1 m1 w1 0
+I2 0 m2 PWL(0 0 1 0 1.001 1.25 1.8 1.25 1.801 0 11 0 11.001 -1.25 11.8 -1.25 11.801 0)
+V2 m2 w2 0
+I3 0 m3 PWL(0 0 2 0 2.001 1.25 2.8 1.25 2.801 0 10 0 10.001 -1.25 10.8 -1.25 10.801 0)
+V3 m3 w3 0
+I4 0 m4 PWL(0 0 3 0 3.001 1.25 3.8 1.25 3.801 0 9 0 9.001 -1.25 9.8 -1.25 9.801 0)
+V4 m4 w4 0
+I5 0 m5 PWL(0 0 4 0 4.001 1.25 4.8 1.25 4.801 0 8 0 8.001 -1.25 8.8 -1.25 8.801 0)
+V5 m5 w5 0
+I6 0 m6 PWL(0 0 5 0 5.001 1.25 5.8 1.25 5.801 0 7 0 7.001 -1.25 7.8 -1.25 7.801 0)
+V6 m6 w6 0
+BJ 0 joules I=V(w1)*I(V1)+V(w2)*I(V2)+V(w3)*I(V3)+V(w4)*I(V4)+V(w5)*I(V5)+V(w6)*I(V6)
+CJ joules 0 1
+RJ joules 0 1e12
+BS 0 steps I=I(V1)+I(V2)+I(V3)+I(V4)+I(V5)+I(V6)
+CS steps 0 1
+RS steps 0 1e12
+.ends HAND6
+* TRICORNER  the corner where three voxels of a sheet with SIX walls each meet, for color's three phases. Flux is a phasor here: every wall is two pins, a and b, and
+*         the three colors are one unit at 0, 120 and 240 degrees. In the ring sit three slip parts in delta, one between each two colors: each counts how much more of the
+*         one color than of the other has gone round, so one unit of one color counts +1 in one, -1 in the next and 0 in the third, and costs nothing when it's whole.
+*         Written with current sources and one volt for each ampere in the ring, which is the same thing as CORNER with fewer unknowns. way = 1 or -1: ring with or against its walls
+* STAR127 127 such voxels. Four places for an end, all "arm" steps from the middle (1 to 4): r, g and b a third of a turn apart, s opposite to r. A pin pair is a port between the
+*         middle and that place: volts = volts along the arm's walls added up, amperes = flux sent out along the arm. No price, no rule for colors that cross, no neutral
+.subckt TRICORNER p1a p1b p2a p2b p3a p3b params: way=1
+C1a p1a 0 {Cw/2}
+R1a p1a 0 1e12
+G1a 0 p1a ia 0 {way}
+C1b p1b 0 {Cw/2}
+R1b p1b 0 1e12
+G1b 0 p1b ib 0 {way}
+C2a p2a 0 {Cw/2}
+R2a p2a 0 1e12
+G2a 0 p2a ia 0 {way}
+C2b p2b 0 {Cw/2}
+R2b p2b 0 1e12
+G2b 0 p2b ib 0 {way}
+C3a p3a 0 {Cw/2}
+R3a p3a 0 1e12
+G3a 0 p3a ia 0 {way}
+C3b p3b 0 {Cw/2}
+R3b p3b 0 1e12
+G3b 0 p3b ib 0 {way}
+BSA sa 0 V={Vc}*(sin(6.283185307179586*V(x1))-sin(6.283185307179586*V(x3)))
+BSB sb 0 V={Vc}*(1.1547005383792515*sin(6.283185307179586*V(x2))-0.5773502691896258*(sin(6.283185307179586*V(x1))+sin(6.283185307179586*V(x3))))
+BIa 0 ia I=-({way}*(V(p1a)+V(p2a)+V(p3a))+V(sa))/{drag}
+RIa ia 0 1
+GQa 0 qa ia 0 1
+CQa qa 0 1
+RQa qa 0 1e12
+BIb 0 ib I=-({way}*(V(p1b)+V(p2b)+V(p3b))+V(sb))/{drag}
+RIb ib 0 1
+GQb 0 qb ib 0 1
+CQb qb 0 1
+RQb qb 0 1e12
+BX1 x1 0 V=V(qa)-0.5773502691896258*V(qb)
+BX2 x2 0 V=1.1547005383792515*V(qb)
+BX3 x3 0 V=-V(qa)-0.5773502691896258*V(qb)
+BJW 0 Jwalls I=0.25*{Cw}*(V(p1a)*V(p1a)+V(p1b)*V(p1b)+V(p2a)*V(p2a)+V(p2b)*V(p2b)+V(p3a)*V(p3a)+V(p3b)*V(p3b))
+BJS 0 Jslips I={Vc}*(3-cos(6.283185307179586*V(x1))-cos(6.283185307179586*V(x2))-cos(6.283185307179586*V(x3)))/6.283185307179586
+.ends TRICORNER
+.subckt STAR127 r1 r2 g1 g2 b1 b2 s1 s2 params: arm=3
+.param on1={max(0,min(1,arm-0))}
+.param on2={max(0,min(1,arm-1))}
+.param on3={max(0,min(1,arm-2))}
+.param on4={max(0,min(1,arm-3))}
+X1 w15a w15b w1a w1b w18a w18b TRICORNER params: way=-1
+X2 w1a w1b w17a w17b w3a w3b TRICORNER params: way=1
+X3 w17a w17b w2a w2b w21a w21b TRICORNER params: way=-1
+X4 w2a w2b w20a w20b w5a w5b TRICORNER params: way=1
+X5 w20a w20b w4a w4b w24a w24b TRICORNER params: way=-1
+X6 w4a w4b w23a w23b w7a w7b TRICORNER params: way=1
+X7 w23a w23b w6a w6b w27a w27b TRICORNER params: way=-1
+X8 w6a w6b w26a w26b w9a w9b TRICORNER params: way=1
+X9 w26a w26b w8a w8b w30a w30b TRICORNER params: way=-1
+X10 w8a w8b w29a w29b w11a w11b TRICORNER params: way=1
+X11 w29a w29b w10a w10b w33a w33b TRICORNER params: way=-1
+X12 w10a w10b w32a w32b w13a w13b TRICORNER params: way=1
+X13 w32a w32b w12a w12b w35a w35b TRICORNER params: way=-1
+X14 w37a w37b w14a w14b w40a w40b TRICORNER params: way=-1
+X15 w14a w14b w39a w39b w18a w18b TRICORNER params: way=1
+X16 w39a w39b w16a w16b w43a w43b TRICORNER params: way=-1
+X17 w16a w16b w42a w42b w21a w21b TRICORNER params: way=1
+X18 w42a w42b w19a w19b w46a w46b TRICORNER params: way=-1
+X19 w19a w19b w45a w45b w24a w24b TRICORNER params: way=1
+X20 w45a w45b w22a w22b w49a w49b TRICORNER params: way=-1
+X21 w22a w22b w48a w48b w27a w27b TRICORNER params: way=1
+X22 w48a w48b w25a w25b w52a w52b TRICORNER params: way=-1
+X23 w25a w25b w51a w51b w30a w30b TRICORNER params: way=1
+X24 w51a w51b w28a w28b w55a w55b TRICORNER params: way=-1
+X25 w28a w28b w54a w54b w33a w33b TRICORNER params: way=1
+X26 w54a w54b w31a w31b w58a w58b TRICORNER params: way=-1
+X27 w31a w31b w57a w57b w35a w35b TRICORNER params: way=1
+X28 w57a w57b w34a w34b w60a w60b TRICORNER params: way=-1
+X29 w62a w62b w36a w36b w65a w65b TRICORNER params: way=-1
+X30 w36a w36b w64a w64b w40a w40b TRICORNER params: way=1
+X31 w64a w64b w38a w38b w68a w68b TRICORNER params: way=-1
+X32 w38a w38b w67a w67b w43a w43b TRICORNER params: way=1
+X33 w67a w67b w41a w41b w71a w71b TRICORNER params: way=-1
+X34 w41a w41b w70a w70b w46a w46b TRICORNER params: way=1
+X35 w70a w70b w44a w44b w74a w74b TRICORNER params: way=-1
+X36 w44a w44b w73a w73b w49a w49b TRICORNER params: way=1
+X37 w73a w73b w47a w47b w77a w77b TRICORNER params: way=-1
+X38 w47a w47b w76a w76b w52a w52b TRICORNER params: way=1
+X39 w76a w76b w50a w50b w80a w80b TRICORNER params: way=-1
+X40 w50a w50b w79a w79b w55a w55b TRICORNER params: way=1
+X41 w79a w79b w53a w53b w83a w83b TRICORNER params: way=-1
+X42 w53a w53b w82a w82b w58a w58b TRICORNER params: way=1
+X43 w82a w82b w56a w56b w86a w86b TRICORNER params: way=-1
+X44 w56a w56b w85a w85b w60a w60b TRICORNER params: way=1
+X45 w85a w85b w59a w59b w88a w88b TRICORNER params: way=-1
+X46 w90a w90b w61a w61b w93a w93b TRICORNER params: way=-1
+X47 w61a w61b w92a w92b w65a w65b TRICORNER params: way=1
+X48 w92a w92b w63a w63b w96a w96b TRICORNER params: way=-1
+X49 w63a w63b w95a w95b w68a w68b TRICORNER params: way=1
+X50 w95a w95b w66a w66b w99a w99b TRICORNER params: way=-1
+X51 w66a w66b w98a w98b w71a w71b TRICORNER params: way=1
+X52 w98a w98b w69a w69b w102a w102b TRICORNER params: way=-1
+X53 w69a w69b w101a w101b w74a w74b TRICORNER params: way=1
+X54 w101a w101b w72a w72b w105a w105b TRICORNER params: way=-1
+X55 w72a w72b w104a w104b w77a w77b TRICORNER params: way=1
+X56 w104a w104b w75a w75b w108a w108b TRICORNER params: way=-1
+X57 w75a w75b w107a w107b w80a w80b TRICORNER params: way=1
+X58 w107a w107b w78a w78b w111a w111b TRICORNER params: way=-1
+X59 w78a w78b w110a w110b w83a w83b TRICORNER params: way=1
+X60 w110a w110b w81a w81b w114a w114b TRICORNER params: way=-1
+X61 w81a w81b w113a w113b w86a w86b TRICORNER params: way=1
+X62 w113a w113b w84a w84b w117a w117b TRICORNER params: way=-1
+X63 w84a w84b w116a w116b w88a w88b TRICORNER params: way=1
+X64 w116a w116b w87a w87b w119a w119b TRICORNER params: way=-1
+X65 w121a w121b w89a w89b w124a w124b TRICORNER params: way=-1
+X66 w89a w89b w123a w123b w93a w93b TRICORNER params: way=1
+X67 w123a w123b w91a w91b w127a w127b TRICORNER params: way=-1
+X68 w91a w91b w126a w126b w96a w96b TRICORNER params: way=1
+X69 w126a w126b w94a w94b w130a w130b TRICORNER params: way=-1
+X70 w94a w94b w129a w129b w99a w99b TRICORNER params: way=1
+X71 w129a w129b w97a w97b w133a w133b TRICORNER params: way=-1
+X72 w97a w97b w132a w132b w102a w102b TRICORNER params: way=1
+X73 w132a w132b w100a w100b w136a w136b TRICORNER params: way=-1
+X74 w100a w100b w135a w135b w105a w105b TRICORNER params: way=1
+X75 w135a w135b w103a w103b w139a w139b TRICORNER params: way=-1
+X76 w103a w103b w138a w138b w108a w108b TRICORNER params: way=1
+X77 w138a w138b w106a w106b w142a w142b TRICORNER params: way=-1
+X78 w106a w106b w141a w141b w111a w111b TRICORNER params: way=1
+X79 w141a w141b w109a w109b w145a w145b TRICORNER params: way=-1
+X80 w109a w109b w144a w144b w114a w114b TRICORNER params: way=1
+X81 w144a w144b w112a w112b w148a w148b TRICORNER params: way=-1
+X82 w112a w112b w147a w147b w117a w117b TRICORNER params: way=1
+X83 w147a w147b w115a w115b w151a w151b TRICORNER params: way=-1
+X84 w115a w115b w150a w150b w119a w119b TRICORNER params: way=1
+X85 w150a w150b w118a w118b w153a w153b TRICORNER params: way=-1
+X86 w155a w155b w120a w120b w158a w158b TRICORNER params: way=-1
+X87 w120a w120b w157a w157b w124a w124b TRICORNER params: way=1
+X88 w157a w157b w122a w122b w161a w161b TRICORNER params: way=-1
+X89 w122a w122b w160a w160b w127a w127b TRICORNER params: way=1
+X90 w160a w160b w125a w125b w164a w164b TRICORNER params: way=-1
+X91 w125a w125b w163a w163b w130a w130b TRICORNER params: way=1
+X92 w163a w163b w128a w128b w167a w167b TRICORNER params: way=-1
+X93 w128a w128b w166a w166b w133a w133b TRICORNER params: way=1
+X94 w166a w166b w131a w131b w170a w170b TRICORNER params: way=-1
+X95 w131a w131b w169a w169b w136a w136b TRICORNER params: way=1
+X96 w169a w169b w134a w134b w173a w173b TRICORNER params: way=-1
+X97 w134a w134b w172a w172b w139a w139b TRICORNER params: way=1
+X98 w172a w172b w137a w137b w176a w176b TRICORNER params: way=-1
+X99 w137a w137b w175a w175b w142a w142b TRICORNER params: way=1
+X100 w175a w175b w140a w140b w179a w179b TRICORNER params: way=-1
+X101 w140a w140b w178a w178b w145a w145b TRICORNER params: way=1
+X102 w178a w178b w143a w143b w182a w182b TRICORNER params: way=-1
+X103 w143a w143b w181a w181b w148a w148b TRICORNER params: way=1
+X104 w181a w181b w146a w146b w185a w185b TRICORNER params: way=-1
+X105 w146a w146b w184a w184b w151a w151b TRICORNER params: way=1
+X106 w184a w184b w149a w149b w188a w188b TRICORNER params: way=-1
+X107 w149a w149b w187a w187b w153a w153b TRICORNER params: way=1
+X108 w187a w187b w152a w152b w189a w189b TRICORNER params: way=-1
+X109 w154a w154b w191a w191b w158a w158b TRICORNER params: way=1
+X110 w191a w191b w156a w156b w194a w194b TRICORNER params: way=-1
+X111 w156a w156b w193a w193b w161a w161b TRICORNER params: way=1
+X112 w193a w193b w159a w159b w197a w197b TRICORNER params: way=-1
+X113 w159a w159b w196a w196b w164a w164b TRICORNER params: way=1
+X114 w196a w196b w162a w162b w200a w200b TRICORNER params: way=-1
+X115 w162a w162b w199a w199b w167a w167b TRICORNER params: way=1
+X116 w199a w199b w165a w165b w203a w203b TRICORNER params: way=-1
+X117 w165a w165b w202a w202b w170a w170b TRICORNER params: way=1
+X118 w202a w202b w168a w168b w206a w206b TRICORNER params: way=-1
+X119 w168a w168b w205a w205b w173a w173b TRICORNER params: way=1
+X120 w205a w205b w171a w171b w209a w209b TRICORNER params: way=-1
+X121 w171a w171b w208a w208b w176a w176b TRICORNER params: way=1
+X122 w208a w208b w174a w174b w212a w212b TRICORNER params: way=-1
+X123 w174a w174b w211a w211b w179a w179b TRICORNER params: way=1
+X124 w211a w211b w177a w177b w215a w215b TRICORNER params: way=-1
+X125 w177a w177b w214a w214b w182a w182b TRICORNER params: way=1
+X126 w214a w214b w180a w180b w218a w218b TRICORNER params: way=-1
+X127 w180a w180b w217a w217b w185a w185b TRICORNER params: way=1
+X128 w217a w217b w183a w183b w221a w221b TRICORNER params: way=-1
+X129 w183a w183b w220a w220b w188a w188b TRICORNER params: way=1
+X130 w220a w220b w186a w186b w223a w223b TRICORNER params: way=-1
+X131 w186a w186b w222a w222b w189a w189b TRICORNER params: way=1
+X132 w190a w190b w225a w225b w194a w194b TRICORNER params: way=1
+X133 w225a w225b w192a w192b w228a w228b TRICORNER params: way=-1
+X134 w192a w192b w227a w227b w197a w197b TRICORNER params: way=1
+X135 w227a w227b w195a w195b w231a w231b TRICORNER params: way=-1
+X136 w195a w195b w230a w230b w200a w200b TRICORNER params: way=1
+X137 w230a w230b w198a w198b w234a w234b TRICORNER params: way=-1
+X138 w198a w198b w233a w233b w203a w203b TRICORNER params: way=1
+X139 w233a w233b w201a w201b w237a w237b TRICORNER params: way=-1
+X140 w201a w201b w236a w236b w206a w206b TRICORNER params: way=1
+X141 w236a w236b w204a w204b w240a w240b TRICORNER params: way=-1
+X142 w204a w204b w239a w239b w209a w209b TRICORNER params: way=1
+X143 w239a w239b w207a w207b w243a w243b TRICORNER params: way=-1
+X144 w207a w207b w242a w242b w212a w212b TRICORNER params: way=1
+X145 w242a w242b w210a w210b w246a w246b TRICORNER params: way=-1
+X146 w210a w210b w245a w245b w215a w215b TRICORNER params: way=1
+X147 w245a w245b w213a w213b w249a w249b TRICORNER params: way=-1
+X148 w213a w213b w248a w248b w218a w218b TRICORNER params: way=1
+X149 w248a w248b w216a w216b w252a w252b TRICORNER params: way=-1
+X150 w216a w216b w251a w251b w221a w221b TRICORNER params: way=1
+X151 w251a w251b w219a w219b w254a w254b TRICORNER params: way=-1
+X152 w219a w219b w253a w253b w223a w223b TRICORNER params: way=1
+X153 w224a w224b w256a w256b w228a w228b TRICORNER params: way=1
+X154 w256a w256b w226a w226b w259a w259b TRICORNER params: way=-1
+X155 w226a w226b w258a w258b w231a w231b TRICORNER params: way=1
+X156 w258a w258b w229a w229b w262a w262b TRICORNER params: way=-1
+X157 w229a w229b w261a w261b w234a w234b TRICORNER params: way=1
+X158 w261a w261b w232a w232b w265a w265b TRICORNER params: way=-1
+X159 w232a w232b w264a w264b w237a w237b TRICORNER params: way=1
+X160 w264a w264b w235a w235b w268a w268b TRICORNER params: way=-1
+X161 w235a w235b w267a w267b w240a w240b TRICORNER params: way=1
+X162 w267a w267b w238a w238b w271a w271b TRICORNER params: way=-1
+X163 w238a w238b w270a w270b w243a w243b TRICORNER params: way=1
+X164 w270a w270b w241a w241b w274a w274b TRICORNER params: way=-1
+X165 w241a w241b w273a w273b w246a w246b TRICORNER params: way=1
+X166 w273a w273b w244a w244b w277a w277b TRICORNER params: way=-1
+X167 w244a w244b w276a w276b w249a w249b TRICORNER params: way=1
+X168 w276a w276b w247a w247b w280a w280b TRICORNER params: way=-1
+X169 w247a w247b w279a w279b w252a w252b TRICORNER params: way=1
+X170 w279a w279b w250a w250b w282a w282b TRICORNER params: way=-1
+X171 w250a w250b w281a w281b w254a w254b TRICORNER params: way=1
+X172 w255a w255b w284a w284b w259a w259b TRICORNER params: way=1
+X173 w284a w284b w257a w257b w287a w287b TRICORNER params: way=-1
+X174 w257a w257b w286a w286b w262a w262b TRICORNER params: way=1
+X175 w286a w286b w260a w260b w290a w290b TRICORNER params: way=-1
+X176 w260a w260b w289a w289b w265a w265b TRICORNER params: way=1
+X177 w289a w289b w263a w263b w293a w293b TRICORNER params: way=-1
+X178 w263a w263b w292a w292b w268a w268b TRICORNER params: way=1
+X179 w292a w292b w266a w266b w296a w296b TRICORNER params: way=-1
+X180 w266a w266b w295a w295b w271a w271b TRICORNER params: way=1
+X181 w295a w295b w269a w269b w299a w299b TRICORNER params: way=-1
+X182 w269a w269b w298a w298b w274a w274b TRICORNER params: way=1
+X183 w298a w298b w272a w272b w302a w302b TRICORNER params: way=-1
+X184 w272a w272b w301a w301b w277a w277b TRICORNER params: way=1
+X185 w301a w301b w275a w275b w305a w305b TRICORNER params: way=-1
+X186 w275a w275b w304a w304b w280a w280b TRICORNER params: way=1
+X187 w304a w304b w278a w278b w307a w307b TRICORNER params: way=-1
+X188 w278a w278b w306a w306b w282a w282b TRICORNER params: way=1
+X189 w283a w283b w309a w309b w287a w287b TRICORNER params: way=1
+X190 w309a w309b w285a w285b w312a w312b TRICORNER params: way=-1
+X191 w285a w285b w311a w311b w290a w290b TRICORNER params: way=1
+X192 w311a w311b w288a w288b w315a w315b TRICORNER params: way=-1
+X193 w288a w288b w314a w314b w293a w293b TRICORNER params: way=1
+X194 w314a w314b w291a w291b w318a w318b TRICORNER params: way=-1
+X195 w291a w291b w317a w317b w296a w296b TRICORNER params: way=1
+X196 w317a w317b w294a w294b w321a w321b TRICORNER params: way=-1
+X197 w294a w294b w320a w320b w299a w299b TRICORNER params: way=1
+X198 w320a w320b w297a w297b w324a w324b TRICORNER params: way=-1
+X199 w297a w297b w323a w323b w302a w302b TRICORNER params: way=1
+X200 w323a w323b w300a w300b w327a w327b TRICORNER params: way=-1
+X201 w300a w300b w326a w326b w305a w305b TRICORNER params: way=1
+X202 w326a w326b w303a w303b w329a w329b TRICORNER params: way=-1
+X203 w303a w303b w328a w328b w307a w307b TRICORNER params: way=1
+X204 w308a w308b w330a w330b w312a w312b TRICORNER params: way=1
+X205 w330a w330b w310a w310b w332a w332b TRICORNER params: way=-1
+X206 w310a w310b w331a w331b w315a w315b TRICORNER params: way=1
+X207 w331a w331b w313a w313b w334a w334b TRICORNER params: way=-1
+X208 w313a w313b w333a w333b w318a w318b TRICORNER params: way=1
+X209 w333a w333b w316a w316b w336a w336b TRICORNER params: way=-1
+X210 w316a w316b w335a w335b w321a w321b TRICORNER params: way=1
+X211 w335a w335b w319a w319b w338a w338b TRICORNER params: way=-1
+X212 w319a w319b w337a w337b w324a w324b TRICORNER params: way=1
+X213 w337a w337b w322a w322b w340a w340b TRICORNER params: way=-1
+X214 w322a w322b w339a w339b w327a w327b TRICORNER params: way=1
+X215 w339a w339b w325a w325b w342a w342b TRICORNER params: way=-1
+X216 w325a w325b w341a w341b w329a w329b TRICORNER params: way=1
+Vr1 r1 yr1 0
+Br1 yr1 0 V={on1}*V(w171a)+{on2}*V(w207a)+{on3}*V(w241a)+{on4}*V(w272a)
+Fr11 0 w171a Vr1 {1*on1}
+Fr12 0 w207a Vr1 {1*on2}
+Fr13 0 w241a Vr1 {1*on3}
+Fr14 0 w272a Vr1 {1*on4}
+Vr2 r2 yr2 0
+Br2 yr2 0 V={on1}*V(w171b)+{on2}*V(w207b)+{on3}*V(w241b)+{on4}*V(w272b)
+Fr21 0 w171b Vr2 {1*on1}
+Fr22 0 w207b Vr2 {1*on2}
+Fr23 0 w241b Vr2 {1*on3}
+Fr24 0 w272b Vr2 {1*on4}
+Vg1 g1 yg1 0
+Bg1 yg1 0 V={on1}*V(w172a)+{on2}*V(w138a)+{on3}*V(w107a)+{on4}*V(w79a)
+Fg11 0 w172a Vg1 {1*on1}
+Fg12 0 w138a Vg1 {1*on2}
+Fg13 0 w107a Vg1 {1*on3}
+Fg14 0 w79a Vg1 {1*on4}
+Vg2 g2 yg2 0
+Bg2 yg2 0 V={on1}*V(w172b)+{on2}*V(w138b)+{on3}*V(w107b)+{on4}*V(w79b)
+Fg21 0 w172b Vg2 {1*on1}
+Fg22 0 w138b Vg2 {1*on2}
+Fg23 0 w107b Vg2 {1*on3}
+Fg24 0 w79b Vg2 {1*on4}
+Vb1 b1 yb1 0
+Bb1 yb1 0 V={on1}*V(w173a)+{on2}*V(w170a)+{on3}*V(w167a)+{on4}*V(w164a)
+Fb11 0 w173a Vb1 {1*on1}
+Fb12 0 w170a Vb1 {1*on2}
+Fb13 0 w167a Vb1 {1*on3}
+Fb14 0 w164a Vb1 {1*on4}
+Vb2 b2 yb2 0
+Bb2 yb2 0 V={on1}*V(w173b)+{on2}*V(w170b)+{on3}*V(w167b)+{on4}*V(w164b)
+Fb21 0 w173b Vb2 {1*on1}
+Fb22 0 w170b Vb2 {1*on2}
+Fb23 0 w167b Vb2 {1*on3}
+Fb24 0 w164b Vb2 {1*on4}
+Vs1 s1 ys1 0
+Bs1 ys1 0 V=-1*{on1}*V(w134a)+-1*{on2}*V(w100a)+-1*{on3}*V(w69a)+-1*{on4}*V(w41a)
+Fs11 0 w134a Vs1 {-1*on1}
+Fs12 0 w100a Vs1 {-1*on2}
+Fs13 0 w69a Vs1 {-1*on3}
+Fs14 0 w41a Vs1 {-1*on4}
+Vs2 s2 ys2 0
+Bs2 ys2 0 V=-1*{on1}*V(w134b)+-1*{on2}*V(w100b)+-1*{on3}*V(w69b)+-1*{on4}*V(w41b)
+Fs21 0 w134b Vs2 {-1*on1}
+Fs22 0 w100b Vs2 {-1*on2}
+Fs23 0 w69b Vs2 {-1*on3}
+Fs24 0 w41b Vs2 {-1*on4}
+.ends STAR127

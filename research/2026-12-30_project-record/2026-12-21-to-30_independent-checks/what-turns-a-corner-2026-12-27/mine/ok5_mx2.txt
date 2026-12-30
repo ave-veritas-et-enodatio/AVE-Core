@@ -1,0 +1,28 @@
+five x 3.0 mx 2 tp 0.75 dim 3232 | 120 about the seams, all 64 ring patterns, sorted: [-4.463 -4.28 ]
+no turn, sorted: [-4.08  -4.079 -4.045 -4.043]
+right angles by lot, sorted: [-4.463 -4.28 ]
+nearly none start -4.09502 end -4.458105 after 26 (pull 8.7e-07); next +0.262; largest product [0.79 0.79 0.79 0.79 0.79]
+nearly none start -4.09746 end -4.458105 after 37 (pull 7.9e-07); next +0.262; largest product [0.79 0.79 0.79 0.79 0.79]
+Traceback (most recent call last):
+  File "/home/user/audit35/mine/onek5.py", line 24, in <module>
+    g=[np.abs(c@c.T-np.eye(4)).max() for c in q1]; w=b.low(q1,cls(m if not again else m2),k=2)[0]; print(name,"start %.5f end %.6f after %d (pull %.1e)%s; next +%.3f; largest product"%(l[m],e,nit,gm,again,w[1]-w[0]),np.round(g,2),flush=True)
+                                                     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/audit35/mine/onek.py", line 51, in low
+    w,v=eigsh(s.op(q,r),k=k,which='SA',tol=tol,v0=v0.ravel(),ncv=max(14,3*k)); o=np.argsort(w); return w[o],v[:,o]
+        ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 1664, in eigsh
+    ret = eigs(A, k, M=M, sigma=sigma, which=which, v0=v0,
+               ncv=ncv, maxiter=maxiter, tol=tol,
+               return_eigenvectors=return_eigenvectors, Minv=Minv,
+               OPinv=OPinv)
+  File "/usr/local/lib/python3.13/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 1438, in eigs
+    params.iterate()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 850, in iterate
+    self._raise_no_convergence()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 441, in _raise_no_convergence
+    raise ArpackNoConvergence(f"No convergence ({num_iter} iterations, "
+                              f"{k_ok}/{self.k} eigenvectors converged)",
+                              ev, vec)
+scipy.sparse.linalg._eigen.arpack.arpack.ArpackNoConvergence: ARPACK error -1: No convergence (32321 iterations, 1/2 eigenvectors converged)

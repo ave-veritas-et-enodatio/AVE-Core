@@ -1,0 +1,90 @@
+row	table	id	pile	need	bite	strike
+1	A	.4482	software	any	none	
+2	B	323	narrowing	still	limit	3
+3	C	c066	one design	book	out	
+4	B	155	one design	design	none	
+5	A	.10694	narrowing	step	out	15
+6	A	.5548	software	any	none	
+7	C	c510	one design	design	out	
+8	A	.14277	one design	design	none	
+9	B	121	narrowing	parts	out	8
+10	C	c071	narrowing	still	out	12
+11	C	c406	one design	design	out	
+12	C	c272	narrowing	parts	bill	21
+13	B	204	one design	design	opens	
+14	A	.23785	narrowing	uneven	out	4
+15	C	c241	narrowing	parts	out	8
+16	C	c373	narrowing	still	out	12
+17	B	259e	one design	design	none	
+18	A	.56648	narrowing	uneven	out	4
+19	C	c240	narrowing	flash	out	27
+20	B	17	one design	design	none	
+21	D	clm-2bkp7v	narrowing	last	bill	2
+22	C	c586	narrowing	still	limit	3
+23	D	clm-iz3svl	one design	book	none	
+24	B	163	narrowing	parts	bill	21
+25	C	c494	one design	design	out	
+26	A	.42068	narrowing	parts	out	16
+27	C	c333	narrowing	rows	limit	3
+28	A	.33124	software	any	none	
+29	B	136	software	any	none	
+30	A	.12626	narrowing	rows	bill	2
+31	D	clm-h9aqmt	one design	book	none	
+32	C	c142	one design	design	out	
+33	C	c210	narrowing	last	bill	2
+34	C	c487	narrowing	parts	out	24
+35	D	clm-hp7nlm	one design	book	none	
+36	C	c263	narrowing	parts	out	11
+37	C	c375	narrowing	still	out	12
+38	C	c499	narrowing	uneven	limit	4
+39	B	31	one design	design	none	
+40	C	c419	one design	design	out	
+41	C	c426	one design	design	out	
+42	C	c162	one design	design	out	
+43	C	c341	narrowing	last	bill	6
+44	C	c592	narrowing	new	out	9
+45	C	c550	one design	design	out	
+46	C	c463	software	any	out	
+47	C	c331	narrowing	rows	limit	25
+48	B	320	one design	design	none	
+49	B	325	narrowing	new	bill	9
+50	C	c180	one design	design	out	
+51	B	270	software	any	none	
+52	A	.30957	one design	design	none	
+53	C	c350	software	any	out	
+54	C	c330	narrowing	new	out	9
+55	A	.21920	narrowing	last	bill	2
+56	B	60	one design	design	opens	
+57	D	clm-9gh0a1	narrowing	still	out	11
+58	C	c398	narrowing	rows	limit	3
+59	B	324	narrowing	new	limit	9
+60	C	c380	narrowing	last	bill	2
+61	C	c183	one design	design	out	
+62	C	c548	one design	design	out	
+63	C	c409	one design	design	out	
+64	C	c117	one design	design	out	
+65	B	58	narrowing	uneven	limit	4
+66	C	c189	one design	design	out	
+67	A	.58781	one design	design	none	
+68	A	.4406	software	any	none	
+69	B	90	narrowing	still	bill	12
+70	D	clm-86gq2d	one design	book	none	
+71	A	.60628	one design	design	none	
+72	C	c087	narrowing	last	bill	2
+73	C	c322	one design	design	out	
+74	C	c235	one design	design	out	
+75	B	302	one design	design	none	
+76	D	clm-oilm45	one design	book	none	
+77	C	c251	narrowing	parts	out	21
+78	D	clm-ome498	one design	book	none	
+79	D	clm-enjq28	one design	book	none	
+80	B	14	narrowing	stretch	out	7
+81	D	clm-dfaiwj	one design	book	none	
+82	B	91	narrowing	parts	out	20
+83	B	222	narrowing	behind	out	14
+84	C	c070	narrowing	still	out	12
+85	B	304	software	any	none	
+86	C	c562	one design	design	out	
+87	D	clm-br3bcv	one design	book	none	
+88	C	c255	narrowing	parts	limit	28
+89	B	56	one design	design	none	

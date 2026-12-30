@@ -1,0 +1,7 @@
+(1) halo of one galaxy of 1e11 suns, mean kappa in 100 kpc: map 0.0144, by hand without the hole 0.0141, hole 11.4 kpc
+    at 500 kpc: map 0.00141, by hand 0.00141
+(2) most the rule can add: 0.620 a0, where the ordinary pull is 0.577 a0
+    big   isothermal        : lens asks for 2.11 to 2.21 a0 at 250 kpc, visible matter gives 0.26, so missing 1.85 to 1.95 a0
+    big   NFW, scale 450 kpc: lens asks for 1.82 to 1.91 a0 at 250 kpc, visible matter gives 0.26, so missing 1.56 to 1.65 a0
+    small isothermal        : lens asks for 1.15 to 1.15 a0 at 250 kpc, visible matter gives 0.14, so missing 1.01 to 1.01 a0
+    small NFW, scale 450 kpc: lens asks for 1.00 to 1.00 a0 at 250 kpc, visible matter gives 0.14, so missing 0.86 to 0.86 a0

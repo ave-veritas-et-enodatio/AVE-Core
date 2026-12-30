@@ -1,0 +1,27 @@
+growth at the first number n of pump beats that can make a pair; growth/W=(r z)^n
+  ohms swing    b=0.5 Lp=3 n=2 growth 1.13e-05 4.53e-05 power 2.00 r=0.16
+  ohms swing    b=0.5 Lp=4 n=3 growth 2.48e-07 1.99e-06 power 3.00 r=0.34
+  ohms swing    b=0.5 Lp=5 n=4 growth 1.58e-06 2.54e-05 power 4.00 r=0.50
+  ohms swing    b=0.5 Lp=6 n=4 growth 2.85e-07 4.62e-06 power 4.02 r=0.34
+  ohms swing    b=0.7 Lp=4 n=2 growth 3.22e-05 1.26e-04 power 1.98 r=0.27
+  ohms swing    b=0.7 Lp=6 n=3 growth 2.39e-07 1.91e-06 power 3.00 r=0.34
+  ohms swing    b=0.9 Lp=6 n=2 growth 2.15e-05 8.59e-05 power 2.00 r=0.24
+  matched pace  b=0.5 Lp=3 n=2 growth 1.36e-04 5.45e-04 power 2.00 r=0.57
+  matched pace  b=0.5 Lp=4 n=3 growth 2.66e-06 2.13e-05 power 3.00 r=0.75
+  matched pace  b=0.5 Lp=5 n=4 growth 6.86e-06 1.03e-04 power 3.91 r=0.71
+  matched pace  b=0.5 Lp=6 n=4 growth 1.61e-05 2.63e-04 power 4.02 r=0.94
+  matched pace  b=0.7 Lp=4 n=2 growth 2.21e-04 8.84e-04 power 2.00 r=0.71
+  matched pace  b=0.7 Lp=6 n=3 growth 8.12e-06 6.50e-05 power 3.00 r=1.11
+  matched pace  b=0.9 Lp=6 n=2 growth 0.00e+00 0.00e+00 power 0.00 r=0.00
+how long must the pattern be so that the Earth isn't hotter than it is? s=1e-31 m, 4.3e-8 W/m3 at most, lean = drag of the turning Earth
+  P0 3.02e+137 W/m3, drag 7.15e-16 (pace there minus back = twice that), cap 4.3e-08
+  b=0.01 swing 3.8e-07  (beats needed, parts needed) for r=0.2, 0.4, 1: [(11, 11), (11, 11), (12, 12)]  pump's beat there 0.01 c/s
+  b=0.10 swing 1.2e-07  (beats needed, parts needed) for r=0.2, 0.4, 1: [(10, 10), (10, 10), (11, 12)]  pump's beat there 0.06 c/s
+  b=0.30 swing 6.6e-08  (beats needed, parts needed) for r=0.2, 0.4, 1: [(10, 12), (10, 12), (11, 14)]  pump's beat there 0.16 c/s
+  b=0.50 swing 4.6e-08  (beats needed, parts needed) for r=0.2, 0.4, 1: [(10, 15), (10, 15), (10, 15)]  pump's beat there 0.21 c/s
+  b=0.60 swing 3.9e-08  (beats needed, parts needed) for r=0.2, 0.4, 1: [(9, 16), (10, 18), (10, 18)]  pump's beat there 0.21 c/s
+  b=0.70 swing 3.2e-08  (beats needed, parts needed) for r=0.2, 0.4, 1: [(9, 18), (10, 21), (10, 21)]  pump's beat there 0.21 c/s
+  b=0.80 swing 2.5e-08  (beats needed, parts needed) for r=0.2, 0.4, 1: [(9, 23), (10, 25), (10, 25)]  pump's beat there 0.20 c/s
+  b=0.90 swing 1.7e-08  (beats needed, parts needed) for r=0.2, 0.4, 1: [(9, 32), (9, 32), (10, 36)]  pump's beat there 0.18 c/s
+  b=0.95 swing 1.2e-08  (beats needed, parts needed) for r=0.2, 0.4, 1: [(9, 46), (9, 46), (10, 52)]  pump's beat there 0.13 c/s
+  b=0.99 swing 5.4e-09  (beats needed, parts needed) for r=0.2, 0.4, 1: [(9, 103), (9, 103), (9, 103)]  pump's beat there 0.06 c/s

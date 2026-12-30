@@ -1,0 +1,177 @@
+1/137 from the electron's magnet: loaded 137.035999158, closed 137.035998959, +- 0.000000015. Color moves it by -1.45e-09 of itself
+my positronium sums: odd 7.039923, even 7989.606 per us, split 203.39169 GHz (published 203.39169)
+two lights, eight rates: mean 0.9866 +- 0.0124, chi2 among themselves 10.2 for 7
+color at the tau: strength 0.315, its doors 3.623 times the electron door
+W: one lepton door 226.3 MeV; share 10.826 %
+filter: W 80.3562 full, 80.3365 closed (first recipe 80.3068); angle 0.23154 full, 0.22521 closed; lepton door 83.977, 83.131 MeV; one neutrino 167.17, 164.77
+pairs at 200 GeV: closed over full 0.9453, lopsidedness 1.0123; slow angle closed 0.2249 (light quark weight 0.095 GeV, mixing 0.00682)
+
+id    what                                                                        reading       closed sum     off       loaded sum     off  sum is
+li1   weight of light                                                               1e-18                0      ok                0      ok  nought
+li2   charge of light                                                               1e-35                0      ok                0      ok  nought
+li3   light bounces off light, in lead on lead                                        120             39.5   +3.23               79   +1.77  told
+li4   magnet splits light, 1e-23 at 2.5 T                                              12           2.4838   +0.56           2.4838   +0.56  own
+li5   electron meets positron, two lights, eight rates up to 207 GeV: ov          0.98659                1   -1.02                1   -1.02  told
+li6   light's line gets heavier loaded between -1.81 and -6.07 GeV2                   440           202.04   +3.04              461   -0.27  own
+el1   1/137 from rubidium, against the electron's magnet                      137.0359992       137.035999  +13.06      137.0359992   +2.53  own
+el2   1/137 from cesium, against the electron's magnet                         137.035999       137.035999   +2.80      137.0359992   -3.61  own   <- MISSES
+el3   positron's magnet against the electron's                                       -0.5                0   -0.24                0   -0.24  nought
+el4   positron's weight against the electron's                                      8e-09                0      ok                0      ok  nought
+el5   positron's charge against the electron's                                      4e-08                0      ok                0      ok  nought
+el6   electron lopsided in charge                                                    -1.3                0   -0.62                0   -0.62  nought
+el7   electron lasts (years, at least)                                            6.6e+28              inf      ok              inf      ok  nought
+ps1   first tone, 1S to 2S                                                   1233607218.1    1233607222.12   -1.41    1233607222.12   -1.41  told
+ps2   split of the ground state, older mean                                        203.39           203.39   -3.87           203.39   -3.87  told   <- MISSES
+ps3   split of the ground state, newer                                             203.39           203.39   +1.20           203.39   +1.20  told
+ps4   2S to 2P0 (2020)                                                              18501            18498   +4.50            18498   +4.50  told   <- MISSES
+ps5   2S to 2P2 (2023)                                                             8627.9           8626.7   +1.29           8626.7   +1.29  told
+ps6   2S to 2P2 (2026)                                                             8626.4           8626.7   -0.22           8626.7   -0.22  told
+ps7   odd twin goes, three lights                                                  7.0401           7.0399   +0.25           7.0399   +0.25  own
+ps8   even twin goes, two lights                                                   7990.9           7989.6   +0.76           7989.6   +0.76  own
+mu1   muonium's split, with the muon's weight from its own magnet              4463302776    4463302640.96   +0.26       4463302873   -0.19  told
+mu2   muonium's first tone, 1S to 2S                                           2455528941     2455528935.4   +0.57     2455528935.4   +0.57  told
+mu3   muonium's Lamb shift                                                         1047.2           1047.3   -0.03           1047.3   -0.03  told
+mu4   muon's magnet                                                            1.1659e+08       1.1658e+08 +496.13       1.1659e+08   +0.60  own
+mu5   magnets of the two muons against each other                                   -0.11                0   -0.92                0   -0.92  nought
+mu6   lives of the two muons against each other                                         1                1   +0.25                1   +0.25  count
+mu7   its electron: spread of energies, rho                                       0.74979             0.75   -0.81             0.75   -0.81  count
+mu8   its electron: which way it goes, delta                                      0.75047             0.75   +1.38             0.75   +1.38  count
+mu9   its electron: how one-sided, xi (the muon comes from a pion)                 1.0009                1   +1.29                1   +1.29  count
+mu10  its electron: low end, eta                                                    0.057                0   +1.68                0   +1.68  nought
+mu11  its electron: turn along the way, xi'                                             1                1   +0.00                1   +0.00  count
+mu12  its electron: turn along the way, xi''                                         0.98                1   -0.50                1   -0.50  count
+mu13  goes with a hard light (electron over 45, light over 40 MeV)                   6.03             5.85   +0.33             5.85   +0.33  told
+mu14  goes with a light over 10 MeV                                                   1.4            1.286   +0.28            1.286   +0.28  told
+mu15  goes with a pair                                                                3.4              3.6   -0.50              3.6   -0.50  told
+mu16  ends in an electron and a light                                             1.5e-13                0      ok                0      ok  nought
+mu17  ends in three electrons                                                       1e-12                0      ok                0      ok  nought
+mu18  muonium turns into its mirror                                               8.3e-11                0      ok                0      ok  nought
+mu19  life of a fast muon (-)                                                      64.368           64.431   -2.16           64.431   -2.16  own
+mu20  life of a fast muon (+)                                                      64.419           64.431   -0.20           64.431   -0.20  own
+ta1   share of its electron door, at its life                                       17.85           17.783   +1.32           17.783   +1.32  own
+ta2   share of its muon door, at its life                                           17.37           17.295   +1.49           17.295   +1.49  own
+ta3   muon door over electron door, Belle II                                       0.9675          0.97257   -1.37          0.97257   -1.37  own
+ta4   its lepton: spread of energies, rho                                           0.745             0.75   -0.63             0.75   -0.63  count
+ta5   its lepton: how one-sided, xi                                                 0.985                1   -0.50                1   -0.50  count
+ta6   its lepton: low end, eta                                                      0.013                0   +0.65                0   +0.65  nought
+ta7   its lepton: which way it goes, delta xi                                       0.746             0.75   -0.19             0.75   -0.19  count
+ta8   electron door with a light over 10 MeV                                        1.847            1.645   +3.51            1.645   +3.51  told   <- MISSES
+ta9   muon door with a light over 10 MeV                                             3.69            3.572   +1.17            3.572   +1.17  told
+ta10  its magnet, first load                                                       0.0009        0.0011738   -0.09        0.0011772   -0.09  told
+ta11  ends in a muon and a light                                                  4.2e-08                0      ok                0      ok  nought
+ta12  ends in an electron and a light                                             3.3e-08                0      ok                0      ok  nought
+ta13  ends in three muons                                                         1.9e-08                0      ok                0      ok  nought
+ta14  ends in three electrons                                                     2.5e-08                0      ok                0      ok  nought
+ta15  its life                                                                      290.3           827.57 -921.41           291.76   -1.09  own
+wz1   W's weight, mean without CDF                                                 80.362           80.336   +2.85           80.356   +0.65  own
+wz2   W's weight, CDF 2022                                                         80.433           80.336   +9.14           80.356   +6.93  own   <- MISSES
+wz3   W's loss through one lepton door                                             0.2324          0.22629   +1.05          0.22629   +1.05  own
+wz4   W's share to an electron, LEP                                                 10.71           33.333 -140.30           10.826   -0.72  own
+wz5   W's share to a muon, LEP                                                      10.63           33.333 -150.03           10.826   -1.29  own
+wz6   W's share to a tau, LEP                                                       11.38           33.333 -104.07           10.826   +2.63  own
+wz7   W's share to an electron, CMS                                                 10.83           33.333 -220.66           10.826   +0.04  own
+wz8   W's share to a muon, CMS                                                      10.94           33.333 -271.56           10.826   +1.39  own
+wz9   W's share to a tau, CMS                                                       10.77           33.333 -106.96           10.826   -0.26  own
+wz10  W: tau door over muon door, ATLAS                                             0.992                1   -0.62                1   -0.62  count
+wz11  W: muon door over electron door, ATLAS                                       0.9995                1   -0.11                1   -0.11  count
+wz12  Z's loss to electrons                                                         83.92           83.131   +5.88           83.977   -0.46  own
+wz13  Z's loss to muons                                                             83.99           83.131   +4.53           83.977   +0.07  own
+wz14  Z's loss to taus                                                              84.08           82.941   +4.99           83.787   +1.32  own
+wz15  kinds of light neutrino behind the Z                                         2.9963                3   -0.50                3   -0.50  count
+wz16  Z's whole loss                                                               2.4955          0.74352 +750.46           2.4942   +0.53  told
+wz17  Z's lopsidedness on electrons, SLD beams                                    0.15138           0.1964  -16.82          0.14688   +2.03  own
+wz18  the same, SLD leptons                                                        0.1544           0.1964   -6.77          0.14688   +1.25  own
+wz19  the same, LEP turning of taus                                                0.1498           0.1964   -9.05          0.14688   +0.59  own
+wz20  Z's lopsidedness on muons, SLD                                                0.142           0.1964   -3.61          0.14688   -0.33  own
+wz21  Z's lopsidedness on taus, LEP                                                0.1439           0.1964  -11.46          0.14688   -0.69  own
+wz22  the same, SLD                                                                 0.136           0.1964   -4.00          0.14688   -0.72  own
+wz23  forward against back, electrons                                              0.0145         0.028931   -5.67          0.01618   -0.67  own
+wz24  forward against back, muons                                                  0.0169         0.028931   -8.71          0.01618   +0.55  own
+wz25  forward against back, taus                                                   0.0188         0.028931   -5.75          0.01618   +1.54  own
+wz26  W pair on the Z, g1Z                                                          0.984                1   -0.89                1   -0.89  count
+wz27  W pair on light, kappa                                                        0.982                1   -0.43                1   -0.43  count
+wz28  W pair on light, lambda                                                      -0.022                0   -1.16                0   -1.16  nought
+wz29  electrons off electrons, the angle at a slow rate                            0.2397          0.22495   +9.67           0.2381   +1.12  told
+wz30  muon neutrinos off electrons, gV                                              -0.04         -0.06569   +1.70          -0.0396   -0.03  told
+wz31  muon neutrinos off electrons, gA                                             -0.507         -0.50214   -0.35          -0.5064   -0.04  told
+wz32  pairs above the Z, muons, over the sum                                       0.9936          0.94532   +2.79                1   -0.44  own
+wz33  pairs above the Z, taus, over the sum                                        1.0005          0.94532   +2.44                1   +0.02  own
+wz34  forward against back above the Z, muons, over the sum                        0.9925           1.0123   -0.84                1   -0.35  own
+wz35  forward against back above the Z, taus, over the sum                         1.0246           1.0123   +0.42                1   +0.89  own
+wz36  Z ends in an electron and a muon                                            1.9e-07                0      ok                0      ok  nought
+wz37  Z ends in an electron and a tau                                               5e-06                0      ok                0      ok  nought
+wz38  Z ends in a muon and a tau                                                  6.5e-06                0      ok                0      ok  nought
+hi1   ends in two taus, over the sum                                                 0.91                -                        1   -1.00  count
+hi2   ends in two muons, over the sum                                                1.31                -                        1   +1.07  count
+hi3   ends in two electrons                                                        0.0003          5.1e-09      ok          5.1e-09      ok  told
+hi4   ends in an electron and a muon                                              4.4e-05                0      ok                0      ok  nought
+hi5   ends in an electron and a tau                                                 0.002                0      ok                0      ok  nought
+hi6   ends in a muon and a tau                                                     0.0015                0      ok                0      ok  nought
+nu1   first split, KamLAND, against JUNO                                             7.54            7.388   +0.77            7.388   +0.77  own
+nu2   first tie, the Sun, against JUNO                                              0.306           0.3036   +0.17           0.3036   +0.17  own
+nu3   first split, the Sun, against JUNO                                              6.1            7.388   -1.35            7.388   -1.35  own
+nu4   share left, Sun's fast ones, SNO                                              0.317          0.31841   -0.07          0.31841   -0.07  own
+nu5   share left, Sun's slowest ones                                                 0.57          0.54674   +0.26          0.54674   +0.26  own
+nu6   share left, Sun's beryllium ones                                               0.53          0.52656   +0.07          0.52656   +0.07  own
+nu7   share left, Sun's pep ones                                                     0.43          0.51104   -0.74          0.51104   -0.74  own
+nu8   Sun by day against night, per cent                                            -2.74            -1.72   -1.14            -1.72   -1.14  told
+nu9   second split, Daya Bay, against JUNO                                          2.466           2.4351   +0.47           2.4351   +0.47  own
+nu10  second split, T2K with NOvA, against JUNO                                      2.43           2.4351   -0.11           2.4351   -0.11  own
+nu11  second split, IceCube, against JUNO                                             2.4           2.4351   -0.62           2.4351   -0.62  own
+nu12  second tie, IceCube, against T2K with NOvA                                     0.54             0.56   -0.33             0.56   -0.33  own
+nu13  weight of the electron's neutrino                                              0.45        0.0087469      ok        0.0087469      ok  own
+nu14  two decays at once without neutrinos, effective weight                        0.122        0.0036421      ok        0.0036421      ok  own
+nu15  a neutrino's magnet                                                         6.4e-12        2.799e-21      ok        2.799e-21      ok  own
+nu16  LSND, extra electron ones                                                      87.9                0   +3.79                0   +3.79  nought   <- MISSES
+nu17  MiniBooNE, extra electron ones                                                  638                0   +4.83                0   +4.83  nought   <- MISSES
+nu18  gallium with a chromium source, inner tank                                     0.79                1   -3.90                1   -3.90  count   <- MISSES
+nu19  gallium with a chromium source, outer tank                                     0.77                1   -4.27                1   -4.27  count   <- MISSES
+nu20  JSNS2, events seen for 2.3 expected                                               2              2.3   -0.20              2.3   -0.20  told
+
+group         rows    B hits  B misses       A misses     A doors noughts and limits
+light            6         6         0              2           0 2
+electron         7         6         1              1           0 5
+positronium      8         6         2              2           0 0
+muon            20        20         0              1           0 5
+tau             15        14         1              1           1 5
+filter          38        37         1             14           7 4
+Higgs            6         6         0              0           2 4
+neutrinos       20        16         4              4           0 5
+all            120       111         9             25          10 30
+chi2 loaded 258.2 for 98 values (odds 2.3e-16); without the misses 78.4 for 89 (odds of more: 0.78). closed, doors left out: 247491 for 88
+misses, loaded: el2 -3.6, ps2 -3.9, ps4 +4.5, ta8 +3.5, wz2 +6.9, nu16 +3.8, nu17 +4.8, nu18 -3.9, nu19 -4.3
+misses, closed, not doors: li3 +3.2, li6 +3.0, el1 +13.1, ps2 -3.9, ps4 +4.5, mu4 +496.1, ta8 +3.5, wz2 +9.1, wz12 +5.9, wz13 +4.5, wz14 +5.0, wz17 -16.8, wz18 -6.8, wz19 -9.1, wz20 -3.6, wz21 -11.5, wz22 -4.0, wz23 -5.7, wz24 -8.7, wz25 -5.7, wz29 +9.7, nu16 +3.8, nu17 +4.8, nu18 -3.9, nu19 -4.3
+between 2 and 3: el1 +2.5, mu19 -2.2, wz6 +2.6, wz17 +2.0  (luck would give 4.2)
+
+HOW WELL IS THE BOARD ISOLATED (rows with a load only)
+  li3   light bounces off light, in lead on lead                 outside is 5.0e-01 of it,    -6 dB,    1.8 of the reading's uncertainties
+  li6   light's line gets heavier loaded between -1.81 and -6.07 outside is 5.6e-01 of it,    -5 dB,    3.3 of the reading's uncertainties
+  el1   1/137 from rubidium, against the electron's magnet       outside is 1.5e-09 of it,  -177 dB,   18.1 of the reading's uncertainties
+  el2   1/137 from cesium, against the electron's magnet         outside is 1.5e-09 of it,  -177 dB,    7.4 of the reading's uncertainties
+  mu1   muonium's split, with the muon's weight from its own mag outside is 5.2e-08 of it,  -146 dB,    4.5 of the reading's uncertainties
+  mu4   muon's magnet                                            outside is 6.1e-05 of it,   -84 dB,  493.8 of the reading's uncertainties
+  ta10  its magnet, first load                                   outside is 2.9e-03 of it,   -51 dB,    0.0 of the reading's uncertainties
+  wz1   W's weight, mean without CDF                             outside is 2.5e-04 of it,   -72 dB,    2.6 of the reading's uncertainties
+  wz2   W's weight, CDF 2022                                     outside is 2.5e-04 of it,   -72 dB,    2.1 of the reading's uncertainties
+  wz12  Z's loss to electrons                                    outside is 1.0e-02 of it,   -40 dB,    7.1 of the reading's uncertainties
+  wz13  Z's loss to muons                                        outside is 1.0e-02 of it,   -40 dB,    4.7 of the reading's uncertainties
+  wz14  Z's loss to taus                                         outside is 1.0e-02 of it,   -40 dB,    3.8 of the reading's uncertainties
+  wz17  Z's lopsidedness on electrons, SLD beams                 outside is 3.4e-01 of it,    -9 dB,   22.9 of the reading's uncertainties
+  wz18  the same, SLD leptons                                    outside is 3.4e-01 of it,    -9 dB,    8.3 of the reading's uncertainties
+  wz19  the same, LEP turning of taus                            outside is 3.4e-01 of it,    -9 dB,   10.1 of the reading's uncertainties
+  wz20  Z's lopsidedness on muons, SLD                           outside is 3.4e-01 of it,    -9 dB,    3.3 of the reading's uncertainties
+  wz21  Z's lopsidedness on taus, LEP                            outside is 3.4e-01 of it,    -9 dB,   11.5 of the reading's uncertainties
+  wz22  the same, SLD                                            outside is 3.4e-01 of it,    -9 dB,    3.3 of the reading's uncertainties
+  wz23  forward against back, electrons                          outside is 7.9e-01 of it,    -2 dB,    5.1 of the reading's uncertainties
+  wz24  forward against back, muons                              outside is 7.9e-01 of it,    -2 dB,    9.8 of the reading's uncertainties
+  wz25  forward against back, taus                               outside is 7.9e-01 of it,    -2 dB,    7.5 of the reading's uncertainties
+  wz29  electrons off electrons, the angle at a slow rate        outside is 5.5e-02 of it,   -25 dB,   10.1 of the reading's uncertainties
+  wz30  muon neutrinos off electrons, gV                         outside is 6.6e-01 of it,    -4 dB,    1.7 of the reading's uncertainties
+  wz31  muon neutrinos off electrons, gA                         outside is 8.4e-03 of it,   -41 dB,    0.3 of the reading's uncertainties
+  wz32  pairs above the Z, muons, over the sum                   outside is 5.5e-02 of it,   -25 dB,    3.9 of the reading's uncertainties
+  wz33  pairs above the Z, taus, over the sum                    outside is 5.5e-02 of it,   -25 dB,    2.7 of the reading's uncertainties
+  wz34  forward against back above the Z, muons, over the sum    outside is 1.2e-02 of it,   -38 dB,    0.6 of the reading's uncertainties
+  wz35  forward against back above the Z, taus, over the sum     outside is 1.2e-02 of it,   -38 dB,    0.4 of the reading's uncertainties
+  doors: tau 64.7 % of its loss leaves to color, W 67.5 %, Z 69.8 %
+
+BOOKS: see books.py

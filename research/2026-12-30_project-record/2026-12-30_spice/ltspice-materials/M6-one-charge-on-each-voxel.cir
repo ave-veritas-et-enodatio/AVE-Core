@@ -1,0 +1,31 @@
+* M6-one-charge-on-each-voxel.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* M6-one-charge-on-each-voxel.asc
+X1 J1 CHARGED place=1
+R1 J1 0 1
+X2 J2 CHARGED place=2
+R2 J2 0 1
+X3 J3 CHARGED place=3
+R3 J3 0 1
+X4 J4 CHARGED place=4
+R4 J4 0 1
+X5 J5 CHARGED place=5
+R5 J5 0 1
+X6 J6 CHARGED place=6
+R6 J6 0 1
+X7 J7 CHARGED place=7
+R7 J7 0 1
+X8 J8 CHARGED place=8
+R8 J8 0 1
+.include medium.lib
+.include material-rows.txt
+.ac lin 3 {0.999*Wtest/TwoPi} {1.001*Wtest/TwoPi}   ; the middle one counts. Three, so that .meas has a stretch to read from
+.options meascplxfmt=cartesian
+.meas ac joule1 FIND mag(V(J1)) AT={Wtest/TwoPi}
+.meas ac joule2 FIND mag(V(J2)) AT={Wtest/TwoPi}
+.meas ac joule3 FIND mag(V(J3)) AT={Wtest/TwoPi}
+.meas ac joule4 FIND mag(V(J4)) AT={Wtest/TwoPi}
+.meas ac joule5 FIND mag(V(J5)) AT={Wtest/TwoPi}
+.meas ac joule6 FIND mag(V(J6)) AT={Wtest/TwoPi}
+.meas ac joule7 FIND mag(V(J7)) AT={Wtest/TwoPi}
+.meas ac joule8 FIND mag(V(J8)) AT={Wtest/TwoPi}
+.end

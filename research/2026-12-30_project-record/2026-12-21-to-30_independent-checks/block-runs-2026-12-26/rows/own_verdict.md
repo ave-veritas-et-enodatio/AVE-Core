@@ -1,0 +1,21 @@
+# Own verdict, from the test note alone (written before opening scripts, outputs, result note)
+All from own matrices (own_rule/own_fast/own_light), levels only, no cloud stepped.
+
+Rule: 8x8 at a voxel = e^{-i mu}P1 - e^{i mu}P2 + e^{i delta}R, unitary to 2e-16. Levels at rest +-mu (electron, positron, each twice; plus the same + pi) and four "unused" at -delta. Second-order algebra: H = beta(m + r k^2) + (1/3) alpha.k, r = -1/(9 sin delta) (plus cot(delta) k^2/9, which makes electron and positron unlike unless delta = +-90).
+So E^2 = m^2 + (k/3)^2 (1 - 2 mu/sin delta) + ...: the electron's OWN top speed is (1+mu)/3 for delta=-90, (1-mu)/3 for +90. First power of weight x voxel. |1/sin delta| >= 1: NO dial value removes it; +-90 is the smallest and only one with electron = positron.
+Closed form slow electron, delta=-90: c^2 = (mu/9)(cot mu + 2 tan(45deg - mu/2)): 0.36172 (mu .1), 0.34869 (.05) -> 8.52 and 4.61 % over 1/3.
+
+(a) On this block no one top speed: weightless walker 1/3, electron of mu=.1 tuned slow to .3617, but fastest electron along contact .855 c, along face .878, along axis .99 c and still rising (with half voxels along axis it passes light's c at k=.78). At a real voxel, 1 >> k >> mu, tuned light and electron agree to second power. With light at 1/3 the electron misses by mu = a/3: at 3.5e-29 m 3.0e-17, 300 to 600 x over the bound (electron faster than light < 5e-20, LHAASO 2.3 PeV electrons, arXiv 2204.02956, opened). With light tuned to the electron, a muon by the same rule misses by 206 mu = 6.2e-15; KM3NeT muon gamma 1.15e9 gives < 4e-19 (own estimate from 1/(2 gamma^2)). One tuning serves ONE weight. Better: cure in each particle's own rule (weight-dependent), or light = 1/3 once and accept first-power miss by weight.
+ Second-power grain: (electron - light) omega/k = +.069 k^2 axis, +.014 k^2 contact, always electron faster. At 1 PeV and 3.5e-29 m k^2 = 3e-14 -> ~1e-15, far above 5e-20 as well.
+Q2226 widths: free Dirac cloud isotropic: 3.06 -> 3.85 for amplitude width 3.00, both along and across; so I cannot get "3.80 and 3.74". Rest energy 531.4, not 530.3 keV (0.2 % off). PASS expected (levels; symmetric).
+Q2227: Einstein cloud end speed .8579, net .8603 (+.28 %), way 9.27 lengths = 33.5 contacts if push starts at tick 0 (note: 32.15: start delay not stated in note?). PASS along axis expected.
+Q2228: root S^2-P^2 -.78 % at end along axis: of this -.77 is there for Einstein's own cloud (spread). PASS along axis. ALONG A CONTACT -4.4 % and P/S .867 against .824: would FAIL.
+Q2229: gap from the three-tick reading alone omega^5/30: .057 keV coarse, .0036 fine. Ledger dE = J.V is Hellmann-Feynman: identity for slow fields. Light field in the closed box: own field at start .144 keV (NOT .35, that is open space); end .27 + .17 in the even field of the box = .44; taken: about .13 (without) or .30 (with even part): at or under the lower edge .3 of the line. Larmor .80 OK as arithmetic but not what the box shows.
+Q2230: unused share .064 -> 2.34 % coarse; .018 -> .67 fine. PASS expected; bookkeeping of levels.
+Q2231: light long wave c by coefficient 3/16 right; miss -.0501 k^2 axis (group -.150 k^2). .9885 needs <k^2> = .076/contact^2 = 1.0/length^2; note does not give the pulse shape, a Gaussian "2 lengths" would have .1 to .4. could not derive.
+Q2232 identity (uniform background needed in closed box).
+Q2233: contact .8236/.8603 = 4.27 % slower, way -3.0 %. FAIL expected coarse. delta=+90: 11 % slower. No delta takes it away at all speeds (weightless walker itself: axis +.0185 k^2, contact -.0555 k^2 whatever delta).
+Q2234: 4.27->1.28, unused 2.34->.67, 8.52->4.61: levels, known beforehand.
+(d) Side slide (not in note): Dirac: P/(2E) = .433 length (= v/2c) for spin across the push; net delta=-90: .3445 (-20 %), half voxel .384 (-11 %), quarter .407 (-6 %): FIRST power, constant -.35 contact; +90: +32, +14, +6.6 %. Contact push: .281 against .354. Moving the place to the middle of the contact does not change it.
+ Magnet by levels in an even field: g/2 = .770 (mu .1), .870 (.05), .930 (.025): g = 2(1 - 3 mu): g = 1.54 on the coarse block. delta=+90: 1.43, 1.18, 1.08.
+(g) Could have failed: only the code, and the coupling, since all numbers are levels known beforehand. Q2229's light-field range could fail and by my sum is marginal.

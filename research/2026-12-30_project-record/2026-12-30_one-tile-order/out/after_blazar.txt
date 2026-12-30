@@ -1,0 +1,9 @@
+Mrk 421              z 0.031: a phase of 2 pi at 3 keV at s = 1.0e-26 m in the best direction
+Mrk 421              z 0.031: a phase of 2 pi at 5 keV at s = 4.7e-27 m in the best direction
+Mrk 501              z 0.034: a phase of 2 pi at 3 keV at s = 9.7e-27 m in the best direction
+Mrk 501              z 0.034: a phase of 2 pi at 5 keV at s = 4.5e-27 m in the best direction
+PG 1553+113, some    z 0.43: a phase of 2 pi at 3 keV at s = 2.4e-27 m in the best direction
+PG 1553+113, some    z 0.43: a phase of 2 pi at 5 keV at s = 1.1e-27 m in the best direction
+S5 0716+714, some    z 0.3: a phase of 2 pi at 3 keV at s = 3.0e-27 m in the best direction
+S5 0716+714, some    z 0.3: a phase of 2 pi at 5 keV at s = 1.4e-27 m in the best direction
+from the published 7.5e-18 per GeV^2: S/2 s^2 of the order 2.920345289533649e-49 m^2, s about 8.4e-24 m

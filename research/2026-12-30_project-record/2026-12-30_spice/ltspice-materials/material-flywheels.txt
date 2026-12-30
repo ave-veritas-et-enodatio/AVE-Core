@@ -1,0 +1,163 @@
+* material-flywheels.txt   Kelvin's net of 1889, with the flywheels inside the balls (Larmor's variant). For sheets M1, M7 and M7b only.
+* Every ball sits in the middle of its four nearest neighbors and is tied to them by stiff bars. A ball turns with the mean of its four bars, and flywheels in it push back when it turns.
+* "width" is the length of a bar here. Mass of a ball = coil, flywheel = gyrator with a coil behind it, stiff bar = a node where the speeds have to add up to nought.
+* THE SCALE IS FREE: only mass over stiffness (light's pace) and the ohms at one part are put in. How heavy a ball is, or how far it turns for a given field, light doesn't tell.
+.param spin=1                ; how fast the flywheels run: ohms of the gyrator over Zpart. Drops out of everything but how far the gimbals swing
+.param Cfly={0.162379763*Cwall}       ; what a flywheel looks like from outside: a capacitor
+.param rgyr={spin*Zpart} Lgim={Cfly*rgyr*rgyr}      ; the gyrator, and the mass of the gimbal behind it
+
+* ---- gyrator given in mhos: stores nothing, loses nothing, not the same both ways
+.subckt GYR p1 p2 s1 s2 params: g=1m
+G1 p1 p2 s1 s2 {g}
+G2 s2 s1 p1 p2 {g}
+.ends GYR
+
+* ---- a pair of flywheels that spin opposite ways, for small turns. t: torque in volts, turning speed in amperes
+.subckt FLYWHEEL t
+X1 t 0 g 0 GYR params: g={1/rgyr}
+L1 g 0 {Lgim} Rser=1u Rpar=1e15
+.ends FLYWHEEL
+
+* ---- the same for any turn. Its axes swing towards the axis it is turned about, and what it can push goes down with the cosine. V(angle) = how far they have swung, radians.
+*      turns: how many times further than the ball a gimbal has to go for one radian. Free, light doesn't tell it
+.subckt FLYTIP t angle params: turns=30
+BT t x V={rgyr}*cos(V(angle))*I(VG)
+VT x 0 0
+BG g1 0 V={rgyr}*cos(V(angle))*I(VT)
+VG g1 g2 0
+L1 g2 0 {Lgim} Rser=1u Rpar=1e15
+.param per={1/(turns*Cfly)}
+BA 0 angle I={per}*I(VG)
+CA angle 0 1
+RA angle 0 1e12
+.ends FLYTIP
+
+.subckt KELVIN side1 side2 push shove params: bar=1e6
+* one ball of each kind (a and b), four bars (r1 to r4), three flywheels in each ball (ta.. and tb..), all twice (c and s) because the wave turns from ball to ball.
+* V..: speed of a ball in amperes. L..: its mass. r.., t..: pull of a bar and torque of a flywheel in volts. side1, side2, push: hold an even twist against all flywheels. shove: pushes all balls along the way.
+.param un={sqrt(nx**2+ny**2+nz**2)} up={sqrt(px**2+py**2+pz**2)}
+.param ux={nx/un} uy={ny/un} uz={nz/un} ax={px/up} ay={py/up} az={pz/up}
+.param bx={uy*az-uz*ay} by={uz*ax-ux*az} bz={ux*ay-uy*ax}
+.param nn3={1/sqrt(3)} kb={TwoPi/cells/sqrt(3)}
+* how far the wave turns along each of the four bars
+.param f1={kb*(ux+uy+uz)} f2={kb*(ux-uy-uz)} f3={kb*(uy-ux-uz)} f4={kb*(uz-ux-uy)}
+.param co1={nn3*cos(f1)} si1={nn3*sin(f1)}
+.param co2={nn3*cos(f2)} si2={nn3*sin(f2)}
+.param co3={nn3*cos(f3)} si3={nn3*sin(f3)}
+.param co4={nn3*cos(f4)} si4={nn3*sin(f4)}
+* what turns a ball: 3/8 of the sum over its four neighbors. Its own speed drops out, because the four bars point evenly all round
+.param wxr={0.375*(co1+co2-co3-co4)}
+.param wxi={0.375*(si1+si2-si3-si4)}
+.param wyr={0.375*(co1-co2+co3-co4)}
+.param wyi={0.375*(si1-si2+si3-si4)}
+.param wzr={0.375*(co1-co2-co3+co4)}
+.param wzi={0.375*(si1-si2-si3+si4)}
+Vside1 side1 hside1 0
+Bside1 hside1 0 V=0.162379763*(({ax})*V(taxc)+({ay})*V(tayc)+({az})*V(tazc)+({ax})*V(tbxc)+({ay})*V(tbyc)+({az})*V(tbzc))
+Vside2 side2 hside2 0
+Bside2 hside2 0 V=0.162379763*(({bx})*V(taxc)+({by})*V(tayc)+({bz})*V(tazc)+({bx})*V(tbxc)+({by})*V(tbyc)+({bz})*V(tbzc))
+Vpush push hpush 0
+Bpush hpush 0 V=0.162379763*(({ux})*V(taxc)+({uy})*V(tayc)+({uz})*V(tazc)+({ux})*V(tbxc)+({uy})*V(tbyc)+({uz})*V(tbzc))
+Vaxc 0 axc1 0
+Laxc axc1 axc2 {1.53960072*Lseam} Rser=1u Rpar=1e15
+Baxc axc2 0 V=-({nn3})*V(r1c)-({nn3})*V(r2c)+({nn3})*V(r3c)+({nn3})*V(r4c)-({wzr})*V(tbyc)+({wzi})*V(tbys)+({wyr})*V(tbzc)-({wyi})*V(tbzs)-0.5*({ux})*V(shove)
+Vaxs 0 axs1 0
+Laxs axs1 axs2 {1.53960072*Lseam} Rser=1u Rpar=1e15
+Baxs axs2 0 V=-({nn3})*V(r1s)-({nn3})*V(r2s)+({nn3})*V(r3s)+({nn3})*V(r4s)-({wzi})*V(tbyc)-({wzr})*V(tbys)+({wyi})*V(tbzc)+({wyr})*V(tbzs)
+Vayc 0 ayc1 0
+Layc ayc1 ayc2 {1.53960072*Lseam} Rser=1u Rpar=1e15
+Bayc ayc2 0 V=-({nn3})*V(r1c)+({nn3})*V(r2c)-({nn3})*V(r3c)+({nn3})*V(r4c)+({wzr})*V(tbxc)-({wzi})*V(tbxs)-({wxr})*V(tbzc)+({wxi})*V(tbzs)-0.5*({uy})*V(shove)
+Vays 0 ays1 0
+Lays ays1 ays2 {1.53960072*Lseam} Rser=1u Rpar=1e15
+Bays ays2 0 V=-({nn3})*V(r1s)+({nn3})*V(r2s)-({nn3})*V(r3s)+({nn3})*V(r4s)+({wzi})*V(tbxc)+({wzr})*V(tbxs)-({wxi})*V(tbzc)-({wxr})*V(tbzs)
+Vazc 0 azc1 0
+Lazc azc1 azc2 {1.53960072*Lseam} Rser=1u Rpar=1e15
+Bazc azc2 0 V=-({nn3})*V(r1c)+({nn3})*V(r2c)+({nn3})*V(r3c)-({nn3})*V(r4c)-({wyr})*V(tbxc)+({wyi})*V(tbxs)+({wxr})*V(tbyc)-({wxi})*V(tbys)-0.5*({uz})*V(shove)
+Vazs 0 azs1 0
+Lazs azs1 azs2 {1.53960072*Lseam} Rser=1u Rpar=1e15
+Bazs azs2 0 V=-({nn3})*V(r1s)+({nn3})*V(r2s)+({nn3})*V(r3s)-({nn3})*V(r4s)-({wyi})*V(tbxc)-({wyr})*V(tbxs)+({wxi})*V(tbyc)+({wxr})*V(tbys)
+Vbxc 0 bxc1 0
+Lbxc bxc1 bxc2 {1.53960072*Lseam} Rser=1u Rpar=1e15
+Bbxc bxc2 0 V=({co1})*V(r1c)+({si1})*V(r1s)+({co2})*V(r2c)+({si2})*V(r2s)-({co3})*V(r3c)-({si3})*V(r3s)-({co4})*V(r4c)-({si4})*V(r4s)+({wzr})*V(tayc)+({wzi})*V(tays)-({wyr})*V(tazc)-({wyi})*V(tazs)-0.5*({ux})*V(shove)
+Vbxs 0 bxs1 0
+Lbxs bxs1 bxs2 {1.53960072*Lseam} Rser=1u Rpar=1e15
+Bbxs bxs2 0 V=-({si1})*V(r1c)+({co1})*V(r1s)-({si2})*V(r2c)+({co2})*V(r2s)+({si3})*V(r3c)-({co3})*V(r3s)+({si4})*V(r4c)-({co4})*V(r4s)-({wzi})*V(tayc)+({wzr})*V(tays)+({wyi})*V(tazc)-({wyr})*V(tazs)
+Vbyc 0 byc1 0
+Lbyc byc1 byc2 {1.53960072*Lseam} Rser=1u Rpar=1e15
+Bbyc byc2 0 V=({co1})*V(r1c)+({si1})*V(r1s)-({co2})*V(r2c)-({si2})*V(r2s)+({co3})*V(r3c)+({si3})*V(r3s)-({co4})*V(r4c)-({si4})*V(r4s)-({wzr})*V(taxc)-({wzi})*V(taxs)+({wxr})*V(tazc)+({wxi})*V(tazs)-0.5*({uy})*V(shove)
+Vbys 0 bys1 0
+Lbys bys1 bys2 {1.53960072*Lseam} Rser=1u Rpar=1e15
+Bbys bys2 0 V=-({si1})*V(r1c)+({co1})*V(r1s)+({si2})*V(r2c)-({co2})*V(r2s)-({si3})*V(r3c)+({co3})*V(r3s)+({si4})*V(r4c)-({co4})*V(r4s)+({wzi})*V(taxc)-({wzr})*V(taxs)-({wxi})*V(tazc)+({wxr})*V(tazs)
+Vbzc 0 bzc1 0
+Lbzc bzc1 bzc2 {1.53960072*Lseam} Rser=1u Rpar=1e15
+Bbzc bzc2 0 V=({co1})*V(r1c)+({si1})*V(r1s)-({co2})*V(r2c)-({si2})*V(r2s)-({co3})*V(r3c)-({si3})*V(r3s)+({co4})*V(r4c)+({si4})*V(r4s)+({wyr})*V(taxc)+({wyi})*V(taxs)-({wxr})*V(tayc)-({wxi})*V(tays)-0.5*({uz})*V(shove)
+Vbzs 0 bzs1 0
+Lbzs bzs1 bzs2 {1.53960072*Lseam} Rser=1u Rpar=1e15
+Bbzs bzs2 0 V=-({si1})*V(r1c)+({co1})*V(r1s)+({si2})*V(r2c)-({co2})*V(r2s)+({si3})*V(r3c)-({co3})*V(r3s)-({si4})*V(r4c)+({co4})*V(r4s)-({wyi})*V(taxc)+({wyr})*V(taxs)+({wxi})*V(tayc)-({wxr})*V(tays)
+Bshove shove 0 I=0.5*(({ux})*I(Vaxc)+({uy})*I(Vayc)+({uz})*I(Vazc)+({ux})*I(Vbxc)+({uy})*I(Vbyc)+({uz})*I(Vbzc))
+Br1c 0 r1c I=({co1})*I(Vbxc)-({si1})*I(Vbxs)-({nn3})*I(Vaxc)+({co1})*I(Vbyc)-({si1})*I(Vbys)-({nn3})*I(Vayc)+({co1})*I(Vbzc)-({si1})*I(Vbzs)-({nn3})*I(Vazc)
+Cr1c r1c 0 {0.162379763*Cwall/bar}
+Rr1c r1c 0 {Zpart*1e8}
+Br1s 0 r1s I=({co1})*I(Vbxs)+({si1})*I(Vbxc)-({nn3})*I(Vaxs)+({co1})*I(Vbys)+({si1})*I(Vbyc)-({nn3})*I(Vays)+({co1})*I(Vbzs)+({si1})*I(Vbzc)-({nn3})*I(Vazs)
+Cr1s r1s 0 {0.162379763*Cwall/bar}
+Rr1s r1s 0 {Zpart*1e8}
+Br2c 0 r2c I=({co2})*I(Vbxc)-({si2})*I(Vbxs)-({nn3})*I(Vaxc)-({co2})*I(Vbyc)+({si2})*I(Vbys)+({nn3})*I(Vayc)-({co2})*I(Vbzc)+({si2})*I(Vbzs)+({nn3})*I(Vazc)
+Cr2c r2c 0 {0.162379763*Cwall/bar}
+Rr2c r2c 0 {Zpart*1e8}
+Br2s 0 r2s I=({co2})*I(Vbxs)+({si2})*I(Vbxc)-({nn3})*I(Vaxs)-({co2})*I(Vbys)-({si2})*I(Vbyc)+({nn3})*I(Vays)-({co2})*I(Vbzs)-({si2})*I(Vbzc)+({nn3})*I(Vazs)
+Cr2s r2s 0 {0.162379763*Cwall/bar}
+Rr2s r2s 0 {Zpart*1e8}
+Br3c 0 r3c I=-({co3})*I(Vbxc)+({si3})*I(Vbxs)+({nn3})*I(Vaxc)+({co3})*I(Vbyc)-({si3})*I(Vbys)-({nn3})*I(Vayc)-({co3})*I(Vbzc)+({si3})*I(Vbzs)+({nn3})*I(Vazc)
+Cr3c r3c 0 {0.162379763*Cwall/bar}
+Rr3c r3c 0 {Zpart*1e8}
+Br3s 0 r3s I=-({co3})*I(Vbxs)-({si3})*I(Vbxc)+({nn3})*I(Vaxs)+({co3})*I(Vbys)+({si3})*I(Vbyc)-({nn3})*I(Vays)-({co3})*I(Vbzs)-({si3})*I(Vbzc)+({nn3})*I(Vazs)
+Cr3s r3s 0 {0.162379763*Cwall/bar}
+Rr3s r3s 0 {Zpart*1e8}
+Br4c 0 r4c I=-({co4})*I(Vbxc)+({si4})*I(Vbxs)+({nn3})*I(Vaxc)-({co4})*I(Vbyc)+({si4})*I(Vbys)+({nn3})*I(Vayc)+({co4})*I(Vbzc)-({si4})*I(Vbzs)-({nn3})*I(Vazc)
+Cr4c r4c 0 {0.162379763*Cwall/bar}
+Rr4c r4c 0 {Zpart*1e8}
+Br4s 0 r4s I=-({co4})*I(Vbxs)-({si4})*I(Vbxc)+({nn3})*I(Vaxs)-({co4})*I(Vbys)-({si4})*I(Vbyc)+({nn3})*I(Vays)+({co4})*I(Vbzs)+({si4})*I(Vbzc)-({nn3})*I(Vazs)
+Cr4s r4s 0 {0.162379763*Cwall/bar}
+Rr4s r4s 0 {Zpart*1e8}
+Btaxc 0 taxc I=({wyr})*I(Vbzc)-({wyi})*I(Vbzs)-({wzr})*I(Vbyc)+({wzi})*I(Vbys)+0.162379763*({ax})*I(Vside1)+0.162379763*({bx})*I(Vside2)+0.162379763*({ux})*I(Vpush)
+Xtaxc taxc FLYWHEEL
+Rtaxc taxc 0 {Zpart*1e8}
+Btaxs 0 taxs I=({wyr})*I(Vbzs)+({wyi})*I(Vbzc)-({wzr})*I(Vbys)-({wzi})*I(Vbyc)
+Xtaxs taxs FLYWHEEL
+Rtaxs taxs 0 {Zpart*1e8}
+Btbxc 0 tbxc I=-({wyr})*I(Vazc)-({wyi})*I(Vazs)+({wzr})*I(Vayc)+({wzi})*I(Vays)+0.162379763*({ax})*I(Vside1)+0.162379763*({bx})*I(Vside2)+0.162379763*({ux})*I(Vpush)
+Xtbxc tbxc FLYWHEEL
+Rtbxc tbxc 0 {Zpart*1e8}
+Btbxs 0 tbxs I=-({wyr})*I(Vazs)+({wyi})*I(Vazc)+({wzr})*I(Vays)-({wzi})*I(Vayc)
+Xtbxs tbxs FLYWHEEL
+Rtbxs tbxs 0 {Zpart*1e8}
+Btayc 0 tayc I=({wzr})*I(Vbxc)-({wzi})*I(Vbxs)-({wxr})*I(Vbzc)+({wxi})*I(Vbzs)+0.162379763*({ay})*I(Vside1)+0.162379763*({by})*I(Vside2)+0.162379763*({uy})*I(Vpush)
+Xtayc tayc FLYWHEEL
+Rtayc tayc 0 {Zpart*1e8}
+Btays 0 tays I=({wzr})*I(Vbxs)+({wzi})*I(Vbxc)-({wxr})*I(Vbzs)-({wxi})*I(Vbzc)
+Xtays tays FLYWHEEL
+Rtays tays 0 {Zpart*1e8}
+Btbyc 0 tbyc I=-({wzr})*I(Vaxc)-({wzi})*I(Vaxs)+({wxr})*I(Vazc)+({wxi})*I(Vazs)+0.162379763*({ay})*I(Vside1)+0.162379763*({by})*I(Vside2)+0.162379763*({uy})*I(Vpush)
+Xtbyc tbyc FLYWHEEL
+Rtbyc tbyc 0 {Zpart*1e8}
+Btbys 0 tbys I=-({wzr})*I(Vaxs)+({wzi})*I(Vaxc)+({wxr})*I(Vazs)-({wxi})*I(Vazc)
+Xtbys tbys FLYWHEEL
+Rtbys tbys 0 {Zpart*1e8}
+Btazc 0 tazc I=({wxr})*I(Vbyc)-({wxi})*I(Vbys)-({wyr})*I(Vbxc)+({wyi})*I(Vbxs)+0.162379763*({az})*I(Vside1)+0.162379763*({bz})*I(Vside2)+0.162379763*({uz})*I(Vpush)
+Xtazc tazc FLYWHEEL
+Rtazc tazc 0 {Zpart*1e8}
+Btazs 0 tazs I=({wxr})*I(Vbys)+({wxi})*I(Vbyc)-({wyr})*I(Vbxs)-({wyi})*I(Vbxc)
+Xtazs tazs FLYWHEEL
+Rtazs tazs 0 {Zpart*1e8}
+Btbzc 0 tbzc I=-({wxr})*I(Vayc)-({wxi})*I(Vays)+({wyr})*I(Vaxc)+({wyi})*I(Vaxs)+0.162379763*({az})*I(Vside1)+0.162379763*({bz})*I(Vside2)+0.162379763*({uz})*I(Vpush)
+Xtbzc tbzc FLYWHEEL
+Rtbzc tbzc 0 {Zpart*1e8}
+Btbzs 0 tbzs I=-({wxr})*I(Vays)+({wxi})*I(Vayc)+({wyr})*I(Vaxs)-({wyi})*I(Vaxc)
+Xtbzs tbzs FLYWHEEL
+Rtbzs tbzs 0 {Zpart*1e8}
+.ends KELVIN
+
+* ---- for sheet M1
+.subckt CELL side1 side2 push
+X1 side1 side2 push 0 KELVIN
+.ends CELL

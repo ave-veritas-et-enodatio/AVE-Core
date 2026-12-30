@@ -1,0 +1,8 @@
+1. DOES MY LOOP SUM MATCH THE PUBLISHED ONE WHERE BOTH KNOW THE ANSWER? Top from 172.6 to 182.6 GeV
+   W: published +60.7 MeV, mine +63.1
+   angle: published -0.000320, mine -0.000339
+   lepton door: published +0.0957 MeV, mine +0.1016
+   the cutoff of the loops has to drop out: [-0.003150808, -0.003150808, -0.003150808] [0.032619631, 0.032619631, 0.032619631] [0.014447661, 0.014447661, 0.014447661]
+   leptons' load on light's line up to the Z, my loops: 0.031419 (published first order .031419)
+2. THE BOARD CLOSED AGAINST THE FULL SUM
+{'mwf': 80.356193, 'mwc': 80.306819, 's2f': 0.23154, 's2c': 0.225208, 'glf': 83.977368, 'glc': 83.131133, 'gnf': 167.170238, 'gnc': 164.773598, 'q': {'da': 0.02753, 'drho': 0.008419, 'rem': -0.003151, 'dr': -0.004878, 'kap': 0.03262, 'rhoZ': 0.014448}, 'rf': 1.038189, 'rc': 1.04134, 'rhof': 1.00524, 'rhoc': 0.990792}

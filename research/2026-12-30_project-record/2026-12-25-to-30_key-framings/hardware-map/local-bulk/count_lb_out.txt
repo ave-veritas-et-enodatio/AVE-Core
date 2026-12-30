@@ -1,0 +1,29 @@
+comes out by itself on the map, but not emergent here: []
+emergent here, by the old mark: Counter({'in': 4, 'hand': 4, 'itself': 2})
+"put in" on the map, and where it comes from here: Counter({'fundamental': 17, 'half': 7, 'emergent': 4})
+
+kind      fundamental        half    emergent        open       fails |       part       bulk       edge      whole everywhere
+smooth              8           4           2           2           0 |          0          0          0          1         13
+ours                4           5           1           5           1 |          4          6          0          1          0
+rows                6           3           3           4           0 |          4          7          0          1          0
+flashes             1           0           0          15           0 |          0          0          0          1          0
+readings            2           1           0          13           0 |          1          1          0          1          0
+links               2           2           1           9           2 |          0          3          3          1          0
+strings             3           5           3           5           0 |          6          0          0          1          4
+
+ 1 everywhere, emergent | open | part, fundamental | open | open | open | everywhere, emergent
+ 2 everywhere, fundamental | bulk, emergent | bulk, emergent | open | open | bulk, emergent | part, emergent
+ 3 everywhere, fundamental | bulk, half | bulk, half | open | open | edge, fundamental | everywhere, fundamental
+ 4 everywhere, fundamental | part, fundamental | part, fundamental | open | open | open | everywhere, half
+ 5 everywhere, half | part, half | bulk, emergent | open | part, half | edge, half | part, half
+ 6 everywhere, half | bulk, half | part, fundamental | open | open | bulk, fails | open
+ 7 everywhere, half | bulk, half | bulk, half | open | open | open | part, half
+ 8 everywhere, emergent | open | bulk, emergent | open | open | open | open
+ 9 everywhere, fundamental | bulk, fundamental | open | open | bulk, fundamental | bulk, half | part, emergent
+10 whole, fundamental | whole, fundamental | whole, fundamental | whole, fundamental | whole, fundamental | whole, fundamental | whole, fundamental
+11 everywhere, fundamental | part, fails | open | open | open | open | part, half
+12 everywhere, half | bulk, half | bulk, half | open | open | open | part, half
+13 everywhere, fundamental | part, fundamental | part, fundamental | open | open | open | open
+14 everywhere, fundamental | open | bulk, fundamental | open | open | edge, fails | everywhere, fundamental
+15 open | open | open | open | open | open | open
+16 open | open | open | open | open | open | open

@@ -1,0 +1,71 @@
+thick melt, bonds that hold for tau. w tau, echo in percent of the power, slow-wave formula 1-2.83 sqrt(w tau)
+    1e-12   99.99972   99.99972
+    1e-06   99.71756   99.71716
+   0.0001   97.21115   97.17157
+    0.001   91.44270   91.05573
+     0.01   75.32847   71.71573
+      0.1   40.30775        nan
+      0.3   19.89362        nan
+        1    4.70219        nan
+      1.5    2.40331        nan
+        2    1.43343        nan
+        3    0.66716        nan
+      4.2    0.34700        nan
+        5    0.24633        nan
+       10    0.06227        nan
+       30    0.00694        nan
+echo falls to 0.35 percent at w tau = 4.182
+
+slab between two solids: L in c tau, w tau -> echo, passes, soaked up (percent)
+L=  0.1 wtau=   1e-06  echo    0.2268  passes   90.7029  soaked up    9.0703
+L=  0.1 wtau=   0.001  echo    0.2268  passes   90.7029  soaked up    9.0703
+L=  0.1 wtau=     0.1  echo    0.2267  passes   90.7029  soaked up    9.0703
+L=  0.1 wtau=       1  echo    0.2260  passes   90.7022  soaked up    9.0718
+L=  0.1 wtau=       3  echo    0.2200  passes   90.6966  soaked up    9.0834
+L=  0.1 wtau=      10  echo    0.1605  passes   90.6404  soaked up    9.1991
+L=  1.0 wtau=   1e-06  echo   11.1111  passes   44.4444  soaked up   44.4444
+L=  1.0 wtau=   0.001  echo   11.1111  passes   44.4444  soaked up   44.4445
+L=  1.0 wtau=     0.1  echo   11.0695  passes   44.4209  soaked up   44.5096
+L=  1.0 wtau=       1  echo    7.6153  passes   42.4426  soaked up   49.9421
+L=  1.0 wtau=       3  echo    0.2715  passes   37.5900  soaked up   62.1385
+L=  1.0 wtau=      10  echo    0.0530  passes   36.8714  soaked up   63.0756
+L=  2.0 wtau=   1e-06  echo   25.0000  passes   25.0000  soaked up   50.0000
+L=  2.0 wtau=   0.001  echo   25.0000  passes   25.0000  soaked up   50.0001
+L=  2.0 wtau=     0.1  echo   24.5551  passes   24.8406  soaked up   50.6043
+L=  2.0 wtau=       1  echo    5.3764  passes   17.4774  soaked up   77.1462
+L=  2.0 wtau=       3  echo    0.5089  passes   14.0540  soaked up   85.4371
+L=  2.0 wtau=      10  echo    0.0753  passes   13.5855  soaked up   86.3392
+L= 10.0 wtau=   1e-06  echo   69.4444  passes    2.7778  soaked up   27.7778
+L= 10.0 wtau=   0.001  echo   69.4365  passes    2.7772  soaked up   27.7863
+L= 10.0 wtau=     0.1  echo   40.6828  passes    0.9286  soaked up   58.3886
+L= 10.0 wtau=       1  echo    4.7033  passes    0.0119  soaked up   95.2849
+L= 10.0 wtau=       3  echo    0.6672  passes    0.0052  soaked up   99.3276
+L= 10.0 wtau=      10  echo    0.0623  passes    0.0046  soaked up   99.9331
+
+slow limit: a layer as thick as light goes in one bond time is a sheet of 377 ohm a square
+0.1 echo 0.227 passes 90.703 soaked up 9.07
+1 echo 11.111 passes 44.444 soaked up 44.444
+2 echo 25.0 passes 25.0 soaked up 50.0
+10 echo 69.444 passes 2.778 soaked up 27.778
+
+at the edge: own frequency of a wave at distance s above the edge (hovering): w_far * 2 rs/s for s << rs
+ten suns, slowest gravity wave that gets in   rs=     29.53 km  w s/c at any height s:  1.486  -> one beat a bond, one voxel up: echo 2.444 percent
+ten suns, slowest light                       rs=     29.53 km  w s/c at any height s:  0.990  -> one beat a bond, one voxel up: echo 4.773 percent
+62 suns, a merger's ring                      rs=     183.1 km  w s/c at any height s:  1.919  -> one beat a bond, one voxel up: echo 1.547 percent
+4.3 million suns, slowest gravity wave        rs=  1.27e+07 km  w s/c at any height s:  1.486  -> one beat a bond, one voxel up: echo 2.444 percent
+
+skin with an open circuit behind it (walls gone): R/377 ohm a square -> echo in percent
+0.5 11.111
+0.8 1.235
+0.888 0.352
+1.0 0.0
+1.126 0.351
+1.25 1.235
+2.0 11.111
+
+step that holds for a times as long as light takes to the edge: a -> echo gravity, light (percent)
+1 2.443 4.776
+2 0.679 1.46
+2.8 0.353 0.776
+4.2 0.159 0.354
+6.28 0.071 0.16

@@ -1,0 +1,2 @@
+24 1.5 1 fastest 0.0670 at 0.13 | next 0.054 0.031 0.024 | growing 23 found 110 reach 0.44 n=284486 212s no symmetry
+24 1.5 2 fastest 0.1436 at 0.00 | next 0.130 0.029 0.021 | growing 26 found 110 reach 0.48 n=284482 215s no symmetry

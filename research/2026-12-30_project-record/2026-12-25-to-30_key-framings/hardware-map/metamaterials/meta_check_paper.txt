@@ -1,0 +1,45 @@
+one part: 3.162e+05 J = 1.973e+24 eV; Planck length 1.616e-35 m
+
+1 STAGES
+  6.02 dB, share 0.5000: electron 61.3 stages
+  5.00 dB, share 0.5623: electron 73.7 stages
+  4.00 dB, share 0.6310: electron 91.8 stages
+  light shifts the share to 0.54: 68.9 stages; to 0.47 (no tie of its own): 56.4
+  left neutrino with its own partner: 70 stages at 6 dB 1254 eV; 81: 0.61, 82: 0.31 eV; share 0.54: 91: 0.62, 92: 0.34 eV (limit 0.45)
+  6.02 dB: d ln m / d ln loss = -42.5; loss off 3/1000: 13.6 %; share off 3/1000: +20 / -17 %
+  5.00 dB: d ln m / d ln loss = -42.4; loss off 3/1000: 13.6 %; share off 3/1000: +25 / -20 %
+  4.00 dB: d ln m / d ln loss = -42.3; loss off 3/1000: 13.5 %; share off 3/1000: +32 / -24 %
+  proton, d ln m / d ln strength = ln(E/m) = 35.3 (with 0.938 GeV), 36.4 (with 0.3 GeV)
+  174 GeV in its square: 7.8e-27
+  a tie from end to end that weighs as much as an electron: 2.6e-19 of a part
+
+2 EMPTY LEVEL of one electron kind, in hbar c/s per place, minus the sum of the levels under zero (two spins)
+  per stage 7.64, 61 stages 466 = -1.47e+08 J a cube; plain rows (Wilson) 6.55 = -2.07e+06 J; ratio 71
+
+3 THREE FAMILIES: skew against the electron's even pace
+  light even, tau               5.2e-16 against 1e-21: 520000 times over, parts finer than 1.9e-37 m
+  light even, tau               5.2e-16 against 1e-20: 52000 times over, parts finer than 1.9e-36 m
+  light skewed along, electron  3.0e-19 against 1e-21: 300 times over, parts finer than 3.3e-34 m
+  light skewed along, electron  3.0e-19 against 1e-20: 30 times over, parts finer than 3.3e-33 m
+
+4 A SHARED HAND
+  a full hand shifts each hand's pace by k s = 5.07e-16 at 1 GeV
+  burst 8e-34 per GeV -> pace 2.3e-34 at 1 GeV -> share of a full hand 4.5e-19
+  burst 2e-34 per GeV -> pace 5.6e-35 at 1 GeV -> share of a full hand 1.1e-19
+  burst 9e-34 per GeV -> pace 2.5e-34 at 1 GeV -> share of a full hand 5.0e-19
+  burst 4e-34 per GeV -> pace 1.1e-34 at 1 GeV -> share of a full hand 2.2e-19
+  width of a full hand that would just pass: 1.1e-50 to 5.0e-50 m
+  oldest light at 150 GHz: 14671 rad for a full hand; 0.34 degrees leave 4.0e-07 of it
+
+5 A FIXED NUMBER OF PARTS THAT STRETCH
+  oldest light   part 9.2e-35 m = 5.7e+00 Planck lengths (1 over 0)
+  first minutes  part 3.3e-40 m = 2.1e-05 Planck lengths (1 over 48488)
+  first minutes  part 2.5e-40 m = 1.5e-05 Planck lengths (1 over 64650)
+  settings that stay put: atoms stretch along, no redshift; gravity (size squared) by 1.2e+06 since the oldest light, 4 since half size
+  matter gains 6.2e+06 J a kilogram a year on the rows
+  1/137 with the parts' own setting put: 0.58 per e-fold of 137.036 -> 0.29 % since half size, against 1e-8 to 1e-6 measured
+  light noise per volume, our units: one part 1/a, number 1/a^3 -> 1/a^4
+
+6 SLOW PATTERN NEAR THE EARTH: lean 1.44e-15 (both ways), a quarter 3.6e-16, against 2e-18: 180 times
+
+7 OLDEST SKY SWING: 1/sqrt(4e3)=0.016, sqrt(4e3..2e5) = 63 to 447

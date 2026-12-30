@@ -1,0 +1,15 @@
+a beat 903 J, 1.17e-37 s
+counts: light-like 12 x 2 + 4 plain = 28 up, 24 x 4 = 96 down; a row of 28 for each kind: 672 waves
+  tie by wall area: the row asks for 18 to 42 times what is borne; the known 24 for 0.63 to 1.50
+  tie by area over gap: the row asks for 17 to 34 times what is borne; the known 24 for 0.62 to 1.20
+sum at rest: 32 to 93 beats = 29 to 84 kJ
+one voxel less in the same room frees 4/3 of that: 43 to 124 beats
+push from outside that balances it: 2.2e+89 to 6.5e+89 Pa
+light's noise in stacked cubes 2.39 beats a voxel and kind, in Kelvin's foam 11.65 (theirs): 12 kinds differ by 111 beats
+lowest shut-in wave: sphere 5.064, cube 5.441, Kelvin's cell 5.045 (n 20, room 1.000), 5.090 (n 28, room 1.000), 5.115 (n 36, room 1.000) beats
+  15 of them: 78 beats, 70.3 kJ
+  24 of them: 125 beats, 113 kJ
+  30 of them: 156 beats, 141 kJ
+  660 of them: 3425 beats, 3.09e+03 kJ
+e^23 beats = 1.1e-27 s
+e^60 beats = 1.3e-11 s

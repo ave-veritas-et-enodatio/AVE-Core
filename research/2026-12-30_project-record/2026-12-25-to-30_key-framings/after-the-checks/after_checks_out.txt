@@ -1,0 +1,34 @@
+(1) one pair on a seam: 1769 J at the widest voxel, 619 kJ at 1e-31 m, 350 times as much
+    lead of the flip rule on five-sided walls: 0.2090 pairs = 370 J, 129 kJ
+      its low end: 0.2060 pairs = 364 J, 128 kJ
+      its high end: 0.2120 pairs = 375 J, 131 kJ
+    the same if no crossing counts a quarter of a cycle: 0.1330 pairs = 235 J, 82 kJ
+    smallest whole foam, spins carried straight: 0.5997 pairs = 1061 J, 371 kJ
+    an electron's price at one corner 2373 J, less 775 from steps and 3952 from pulls: 2354 J over
+    voxels 3.5e-29 m: weight over price 3.45e-17, so the match has to be right to 1 part in 2.9e+16, 16.5 digits
+      steps 1 in 100 stronger on four even seams: 0.030 pairs = 53.1 J = 6.5e+14 electrons
+    voxels 1e-31 m: weight over price 9.86e-20, so the match has to be right to 1 part in 1.0e+19, 19.0 digits
+      steps 1 in 100 stronger on four even seams: 0.030 pairs = 1.86e+04 J = 2.3e+17 electrons
+(2) four ports, each turned by phi about its own seam (109.47 degrees apart); overlap of two ports, and the turn that is left when two electrons trade places at that corner
+    120 degrees: overlap +0.000, ports 180 apart, left after a trade: 360 to 360 of 360
+    116 degrees: overlap +0.041, ports 175 apart, left after a trade: 344 to 344 of 360
+    112 degrees: overlap +0.084, ports 170 apart, left after a trade: 328 to 328 of 360
+    105 degrees: overlap +0.161, ports 161 apart, left after a trade: 299 to 299 of 360
+    93 degrees: overlap +0.298, ports 145 apart, left after a trade: 250 to 250 of 360
+(4) the part at a corner: the first step goes downhill up to J* = T/4 (2 g/kappa)^1/2
+    full turn 0.050 pairs, four ports 0.0099 pairs for a third of a turn: J* = 0.131 pairs = 231 J, 81 kJ
+    115 to 210 J at the widest voxel are 40.2 to 73.5 kJ at 1e-31 m
+    71 to 620 J at the widest voxel are 24.8 to 217.0 kJ at 1e-31 m
+    71 to 940 J at the widest voxel are 24.8 to 329.0 kJ at 1e-31 m
+    3.5 to 60 J at the widest voxel are 1.2 to 21.0 kJ at 1e-31 m
+    3.5 to 140 J at the widest voxel are 1.2 to 49.0 kJ at 1e-31 m
+    0 to 6.9 J at the widest voxel are 0.0 to 2.4 kJ at 1e-31 m
+    given off by the flicker 1,038 J, stored 197, out 841: 363, 69 and 294 kJ
+    a line of wrong walls, 0.11 to 0.26 pairs a voxel: G mu/c2 = 5.6e-09 to 1.3e-08 at 1e-31 m, 4.6e-14 to 1.1e-13 at the widest
+(3) one price for all corners of a foam without order, pulls and steps as the triangles say (or steps as a wire: triangle over length); median pull 1
+    triangle  24 voxels,  160 corners: keeps apart, price 3.244: lightest 0.0020 (2 states), next 0.88 pairs, on 142 corners (0.89 of all) | shares: price 8.11, light end on 45 corners, an even one weighs 2.7  [4 s]
+    triangle  24 voxels,  157 corners: keeps apart, price 3.164: lightest 0.0002 (2 states), next 0.90 pairs, on 144 corners (0.92 of all) | shares: price 7.79, light end on 48 corners, an even one weighs 2.3  [8 s]
+    triangle  48 voxels,  310 corners: keeps apart, price 3.163: lightest 0.0010 (2 states), next 0.76 pairs, on 282 corners (0.91 of all) | shares: price 7.84, light end on 72 corners, an even one weighs 2.4  [20 s]
+    wire      24 voxels,  160 corners: keeps apart, price 596.321: lightest 0.0000 (2 states), next 358.35 pairs, on 3 corners (0.02 of all) | shares: price 599.02, light end on 3 corners, an even one weighs 568.7  [24 s]
+    wire      24 voxels,  157 corners: keeps apart, price 309.225: lightest 0.0000 (2 states), next 83.17 pairs, on 3 corners (0.02 of all) | shares: price 311.24, light end on 3 corners, an even one weighs 290.1  [28 s]
+    wire      48 voxels,  310 corners: keeps apart, price 208.854: lightest 0.0000 (2 states), next 102.98 pairs, on 2 corners (0.01 of all) | shares: price 210.03, light end on 2 corners, an even one weighs 197.5  [42 s]

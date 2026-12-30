@@ -1,0 +1,11 @@
+* M4-an-electron-left-alone.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* M4-an-electron-left-alone.asc
+X1 speed1 mean CROWD100 watts={jolt_watts}
+.include medium.lib
+.include material-flashes.txt
+.tran 0 1009 0 0.1 uic
+.options method=trap reltol=1e-4 plotwinsize=0
+.meas tran half FIND V(mean) AT=504
+.meas tran all FIND V(mean) AT=1008.9
+.meas tran watts PARAM all/1009*1e-30
+.end

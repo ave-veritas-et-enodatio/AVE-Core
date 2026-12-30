@@ -1,0 +1,1 @@
+14 1.5 2 fastest 0.2676 at 0.55 growing 11 found 60 reach 0.73 n=56494 87s no symmetry

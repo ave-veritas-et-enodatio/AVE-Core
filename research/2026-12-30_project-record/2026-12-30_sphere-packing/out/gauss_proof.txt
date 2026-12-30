@@ -1,0 +1,6 @@
+spanning trees of the four-node network: 16
+corners of the region: 31
+  tree sum 1/2  conductances ('0', '0', '1/2', '1/2', '1/2', '1/2')  how many alike: 3
+  tree sum 3/4  conductances ('0', '0', '1', '1/2', '1/2', '1/2')  how many alike: 12
+  tree sum 1  conductances ('0', '0', '0', '1', '1', '1')  how many alike: 16
+least tree sum = 1/2  so no share above (pi/6)*sqrt(2) = pi/sqrt(18) = 0.7404804896930610

@@ -1,0 +1,542 @@
+[
+ {
+  "id": "rows",
+  "rule": 6,
+  "counts": {
+   "calibrate": 10,
+   "calculate": 0,
+   "follows": 0,
+   "tied": 0,
+   "not shown": 16,
+   "no place": 0
+  },
+  "tests": {
+   "T1": [
+    "pass",
+    "every field filled in"
+   ],
+   "T2": [
+    "pass",
+    "meter, second, kilogram and coulomb changed: largest slip 1.2e-11"
+   ],
+   "T3": [
+    "pass",
+    "size, capacitors and coils turned by a tenth: neighbors and loops as before (cubes)"
+   ],
+   "T4": [
+    "pass",
+    "every calibrated one has a setting of its own that moves it, no calculated one has, and none misses"
+   ],
+   "T5": [
+    "pass",
+    "brute force over 67,108,864 sets: in 0 of them others follow; rank says 26 independent of 26; 1004 sets checked both ways"
+   ],
+   "T6": [
+    "pass",
+    "26 of the 26 come back to 2e-08, 17 derived numbers inside their readings"
+   ],
+   "T7": [
+    "pass",
+    "new numbers turned by a third, the others following: nothing measured moves by more than 3e-09. What a pair costs was turned on a stack of 12 stages, worked out directly: no light wave's weight moves, and the copies at the corners stay at least 0.95 of a step heavy"
+   ],
+   "T8": [
+    "pass",
+    "nothing is calibrated where its own meter is open or misses, and each line has the mark that its readings give"
+   ],
+   "T9": [
+    "pass",
+    "cubes: 2 waves, pace 0.999997, alike in all directions to 2e-06, a push that falls as one over distance to the power 2.0006, the voltage at home and the lag of short waves are the exact ones"
+   ],
+   "T10": [
+    "pass",
+    "light's noise in each part, worked out again on the bench: 754,847 J; dark energy in a cubic meter of today: 1.56e-10 J were there at redshift 0.5, its pull has put 3.69e-10 J in since, 5.25e-10 J are stored. In: nothing while the rows stand. Pays: Nobody pays for new rows as space grows. That bill is open."
+   ],
+   "T11": [
+    "pass",
+    "all 16 lines have both marks. Open: 9, 11, 15, 16"
+   ],
+   "T12": [
+    "pass",
+    "none of the 26 is called calculated, and none follows from others. 4 picks, each says how many were on offer and what chose it: 2 by a reading, so that reading is used up, 2 by hand"
+   ],
+   "T13": [
+    "pass",
+    "built from the sources and the criterion with this fingerprint"
+   ],
+   "T14": [
+    "not run",
+    "5 come out by themselves; open: the pace of gravity's waves over light's, how fast two different metals fall, one over the other"
+   ],
+   "T15": [
+    "not run",
+    "all settings turned the way a mass turns them: light slower by twice the depth, and no pure number moves (2e-07 at most, rounding). Who keeps them in step: nobody knows. Nothing in the rows makes a mass turn them. If gravity's law is put in, all settings have to turn in one pattern near a mass, and nothing in the rows turns them that way (line 9 is open)."
+   ],
+   "T16": [
+    "pass",
+    "asked of its own drawing: 10 of the 26 (9 on the bench, run again now, 1 in print). None was answered by a borrowed law"
+   ],
+   "T17": [
+    "not run",
+    "open. At rest a stack of rows settles where its pressure is nought, so a steady level doesn't pull, and only disturbances do. That is how a liquid does it. Nobody has shown it for rows, and what is left then depends on how the rows were set at the start."
+   ],
+   "T18": [
+    "hand",
+    "Every part of the energy goes as one over the size, as long as only Planck's constant and light's speed are in it. So the noise pushes the rows apart or pulls them together without end, and nothing in the drawing stops it. So something that isn't on the drawing has to hold them. Worked out: light's noise in a part twice as wide is 0.5000 of what it was, so it has no lowest place."
+   ]
+  },
+  "tally": {
+   "pass": 14,
+   "hand": 1,
+   "not run": 3,
+   "fail": 0
+  },
+  "exact": {
+   "x_light": [
+    "calculate",
+    null
+   ],
+   "x_pace": [
+    "calculate",
+    null
+   ],
+   "x_way": [
+    "calculate",
+    null
+   ],
+   "x_hands": [
+    "calculate",
+    null
+   ],
+   "x_charge": [
+    "calculate",
+    null
+   ],
+   "x_gravity": [
+    "not shown",
+    null
+   ],
+   "x_fall": [
+    "not shown",
+    null
+   ],
+   "x_strong": [
+    "calibrate",
+    null
+   ]
+  },
+  "lines": {
+   "1": "hand",
+   "2": "hand",
+   "3": "hand",
+   "4": "in",
+   "5": "in",
+   "6": "hand",
+   "7": "in",
+   "8": "itself",
+   "9": "open",
+   "10": "in",
+   "11": "open",
+   "12": "in",
+   "13": "hand",
+   "14": "hand",
+   "15": "open",
+   "16": "open"
+  },
+  "regime": {
+   "met": 41,
+   "of": 70,
+   "trims": 0,
+   "sets": 5,
+   "missed": [],
+   "open": 29,
+   "full": [
+    4,
+    5,
+    7,
+    8,
+    10,
+    12
+   ],
+   "part": [
+    1,
+    2,
+    3,
+    6,
+    13,
+    14
+   ],
+   "out": [
+    9,
+    11,
+    15,
+    16
+   ],
+   "new": 2,
+   "here": [
+    "distance from one row to the next",
+    "what making a pair costs, over a step"
+   ],
+   "could": true
+  }
+ },
+ {
+  "id": "shaped",
+  "rule": 6,
+  "counts": {
+   "calibrate": 4,
+   "calculate": 0,
+   "follows": 0,
+   "tied": 0,
+   "not shown": 22,
+   "no place": 0
+  },
+  "tests": {
+   "T1": [
+    "pass",
+    "every field filled in"
+   ],
+   "T2": [
+    "pass",
+    "meter, second, kilogram and coulomb changed: largest slip 1.2e-11"
+   ],
+   "T3": [
+    "pass",
+    "size, capacitors and coils turned by a tenth: neighbors and loops as before (one-shape order, links alike)"
+   ],
+   "T4": [
+    "pass",
+    "every calibrated one has a setting of its own that moves it, no calculated one has, and none misses"
+   ],
+   "T5": [
+    "pass",
+    "brute force over 67,108,864 sets: in 0 of them others follow; rank says 26 independent of 26; 1004 sets checked both ways"
+   ],
+   "T6": [
+    "pass",
+    "26 of the 26 come back to 2e-08, 17 derived numbers inside their readings"
+   ],
+   "T7": [
+    "pass",
+    "new numbers turned by a third, the others following: nothing measured moves by more than 3e-09. What a pair costs was turned on a stack of 12 stages, worked out directly: no light wave's weight moves, and the copies at the corners stay at least 0.95 of a step heavy"
+   ],
+   "T8": [
+    "pass",
+    "nothing is calibrated where its own meter is open or misses, and each line has the mark that its readings give"
+   ],
+   "T9": [
+    "pass",
+    "one-shape order, links alike: 2 waves, pace 1.000000, alike in all directions to 1e-07, a push that falls as one over distance to the power 2.0003, walls and seams not held against a shape, because they are all alike by hand"
+   ],
+   "T10": [
+    "pass",
+    "light's noise in each part, worked out again on the bench: 754,847 J; dark energy in a cubic meter of today: 1.56e-10 J were there at redshift 0.5, its pull has put 3.69e-10 J in since, 5.25e-10 J are stored. In: nothing while the order stands. Pays: Nobody pays for new parts as space grows, and in this order they have no place to go. That bill is open."
+   ],
+   "T11": [
+    "pass",
+    "all 16 lines have both marks. Open: 1, 4, 7, 8, 9, 11, 12, 13, 15, 16. The map runs line 1, 4, 7, 13 and this sort leaves it open"
+   ],
+   "T12": [
+    "pass",
+    "none of the 26 is called calculated, and none follows from others. 6 picks, each says how many were on offer and what chose it: 3 by a reading, so that reading is used up, 3 by hand"
+   ],
+   "T13": [
+    "pass",
+    "built from the sources and the criterion with this fingerprint"
+   ],
+   "T14": [
+    "hand",
+    "3 come out by themselves; an electron's top speed over light's set by hand to 19 digits; open: a proton's charge over an electron's, the pace of gravity's waves over light's, how fast two different metals fall, one over the other"
+   ],
+   "T15": [
+    "not run",
+    "all settings turned the way a mass turns them: light slower by twice the depth, and no pure number moves (2e-07 at most, rounding). Who keeps them in step: nobody knows. As on rows. If gravity's law is put in, all settings have to turn in one pattern near a mass, and nothing in the order turns them that way (line 9 is open)."
+   ],
+   "T16": [
+    "pass",
+    "asked of its own drawing: 1 of the 26 (1 on the bench, run again now). For 3 more known physics' law answered"
+   ],
+   "T17": [
+    "not run",
+    "open. At rest an order that nothing presses on settles where its pressure is nought, so a steady level doesn't pull, and only disturbances do. That is how a liquid does it. Nobody has shown it for this order, and as space grows its parts would have to grow in number."
+   ],
+   "T18": [
+    "hand",
+    "Every part of the energy goes as one over the size, as long as only Planck's constant and light's speed are in it. So the noise pushes the parts apart or pulls them together without end. What holds the keys, or the order, isn't on the drawing, so something else has to hold their size. Worked out: light's noise in a part twice as wide is 0.5000 of what it was, so it has no lowest place."
+   ]
+  },
+  "tally": {
+   "pass": 14,
+   "hand": 2,
+   "not run": 2,
+   "fail": 0
+  },
+  "exact": {
+   "x_light": [
+    "calculate",
+    null
+   ],
+   "x_pace": [
+    "calibrate",
+    19
+   ],
+   "x_way": [
+    "calculate",
+    null
+   ],
+   "x_hands": [
+    "calculate",
+    null
+   ],
+   "x_charge": [
+    "not shown",
+    null
+   ],
+   "x_gravity": [
+    "not shown",
+    null
+   ],
+   "x_fall": [
+    "not shown",
+    null
+   ],
+   "x_strong": [
+    "not shown",
+    null
+   ]
+  },
+  "lines": {
+   "1": "hand",
+   "2": "hand",
+   "3": "hand",
+   "4": "hand",
+   "5": "in",
+   "6": "hand",
+   "7": "in",
+   "8": "open",
+   "9": "open",
+   "10": "in",
+   "11": "open",
+   "12": "open",
+   "13": "hand",
+   "14": "hand",
+   "15": "open",
+   "16": "open"
+  },
+  "regime": {
+   "met": 28,
+   "of": 70,
+   "trims": 5,
+   "sets": 4,
+   "missed": [],
+   "open": 42,
+   "full": [
+    5,
+    7,
+    10
+   ],
+   "part": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    13,
+    14
+   ],
+   "out": [
+    8,
+    9,
+    11,
+    12,
+    15,
+    16
+   ],
+   "new": 2,
+   "here": [
+    "width of one of the shape's seven cubes",
+    "what making a pair costs, over a step, once an electron is put there"
+   ],
+   "could": true
+  }
+ },
+ {
+  "id": "ico",
+  "rule": 6,
+  "counts": {
+   "calibrate": 4,
+   "calculate": 0,
+   "follows": 0,
+   "tied": 0,
+   "not shown": 22,
+   "no place": 0
+  },
+  "tests": {
+   "T1": [
+    "pass",
+    "every field filled in"
+   ],
+   "T2": [
+    "pass",
+    "meter, second, kilogram and coulomb changed: largest slip 1.2e-11"
+   ],
+   "T3": [
+    "pass",
+    "size, capacitors and coils turned by a tenth: neighbors and loops as before (icosahedral order, box 2/1)"
+   ],
+   "T4": [
+    "pass",
+    "every calibrated one has a setting of its own that moves it, no calculated one has, and none misses"
+   ],
+   "T5": [
+    "pass",
+    "brute force over 67,108,864 sets: in 0 of them others follow; rank says 26 independent of 26; 1004 sets checked both ways"
+   ],
+   "T6": [
+    "pass",
+    "26 of the 26 come back to 2e-08, 17 derived numbers inside their readings"
+   ],
+   "T7": [
+    "pass",
+    "new numbers turned by a third, the others following: nothing measured moves by more than 3e-09. What a pair costs was turned on a stack of 12 stages, worked out directly: no light wave's weight moves, and the copies at the corners stay at least 0.95 of a step heavy"
+   ],
+   "T8": [
+    "pass",
+    "nothing is calibrated where its own meter is open or misses, and each line has the mark that its readings give"
+   ],
+   "T9": [
+    "pass",
+    "icosahedral order, box 2/1: 2 waves, pace 1.000000, alike in all directions to 2e-09, a push that falls as one over distance to the power 1.9998, every wall and seam is what its own shape says, by another program"
+   ],
+   "T10": [
+    "pass",
+    "light's noise in each part, worked out again on the bench: 3,377,892 J; dark energy in a cubic meter of today: 1.56e-10 J were there at redshift 0.5, its pull has put 3.69e-10 J in since, 5.25e-10 J are stored. In: nothing while the order stands. Pays: Nobody pays for new parts as space grows. That bill is open."
+   ],
+   "T11": [
+    "pass",
+    "all 16 lines have both marks. Open: 1, 4, 7, 8, 9, 11, 12, 13, 15, 16. The map runs line 1, 4, 7, 13 and this sort leaves it open"
+   ],
+   "T12": [
+    "pass",
+    "none of the 26 is called calculated, and none follows from others. 4 picks, each says how many were on offer and what chose it: 2 by a reading, so that reading is used up, 2 by hand"
+   ],
+   "T13": [
+    "pass",
+    "built from the sources and the criterion with this fingerprint"
+   ],
+   "T14": [
+    "hand",
+    "3 come out by themselves; an electron's top speed over light's set by hand to 19 digits; open: a proton's charge over an electron's, the pace of gravity's waves over light's, how fast two different metals fall, one over the other"
+   ],
+   "T15": [
+    "not run",
+    "all settings turned the way a mass turns them: light slower by twice the depth, and no pure number moves (2e-07 at most, rounding). Who keeps them in step: nobody knows. As on rows. If gravity's law is put in, all settings have to turn in one pattern near a mass, and nothing in the order turns them that way (line 9 is open)."
+   ],
+   "T16": [
+    "pass",
+    "asked of its own drawing: 1 of the 26 (1 on the bench, run again now). For 3 more known physics' law answered"
+   ],
+   "T17": [
+    "not run",
+    "open. At rest an order that nothing presses on settles where its pressure is nought, so a steady level doesn't pull, and only disturbances do. That is how a liquid does it. Nobody has shown it for this order, and as space grows its parts would have to grow in number."
+   ],
+   "T18": [
+    "hand",
+    "Every part of the energy goes as one over the size, as long as only Planck's constant and light's speed are in it. So the noise pushes the parts apart or pulls them together without end. What holds the keys, or the order, isn't on the drawing, so something else has to hold their size. Worked out: light's noise in a part twice as wide is 0.5000 of what it was, so it has no lowest place."
+   ]
+  },
+  "tally": {
+   "pass": 14,
+   "hand": 2,
+   "not run": 2,
+   "fail": 0
+  },
+  "exact": {
+   "x_light": [
+    "calculate",
+    null
+   ],
+   "x_pace": [
+    "calibrate",
+    19
+   ],
+   "x_way": [
+    "calculate",
+    null
+   ],
+   "x_hands": [
+    "calculate",
+    null
+   ],
+   "x_charge": [
+    "not shown",
+    null
+   ],
+   "x_gravity": [
+    "not shown",
+    null
+   ],
+   "x_fall": [
+    "not shown",
+    null
+   ],
+   "x_strong": [
+    "not shown",
+    null
+   ]
+  },
+  "lines": {
+   "1": "hand",
+   "2": "hand",
+   "3": "hand",
+   "4": "hand",
+   "5": "in",
+   "6": "hand",
+   "7": "in",
+   "8": "open",
+   "9": "open",
+   "10": "in",
+   "11": "open",
+   "12": "open",
+   "13": "hand",
+   "14": "hand",
+   "15": "open",
+   "16": "open"
+  },
+  "regime": {
+   "met": 28,
+   "of": 70,
+   "trims": 5,
+   "sets": 4,
+   "missed": [],
+   "open": 42,
+   "full": [
+    5,
+    7,
+    10
+   ],
+   "part": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    13,
+    14
+   ],
+   "out": [
+    8,
+    9,
+    11,
+    12,
+    15,
+    16
+   ],
+   "new": 2,
+   "here": [
+    "width of one part of the icosahedral order",
+    "what making a pair costs, over a step, once an electron is put there"
+   ],
+   "could": true
+  }
+ }
+]

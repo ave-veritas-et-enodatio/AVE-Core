@@ -1,0 +1,7 @@
+light's noise a place (two waves, half a quantum each): +2.388
+one electron on plain rows (weight trimmed to nought), filled levels: -6.557 ; light+electron -4.169
+dial M=0.5: a stage more -7.644, 61 stages -466.1 = 71 times the plain electron, 195 times light's noise and of the other sign; sum with light -463.7, 111 times the plain sum
+dial M=1.5: a stage more -5.984, 61 stages -364.7 = 56 times the plain electron, 153 times light's noise and of the other sign; sum with light -362.3, 87 times the plain sum
+digits: light alone 108.2 ; times 61: +1.8
+dial 0.5: one stage adds 1.73e-03 to light's stiffness against electric pushes (1 = empty), 61 stages 0.105 for one electron's charge; all charged kinds (sum of charge squared 8) 0.84
+dial 1.5: one stage adds 3.75e-03 to light's stiffness against electric pushes (1 = empty), 61 stages 0.229 for one electron's charge; all charged kinds (sum of charge squared 8) 1.83

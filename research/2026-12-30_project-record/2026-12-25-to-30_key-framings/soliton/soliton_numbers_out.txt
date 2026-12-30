@@ -1,0 +1,15 @@
+electron J 8.187105775475753e-14  own length 3.8615926778787043e-13  1/alpha 137.03599900014376
+widest beat J 903.293363302732 | one voxel melted, 5.4 beats: J 4877.784161834753  electrons 5.957885845870002e+16 | one charge on one voxel, 1.8/137 beats: J 11.86497026918607  electrons 144922645371545.8 | beat/electron 1.1033121936796298e+16
+circuit page beat J 451646.681651366 | one voxel melted, 5.4 beats: J 2438892.0809173766  electrons 2.9789429229350007e+19 | one charge on one voxel, 1.8/137 beats: J 5932.485134593036  electrons 7.246132268577291e+16 | beat/electron 5.51656096839815e+18
+Planck beat J 1956081665.0587695 | one voxel melted, 5.4 beats: J 10562840991.317356  electrons 1.290180105277014e+23 | one charge on one voxel, 1.8/137 beats: J 25693591.63136463  electrons 3.138299703947769e+20 | beat/electron 2.3892224171796553e+22
+weight x size over hbar c: electron < 7.250894212742627e-07  = 1 in 1379140.2420995373
+proton 3.9984040645715977
+field of one charge on a shell of 2.8e-19 m: J 4.119781343467385e-10  GeV 2.571365264004583  electrons 5032.036297623117
+as light as an electron: shell radius 1.408970163334473e-15  over limit 5032.036297623117
+one flux count: ball of size R: J*m 6.805364808144748e-24  radius for electron weight 8.312296182284621e-11  ; fat ring (tube radius half the ring radius) 6.649836945827697e-10  own-length ball in electrons 215.25564386689354
+sphaleron 9 TeV in electrons 17612560.65506504
+widest leftover kg 5.427266821082891e-14  at most one per m^3 24078294403049.55  cube side km 28.876324044875858
+Planck leftover kg 1.1752745621074717e-07  at most one per m^3 5.214154351304306e+19  cube side km 3735.8947088112914
+voxels across 2.8e-19 m at the widest 8000000000.000001  degrees a voxel for one whole turn 4.499999999999999e-08
+polyacetylene: soliton cost 2*Delta/pi, 2Delta=1.4..1.8 eV: 0.44563384065730693 0.5729577951308232
+long junction 100 A/cm2, 10 um wide: lamJ 3.8144041042752014e-05  rest energy eV 6.268188750874531  electrons 1.2266539396908226e-05

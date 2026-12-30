@@ -1,0 +1,17 @@
+--- 20:09 electron bubble in liquid helium: box energy h^2/(8 m R^2) against surface tension 3.6e-4 N/m
+    radius 1.9103158442137518 nm
+--- 20:08 strain in the skin: how hard may a wall pull along itself?
+    bound of section 9WB, 1.2e-78 hbar c/s^3 = 8.848588048679826e-19 N/m (water 0.07)
+    a skin with only dark energy: 6.992084432717678e-39 N/m
+    a skin that holds 10,200 J a voxel: 3.1385339661684505e+60 N/m; over the bound by 3.546931949936021e+78
+--- 20:14 golden ratio: ring of five equal hops
+    sign 1 [-1.618 -1.618  0.618  0.618  2.   ]
+    sign -1 [-2.    -0.618 -0.618  1.618  1.618]
+--- 20:18 / 20:21 photon that goes around twice
+    wave 2.426310237595975e-12 m; two trips of 2 pi R = one wave: R = 1.9307963389393521e-13 m; turning = R p / hbar = 0.5
+    ring as thick as its radius, 2 pi^2 R^3 : field 2.5510634777894272e+17 V/m; light slows by 3.8367930579940905e-06 (across the field) to 2.6857551405958634e-05 (head-on); too weak by 37233.47616038219 to 260634.33312267534 ; field over AVE yield 1.13e17: 2.2575782989286965
+    ball of that radius (tighter than a wave can be) : field 5.537858198958621e+17 V/m; light slows by 1.808046132650783e-05 (across the field) to 0.00012656322928555482 (head-on); too weak by 7901.1890392254245 to 55308.323274577975 ; field over AVE yield 1.13e17: 4.900759468104974
+--- 20:23 one charge held on one voxel
+    field energy outside one voxel width 3.295825074773908 J = 40256290380984.945 electron weights = 0.0036486762868746295 beats
+    in standard physics, smeared: 3a/(2pi) ln(length/width) = 0.12870630461290475 of one weight
+--- 20:01 gravity energy to all in view, in units of m c^2, with 2GM/(c^2 R)=1: G M m/R = 0.5  from the middle of an even ball 0.75

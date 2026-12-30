@@ -1,0 +1,4 @@
+walls alike | all seams right gain [1.4947 0.977 ]
+walls alike | all seams wrong (squares turned over) gain [1.0184 6.8545]
+by area | all seams right gain [1.7039 0.9474]
+by area | all seams wrong (squares turned over) gain [1.2412 5.3821]

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>One voxel port, two motors</title>
+<meta name="claude:search" content="An explainer that draws one port of a vacuum voxel like a field-oriented motor drive and sets it beside the biquaternion form of the electron's equation. A slider sets the electron's speed and changes the forward and backward lines, the Doppler factor, the decibels front to back, the power triangle and the energy books. Below are the shared equation, the power factor, a dictionary with a verdict for each row, and what stays outside. Steel, black, white and red.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--field:light-dark(#d5dbe0,#22282d);--bg:light-dark(#ffffff,#16191c);--ink:light-dark(#0c0d0e,#f1f4f6);--soft:light-dark(#4a5258,#a9b3ba);--rule:light-dark(#b3bcc3,#3b444b);--back:light-dark(#ffffff,#7f8b94);--red:light-dark(#d81e13,#ff5a4f);--block:light-dark(#0c0d0e,#0a0c0e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big,.num{font-family:"Inter Tight",Inter,system-ui,sans-serif}
+h1{font-size:clamp(32px,5.2vw,52px);line-height:1.05;font-weight:700;margin:0 0 12px;letter-spacing:-.01em}
+h2{font-size:clamp(23px,3vw,31px);line-height:1.15;font-weight:700;margin:0 0 14px;letter-spacing:-.005em}
+p{margin:0 0 14px;max-width:68ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1240px;margin:0 auto}
+.field{background:var(--field)}
+.scroll{overflow-x:auto}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+@media(min-width:980px){.hero{grid-template-columns:minmax(0,7fr) minmax(0,3fr);align-items:stretch}}
+svg{display:block;width:100%;height:auto;min-width:640px}
+svg text{fill:var(--ink);font:500 15px Inter,system-ui,sans-serif}
+.fit{min-width:0;max-width:470px}
+svg .s{font-size:13.5px;fill:var(--soft)}svg .r{fill:var(--red);font-weight:600}
+.dial{background:var(--block);color:#f1f4f6;padding:20px;display:flex;flex-direction:column;gap:14px;justify-content:space-between}
+.big{font-size:clamp(46px,6vw,70px);line-height:1;font-weight:700}
+.dial small{font-size:14px;color:#b9c3ca;display:block}
+.strip{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;border-top:1px solid #4a555d;padding-top:8px;font-size:15px}
+.strip b{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+input[type=range]{flex:1 1 280px;height:44px;accent-color:var(--red);margin:0}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 14px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:0;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--field)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.two{display:grid;gap:20px}@media(min-width:860px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px}}
+.eq{font:500 clamp(16px,1.9vw,20px)/1.75 "Inter Tight",Inter,sans-serif;white-space:nowrap}
+.eq i{font-style:normal}.tie{color:var(--red)}.park{border-bottom:3px solid currentColor;padding-bottom:1px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-weight:600;padding:8px 14px 8px 0;border-bottom:2px solid var(--ink);vertical-align:bottom}
+td{padding:10px 14px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+#dict td:last-child{font-weight:600}.bad{color:var(--red)}
+pre{margin:0;background:var(--block);color:#f1f4f6;padding:16px;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 14px;align-items:center;margin-bottom:10px}
+.lt{border-color:var(--rule);margin:6px 0 16px;max-width:470px}
+.bar{height:34px;display:flex;background:var(--field)}.field .bar{background:var(--bg)}
+.bar span{display:block;height:100%;overflow:hidden;white-space:nowrap}
+.blk{background:var(--ink)}.redb{background:var(--red)}.wht{background:var(--back);border:2px solid var(--ink)}.mid{background:var(--soft)}
+.key{font-size:14px;color:var(--soft)}
+ul{margin:0;padding-left:1.1em}li{margin-bottom:8px;max-width:68ch}
+.flow{stroke-dasharray:3 19;animation:go 1.6s linear infinite}.flow.b{animation-direction:reverse}
+@keyframes go{to{stroke-dashoffset:-22}}
+@media(prefers-reduced-motion:reduce){.flow{animation:none}}
+a{color:inherit;text-underline-offset:3px}
+@media(max-width:640px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.4em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.4em;color:var(--soft);font-weight:400}.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band field"><div class="in">
+<h1>One voxel port, two motors</h1>
+<p>At a port that it runs straight through, one electron is two motors unrolled into lines, one for each spin direction. Their saliency is its weight. Its speed is a Doppler shift: what runs out is stronger by n, what runs in is weaker by n.</p>
+<div class="hero">
+<div class="scroll" tabindex="0" aria-label="Drawing of the port, scrolls sideways on a small screen"><svg id="port" viewBox="0 0 860 430" role="img" aria-label="A voxel on the left, the next voxel on the right. Between them two pairs of lines, one pair for spin up and one for spin down. In each pair one line runs out and one runs in, joined by a red tie. A Park angle sits in every line, driven by light's potential.">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="16" markerHeight="16" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker>
+</defs>
+<circle cx="24" cy="215" r="172" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/>
+<circle cx="836" cy="215" r="172" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/>
+<g id="star"></g>
+<text x="12" y="104">This voxel</text><text x="848" y="104" text-anchor="end">Next voxel</text>
+<text class="s" x="12" y="262">Clarke on four ports:</text><text class="s" x="12" y="280">one sum, three</text><text class="s" x="12" y="298">differences</text>
+<g id="lines"></g>
+<g id="light"></g>
+</svg></div>
+<div class="dial" aria-live="polite">
+<div><div class="big"><span id="db">6.0</span> dB</div><small>front to back at a port that looks straight ahead: power out over power in, in one motor</small></div>
+<div class="strip"><span>Speed</span><b id="v"></b><span>Forward half, strength</span><b id="fw"></b><span>Backward half, strength</span><b id="bw"></b><span>What the two share</span><b id="g"></b><span>Voxels must be finer than</span><b id="d"></b></div>
+</div>
+</div>
+<div class="ctl"><label for="sp" class="key" style="flex:0 0 auto">Speed of the electron</label><input id="sp" type="range" min="0" max="1000" step="1" value="311"><span id="pre" style="display:contents"></span></div>
+</div></header>
+
+<section class="band"><div class="in">
+<h2>It is one equation, written twice</h2>
+<p>These are the electron’s own equation with a motor’s names on it. A machine on a bench has more: resistance, a rotor with inertia, and no line along which waves run.</p>
+<div class="two">
+<div><p>As a drive, for each of the two motors. <i>f</i> runs out along the port <i>n</i>, <i>b</i> runs in. ω<sub>e</sub> is the rate of Park’s angle.</p>
+<div class="scroll"><div class="eq">(∂<sub>t</sub> + c ∂<sub>n</sub>) f = <span class="park">− j ω<sub>e</sub> f</span> <span class="tie">− j ω₀ b</span><br>(∂<sub>t</sub> − c ∂<sub>n</sub>) b = <span class="park">− j ω<sub>e</sub> b</span> <span class="tie">− j ω₀ f</span></div></div></div>
+<div><p>As one biquaternion, both motors and all ports at once.</p>
+<div class="scroll"><div class="eq">(∂<sub>t</sub> + I c ∇) Φ = <span class="park">(q/ħ)(φ − I c A) Φ k</span> <span class="tie">− ω₀ Φ<sup>⋆</sup> k</span></div></div>
+<p class="key" style="margin-top:8px">Φ<sup>⋆</sup> is the conjugate, the same one as i* in a salient machine's flux, L<sub>Σ</sub> i + L<sub>Δ</sub> e<sup>2jθ</sup> i*.</p></div>
+</div>
+<table class="stack" id="parts" style="margin-top:22px"><thead><tr><th>Piece</th><th>In a drive</th><th>In the vacuum</th></tr></thead><tbody></tbody></table>
+<p style="margin-top:22px">Light has the same left side: (∂<sub>t</sub> + I c ∇)(E + I c B) = −(I c/ε₀)(ρ − I J/c). It has a line and a load, and no tie, so it has no weight.</p>
+</div></section>
+
+<section class="band field"><div class="in">
+<h2>Equal from both halves, and opposite once it moves</h2>
+<div class="two">
+<div><p>The tie is one part that both halves share, as M₁₂ = M₂₁ in coupled windings. If it fed one way more than the other, power would be made or lost. A charged half by itself has no weight, so the weight comes from neither side.</p>
+<p>Lifting both halves’ level alike is only a voltage. Lifting one standing wave by the whole offset, or one up by half and the other down by half, gives the same weight.</p></div>
+<div><div id="half"></div>
+<p>The two changes are equal in ratio and opposite, but they do not cancel. Their mean is what a moving electron’s clock is slow by. At rest all three are 1.</p>
+<p>In decibels, speeds along one line simply add. 0.6 c is 6 dB, and 0.6 c on top of 0.6 c is 12 dB, which is 0.88 c. Light’s own fields shift by n squared, 12 dB at 0.6 c.</p></div>
+</div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>Its speed is a power factor</h2>
+<div class="two">
+<div><svg class="fit" viewBox="0 0 400 325" role="img" aria-label="A power triangle. The level side is real power, the upright side is reactive power, the slanted side is apparent power. Its tip runs along a quarter circle from at rest at the top to light at the right."><g id="tri"></g></svg>
+<div class="strip lt"><span>Apparent, S: energy</span><b id="pS"></b><span>Real, P: momentum × c</span><b id="pP"></b><span>Reactive, Q: weight</span><b id="pQ" style="color:var(--red)"></b><span>Power factor, P/S: v/c</span><b id="pF"></b></div>
+<p>For one electron, energy is the apparent power, momentum times c the real power, and weight the reactive power. The power factor is v/c, 0 at rest and 1 for light. Speeding up adds real power and leaves the reactive part alone.</p>
+<p><b>On a bench.</b> Take a lossless line whose impedance climbs by the same factor in every step. A plain volt and amp meter reads exactly this at every tap: power factor v/c, and vars for the weight. On an even cable it does not, there the vars swing between plus and minus with a mean of nought. It is a likeness: light sees 377 ohms on both sides of an electron.</p></div>
+<div><svg class="fit" viewBox="0 0 400 325" role="img" aria-label="Flow out through the port during one beat. One axis of the wave alone pulsates twice, the other axis pulsates the opposite way, and both together are a level line."><g id="osc"></g></svg>
+<p style="margin-top:12px">Does the reactive part slosh? One axis of the wave alone does, like a single-phase motor. At rest all of it goes from the forward to the backward half and back, twice in each beat. At speed v it is the share 1 − (v/c)². The electron has two axes, a quarter beat apart. Their ripples cancel, as in a balanced three-phase machine, so at rest nothing changes in time.</p>
+<p><b>Where it stops.</b> On a grid the real and the reactive power of two loads add. With particles energy and momentum add, and weights do not. Two light beams that run opposite ways have no weight each, and together they have. That is the rule for a forward and a backward wave on one line.</p>
+<p>The decibels say the same on another scale: front to back is (1 + PF) ÷ (1 − PF). The power factor reads well near rest, the decibels near light’s speed.</p></div>
+</div>
+</div></section>
+
+<section class="band field"><div class="in">
+<h2>The dictionary, row by row</h2>
+<table class="stack" id="dict"><thead><tr><th>In the drive</th><th>In the biquaternion</th><th>In the vacuum</th><th>Verdict</th></tr></thead><tbody></tbody></table>
+</div></section>
+
+<section class="band"><div class="in two">
+<div><h2>Where the energy sits</h2><div id="led"></div><p class="key" id="ledt"></p></div>
+<div><h2>What stays outside</h2>
+<ul><li>Color. One biquaternion leaves room for four numbers beside space and speed, and color needs eight.</li><li>The weak force. It takes one half only and needs the neutrino beside the electron.</li><li>Gravity. A mass at rest slows the rates themselves, light’s too, and is no part of the signal. A mass that turns also turns the spin.</li><li>A second electron. Currents add up, and electrons exclude each other.</li><li>Every size: ħ, c, 377 ohms, 1/137 and the weight are put in.</li></ul></div>
+</div></section>
+
+<section class="band field"><div class="in">
+<h2>One voxel, as you would step it</h2>
+<p>Each wave is two complex numbers. The four ports point along n₁ to n₄, and “n·x” turns x by half a turn about that port. Nothing is lost at any step. The third phase, delta, is put in: 90 degrees here, the best case. At 0 or 180 degrees the voxel fails. Since then this rule has been run in time, see <a href="https://claude.ai/artifact/3wnJc7RSBjmx72BH11Geaj">the electron in a voxel block</a>.</p>
+<div class="ctl" style="margin:0 0 8px"><button id="copy" type="button">Copy</button></div>
+<pre id="code">each tick tau, at every voxel:
+  in[j]  = park(theta[j]) * out_of_neighbor[j]   # contact: delay, and light's Park angle
+  A      = mean(in[j])                           # Clarke, the sum
+  B      = mean(n[j] * in[j])                    # Clarke, the differences
+  rest   = in[j] - A + n[j]*B
+  out[j] = exp(-i*mu)*A + exp(+i*mu)*n[j]*B + exp(i*delta)*rest
+                                                 # mu = w0*tau, the saliency for one hop
+                                                 # delta = 90 degrees, put in
+# adding over all four ports ties the two motors sideways wherever the wave does not run
+# straight along a port: 0.71 of the weight's own tie at 0.6 c, for a port 70.5 degrees off</pre>
+<p style="margin-top:22px">Every exact row is known physics in other words: Dirac's equation, Lanczos's form of it from 1929, Maxwell's equations and the transforms of a drive. So it is a translation, and no evidence that the vacuum has voxels. Worked on December 25, 2026. The same day another Claude thread checked it with its own code. The equation and its signs stand, and this page has its corrections. No person has checked it. Test note, scripts and result are on the branch analysis/voxel-pitch-kill-tests, lines Q2200 to Q2225.</p>
+<p class="key">Sources: <a href="https://dspace.mit.edu/bitstream/handle/1721.1/123557/Final_Submission__Open_Access.pdf">Clarke and Park as rotations</a>, <a href="https://arxiv.org/abs/1902.02430">mean and differential inductance</a>, <a href="https://arxiv.org/abs/hep-ph/0112317">Lanczos's equation</a>, <a href="https://arxiv.org/abs/1603.04078">complex quaternions and color</a>, <a href="https://ieeemilestones.ethw.org/w/images/a/a5/Akagi_2_1984.pdf">reactive power that cancels between phases</a>.</p>
+</div></section>
+<script>
+{
+const $=i=>document.getElementById(i),E0=510.99895,LAM=3.8615926744e-13;
+const sup=n=>String(n).replace(/[-0-9]/g,c=>c==='-'?'⁻':'⁰¹²³⁴⁵⁶⁷⁸⁹'[c]);
+const f=(x,p=3)=>{if(x===0)return'0';const a=Math.abs(x);if(a>=0.01&&a<1e4)return Number(x.toPrecision(p)).toLocaleString('en-US',{maximumFractionDigits:6});const e=Math.floor(Math.log10(a));return(x/10**e).toFixed(p-1)+' × 10'+sup(e)};
+const label=(x,y,t,c='',a='start')=>`<text x="${x}" y="${y}" class="${c}" text-anchor="${a}">${t}</text>`;
+// the star point with its four ports
+$('star').innerHTML=[[24,215,196,215],[24,215,-60,120],[24,215,-60,310],[24,215,70,215]].map(([a,b,c,d])=>`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="var(--rule)" stroke-width="3"/>`).join('')+'<circle cx="24" cy="215" r="9" fill="var(--ink)"/>';
+const pairs=[{y:112,n:'Motor 1, spin up',h:['right half out','left half in']},{y:262,n:'Motor 2, spin down',h:['left half out','right half in']}];
+const coil=(x,y0,y1)=>{const k=4,h=(y1-y0)/k;let p=`M${x} ${y0}`;for(let i=0;i<k;i++)p+=` a${h/2} ${h/2} 0 0 1 0 ${h}`;return`<path d="${p}" fill="none" stroke="var(--red)" stroke-width="3.5"/>`};
+$('lines').innerHTML=pairs.map((p,i)=>`
+${label(430,p.y-26,p.n,'','middle')}
+<line data-k="f" x1="196" y1="${p.y}" x2="664" y2="${p.y}" stroke="var(--ink)"/>
+<line class="flow" x1="196" y1="${p.y}" x2="664" y2="${p.y}" stroke="var(--field)" stroke-width="2.4"/>
+<line data-k="b" x1="196" y1="${p.y+64}" x2="664" y2="${p.y+64}" stroke="var(--back)"/>
+<line class="flow b" x1="196" y1="${p.y+64}" x2="664" y2="${p.y+64}" stroke="var(--ink)" stroke-width="2.4"/>
+<path d="M664 ${p.y-15}l22 15l-22 15z" fill="var(--ink)"/><path d="M196 ${p.y+49}l-22 15l22 15z" fill="var(--back)" stroke="var(--ink)" stroke-width="1"/>
+${label(206,p.y-20,p.h[0],'s')}${label(206,p.y+90,p.h[1],'s')}
+<g>${coil(330,p.y+14,p.y+50)}${coil(344,p.y+14,p.y+50)}</g>
+${label(364,p.y+38,i?'tie':'tie: saliency ω₀, the weight','r')}
+<g><rect x="560" y="${p.y-14}" width="58" height="28" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/>${label(589,p.y+5,'Park','','middle')}
+<rect x="560" y="${p.y+50}" width="58" height="28" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/>${label(589,p.y+69,'Park','','middle')}</g>`).join('');
+$('light').innerHTML=`<path d="M589 408V340M589 312V276M589 248V190M589 162V126" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="5 5" fill="none"/>${label(600,412,'light’s potential turns the phase: charge','s')}<text x="206" y="412" class="s">thickness: share of the electron</text>`;
+const rows=[['The line','∂ₜ ± c ∂ₙ: a delay each way','Contacts between voxels carry both halves at one speed'],['Park’s angle, underlined','ωₑ = (q/ħ)(φ ∓ c Aₙ), set by a voltage. It turns both halves the same way, as the electrical time phase does','Charge: light’s potential turns the phase'],['Saliency, in red','L_d ≠ L_q: forward feeds backward at half the split of the two resonances. The rotor’s own angle sits in here and turns the halves opposite ways','Weight: the split is 2.47 × 10²⁰ Hz for the electron, and for light it is nought']];
+const cell=(r,h)=>'<tr>'+r.map((c,i)=>`<td data-l="${h[i]}">${c}</td>`).join('')+'</tr>';
+$('parts').tBodies[0].innerHTML=rows.map(r=>cell(r.map(x=>x.replace('L_d','L<sub>d</sub>').replace('L_q','L<sub>q</sub>')),['Piece','In a drive','In the vacuum'])).join('');
+const D=[['Clarke on three phases: the zero part','The scalar, if the winding axes are drawn as they lie in the machine. Always nought, if the phases are put on i, j and k','The star point’s charging current','A matter of writing'],
+['Clarke on four ports: a sum and three differences','Scalar and vector, with nothing over','Light: charge, if what is added is the flux that leaves, and field. Electron: the halves in step, and the halves opposed','Exact. Four is special because one sum and three directions use up all four numbers'],
+['Park','A turn about one axis, half the angle from each side','A turn in space. The electron takes the half from one side, so one full turn gives −1','Exact, one axis of three'],
+['Park’s angle, fed by a voltage','A turn from the right, about k','The phase of the charge','Exact for the time phase. The rotor’s angle in the saliency is another one'],
+['Forward and backward field','½(1 + I n)Φ and ½(1 − I n)Φ','What runs out and what runs in','Exact as running, only alike as spinning'],
+['Slip, 1 − β and 1 + β','The boost: × n and ÷ n','Speed','Only alike, to first order in the speed. And no one machine has slip as the speed and saliency as the weight at once'],
+['Saliency, L<sub>d</sub> − L<sub>q</sub>','ω₀ Φ<sup>⋆</sup> k','Weight','Exact in form, size put in'],
+['V and Z₀I on a line','E + I c B','Light','Exact. V ± Z₀I is the way of travel, E ± I c B the hand'],
+['Power triangle, S² = P² + Q²','The flow’s scalar, its vector, and the norm of Φ','Energy, momentum × c, weight. The power factor is v/c','Exact at a port along the travel, and at every tap of a line whose impedance climbs evenly. Not on an even cable, and it does not add up like loads on a grid']];
+$('dict').tBodies[0].innerHTML=D.map(r=>cell(r,['Drive','Biquaternion','Vacuum','Verdict'])).join('');
+const P=[['At rest',0],['0.1 c',10*Math.log10(1.1/.9)],['0.6 c',10*Math.log10(4)],['0.9 c',10*Math.log10(19)],['LEP, 104.5 GeV',112.23],['Crab, 2.3 PeV',199.09]];
+$('pre').innerHTML=P.map((p,i)=>`<button type="button" data-i="${i}">${p[0]}</button>`).join('');
+let dB=P[2][1];
+const draw=()=>{const R=10**(dB/10),n2=Math.sqrt(R),g=(n2+1/n2)/2,b=(R-1)/(R+1),sf=R/(R+1),sb=1/(R+1);
+$('db').textContent=dB<100?dB.toFixed(1):dB.toFixed(0);
+const lack=2/(R+1);$('v').textContent=lack>1e-4?f(b,4)+' c':'c less 1 part in '+f(1/lack,2);
+$('fw').textContent='× '+f(n2);$('bw').textContent='× '+f(1/n2);$('g').textContent='× '+f(g);$('d').textContent=dB<20?'no limit yet':f(Math.sqrt(3)*LAM/(g*g*b),2)+' m';
+document.querySelectorAll('[data-k=f]').forEach(e=>e.setAttribute('stroke-width',Math.max(1.2,30*sf)));
+document.querySelectorAll('[data-k=b]').forEach(e=>e.setAttribute('stroke-width',Math.max(1.2,30*sb)));
+const top=Math.max(n2,1),w=x=>Math.max(.4,100*x/top);
+$('half').innerHTML=[['Forward half',n2,'blk'],['Backward half',1/n2,'wht'],['Mean of the two',g,'mid']].map(r=>`<div class="row"><span>${r[0]} <b class="num">× ${f(r[1])}</b></span><div class="bar"><span class="${r[2]}" style="width:${w(r[1])}%"></span></div></div>`).join('');
+const tie=E0/g,mot=E0*g*b*b,tot=E0*g,k=x=>x<.05?f(x*1e3)+' eV':x<1e4?x.toFixed(1)+' keV':x<1e7?f(x/1e3)+' MeV':x<1e10?f(x/1e6)+' GeV':f(x/1e9)+' TeV';
+$('led').innerHTML=[['At rest',[[E0,'redb']],E0],['At this speed',[[tie,'redb'],[mot,'blk']],tot]].map(r=>`<div class="row"><span>${r[0]} <b class="num">${k(r[2])}</b></span><div class="bar">${r[1].map(s=>`<span class="${s[1]}" style="width:${100*s[0]/Math.max(tot,E0)}%"></span>`).join('')}</div></div>`).join('');
+$('ledt').textContent=`Red is what the tie holds, ${k(tie)} now. The rest is in the motion, ${k(mot)}. The light field that pushed the electron paid ${k(tot-E0)}. Nothing is lost and no gap is left.`;
+// the power triangle, drawn to one length of S, and the flow of one beat
+const q=2*n2/(R+1),L=230,tx=50+L*b,ty=290-L*q,ln=(a,c,w,o='')=>`<path d="${a}" fill="none" stroke="${c}" stroke-width="${w}" ${o}/>`;
+$('tri').innerHTML=ln(`M50 60A${L} ${L} 0 0 1 280 290`,'var(--rule)',2,'stroke-dasharray="4 6"')+label(50,46,'at rest','s','middle')+label(296,295,'light','s')
++ln(`M50 290L${tx} ${ty}`,'var(--soft)',5)+ln(`M50 290H${tx}`,'var(--ink)',9)+ln(`M${tx} ${290+(b>.02?4.5:0)}V${ty}`,'var(--red)',9)
++`<circle cx="${tx}" cy="${ty}" r="7" fill="var(--ink)"/>`+(b>.1?label(50+L*b/2,317,'P','','middle'):'')+(q>.1?label(tx+14,295-L*q/2,'Q','r'):'')+(b>.1&&q>.1?label(50+L*b/2-10-8*q,290-L*q/2-10,'S','','end'):'');
+$('pS').textContent=k(tot);$('pP').textContent=k(tot*b);$('pQ').textContent=k(E0);$('pF').textContent=lack>1e-4?f(b):'1 less '+f(lack,2);
+const Y=u=>210-150*u,X=t=>28+272*t,cur=s=>{let d='';for(let i=0;i<=120;i++)d+=(i?'L':'M')+X(i/120).toFixed(1)+' '+Y((b+s*Math.cos(4*Math.PI*i/120))/2).toFixed(1);return d},yb=Y(b);
+$('osc').innerHTML=ln('M28 210H300','var(--rule)',2)+ln('M28 60H300','var(--rule)',1,'stroke-dasharray="4 6"')+label(22,215,'0','s','end')+label(22,65,'1','s','end')+ln(cur(1),'var(--ink)',2)+ln(cur(-1),'var(--soft)',2,'stroke-dasharray="7 5"')+ln(`M28 ${yb}H300`,'var(--ink)',7)
++label(308,Math.min(Y((b+1)/2),yb-19)+5,'one axis','s')+label(308,yb+5,'both')+label(308,Math.max(Y((b-1)/2),yb+19)+5,'the other','s')+label(164,312,'one beat of the wave','s','middle')+label(28,30,'Flow out through the port, share of S','s');
+document.querySelectorAll('#pre button').forEach((x,i)=>x.setAttribute('aria-pressed',Math.abs(P[i][1]-dB)<.06))};
+$('sp').addEventListener('input',e=>{dB=200*(e.target.value/1000)**3;draw()});
+$('pre').addEventListener('click',e=>{const i=e.target.dataset.i;if(i===undefined)return;dB=P[i][1];$('sp').value=1000*(dB/200)**(1/3);draw()});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('code').textContent);$('copy').textContent='Copied'}catch{$('copy').textContent='Select the text to copy'}});
+$('sp').value=1000*(dB/200)**(1/3);draw();
+}
+</script>
+</body>
+</html>

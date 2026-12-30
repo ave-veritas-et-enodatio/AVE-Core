@@ -1,0 +1,17 @@
+how easily aluminum turns muons, against gold (same tie):
+  a flash carries it   0.68 and 0.85 by the two sets
+  the Z carries it     0.25 and 0.44 by the two sets
+how much heavier a stage may be, against what gold allows today (rate goes as 1/weight^4):
+  first month, 2.5e-14         2.3 if gold and aluminum were alike; flash 2.1 2.2; Z 1.6 1.9
+  full run, 8.4e-17            9.6 if gold and aluminum were alike; flash 8.7 9.2; Z 6.8 7.8
+  COMET's first phase, 1e-15   5.1 if gold and aluminum were alike; flash 4.7 4.9; Z 3.6 4.2
+the Z's own tie between an electron and a muon, dg: rate = 2 GF^2 (2 dg)^2 ((1-4s2)V(p)-V(n))^2 mu^5
+  gold, set 1      under 7.0e-13: dg under 1.5e-07, so stages of 320 TeV or more, if both rows are tied to the bias at full strength
+  aluminum, set 1  under 2.5e-14: dg under 5.6e-08, so stages of 521 TeV or more, if both rows are tied to the bias at full strength
+  aluminum, set 1  under 8.4e-17: dg under 3.2e-09, so stages of 2162 TeV or more, if both rows are tied to the bias at full strength
+the sister, a muon into an electron and a flash: under 1.5e-13 (MEG II, 2504.15711). By the flash alone the same tie gives at a nucleus:
+  gold, set 1      0.0039 of it, so 1.5e-13 there means under 5.9e-16 here
+  aluminum, set 1  0.0027 of it, so 1.5e-13 there means under 4.0e-16 here
+energy at aluminum: 105.66 MeV in; bound by 0.47 MeV for a pointlike nucleus (the paper: 0.46), kick 0.22 MeV, electron 104.97 MeV
+x-ray laser: 7e4 times the flashes means at most 265 times the split, because flashes go with its square
+24 magnets: one noise in two days, three noises in 18 days

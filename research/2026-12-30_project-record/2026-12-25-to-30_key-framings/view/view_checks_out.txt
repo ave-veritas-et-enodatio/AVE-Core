@@ -1,0 +1,14 @@
+0.6c 6.020599913279624  2.3 PeV 199.08675648016947  3.7 PeV on the same scale 203.2162342411575
+fall: dB a second 2.842252209562489e-07  a year 8.969465804780166
+   by steps after 1 s: dB 2.842252209562489e-07
+ground: beat slower by 6.96e-10  product front x back lower by 1.392e-09
+1/(2 gamma^2) 2.4680522382909973e-20  in dB 196.07645652352966
+wrong share 0.001 dB 29.995654882259824  swing 0.18569533817705186
+wrong share 0.0007 dB 31.545978473965825  swing 0.15536386656646634
+wrong share 0.02 dB 16.901960800285135  swing 0.8304547985373997
+spacing 3.5e-29 beat GeV 5637913727408.644  W at a swing of one beat 2603608636896.3525 GeV, times 32383192001.198414  swing allowed 3.088021711889899e-11 beats
+spacing 1e-31 beat GeV 1973269804593024.8  W at a swing of one beat 911263022913723.1 GeV, times 11334117200419.441  swing allowed 8.822919176828284e-14 beats
+spacing 3.5e-29 [np.float64(169.5), np.float64(171.8), np.float64(166.4)]
+spacing 1e-31 [np.float64(194.9), np.float64(197.3), np.float64(191.9)]
+spacing 1.616e-35 [np.float64(232.8), np.float64(235.2), np.float64(229.8)]
+noise rising as f^n seen at 0.6c, against at rest: {2: np.float64(0.9242), 3: np.float64(1.0), 4: np.float64(1.25)}

@@ -1,0 +1,12 @@
+* particle-light.txt   light: no weight, no charge. With the tie gone the two lines run alone, as light's two sideways waves
+.param MeV=0                  ; no weight. Measured: under 1e-24 MeV (1e-18 eV)
+.param charge=0               ; no port on its own line. A count, put in by hand
+.param half_units=2           ; one whole unit of turning. A count, put in by hand
+.param swap_sign=1            ; two alike. A count, put in by hand
+.param SLOW=1e20              ; time runs 1e20 times slower than real, as for the electron
+.param f0={MeV*1e6*Qe/Pl}     ; no rest rate
+.param width=3.8615926744e-13 ; light has no width of its own. The electron's, so both run on the same bench
+.param dx={width/4}           ; one stretch of line in the bench. A shortcut, see material files for a T line
+.param ftest=1.5444874e20     ; Hz, the electron bench's beat
+.param Vunit=510998.95069     ; volts, the electron bench's step
+.param UNIT=8.1871057880e-14  ; joules shown as 1 V on the energy meters: one electron's weight

@@ -1,0 +1,43 @@
+Version 4
+SymbolType BLOCK
+RECTANGLE Normal 48 112 -48 -112
+LINE Normal -64 -96 -48 -96
+LINE Normal -64 -64 -48 -64
+LINE Normal -64 -16 -48 -16
+LINE Normal -64 16 -48 16
+LINE Normal -64 64 -48 64
+LINE Normal -64 96 -48 96
+LINE Normal 48 -16 64 -16
+LINE Normal 48 16 64 16
+LINE Normal 0 0 34 0
+LINE Normal 0 0 -17 -30
+LINE Normal 0 0 -17 30
+WINDOW 0 0 -116 Bottom 2
+WINDOW 3 0 116 Top 2
+SYMATTR Value STAR37
+SYMATTR Prefix X
+SYMATTR Description 37 voxels with three ends, flux as a phasor
+PIN -64 -96 NONE 8
+PINATTR PinName r1
+PINATTR SpiceOrder 1
+PIN -64 -64 NONE 8
+PINATTR PinName r2
+PINATTR SpiceOrder 2
+PIN -64 -16 NONE 8
+PINATTR PinName g1
+PINATTR SpiceOrder 3
+PIN -64 16 NONE 8
+PINATTR PinName g2
+PINATTR SpiceOrder 4
+PIN -64 64 NONE 8
+PINATTR PinName b1
+PINATTR SpiceOrder 5
+PIN -64 96 NONE 8
+PINATTR PinName b2
+PINATTR SpiceOrder 6
+PIN 64 -16 NONE 8
+PINATTR PinName z1
+PINATTR SpiceOrder 7
+PIN 64 16 NONE 8
+PINATTR PinName z2
+PINATTR SpiceOrder 8

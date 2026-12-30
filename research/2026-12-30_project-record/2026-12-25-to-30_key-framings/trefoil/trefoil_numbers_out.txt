@@ -1,0 +1,13 @@
+three turns all forward, A B A = B A B: 12 of 12
+as an electron can go, forward, back, forward: A B A = minus one click through B: 12 of 12 | the same as B A B: 0
+two halves (in by A, out by B, twice): {-1.0} | three thirds, all forward: {-1.0}
+two halves are three thirds for any axes at all: off by 7e-16 in 50 pairs drawn by lot
+half unit along the axis, in by one port and out by another: in one go [2. 3.] , with a stop [2. 2.]
+  10 degrees off the axis, 300 directions: in one go {(2, 3): 300}; with a stop {(2, 2): 300}
+  15.7 degrees off the axis, 300 directions: in one go {(2, 3): 300}; with a stop {(2, 2): 300}
+  15.9 degrees off the axis, 300 directions: in one go {(2, 3): 300}; with a stop {(2, 2): 276, (1, 2): 24}
+  20 degrees off the axis, 300 directions: in one go {(2, 3): 300}; with a stop {(1, 2): 140, (2, 2): 124, (2, 3): 36}
+in one go, 60 directions each: 30 degrees off 2 and 3 in all, 40 degrees off 2 and 3 in all, 44 degrees off 2 and 3 in all, 46 degrees off not in all
+axes and their pairs of seams: {'x': (1, 4), 'y': (1, 2), 'z': (1, 3)}
+a direction of the half unit times 'are these two seams lit alike': changed by a crossing of any port by at most 3e-16 | with lit seams ending only at an end, the three of them are a half unit of their own: True
+crossings keep that rule: True | states at one corner that obey it: 32 | of them no crossing can tell apart: always 2 at a time

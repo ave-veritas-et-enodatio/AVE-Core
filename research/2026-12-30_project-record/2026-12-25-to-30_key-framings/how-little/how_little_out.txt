@@ -1,0 +1,40 @@
+1. What sharing a corner would have to cost, after the check of 11:45
+   12 pairs: 21,228 J at the widest voxel, 7,430 kJ at 1e-31 m; 120 times a push of 0.1 pairs (177 J, 62 kJ)
+   19 pairs: 33,611 J at the widest voxel, 11,764 kJ at 1e-31 m; 190 times a push of 0.1 pairs (177 J, 62 kJ)
+   by hand, dear ends on a net without walls of three or four sides: O = 8x + 3C
+   Kelvin's foam, C = 0: level at O = 5.000 x
+   Kelvin's foam, C = 2x: level at O = 8.000 x
+   Kelvin's foam, C = O: level at O = 20.000 x
+   so for x = 3, x = 3 with C = 6, x = 6: 15, 24, 30 pairs (the thread had 24, 42, 48)
+   a round of four seams with all flip, dear ends, times the price cubed (by hand 4.25 with one sign of the positron's step, 0.25 with the other):
+     positrons with the electrons' sign: -4.247 with the better sign of the wall, +4.246 with the other
+     positrons with the other sign: -0.245 with the better sign of the wall, +0.249 with the other
+   and at one corner of Kelvin's foam (two seams of its own, two pairs of seams at 90 degrees, four at 120) the electrons' sign is better by 2.252 (thread: 2.25)
+2. A minus between an electron and a positron at one corner as the only start: electrons alone on every other corner, positrons alone on the rest
+   room for so many alike: 1: -0.06, 2: -0.33, 3: -0.72, 4: -1.16, 5: -1.62, 6: -2.07, 8: -2.92, 12: -4.20, 40: -5.05   (all flip lies at -1.33 on Kelvin's foam)
+   by hand -N + N^2/20, lowest at N = 10: -5.0
+3. One seat at a corner. Kelvin's voxel closed on itself: 6 corners, 12 seams
+   one seam alone, K kinds on one seat: one more end over the lowest level is sqrt(x^2 + 4K) - t
+     K = 1, x = 3: 2.855551, by hand 2.855551
+     K = 2, x = 3: 3.373106, by hand 3.373106
+     K = 3, x = 3: 3.832576, by hand 3.832576
+   a lone electron at rest costs x - 4t + (8K - 2)/x, by hand; the last term times x at prices of 10, 20, 40:
+     K = 1: 5.51, 5.85, 5.96   by hand 6   (thread: 5.51, 5.85, 5.96)
+     K = 2: 12.03, 13.37, 13.83   by hand 14   (thread: 12.0, 13.4, 13.8)
+     K = 3: 17.86, 20.59, 21.60   by hand 22   (thread: 17.9, 20.6, 21.6)
+   1 kind(s) on one seat: a lone electron comes down to -0.590 pairs at the best price, 0.48   (thread: -0.590)
+   2 kind(s) on one seat: a lone electron comes down to -0.057 pairs at the best price, -1.57   (thread: -0.057)
+   3 kind(s) on one seat: a lone electron comes down to +0.642 pairs at the best price, -2.09   (thread: +0.642)
+   one kind, price 3: 1.236 (thread: 1.236); price at which it costs nothing in this small box: 1.378 (thread: 1.377)
+   by hand on a wide foam, x - 3 + 6/x: lowest 1.90 pairs at a price of 2.45
+4. In joules, and in electron weights
+   the flip rule under four plain switches, wide foams: 56.6 to 161.0 J at the widest voxel, 19.8 to 56.3 kJ at 1e-31 m
+   one seat a kind, a lone electron: 1,238.3 to 3,184.2 J at the widest voxel, 433.4 to 1,114.5 kJ at 1e-31 m
+   one seat for three kinds: 1,135.7 to 1,135.7 J at the widest voxel, 397.5 to 397.5 kJ at 1e-31 m
+   the smallest whole foam, plain switches win by: 254.7 to 254.7 J at the widest voxel, 89.2 to 89.2 kJ at 1e-31 m
+   one seat a kind, exclusion under the next best: 4.4 to 61.4 J at the widest voxel, 1.5 to 21.5 kJ at 1e-31 m
+   the lead among ways that favor no direction: 284.8 to 375.0 J at the widest voxel, 99.7 to 131.3 kJ at 1e-31 m
+   from plain switches to the flip rule, foam with five-sided walls: 56.6 to 116.8 J at the widest voxel, 19.8 to 40.9 kJ at 1e-31 m
+   from one seat to four: 672.2 to 672.2 J at the widest voxel, 235.3 to 235.3 kJ at 1e-31 m
+   0.7 pairs at 1e-31 m are 5.3e+18 electron weights, 1.8 are 1.4e+19
+   kinds we know: 6 leptons and 6 quarks in 3 colors, 24; four switches each: 96

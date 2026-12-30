@@ -1,0 +1,39 @@
+S5. A LINE WITH A CUTOFF: a wave that runs round something sideways
+   one guide, plain round: next beats at 2, 3, 4 ... times the weight. Under the muon there are 205 more charged things, the first at 1.022 MeV
+   with a half turn (1, 3, 5 ... halves): 102 under the muon, the first at 1.533 MeV
+   read: no such partner up to 320 GeV (or 1,220, by its kind): the first copy misses by a factor of 3.1e+05
+   the count shows in light too: every charged copy lifts light's strength; with the whole tower it would be past one at 332 MeV, after 650 copies
+   the muon as a copy? 206.7683 isn't whole, nor is the tau's 3477.37. A guide with two sides needs a second length: as many settings as weights
+   if the run round the loop IS the charge (Kaluza, Klein), the weight is tied to gravity: sqrt(alpha)/2 of Planck's = 5.2e+17 GeV = 1e+21 electrons
+   OPPOSITES. A tapered guide: the lowest wave sits at one end, its tie to the other end fades by the length: a row. A wall that holds exactly one wave: that wave has no weight at all, so the weight has to come from somewhere else
+
+S6. TWO UNLIKE HALVES
+   a voxel's own energy (1e-31 m): 1.97e+15 GeV. The two halves may differ by 2.6e-19 of it, no more, or the electron is too heavy
+   the electron averages over (3.86e-13 m)^3 = 6e+55 cells. If the difference wanders by all of a voxel's energy from cell to cell, half up and half down, 1e-28 of it is left: 5e-10 of the electron's weight
+   so it isn't the wander that has to be small, it is the MEAN
+   a row of  100 parts, difference 0.02, wander 0 or 0.20: half the gap 0.0200, 0.0218 +- 0.0102 (one direction is the WORST case: states leak into the gap there)
+   a row of  400 parts, difference 0.02, wander 0 or 0.20: half the gap 0.0200, 0.0106 +- 0.0071 (one direction is the WORST case: states leak into the gap there)
+   a row of 1600 parts, difference 0.02, wander 0 or 0.20: half the gap 0.0200, 0.0017 +- 0.0015 (one direction is the WORST case: states leak into the gap there)
+   far end: tie x tie / heavy. With a tie of the whole bias (174.1 GeV) the heavy half weighs: electron 5.9e+07 GeV, muon 2.9e+05, tau 17059, a neutrino of 0.05 eV 6e+14
+   with the heavy half at 1.2 TeV (about where the searches end) the tie is electron 0.79 GeV, muon 11.4, tau 47
+   A SQUARE OF TIES: with one heavy weight for all three the ROOT of each weight is its tie, so step 3's ring would be a rule about ties. roots: 0.0017 0.0246 0.1010 of the bias's root
+   but it is a square only if both ties are the same number, and S2 says that they can't both hang on the 174 GeV bias (tau: 13 uncertainties)
+
+S7. A LUMP ON A NONLINEAR LINE
+   the field round a charge spread on a ball of 2.8e-19 m holds 2.57e+03 MeV = 5.03e+03 electrons' weight
+   the field round a charge spread on a ball of 3.2e-19 m holds 2.25e+03 MeV = 4.4e+03 electrons' weight
+   the field round a charge spread on a ball of 1.0e-24 m holds 7.2e+08 MeV = 1.41e+09 electrons' weight
+   to hold no more than the electron's weight the ball has to be 1.41 fm across the radius: 5032 times too big for the readings
+   size against own wavelength: proton 4.0, a lump on a Josephson line of 5 ohm about 1643, the electron under 7.3e-07
+   a flux quantum on a Josephson line is a plain half-unit particle at a wave resistance of 2 x 6453 = 12906 ohm; a charge on a chain of junctions at 3227. Chains of 23,000 have been made (1805.07379)
+   at      5 ohm: the line's own waves that are left: 5161, the lightest at 0.0006 of the lump
+   at   1000 ohm: the line's own waves that are left: 24, the lightest at 0.1265 of the lump
+   at   5163 ohm: the line's own waves that are left: 3, the lightest at 0.7654 of the lump
+   at  12842 ohm: the line's own waves that are left: 1, the lightest at 1.9998 of the lump
+   at  12906 ohm: the line's own waves that are left: 0: the lump is the only thing there is, a plain particle
+   at  14197 ohm: the line's own waves that are left: 0: the lump is the only thing there is, a plain particle
+   knots with more turns: the known bound grows as turns^(3/4), so 2, 3, 4 turns weigh 1.68, 2.28, 2.83; the muon would need about 1223 turns, the tau 52683
+
+A ROW'S COUNT SHOWS IN LIGHT: n charged stages of weight M lift light's strength on the way up to a voxel's rate (1/110 there without them)
+   the electron's row, 25 stages        light stays under strength one up to there only if the stages weigh more than 2e+06 GeV
+   three leptons, 25 + 14 + 9 stages    light stays under strength one up to there only if the stages weigh more than 4e+10 GeV

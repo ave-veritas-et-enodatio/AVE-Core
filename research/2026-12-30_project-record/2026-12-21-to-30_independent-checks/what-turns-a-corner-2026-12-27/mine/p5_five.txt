@@ -1,0 +1,19 @@
+five exclude -1.34071, no turn at all -0.26091 a corner; mean pull at the wound-up end: 1.3264
+five nearly none k=0.0000 | level with cost / without, share of seams lit, turns: -1.2064/-1.2064 lit 0.90 turn 41-138 | -1.2064/-1.2064 lit 0.90 turn 41-139 | -1.2064/-1.2064 lit 0.90 turn 39-139
+five nearly none k=0.0003 | level with cost / without, share of seams lit, turns: -1.3401/-1.3407 lit 1.00 turn 90-140 | -1.3401/-1.3407 lit 1.00 turn 88-140 | -1.2059/-1.2064 lit 0.90 turn 41-138
+five nearly none k=0.0010 | level with cost / without, share of seams lit, turns: -1.0616/-1.0633 lit 0.80 turn 57-133 | -1.3387/-1.3407 lit 1.00 turn 94-136 | -1.3387/-1.3407 lit 1.00 turn 96-135
+five nearly none k=0.0030 | level with cost / without, share of seams lit, turns: -1.2011/-1.2064 lit 0.90 turn 46-129 | -1.3347/-1.3407 lit 1.00 turn 105-129 | -1.0584/-1.0633 lit 0.80 turn 61-129
+five nearly none k=0.0100 | level with cost / without, share of seams lit, turns: -1.3208/-1.3406 lit 1.00 turn 116-121 | -1.3208/-1.3406 lit 1.00 turn 117-121 | -1.3208/-1.3406 lit 1.00 turn 116-121
+five nearly none k=0.0300 | level with cost / without, share of seams lit, turns: -0.5327/-0.5429 lit 0.40 turn 0-88 | -0.5327/-0.5429 lit 0.40 turn 0-88 | -0.5327/-0.5429 lit 0.40 turn 0-88
+five nearly none k=0.1000 | level with cost / without, share of seams lit, turns: -0.5100/-0.5411 lit 0.40 turn 0-84 | -0.5100/-0.5411 lit 0.40 turn 0-84 | -0.5100/-0.5411 lit 0.40 turn 0-84
+five nearly none k=0.3000 | level with cost / without, share of seams lit, turns: -0.4549/-0.5280 lit 0.40 turn 0-74 | -0.4549/-0.5280 lit 0.40 turn 0-74 | -0.4549/-0.5280 lit 0.40 turn 0-74
+five by lot k=0.0300 | level with cost / without, share of seams lit, turns: -1.2817/-1.3397 lit 1.00 turn 118-118 | -1.2817/-1.3397 lit 1.00 turn 117-118 | -1.2471/-1.3049 lit 1.00 turn 117-118
+five by lot k=0.1000 | level with cost / without, share of seams lit, turns: -1.1517/-1.3301 lit 1.00 turn 112-113 | -1.1517/-1.3301 lit 1.00 turn 112-113 | -1.1517/-1.3301 lit 1.00 turn 112-113
+five by lot k=0.2000 | level with cost / without, share of seams lit, turns: -0.9833/-1.3007 lit 1.00 turn 105-107 | -0.9833/-1.3007 lit 1.00 turn 105-107 | -0.9833/-1.3007 lit 1.00 turn 105-107
+five by lot k=0.3000 | level with cost / without, share of seams lit, turns: -0.8339/-1.2551 lit 1.00 turn 98-100 | -0.8339/-1.2551 lit 1.00 turn 98-100 | -0.8339/-1.2551 lit 1.00 turn 98-100
+five by lot k=0.4500 | level with cost / without, share of seams lit, turns: -0.6426/-1.1603 lit 1.00 turn 88-91 | -0.6426/-1.1603 lit 1.00 turn 88-91 | -0.6138/-1.0529 lit 0.90 turn 0-91
+five by lot k=0.6000 | level with cost / without, share of seams lit, turns: -0.4823/-0.9505 lit 0.90 turn 0-82 | -0.4878/-1.0370 lit 1.00 turn 77-81 | -0.4878/-1.0370 lit 1.00 turn 77-81
+five by lot k=0.8000 | level with cost / without, share of seams lit, turns: -0.3346/-0.8295 lit 1.00 turn 61-68 | -0.3543/-0.7269 lit 0.80 turn 0-68 | -0.3504/-0.7849 lit 0.90 turn 0-70
+five by lot k=1.0000 | level with cost / without, share of seams lit, turns: -0.3107/-0.5907 lit 0.70 turn 0-54 | -0.3107/-0.5907 lit 0.70 turn 0-54 | -0.3203/-0.5430 lit 0.60 turn 0-58
+five by lot k=1.3000 | level with cost / without, share of seams lit, turns: -0.3151/-0.4056 lit 0.40 turn 0-39 | -0.2865/-0.4221 lit 0.50 turn 0-37 | -0.2865/-0.4221 lit 0.50 turn 0-37
+five by lot k=1.7000 | level with cost / without, share of seams lit, turns: -0.2932/-0.3657 lit 0.40 turn 0-31 | -0.3027/-0.3348 lit 0.30 turn 0-35 | -0.2539/-0.3604 lit 0.50 turn 0-29

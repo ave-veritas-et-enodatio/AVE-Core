@@ -1,0 +1,16 @@
+grad check 0.003109794653772907 0.003109794655120623
+free gap [0.50000001 0.50000002 0.50000004]
+M5 1.5 cos seed 0 amp 3.14 S*e2=30.102 level 0.0010 ipr 0.015 max plaq 1.39 exp(-S/e2)=2.7e-143 t=23
+M5 1.5 cos seed 1 amp 2.0 S*e2=35.501 level -0.0000 ipr 0.015 max plaq 1.61 exp(-S/e2)=7.3e-169 t=40
+M5 1.5 cos seed 2 amp 1.5 S*e2=31.656 level -0.0012 ipr 0.010 max plaq 2.13 exp(-S/e2)=1.2e-150 t=51
+M5 1.5 cos seed 3 amp 3.14 S*e2=39.801 level -0.0001 ipr 0.012 max plaq 1.48 exp(-S/e2)=3.2e-189 t=100
+M5 1.5 cos seed 4 amp 2.0 S*e2=30.102 level -0.0010 ipr 0.015 max plaq 1.39 exp(-S/e2)=2.7e-143 t=116
+grad check 0.003109794653772907 0.003109794655120623
+free gap [0.50000001 0.50000002 0.50000004]
+M5 1.0 cos seed 0 amp 3.14 S*e2=35.250 level 0.0044 ipr 0.012 max plaq 1.16 exp(-S/e2)=1.1e-167 t=20
+M5 1.0 cos seed 1 amp 2.0 S*e2=35.250 level 0.0044 ipr 0.012 max plaq 1.16 exp(-S/e2)=1.1e-167 t=45
+M5 1.0 cos seed 2 amp 1.5 S*e2=35.250 level -0.0044 ipr 0.012 max plaq 1.16 exp(-S/e2)=1.1e-167 t=64
+M5 1.0 cos seed 3 amp 3.14 S*e2=35.250 level -0.0044 ipr 0.012 max plaq 1.16 exp(-S/e2)=1.1e-167 t=88
+M5 1.0 cos seed 4 amp 2.0 S*e2=32.758 level 0.0011 ipr 0.011 max plaq 1.56 exp(-S/e2)=7.3e-156 t=99
+M5 1.0 cos seed 5 amp 1.5 S*e2=32.758 level -0.0011 ipr 0.011 max plaq 1.56 exp(-S/e2)=7.3e-156 t=109
+M5 1.0 cos seed 6 amp 3.14 S*e2=34.628 level 0.0028 ipr 0.012 max plaq 1.15 exp(-S/e2)=1.0e-164 t=126

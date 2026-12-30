@@ -1,0 +1,25 @@
+# WORK, skeptic 1 (C1, C2, C3, C5). Started Sun Dec 27 19:39:10 UTC 2026
+## 20:00Z so far (own program: ed.c, lib.py; bath of a turned corner chosen by itself round after round; every cost a limit from above)
+- turned.py is right: same corners of fell_16_1 (49 .1338/.1348, 34 .0721/.0721, 13 .1338/.1352, 25 .1113/.1121, 45 .1725/.1729). Sign: electron moves at the turned corner carry the parity of the positrons there; that is c=+ at that corner alone. Bigger rooms: 34 .0791 .0721 .0707 .0703 (8 to 16 bath states), 93 .0209 .0203 .0201 .0199. One more electron in the box: .0173 (93), .065 (34). (t1, t3)
+- ALL corners, not a pick (t2.txt): fell_16_1 0 of 103 gain, least .0204 (corner 93, hand only -.007, price 60.9, room .026); evened_16_1 0 of 102, least .046; evened_24_2 0 of 156, least .077. Means .27 .28 .28. The draft's least, .07, missed corner 93: it is not among the worst by hand.
+- PRICE (t5.txt): the sign of the answer turns between 3 and 6 in 100 above the light price. x1.06: gains at 5 of 8; x1.15: -.044 pairs at corner 49 (78 J), five times the draft's .009 at twice the price. The checker's own turned.py gives the same -.0444 (chk_turned.txt). An end then costs .5 to 1.1 pairs.
+- Strong seam to 1000 times its triangle, price climbing (t4.txt, seam 45): both ends turned .487 .229 .222 .246 at 1, 13, 130, 1000 times; one end alone climbs to 1.7 and 3.7. Settles above nought.
+- Mean field (hf.py, t6.txt), au_fell_1 = author's fell 1, law 2: 1, 3, 14, 40, 78 corners turned cost .41 .34 .23 .21 .20 each. Not below nought, but mean field is poor (one corner .44 where the better sum has .31).
+## 20:07Z PAIRS: the draft's "none gains" fails
+- Author's own foam "fell 1" (12 voxels, 78 corners, step over the length; built from its ho_net.py, flip rule -0.86606 as in its table). Seam 59, corners 42 and 56, step 26.2, light price: one end turned +.040, +.037; BOTH turned -.048 (8), -.049 (12), -.051 (14 bath states): a strict gain, 91 J for the two. The checker's own turned_two.py says -.0225, -.0240 there (chk_two.txt). Positron's sign turned at that seam: -.066.
+- Same seam with its step moved, price along (t11.txt): 4 times its triangle +.146, 13 times +.002, 130 times -.093 (165 J). So a wire that gets shorter makes it WORSE there; the clash is not gone at that seam. At seam 45 of fell_16_1 it settled at +.25.
+- First skeptic's file pairs_strong.txt has such a case, too, and the draft leaves it out: evened_8_1 seam 66, both turned -.0256. Mine there +.041 with a small room (8 to 10), so small rooms can hide a gain.
+- Counted: strong seams tried by all of us 60, gains at 2. (first skeptic 12+11+12, checker 5, me 10 on au_fell_1, 10 on au_evened_0)
+## 20:14Z C3, C2, more on C1
+- C3 (c3.txt, c3b.txt): own exact trees of four corners, signs by lot: (+-+) less (---) times x^3 goes to Q (3.599 for 3.602; 4.694 for 4.689). At x = 3 it is 2.4 to 6.5 where Q is 3.6 to 4.7. So "exactly Q" is the first order that tells, for a dear electron; for a light one only "above, about Q".
+- One corner by hand, signs free seam by seam, 2526 corners: against a flip rule HELD at positrons alike (+-+) lies lower at 35 (triangle) and 1349 (over the length). So "can never win" needs "if the flip rule may choose them, too". (--+) lies below alike at 5 and 913; with both free at 0 and 73. So most of (B) is the positron's sign, too, not "alone about the way of counting".
+- C2: names. Reader sums' (+-+) is s=+1 = Q = the author's OTHER column (cut at one seam equals the flip rule's own; -1.4500 both). So 0.235 has to stand against 0.184 to 0.193, not against 0.23 to 0.24: we are .045 higher, no agreement by name.
+- C2: 0.12 and 0.155 of reader sums = .105 and .09 worked (opened up foam) + .013 and .065 put on for walls by an estimate; own error bars .03 and .035 left out. First skeptic's file: .067 to .102, .062 to .096 (8 voxels), .020 to .105, .040 to .092 (24 voxels, no walls). I find no ".09 to .17" on file.
+- C2: same foam, both methods (reader sums, 17:18 and 17:45): half-way sum of pieces .099 / .098 state sum (fell_8_2, +-+), .145 / .112 (--+); fell_8_1 .071 / .062, .088 / .074. So on one and the same foam pieces are NOT darker. The gap is foams and the walls' estimate, not the pieces.
+- Stretched voxel 2 in full, walls and all: .034, .049, .056. Not touched by the draft.
+- t9.txt: au_fell_1 all 78 corners 0 gain, least .033; au_evened_0 all 79, 0 gain, least .108. t8.txt: a third corner added to the pair 42, 56 costs .20 to .25: no growth.
+- Not done: the state sum on the author's own foam fell 1 (statesum.py; two tries, 7 and 5 states, stopped by me after 4 minutes each, machine at load 17). So whether the author's 0.018 there is too dark is open.
+- Singles in all, light, over the length, ALL corners of five foams: 518 corners, 0 gain, least .020 (103+102+156+78+79).
+- Slip: t4.txt first version froze too much of the bath for pairs (.911 after .566); put right before the numbers above.
+Files opened outside audit39: the author's co_uneven.py, table_uneven.txt, handoff/ho_net.py (imported to build its foams). Nothing written outside my folder.
+End Sun Dec 27 20:17:31 UTC 2026

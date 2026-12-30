@@ -1,0 +1,19 @@
+A. uniform lossless line, out-wave share .8, in-wave share .2
+  P 0.6000..0.6000  Q -0.8000..0.8000 mean 0.0e+00 |V||I| 0.6000..1.0000 PF 0.600..1.000
+  stored energy x c, (|V|^2+|I|^2)/2 : 1.000000..1.000000 = |f|^2+|b|^2 at EVERY place; P/that = 0.6000
+  volt store less amp store /2: -0.8000..0.8000 ; at a crest = 2|f||b| = 0.8000
+  worst PF along line (F-B)/(F+B) = 0.6000 ; 2r/(1+r^2) with r=SWR=3.000 : 0.6000
+B. line whose impedance climbs as exp(2ax), c constant, cut-off w0=a c. True telegraph equations, one wave running up
+  v/c 0.10: PF at 31 places 0.100000..0.100000 ; Q/|VI| -0.994987..-0.994987 (1/gamma 0.994987); Q spread 3.2e-11 ; P/(W c) 0.100000
+  v/c 0.60: PF at 31 places 0.600000..0.600000 ; Q/|VI| -0.800000..-0.800000 (1/gamma 0.800000); Q spread 1.3e-11 ; P/(W c) 0.600000
+  v/c 0.90: PF at 31 places 0.900000..0.900000 ; Q/|VI| -0.435890..-0.435890 (1/gamma 0.435890); Q spread 4.9e-12 ; P/(W c) 0.900000
+  v/c 0.99: PF at 31 places 0.990000..0.990000 ; Q/|VI| -0.141067..-0.141067 (1/gamma 0.141067); Q spread 7.8e-11 ; P/(W c) 0.990000
+  same wave running DOWN the slope:
+C. the same in numbers: normalised volts v=V/sqrtZ, amps i=I sqrtZ; f=(v+i)/2,B=(v-i)/2 obey f_t+c f_x=-w0 B, B_t-c B_x=w0 f
+   worst miss over 1000 random cases 1.0e-14  (= ur_power.py's own equation of 'one axis')
+D. a ladder of real parts: N sections, L and C stepping by a factor; 50 ohm at the start
+   v/c .6: power factor read at 100 taps: 0.6000 .. 0.6004
+E. note's own volts and amps in section 3, V=(f+b)/r2, ZI=(f-b)/r2, for an electron: stores and power
+   v/c 0.0: E(V^2+I^2)=1.0000  E(V^2-I^2)=1.0000 (=mc^2)  E*2VI=0.0000 (=pc)  PF nan ; halfway meter PF 0.000
+   v/c 0.6: E(V^2+I^2)=1.2500  E(V^2-I^2)=1.0000 (=mc^2)  E*2VI=0.7500 (=pc)  PF 1.000 ; halfway meter PF 0.600
+   v/c 0.9: E(V^2+I^2)=2.2942  E(V^2-I^2)=1.0000 (=mc^2)  E*2VI=2.0647 (=pc)  PF 1.000 ; halfway meter PF 0.900

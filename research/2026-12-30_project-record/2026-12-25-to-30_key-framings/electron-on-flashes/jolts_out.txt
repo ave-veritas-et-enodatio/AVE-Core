@@ -1,0 +1,12 @@
+mean square of the kick in rapidity a step = 0.875 (l/T)^(8/3); per proper time T: 1.094 (l/T)^(8/3)
+dice, T = 100 flashes: <y^2>/(l/T)^(8/3) = 0.874, mean step/T = 0.800 (200000 steps)
+trapped electron: k < 1.92e-58 kg2 m2/s3 = 4.43e-46 GeV^3 ; energy picked up < 4.22e-28 J/s = 2.63e-09 eV/s (all three directions 3.95e-09 eV/s)
+  one rung = 9.81e-23 J = 0.61 meV
+hydrogen (2004): k < 1e-56 = 2.3e-44 GeV^3
+relic neutrinos (2006): k < 1e-61 GeV^3 = 4.3e-74 kg2 m2/s3
+flashes 1e-31 m apart: electron must remember its direction for > 3.50e-17 m = 3.5e+14 flashes ; proton (hydrogen limit) > 7.18e-16 m
+   memory = the electron's own length 3.86e-13 m: k = 2.9e-73 kg2 m2/s3, 1.5e-15 of the limit; in 13.8 billion years 2.6e-06 eV
+   memory = 10 flashes: energy picked up 2.9e+22 J/s
+flashes 1.62e-35 m apart: electron must remember its direction for > 6.11e-20 m = 3.8e+15 flashes ; proton (hydrogen limit) > 1.25e-18 m
+   memory = the electron's own length 3.86e-13 m: k = 2.2e-83 kg2 m2/s3, 1.2e-25 of the limit; in 13.8 billion years 2.0e-16 eV
+   memory = 10 flashes: energy picked up 1.8e+26 J/s

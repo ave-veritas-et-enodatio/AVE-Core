@@ -1,0 +1,37 @@
+S4. Lanes at one beat, in against out (roots of beat(k) = w round the ring of counts)
+  4000 random cases, links reaching up to 4 parts: unequal in 0 of them (most lanes one way: 4)
+  cubes, lean 0.5, beat 0.05: flow of lanes out 0.00006, in 0.00005
+  cubes, lean 0.5, beat 0.50: flow of lanes out 0.00428, in 0.00434
+  cubes, lean 1.0, beat 0.05: flow of lanes out 0.00050, in 0.00051
+  cubes, lean 1.0, beat 0.50: flow of lanes out 0.01201, in 0.01198
+  cubes, lean 1.5, beat 0.05: flow of lanes out 0.01115, in 0.01124
+  cubes, lean 1.5, beat 0.50: flow of lanes out 0.03538, in 0.03531
+  cubes, lean 3.0, beat 0.05: flow of lanes out 0.15157, in 0.15139
+  cubes, lean 3.0, beat 0.50: flow of lanes out 0.15910, in 0.15906
+
+S6. Hold = 2 pi x (levels for each unit of beat inside) / (lanes that lead outside, 27/4 (w r/c)^2 for each kind of wave)
+  levels per part and unit beat near beat 0 (one kind, one sign): {1.05: 0.00662, 1.1: 0.0111, 1.5: 0.0453, 3.0: 0.209}
+  67.9 suns, edge 2.01e+05 m, r/c = 0.000669 s, parts 1e-31 m
+     proton, lean just one:           3.6e+16 s = 1.1e+09 years
+     proton, lean 1.05:               7.6e+25 s = 2.4e+18 years
+     proton, lean 1.50:               5.2e+26 s = 1.7e+19 years
+     proton, lean 1.001 (levels d/pi^2):  1.2e+24 s = 3.7e+16 years
+     lean one minus d, straight rows: hold = (4/81)(r/c)/d^2, for the age of the sky d = 8.7e-12; on one row or rings d = 1.5e-21
+  4.3e+06 suns, edge 1.27e+10 m, r/c = 42.4 s, parts 1e-31 m
+     proton, lean just one:           2.3e+21 s = 7.1e+13 years
+     proton, lean 1.05:               4.8e+30 s = 1.5e+23 years
+     proton, lean 1.50:               3.3e+31 s = 1.0e+24 years
+     proton, lean 1.001 (levels d/pi^2):  7.4e+28 s = 2.3e+21 years
+     lean one minus d, straight rows: hold = (4/81)(r/c)/d^2, for the age of the sky d = 2.2e-09; on one row or rings d = 9.7e-17
+  6.5e+09 suns, edge 1.92e+13 m, r/c = 6.4e+04 s, parts 1e-31 m
+     proton, lean just one:           3.4e+24 s = 1.1e+17 years
+     proton, lean 1.05:               7.3e+33 s = 2.3e+26 years
+     proton, lean 1.50:               5.0e+34 s = 1.6e+27 years
+     proton, lean 1.001 (levels d/pi^2):  1.1e+32 s = 3.5e+24 years
+     lean one minus d, straight rows: hold = (4/81)(r/c)/d^2, for the age of the sky d = 8.5e-08; on one row or rings d = 1.5e-13
+
+  Most a hole can glow: all its weight as heat in light (2 kinds), lean just one, parts 1e-31 m
+           10 suns: 3.31e+04 K, 5.05e+21 W = 1.3e-05 of the Sun, gone in 1.1e+19 years
+         67.9 suns: 7.87e+03 K, 7.44e+20 W = 1.9e-06 of the Sun, gone in 5.2e+20 years
+      4.3e+06 suns: 1.97 K, 1.17e+16 W = 3.1e-11 of the Sun, gone in 2.1e+30 years
+      6.5e+09 suns: 0.00814 K, 7.77e+12 W = 2.0e-14 of the Sun, gone in 4.7e+36 years

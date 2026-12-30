@@ -1,0 +1,9 @@
+17 1.45 0 fastest 0.2393 at 0.30 growing 8 found 40 n=9139 2s 
+17 1.55 0 fastest 0.1888 at 1.86 growing 9 found 40 n=9139 2s 
+17 1.6 0 fastest 0.2246 at 0.23 growing 9 found 40 n=9139 2s 
+24 1.45 0 fastest 0.1954 at 1.11 growing 11 found 40 n=26235 18s 
+24 1.55 0 fastest 0.2742 at 0.29 growing 11 found 40 n=26235 14s 
+24 1.6 0 fastest 0.2508 at 0.34 growing 11 found 40 n=26235 14s 
+29 1.45 0 fastest 0.2679 at 0.27 growing 13 found 40 n=45760 47s 
+24 1.5 0 fastest 0.2653 at 0.26 growing 11 found 30 n=26235 14s
+17 1.5 0 fastest 0.2627 at 0.38 growing 8 found 34 n=9139 3s

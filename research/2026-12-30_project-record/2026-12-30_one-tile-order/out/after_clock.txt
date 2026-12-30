@@ -1,0 +1,17 @@
+A, all steps alike:          largest growth for each beat 3.3e-09
+A, golden steps, ohms alike: largest growth for each beat 0.0e+00
+A, golden steps as the law gives them, and C the same steps as jumps. For waves in a range of lengths (in steps): the fastest growth for each beat, and the share of waves that grow at all
+     2 to   3 steps long: 5.45e-02, share 3.5e-01, fastest at 2.61 steps;  C not worked out (a jump this long runs away by itself)
+     3 to   5 steps long: 1.40e-01, share 3.8e-01, fastest at 4.52 steps;  C not worked out (a jump this long runs away by itself)
+     5 to   8 steps long: 1.75e-02, share 1.1e-01, fastest at 5.54 steps;  C 1.97e-01
+     8 to  13 steps long: 3.02e-02, share 4.8e-02, fastest at 8.05 steps;  C 3.48e-02
+    13 to  21 steps long: 5.14e-03, share 7.4e-03, fastest at 13.45 steps;  C 5.41e-03
+    21 to  34 steps long: 7.94e-04, share 1.1e-03, fastest at 22.02 steps;  C 8.10e-04
+    34 to  55 steps long: 1.18e-04, share 1.5e-04, fastest at 35.79 steps;  C 1.19e-04
+    55 to  89 steps long: 1.74e-05, share 2.0e-05, fastest at 58.00 steps;  C 1.75e-05
+    89 to 144 steps long: 2.55e-06, share 7.5e-06, fastest at 93.96 steps;  C 0.00e+00
+   A falls with the power 3.84 of step over wavelength; 987 steps in the box
+B, one law for a whole stretch that reads the same both ways:
+     32 steps: growth none (least trace/2 is e^0.19, so every wave has one real beat), the product is its own mirror image to 1e-15, beat over k at k = 0.4: 0.986121, even steps 0.986930
+    142 steps: growth none (least trace/2 is e^2.15, so every wave has one real beat), the product is its own mirror image to 5e-15, beat over k at k = 0.4: 0.986112, even steps 0.986930
+    608 steps: growth none (least trace/2 is e^11.47, so every wave has one real beat), the product is its own mirror image to 2e-14, beat over k at k = 0.4: 0.986110, even steps 0.986930

@@ -1,0 +1,13 @@
+10 suns, edge at 2.95e+04 m, widest voxel: walls let go 2.1e-18 m from the center; at the edge a voxel stretches by 5.9e-34 of itself a beat
+10 suns, edge at 2.95e+04 m, 1e-31 m: walls let go 4.2e-20 m from the center; at the edge a voxel stretches by 1.7e-36 of itself a beat
+10 suns, edge at 2.95e+04 m, Planck length: walls let go 1.2e-22 m from the center; at the edge a voxel stretches by 2.7e-40 of itself a beat
+4.3e+06 suns, edge at 1.27e+10 m, widest voxel: walls let go 1.6e-16 m from the center; at the edge a voxel stretches by 1.4e-39 of itself a beat
+4.3e+06 suns, edge at 1.27e+10 m, 1e-31 m: walls let go 3.2e-18 m from the center; at the edge a voxel stretches by 3.9e-42 of itself a beat
+4.3e+06 suns, edge at 1.27e+10 m, Planck length: walls let go 9.4e-21 m from the center; at the edge a voxel stretches by 6.4e-46 of itself a beat
+ten suns: from edge to center 6.6e-05 s
+
+drain: flow at the edge C/r^2 = 0.3248 of c
+drain: throat at 0.75 of the edge radius, it lengthens by 0.577 light seconds a second
+drain: on the throat a voxel is stretched by 1.8e-33 of itself a beat (widest voxel)
+drain: on the throat a voxel is stretched by 8.4e-40 of itself a beat (Planck length)
+shape function at the throat 1.1e-16

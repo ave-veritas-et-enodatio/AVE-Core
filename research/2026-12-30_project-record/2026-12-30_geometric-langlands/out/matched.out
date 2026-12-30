@@ -1,0 +1,6 @@
+turns of the net that work (per primitive cell): 24
+
+ distance  pairs  allowed   ring side only: |split|/(s k d) largest, mean    power of kd    matched on both sides: largest split
+  0.866 d     4   yes        0.0047   0.0022       2.00      5.0e-16
+  1.581 d     4   yes        1.4142   1.4141       1.00      5.2e-16
+  1.658 d     4   yes        1.3598   1.3597       1.00      5.4e-16

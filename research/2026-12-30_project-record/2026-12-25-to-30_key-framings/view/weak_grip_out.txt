@@ -1,0 +1,15 @@
+swing 0.1: true-left share of new right 0.0003, of new left 0.9997; turns new right into new left: number 1.3e-16, current 1.4e-16; current share new right 0.0001, new left 0.9997; top speed 0.9998
+     running at k d = 0.05: energies [0.04999036 0.04999036], gamma5 [ 0.99791 -0.99791], even part of the true left [7.56690645e-04 9.98954114e-01]
+     running at k d = 0.3: energies [0.29994188 0.29994188], gamma5 [-0.9979  0.9979], even part of the true left [9.98949966e-01 7.56465334e-04]
+swing 0.5: true-left share of new right 0.0071, of new left 0.9929; turns new right into new left: number 2.6e-16, current 2.5e-16; current share new right 0.0024, new left 0.9929; top speed 0.9952
+     running at k d = 0.05: energies [0.04976178 0.04976178], gamma5 [-0.94948  0.94948], even part of the true left [0.97459244 0.01824407]
+     running at k d = 0.3: energies [0.29856329 0.29856329], gamma5 [ 0.9493 -0.9493], even part of the true left [0.01823122 0.97449899]
+swing 1.0: true-left share of new right 0.0276, of new left 0.9724; turns new right into new left: number 3.2e-16, current 3.3e-16; current share new right 0.0092, new left 0.9724; top speed 0.9816
+     running at k d = 0.05: energies [0.04907928 0.04907928], gamma5 [ 0.81741 -0.81741], even part of the true left [0.06553402 0.90661069]
+     running at k d = 0.3: energies [0.2944492 0.2944492], gamma5 [-0.81692  0.81692], even part of the true left [0.90634185 0.06541263]
+swing 2.0: true-left share of new right 0.0969, of new left 0.9031; turns new right into new left: number 5.8e-16, current 6.3e-16; current share new right 0.0323, new left 0.9029; top speed 0.9352
+     running at k d = 0.05: energies [0.04676004 0.04676004], gamma5 [ 0.47962 -0.47962], even part of the true left [0.18221772 0.71749899]
+     running at k d = 0.3: energies [0.28048909 0.28048909], gamma5 [ 0.4797 -0.4797], even part of the true left [0.181211   0.71736517]
+swing 4.0: true-left share of new right 0.2561, of new left 0.7439; turns new right into new left: number 4.2e-16, current 6.5e-16; current share new right 0.0854, new left 0.7421; top speed 0.8275
+     running at k d = 0.05: energies [0.04137369 0.04137369], gamma5 [-0.09197  0.09197], even part of the true left [0.42338429 0.28902667]
+     running at k d = 0.3: energies [0.24816766 0.24816766], gamma5 [-0.09465  0.09465], even part of the true left [0.42471382 0.28590708]

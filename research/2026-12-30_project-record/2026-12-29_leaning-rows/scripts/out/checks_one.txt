@@ -1,0 +1,5 @@
+lean at most 1                                 R=20: growing 0 of 51 found, fastest none  5s
+lean at most 0.98                              R=20: growing 0 of 51 found, fastest none  10s
+lean at most 1.05                              R=20: growing 6 of 54 found, fastest 0.1167@0.00 0.0255@0.22 0.0255@0.22 0.0191@0.00  16s
+lean at most 1.1                               R=20: growing 15 of 56 found, fastest 0.0379@0.17 0.0379@0.17 0.0168@0.29 0.0168@0.29  21s
+lean at most 1.2                               R=20: growing 18 of 60 found, fastest 0.1164@0.24 0.1164@0.24 0.0516@1.08 0.0260@0.54  25s

@@ -1,0 +1,9 @@
+gentle, 1.5 at most purely growing, rate per step: ['0.000341']
+  hole of 62.0 suns: one step 3.0538967342558445e-06 s, 2.7 times more every 8.963554288381262 ms
+  hole of 67.9 suns: one step 3.344509487999545e-06 s, 2.7 times more every 9.816537680340122 ms
+stops where light stands still, falling to nought in the middle purely growing, rate per step: []
+stops where light stands still, all the way in purely growing, rate per step: []
+
+real	0m3.898s
+user	0m4.153s
+sys	0m0.044s

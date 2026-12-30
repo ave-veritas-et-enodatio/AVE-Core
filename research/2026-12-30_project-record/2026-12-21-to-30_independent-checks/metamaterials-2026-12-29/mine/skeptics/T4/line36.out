@@ -1,0 +1,9 @@
+symmetric 21 of which twist 1, so principal 20 ; antisymmetric (gain/loss) 15
+lossless 21: directions of change that split the two waves: 10 -> left without splitting: 11
+  of those, change some pace: 9 -> invisible to pace: 2 (ohms, twist)
+antisymmetric 15: show as gain/loss at first order: 9 of 15 (block is purely antisymmetric: one hand grows, one fades): 9
+net work round a closed cycle: symmetric 0.0e+00, antisymmetric 9.960
+vacuum                           largest pace off 1: 2.0e-15, growth 3.9e-17, steady waves each way {(2, 2)}
+vacuum+0.4 u v (sym+antisym)     largest pace off 1: 1.2e-08, growth 1.5e-08, steady waves each way {(1, 1)}
+its lossless half alone          largest pace off 1: 5.0e-01, growth 0.0e+00, steady waves each way {(0, 0)}
+its gain half alone              largest pace off 1: 1.6e-02, growth 3.8e-01, steady waves each way {(0, 0)}

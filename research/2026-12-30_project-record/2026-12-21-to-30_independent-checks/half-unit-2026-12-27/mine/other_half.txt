@@ -1,0 +1,9 @@
+whole, 2 more, price 3, signs 1, 120 degrees: -0.9156, 1 alike, the lowest 2 within 0.937, the next 0.000 above; one alone counts 0.74 to 0.92, two that trade -0.84 to -0.59 beside it, mean -0.66
+whole, 2 more, price 3, signs 1, 105 degrees: -0.8942, 1 alike, the lowest 2 within 0.864, the next 0.010 above, kept 0.559; one alone counts 0.72 to 0.79, two that trade -0.63 to -0.52 beside it, mean -0.58
+whole, 2 more, price 3, signs 1, 90 degrees: -0.8275, 1 alike, the lowest 2 within 0.776, the next 0.015 above, kept 0.966; one alone counts 0.57 to 0.67, two that trade -0.43 to -0.31 beside it, mean -0.37
+whole, 2 more, price 3, signs 1, 75 degrees: -0.7167, 1 alike, the lowest 2 within 0.660, the next 0.011 above, kept 0.980; one alone counts 0.42 to 0.55, two that trade -0.16 to -0.03 beside it, mean -0.09
+whole, 2 more, price 3, signs 1, 60 degrees: -0.5701, 1 alike, the lowest 2 within 0.496, the next 0.006 above, kept 0.492; one alone counts 0.46 to 0.60, two that trade 0.17 to 0.30 beside it, mean 0.24
+whole, 2 more, price 3, signs 1, 135 degrees: -0.8965, 1 alike, the lowest 2 within 0.789, the next 0.008 above, kept 0.493; one alone counts 0.72 to 0.79, two that trade -0.60 to -0.53 beside it, mean -0.57
+whole, 2 more, price 3, signs 1, 150 degrees: -0.8453, 1 alike, the lowest 2 within 0.515, the next 0.019 above, kept 0.952; one alone counts 0.55 to 0.61, two that trade -0.38 to -0.34 beside it, mean -0.36
+whole, 2 more, price 3, signs 1, 165 degrees: -0.7731, 1 alike, the lowest 2 within 0.189, the next 0.010 above, kept 0.943; one alone counts 0.35 to 0.42, two that trade -0.20 to -0.12 beside it, mean -0.15
+whole, 2 more, price 3, signs 2, 120 degrees: -0.9156, 1 alike, the lowest 2 within 0.937, the next 0.000 above; one alone counts 0.71 to 0.91, two that trade -0.79 to -0.56 beside it, mean -0.67

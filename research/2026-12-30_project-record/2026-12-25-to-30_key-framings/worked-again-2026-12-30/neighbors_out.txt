@@ -1,0 +1,11 @@
+lag of light in percent, least and most over 2,005 directions and both swings
+ 10 voxels a wave: plain 0.5474 to 1.6368, coupled by a twelfth 0.015086 to 0.083624, by minus a twelfth 1.0942 to 3.2150
+ 20 voxels a wave: plain 0.1370 to 0.4107, coupled by a twelfth 0.000959 to 0.005364, by minus a twelfth 0.2740 to 0.8177
+ 40 voxels a wave: plain 0.0343 to 0.1028, coupled by a twelfth 0.000060 to 0.000337, by minus a twelfth 0.0685 to 0.2053
+ 80 voxels a wave: plain 0.0086 to 0.0257, coupled by a twelfth 0.000004 to 0.000021, by minus a twelfth 0.0171 to 0.0514
+power of the coupled lag: 3.991 3.998
+row of coils, K +0.1: lag 0.0020 percent; plain 0.4107
+row of coils, K -0.1: lag 1.0145 percent; plain 0.4107
+electron of 2.3 PeV slower than light by 2.468e-20, light of 1.5 PeV has k = 7.602e+21 per meter
+width where light of 1.5 PeV lags as much as that electron: plain 1.01e-31 m, coupled 6.04e-27 m
+digits the coupling needs for the wider one: 9.6

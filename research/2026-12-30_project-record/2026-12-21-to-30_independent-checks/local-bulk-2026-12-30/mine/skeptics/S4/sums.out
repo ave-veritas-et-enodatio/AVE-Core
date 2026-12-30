@@ -1,0 +1,33 @@
+draft, sure
+  smooth    [43, 43, 43]  range 43 to 43
+  links_on  [45, 43, 43]  range 43 to 45
+  strings   [46, 43, 44]  range 43 to 46
+  readings  [52, 49, 52]  range 49 to 52
+  rows      [52, 52, 52]  range 52 to 52
+  flashes   [52, 50, 53]  range 50 to 53
+  ours      [55, 51, 52]  range 51 to 55
+mine: a off rows+ours (first); m off ours (R1,R2); c off ours (R2, line 3 marked hand); own 2 = l (R1,R2); i back on strings (first)
+  smooth    [43, 43, 43]  range 43 to 43
+  links_on  [45, 43, 43]  range 43 to 45
+  strings   [46, 43, 44]  range 43 to 46
+  readings  [52, 49, 52]  range 49 to 52
+  rows      [52, 52, 52]  range 52 to 52
+  flashes   [52, 50, 53]  range 50 to 53
+  ours      [55, 50, 51]  range 50 to 55
+mine + toss-ups (own 1 out of own 6 in the first; six color waves in R2)
+  smooth    [43, 43, 43]  range 43 to 43
+  links_on  [45, 43, 43]  range 43 to 45
+  strings   [46, 43, 44]  range 43 to 46
+  readings  [52, 49, 52]  range 49 to 52
+  rows      [52, 52, 52]  range 52 to 52
+  flashes   [52, 50, 53]  range 50 to 53
+  ours      [54, 50, 50]  range 50 to 54
+owed taken off as well, first count: {'readings': 49, 'rows': 50, 'flashes': 46, 'ours': 54}
+sketch only: strings would be 45 (j on line 6)
+squares: energy of a shift of any place alone 0.0 | free directions 29 = 26 shifts + 3 round the ring
+kept current: what light can answer has div J = 0.0  (J=K a for any a)
+energy on the links themselves: free directions 0
+step 15 bulk 11 D1 16 D2 14 | all three ['c', 'f', 'j', 'm', 'n', 'o', 'o18', 'o22', 'o23'] 9 | both readers 13 | both readers, not step 15 ['h', 'o5', 'p', 'q'] | step 15, not both readers ['g', 'o19']
+told to a place: tracker voxel 2 + wall 2 of the 17 =4, but parts in the table 3 + whole 1 -> 23-1 = 22 sum 40
+like for like: the 17: ours 7 ( 6 if g "follows" as on rows) against rows 4 (hijm); same depth: ours 9 of 25, rows 4 of 20; page: 11 of 40 against 4 of 20
+readers on the 17: ours 12 9 rows bulk or missing 6 6

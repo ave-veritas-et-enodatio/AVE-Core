@@ -1,0 +1,25 @@
+check: straight beats to the edge of the zone, V=1/q^2: 3.871e-04 against 3.871e-04
+light goes flat at | the pull at a distance | electrons straight | electrons flat at the same beat
+   1.6 | 1/q^2 (as in smooth space)   | -1.7e-03 | -3.5e-03
+   1.6 | 1/beat^2 (flat, too)         | +7.3e-04 | -1.1e-03
+   1.6 | as on nearest neighbors      | -1.0e-03 | -2.8e-03
+   2.1 | 1/q^2 (as in smooth space)   | -4.6e-04 | -7.8e-04
+   2.1 | 1/beat^2 (flat, too)         | +4.7e-04 | +1.5e-04
+   2.1 | as on nearest neighbors      | +2.1e-04 | -1.1e-04
+   2.6 | 1/q^2 (as in smooth space)   | +5.9e-05 | +6.1e-05
+   2.6 | 1/beat^2 (flat, too)         | +4.1e-04 | +4.1e-04
+   2.6 | as on nearest neighbors      | +7.3e-04 | +7.3e-04
+   3.0 | 1/q^2 (as in smooth space)   | +2.5e-04 | +2.9e-04
+   3.0 | 1/beat^2 (flat, too)         | +3.9e-04 | +4.4e-04
+   3.0 | as on nearest neighbors      | +9.2e-04 | +9.7e-04
+light and electrons outrun light first (sixth power, rule 3) and go flat at 6:
+   1/q^2                        | +8.6e-04
+   1/beat^2                     | +3.8e-04
+   as on nearest neighbors      | +1.5e-03
+for comparison, light and electrons both tied to nearest neighbors: +2.6e-04
+range over all lines: -3.5e-03 to +1.5e-03; grid halved, first line: -1.672e-03 against -1.672e-03
+what is measured: electrons faster: light of 1.1e15 eV from the Crab takes electrons at least that hard, they mustn't give off light: gap < 1.1e-19
+                  electrons slower: light of 3.7e15 eV mustn't fall apart into pairs: gap < 3.8e-20
+   a gap of +1.5e-03: 16.2 digits; shows above 9.2e+06 eV
+   a gap of -3.5e-03: 17.0 digits; shows above 1.2e+07 eV
+   a gap of +3.9e-04: 15.6 digits

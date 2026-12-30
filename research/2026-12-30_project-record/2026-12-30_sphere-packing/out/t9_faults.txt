@@ -1,0 +1,7 @@
+                                         waves  pace       spread by direction   push strength, power      held voltage   walls
+nothing                                  2  1.000000   6.07e-08   idle 1.8e-16   0.9997, 2.0001   +0.00e+00   +1.7e-14
+one capacitor doubled                    2  0.996922   7.29e-03   idle 1.8e-16   0.9997, 2.0001   +5.03e-04   +1.7e-14
+a wall missing                           -  nan   nan   idle nan   0.9996, 2.0001   -5.38e-04   -4.7e-03
+capacitor as area, not area over gap     2  0.939341   4.05e-08   idle 1.8e-16   0.9997, 2.0001   +3.81e-03   +1.7e-14
+a link wired to the wrong part           2  0.999742   6.59e-04   idle 1.0e+00   1.0000, 1.9988   +2.12e-04   +1.7e-14
+all walls 1 percent larger               2  1.000000   6.07e-08   idle 1.8e-16   0.9997, 2.0001   +0.00e+00   +1.0e-02

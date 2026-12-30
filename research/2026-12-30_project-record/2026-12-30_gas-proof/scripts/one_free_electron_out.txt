@@ -1,0 +1,6 @@
+step x wave number   light's pace off by   electron's energy off by: extra copies left in, copies lifted
+    0.1000          -2.08e-04             -4.16e-04             +2.49e-02
+    0.0500          -5.21e-05             -1.04e-04             +1.25e-02
+    0.0250          -1.30e-05             -2.60e-05             +6.24e-03
+    0.0125          -3.26e-06             -6.51e-06             +3.12e-03
+halve the step: light's miss falls 4.00 times, the electron's 4.00 times and 2.00 times

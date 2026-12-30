@@ -1,0 +1,85 @@
+line	kind	answer	words	source
+1	smooth	none	in is stored plus out, one of the 17	tracker
+2	smooth	none	known physics' own rules	tracker
+3	smooth	none	one top speed for everything, one of the 17	tracker
+4	smooth	none	one of the 17	tracker
+5	smooth	none	which particles there are, one of the 17	tracker
+6	smooth	none	gravity reads only changes, one of the 17; its level is one of the 26 numbers	tracker, parameter list
+7	smooth	none	numbers	parameter list
+9	smooth	none	gravity's own law, one of the 17	tracker
+10	smooth	none	only the whole has a state, one of the 17	tracker
+11	smooth	none	the weak force's waves and its grip on left halves, two of the 17	tracker
+12	smooth	none	color's eight waves, one of the 17	tracker
+13	smooth	none	three times over, one of the 17	tracker
+1	strings	none	built in	cells.tsv
+2	strings	none	light is one of a string's notes	cells.tsv
+3	strings	none	built in	cells.tsv
+4	strings	none	comes with the shape that's picked, and the shape is a number on top	cells.tsv
+5	strings	own	the kind of string that has half units of turning; it brings a heavier partner for each particle	cells.tsv, pages result.md
+6	strings	owed	whether empty space can push apart is disputed	cells.tsv (1808.09440)
+7	strings	owed	what holds the settings, and with them the weights	cells.tsv, pages result.md (2401.01939)
+9	strings	none	a wave just like gravity's is among the notes	cells.tsv (0708.1917)
+10	strings	none	built in	cells.tsv
+11	strings	none	comes with the shape	cells.tsv (1903.00009)
+12	strings	none	comes with the shape	cells.tsv
+13	strings	none	comes with the shape (three families by picking a flux and a shape)	cells.tsv
+1	links_on	owed	where new links come from as space grows	links-up-close/result.md
+2	links_on	none	as smooth space	links-up-close/result.md
+3	links_on	own	only so many links through each patch, and as many for everybody	links-up-close/result.md (W4: put in)
+4	links_on	none	as smooth space	links-up-close/result.md
+5	links_on	none	as smooth space	links-up-close/result.md
+6	links_on	none	as smooth space	links-up-close/result.md
+7	links_on	none	as smooth space	links-up-close/result.md
+9	links_on	own	the balance: a small ball of empty space holds the most links its volume allows	links-up-close/result.md (1505.04753)
+10	links_on	none	as smooth space	links-up-close/result.md
+11	links_on	none	as smooth space	links-up-close/result.md
+12	links_on	none	as smooth space	links-up-close/result.md
+13	links_on	none	as smooth space	links-up-close/result.md
+1	rows	owed	how new rows come in as space grows (the line is by hand, but nobody has a rule for it)	cells.tsv
+2	rows	own	light sits on the links, and its energy on the squares between them	cells.tsv (2011.10658)
+3	rows	own	equal top speeds are arranged by hand, or on cubes by a part that holds on to its last beat as to a neighbor	cells.tsv, framings 65 and 71
+4	rows	none	one of the 17	cells.tsv
+5	rows	own	never two alike is put on the net, or plain switches on the parts follow one rule	cells.tsv (cond-mat/0407140)
+6	rows	none	one of the 17 (gravity reads only changes); that gravity isn't there is charged on line 9	cells.tsv; the check, Z4
+7	rows	own	an electron steps along the links without its unwanted copies, and a stack of stages behind each place keeps it light (one rule at the most is charged; how many stages is a number on top)	cells.tsv; metamaterials check, 2026-12-29 20:01 UTC
+9	rows	owed	links have to lean, and three bills are open	cells.tsv, old-work/result.md
+10	rows	none	one of the 17	cells.tsv
+11	rows	owed	a recipe in print is an estimate and lacks the 174 GeV	cells.tsv (2612.33953)
+12	rows	none	color sits like light, quarks like electrons	cells.tsv (1406.4088)
+13	rows	none	copies	cells.tsv
+1	readings	owed	whether waves get from cell to cell at all is shown in a simplified version only	cells.tsv (2112.03992)
+2	readings	owed	light's pace may hang on its color	cells.tsv
+3	readings	owed	disputed	cells.tsv (gr-qc/0205108, gr-qc/0604040)
+4	readings	none	one of the 17	cells.tsv (hep-th/9703177)
+5	readings	own	an electron is the loose end of a line in the net	cells.tsv
+6	readings	none	a number set to fit	cells.tsv
+7	readings	own	how an electron steps from knot to knot of the net (a weight can be written in)	cells.tsv (gr-qc/9705019)
+9	readings	own	all the ways the steps can change are summed up by one rule; which version is a number on top	pages result.md (1607.05129)
+10	readings	none	built in	cells.tsv
+11	readings	owed	nobody has shown it	cells.tsv
+12	readings	owed	on paper only	cells.tsv
+13	readings	none	copies can be written in	cells.tsv
+1	flashes	none	how hard they jolt is a number on top	cells.tsv, pages result.md
+2	flashes	owed	light has only been written down	cells.tsv
+3	flashes	none	comes out by itself	cells.tsv
+4	flashes	owed	nobody has shown it	cells.tsv
+5	flashes	owed	not at a single flash, and nobody has tried it on the steps between them	cells.tsv
+6	flashes	own	the middle of the level's wobble is put at zero	cells.tsv (0710.1675)
+7	flashes	owed	a wave without spin has weight, an electron doesn't yet	cells.tsv
+9	flashes	owed	what makes flashes look like space	cells.tsv (2405.14059)
+10	flashes	owed	the rule for chances with links isn't found yet	cells.tsv (1903.11544)
+11	flashes	owed	nobody has shown it	cells.tsv
+12	flashes	owed	only written down	cells.tsv
+13	flashes	none	one of the 17 (three times over); what carries half a turn is charged on line 5	cells.tsv; the check, Z4
+1	ours	own	space grows by new voxels	tracker .5394
+2	ours	own	a wall is light's capacitor, and its coil sits around a seam	tracker .3641, .4002
+3	ours	own	a moving voxel hands its light on	tracker .61447
+4	ours	none	one of the 17	cells.tsv
+5	ours	own	half units sit at the corners, by Grant's flip rule	tracker .41253, .41590
+6	ours	own	one favorite size, so the level stays put while space grows	tracker .24807
+7	ours	own	an electron steps along the seams, and its two halves are kept apart	tracker .60474, .83567
+9	ours	own	voxels run into a mass, and as many go out of a place as come in	tracker .21750
+10	ours	none	one of the 17	cells.tsv
+11	ours	owed	an unseen twin is left over	cells.tsv
+12	ours	own	a whole charge sits on a seam, a third on each of its three voxels	tracker .83481, framing 32
+13	ours	none	one of the 17 (three times over); copies can be put in, as on rows	cells.tsv; the check, Z4

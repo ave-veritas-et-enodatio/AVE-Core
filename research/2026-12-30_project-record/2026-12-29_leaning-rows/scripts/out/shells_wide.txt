@@ -1,0 +1,11 @@
+shells W=    300 growth 0.2143
+shells W=   1000 growth 0.1439
+shells W=   3000 growth 0.1500
+shells W=  10000 growth 0.1013
+shells W=  30000 growth 0.0599
+shells W= 100000 growth 0.1433
+shells W= 300000 growth 0.1319
+fit: time of one round = 3.47 ln(W/g) + -9.3 in R/c ; by hand 1/kap1 + 1/kap2 = 2.2 fit gives [0.2006 0.1636 0.1414 0.1239 0.1118 0.1013 0.0935]
+   10 suns: growth 0.0193 c/R, 2.7 times more every 0.00509 s
+   67.9 suns: growth 0.0190 c/R, 2.7 times more every 0.0353 s
+   4.3e+06 suns: growth 0.0171 c/R, 2.7 times more every 2.48e+03 s

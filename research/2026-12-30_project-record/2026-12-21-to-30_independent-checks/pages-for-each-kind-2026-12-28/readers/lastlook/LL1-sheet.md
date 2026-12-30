@@ -1,0 +1,8 @@
+# LL1: last look at the list (out/CHECK.md) and the page texts (out/PAGE-TEXTS.md)
+The list goes to its author after you. Three skeptics (run3/S1.md, S2.md, S3.md) went at an earlier draft (out/draft1.md, out/page-texts1.md), and it was rewritten since. The rules in sk/common.md hold, but read out/CHECK.md and out/PAGE-TEXTS.md in place of the drafts. No web needed. One thing is newer than the skeptics: the abstract of arXiv 1205.2893 was opened since. It says "M_min=129+-6 GeV", "(equality corresponds to the asymptotic safety prediction)", and in the paper M_min = 128.95 + (M_t - 172.9)/1.1 x 2.2 - (alpha_s - 0.1184)/0.0007 x 0.56, with an error of theory of 1.2 GeV (2.4 if summed linearly).
+1. Go through the "must change" points of S1, S2, S3 one by one. Was each taken over rightly? Name the ones that were left out, and say if leaving them out does harm.
+2. Every number and every quotation in CHECK.md against its source file (run/*/report.md, run3/*.md, the author's files in src/, the page in src/tab-live.txt, src/datasheet.txt). Do it by program where you can. Quotations have to be word for word.
+3. Do any two places in CHECK.md or PAGE-TEXTS.md contradict each other? "In short", "Your seven points", the rows, "What stands", "Energy", the page texts?
+4. Is "What stands" fair to the author? Is there any sentence that says more than its evidence?
+5. Read the new page texts as somebody who isn't a physicist would (Grant is an electrical engineer and wants it plain and short). Which one is unclear or longer than it has to be? Give a shorter one.
+Report to run3/LL1.md. Only what's wrong, too strong or unclear, each with new wording that's no longer than the old. At most 14 points, ranked. Then a short list of what you checked and found right.

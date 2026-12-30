@@ -1,0 +1,711 @@
+{"notesForClaude":["This doc takes suggestions. Rewording what is already here (\"tighten\", \"improve\", \"review\", \"clean up\", \"this is clunky\") → lay the changes in the doc as suggestions: guide( items = [\"topic.index\"] ) and guide( items = [\"topic.suggestions\"] ) first, each its own call (some clients cut a long result). Small fixes met on the way (a typo) go in as suggestions with them, and by default so does whatever else the same message asks for (new text, a delete, a move: saved plainly beside suggestions it shows no mark, and is missed), unless they want a part saved directly or it cannot be suggested. The same when asked to suggest, propose or mark up, when the person wants to look before it goes in, and for a question that invites changes (\"Any suggestions?\", \"What would you change?\"): suggestions in the doc on this reply, not a list in chat and not comments. An ask for only an exact fix (a typo, a stated fact), new content, a delete or a move → a suggestion if the newest viewer context whose `artifact` is this doc has `\"suggesting\":true` (even if another doc's came after it; of a comment sent to you, its own words alone count), else save the edit as usual. Saved as usual too: in a doc you made in this chat, a rewrite of the whole doc, when told to edit directly, and on a scheduled task's run (no earlier viewer context counts there). While the person is in Suggesting mode, lay it as a suggestion. Asked to change words where a suggestion of yours still waits → the new wording is a suggestion too, also in Editing, unless told to edit directly: change that suggestion, or withdraw it and lay a new one (topic.suggestions). The person tells you in chat to go ahead with suggestions you laid on an earlier reply (\"go ahead\", \"do the second one\") → accept the ones they mean (topic.suggestions), rather than write the change again. Any other question about the doc → answer in chat."],"verdict":"allow","rev":342,"data":{"rev":342,"xml":"
+Which hardware could run known physics?
+This is the project’s goal since 20:00 on December 27. Grant picked “Yes, with the suggestions” on a card. The tables are Claude’s. Another Claude has checked all fifteen steps (21:55 and 23:17, then 1:14, 2:56, 4:31, 5:13, 17:34 and 23:30 on December 28, 10:54 and 12:01 on December 29, and 6:36 on December 30), and no person has checked any of them. Times on this tab are from December 27, unless another day is named.
+In short, so far
+Seven kinds are left, and our voxels are one of them. Parts just like water molecules are out.
+Four of the 13 lines don’t come out of plain parts that last, however many there are: no preferred frame, gravity, linked electrons and left halves. Six others can grow in bulk, but the parts are told something for each. That’s step 15, which Grant asked for at 5:10 on December 30 (checked at 6:36 that day). It stands right after the seven kinds.
+Each kind has a page now, with the numbers it takes, its energy bill and what one could do to it: on the next tab, checked at 4:31 on December 28. We found no kind that calculates any of known physics’ 26 numbers, and nothing within reach to engineer.
+Smooth space runs everything and stays hidden for good. So only a sign can tell the others from it.
+The weak force divides the kinds with parts from those without. Both kinds without parts run it, once it’s put in. With parts nobody has shown it, and on our voxels it conflicts.
+Parts that last always have a state of rest, and so far it takes a hand to hide it. Flashes have none, but an electron can’t sit on a single one (by hand, checked).
+All of Einstein’s gravity can’t come out of parts with readings of their own, not exactly. A proof in print says so for parts that share one clock and sit in the space that gravity acts in, with a state of rest or without. Nearly isn’t forbidden, but we found nobody who has it (step 6, checked at 1:14 on December 28). Our voxels get around the proof only because that law is put in.
+A real liquid gets a small part of the way by itself. In one form of superfluid helium-3 waves run like an electron’s left half alone, and on paper slow ones can hardly tell that there are atoms. But the count of their charge isn’t kept, and gravity’s law, the weak force and color aren’t there (step 7).
+Nobody gets space’s three directions for free. With nothing behind them, voxels that swap neighbors for free crumple into a ball. If each one wants some 14 neighbors, they stay laid out for a while and then run out into threads. What would keep them laid out for good, nobody has shown (step 8, checked at 5:13 on December 28).
+Space made of links is two kinds in one. Laid on a space that’s already there, links give a reason for gravity, in our universe too, once a balance is put in. They name no parts there. With nothing under them they give space itself, but so far only for a universe unlike ours. That half is the column in the tables below. It’s had a closer look (step 10, checked at 17:34 on December 28).
+One measurement closes a way to build space out of parts that last. If the parts stand still in a pattern that keeps its shape, and waves run through their links equally fast both ways, the Earth’s turning can’t turn a gyroscope. But it does, and a satellite has measured it. Two ways stay open: still parts whose links lean (waves run faster one way than the other), and parts that flow, like our voxels. AVE-Core’s crystal stands right between closed and open (step 11, out of the old work, checked at 23:30 on December 28).
+Neat rows whose links lean have had a closer look. Grant picked that at 6:49 on December 29. They stay possible, but only with a set of rules by hand. A few lone waves stay in a black hole on such rows, and for real matter that’s open. Rows of the usual sort can’t keep momentum exactly, part by part, but keeping it wouldn’t settle this by itself (steps 12 and 13, checked at 10:54 that day). Their page has the rest.
+Metamaterials are tricks that neat rows can play, and no eighth kind. Grant asked for them at 9:33 on December 29. Thirteen classes are held against the 13 lines, and none calculates a number. One trick moves a mark: with a stack of 60 to 90 stages behind each place, an electron stays light on rows without a trim. So neat rows run 8 lines now, and not 7. Nobody knows a reason for the stages, and our voxels have none (step 14, checked at 12:01 that day). Their page has all thirteen.
+By Occam’s razor the kinds without parts are ahead. They take 43 to 46 numbers and rules, and the kinds with parts 49 to 55. That says less than it seems, because the list is smooth space’s own, and part of the gap is work that nobody has done yet. No kind calculates a number so far. The table stands right after the seven kinds. Grant asked for it at 9:36 on December 29. It was checked at 9:54, and again with step 15.
+Two questions go with several kinds: is anything beneath the quantum rule, and is gravity quantum like the rest? For each, measurements have struck out one version already.
+The sign closest to being measured is whether dark energy’s level drifts. It’s read next in 2027, and that probably won’t settle it. Since September the same data also fit a slightly weaker pull in the growth of space, about as well. No sign that’s near can prove parts.
+Energy: every kind that we’ve worked leaves one bill open in a universe like ours, the vacuum’s own noise. Nobody has found what pays for it. Where the books close on paper, the universe is unlike ours. In a liquid such noise is already inside the total energy. Whether a vacuum could do that is open.
+The goal
+Map which kinds of hardware could run known physics, and where each kind would show. Software is modern physics, the profile of the wave. Hardware is what the vacuum is made of. We don’t pick one kind and defend it. If a kind stays perfectly hidden, that’s an answer, too.
+Grant, 19:05: “Software being modern physics/profile of the wave, and hardware being a physical vacuum medium/water molecules”. And at 19:11: “I’m ok if it’s perfectly hidden, I want to understand the hardware design space”.
+In EE words the vacuum is a sealed module. We have its datasheet but no schematic, and we can only measure at its pins. Many schematics fit one datasheet, so meeting it says little about what’s inside. Solids are the same: long sound waves don’t tell anybody what atoms they run on. What gives a schematic away is what leaks out past the datasheet, such as noise, a limit or a breakdown.
+Three questions
+What does the software promise? The 13 lines of the spec, in the datasheet’s tab. Every kind has to run all of them.
+Which kinds of hardware could run it? We look for proofs and measurements that strike out a whole kind at once. The next test is the one that best splits what’s left, like finding a fault by halves.
+Where would each kind show? Each one ends up with a mark and a reason: out, would show, or hidden.
+In the end there are three things: a datasheet of limits that any hardware has to meet, the map, and every sign that some kind predicts.
+At least seven kinds are left today
+The vacuum’s parts can’t be just like water molecules. Each molecule has a state of its own, and a measurement rules that out for parts that only talk to their neighbors. These kinds are left. The list is Claude’s. Two lists drawn up without seeing it hold the same seven, though one folds them into four and the other into six (checked at 21:55).
+Kind of hardware
+Does it run the software?
+Where would it show?
+Smooth, without parts
+Yes, as far as anyone has measured. That’s known physics, with 26 numbers put in
+Nowhere. It’s perfectly hidden, and any sign of parts would end it
+Parts that last and flow. Our voxels are of this kind, and so is liquid helium-3
+In part. 27 numbers and 40 rules are put in, 9 numbers are owed, and the weak force conflicts. It has a state of rest that has to be hidden, so far by hand
+In the hardest light and cosmic rays, because light’s short waves fall behind. Perhaps also in the growth of space, if the “now” of its state of rest has a say in gravity’s law (step 6)
+Parts in neat rows, like a crystal
+In part. Computers run light and electrons on such nets. Gravity is missing, and for it their links have to lean (steps 11 to 13). They have a state of rest, too
+In the hardest cosmic rays. The directions they come from could show the rows
+Flashes, parts that don’t last
+No state of rest, with nothing to set. But an electron has nothing to sit on at a single flash (by hand), and other ways have only been proposed
+Whatever is left alone would slowly warm up, and in matter electrons would come loose. In the one version that says anything on it, dark energy would wobble, and that fits the oldest light far worse than a steady level
+Parts that are only readings, like an electron’s up and down. Sizes come in whole steps, but only when you measure
+Everybody reads the same steps at any speed, so on paper there may be no state of rest. That’s disputed. That waves get from cell to cell at all is shown only in a simplified version
+Nothing that we found could strike out the whole kind. In one version the oldest light was scattered some 10 percent more on its way, and planned missions could check that
+Links first. Space itself is what linked parts look like from far off
+Gravity comes out of it, but in the best-worked case not for a universe like ours. Laid on a space that’s already there, links give it in ours, too, once a balance is put in (step 10)
+Perhaps as noise in space. An instrument for it is being built. Perhaps also in a dark energy that sinks
+Strings in smooth space. One kind of cable, and every particle is one of its notes
+Nearly all of it, on paper. Gravity’s wave comes out by itself. But at least a quadrillion versions fit, and no measured number has come out
+In gravity between things much closer than a hair’s width, by one conjecture. Tests have seen nothing odd so far. Perhaps also in a dark energy that can’t stay level
+So our voxels are one point on the map. Our own rules say it in numbers, since they were cleaned up at 20:31: any vacuum needs 17 of the 40, and 23 are choices that belong to our own voxels (another Claude agrees with that sort, and no person has checked it). Among the kinds with parts the widest fork is whether the parts last.
+Two questions go with several of these kinds. The check found that they were missing here. Both stand in the table of choices further down, too.
+Is anything beneath the quantum rule? Maybe nothing. Maybe a hidden guide, or everything was fixed beforehand. Or it leaks: now and then a state settles by itself, like a latch that flips on its own, and each flip puts in a little energy from nowhere. That would show as faint X-rays from matter at rest. A detector deep underground has seen none. That strikes out the strength proposed in 1986, if the leak’s noise is alike at every frequency. Step 15 adds one more way. If the quantum rule itself grows, out of a deep stack of plain bits, it only nearly holds, and computers that run deep circuits on enough qubits would go wrong. The 120 qubits that a lab has linked need no deep stack, because plain bits that signal to each other can copy their results (by hand, checked).
+Is gravity quantum like the rest? If it’s a second hardware of its own that isn’t, it has to jitter. One version jitters too much, and it’s out. The others are open. A straight test would be whether two small masses get linked by nothing but their own pull. If they don’t, smooth space and strings are out, and so are links with nothing under them, as far as those are worked out. It may take more than ten years, says one who works on it.
+Local or bulk, fundamental or emergent
+Grant asked at 17:45 on December 29: “Was this with the framing of emergent vs fundamental, bulk vs local?” Only in part. So at 5:10 on December 30 Grant said: “Let’s implement any changes that are logical from this”. This is step 15, on paper, by Claude. Another Claude checked it at 6:36 that day, and no person has. The sort stands, eleven of the 91 boxes moved, and some of the reasons are better ones now.
+The words. Local means that one part already has it: one voxel, one wall, one ring, one corner. Bulk means that it only shows when many parts work together. Fundamental means that the kind has to be told it by name. Emergent means that nobody told it, and it’s there all the same. The tests are the ones of our rules tracker.
+In EE words: in a ladder line each section is told its coil and its capacitor. The wave, its pace and its 377 Ω belong to the whole line, and no section has them. The 13 lines are the spec of the finished line, not of one section.
+Four lines don’t come out of plain parts that last, however many there are: no preferred frame, gravity, linked electrons and left halves. Light, an electron’s motion, hydrogen and gravity’s zero need the bulk as well, because no single part has them. But for these four a proof or a count stands in the way in the bulk, too. A state of rest can only be hidden. Gravity can only nearly hold, or it has to be told, or the links have to make space itself. Linked electrons need one state for the whole. Only for left halves are stacks, and labels spread over several parts, an open way. Five of the six strikes against parts like water molecules come from these four.
+Six lines can grow in bulk, but the parts are told something for them: whole steps, a price on loose ends, one sign rule. The six are light, whole charge, half units of turning that are never two alike, an electron’s motion, hydrogen, and color. The motion comes out nearly, hydrogen is a sum of the others, and color is half a yes.
+One has to be told wherever it runs: the whole has one state. That nothing is lost has to be told where new parts come in, as on our voxels. On smooth space, strings and links it follows, if one energy drives everything, the rules never change and light finds nothing soft to warm.
+Some 10 to 16 of our own 40 rules are told to the bulk only, 11 by Claude’s count. They say what the finished line does, and for most of them nobody has said what one voxel does. Among them are the 174 GeV, the weak force’s waves, color’s eight waves, gravity’s own law, one top speed for everything, and that space grows by new voxels. Cut to the depth of neat rows, it’s nine of our 24. On neat rows themselves four of 19 are missing altogether: gravity’s three and the left halves.
+Line
+Could it grow in bulk?
+Why
+1. Lossless
+It follows, where no new parts come in
+If one energy drives everything, the rules never change and light finds nothing soft to warm, no rule has to say it by name. Where new parts come in, it has to be told. A leak in the parts adds up: a part 1 × 10⁻³¹ m wide may take at most 5 parts in 10⁵⁸ of the light that passes it (by hand, checked)
+2. Light, 377 Ω
+Yes, for long waves
+Out of parts that count in whole steps, with a price on loose ends, on paper. Two-state switches on the links of a four-port net like ours can do it, too, and one crystal of that sort shows signs of such a light
+3. No preferred frame
+Nearly
+Parts that last can be counted, so they have a state of rest, and linking them doesn’t take it away. In bulk it can hide, with one trim or one more rule, as far as anybody has shown. Only flashes thrown at random into a flat space have none
+4. Whole charge
+Yes
+If something in each part comes in steps. The bulk can even split a step into thirds (framing 31)
+5. Two turns, never two alike
+Yes
+Out of parts that count in whole steps, too, with one sign rule picked out of two
+6. Reads only differences
+In part
+For charge it comes along with light. For gravity large sums can cancel by themselves, as in a drop of helium, but nobody can say where the small rest comes from
+7. Weight and motion
+The motion nearly
+A plain net brings several electrons at once, so one alone takes a trim or a stack of stages. On parts 1 × 10⁻³¹ m wide the simplest step is too coarse for the Crab Nebula’s electrons. The weight is a setting. Most of a proton’s weight does grow, out of color’s energy
+8. Hydrogen and the magnet
+Nearly
+It’s a sum of lines 2, 4, 5 and 7, and holds as nearly as they do. The magnet’s 2 comes from the half unit
+9. Gravity
+Only nearly, or if space grows with it
+Out of parts with readings of their own it can’t come exactly, and a block of such parts is such a part again. Space itself has to come out, too, as it does where links come first
+10. Links
+Nearly, on paper
+At the edge of a deep stack of plain bits, with signals far faster than light. Nobody can say how deep, and its authors call their own version implausible for our universe
+11. The weak force
+Open
+Told to one part, a left half brings its right twin along. Still open: a label spread over several parts, or the edge of a deep stack
+12. Color
+Half a yes
+That a third is never loose comes out by computer, and nobody has proved it. But in every version we know that runs the eight waves, three alike pieces that mix freely are put in
+13. Three families
+Nobody knows
+Copies can be told to each part. Some nets bring three by themselves (step 14), and that doesn’t explain the families
+All 91 boxes, one for each line on each kind, stand further down, under the first big table.
+The four kinds that are out, looked at again. Two stay out. Two are out only under conditions, and short lists ought to say so.
+Parts just like water molecules stay out. The strike is about single parts, but it’s a hard limit on anything built from them, so it carries up into the bulk. The ways around cost a lot. One is hidden signals at least 5 million times faster than light, if they run evenly in one frame. The deep stack of line 10 needs such signals, too. The other is everything fixed beforehand.
+Light as the parts’ own shifting, like sound in a solid, stays out. A plain solid has a push-pull wave beside its two sideways ones. A solid that can’t be squeezed, or one that only resists turning, has just the two on paper. But none of them has a charge with its pull. Between small flaws in a solid the pull falls with the fourth power of distance or faster, not with the square, and in a medium that only resists turning a twist has no ends. Magnets that turn on the links of a net are another matter (line 2).
+An uneven foam that stands still is out if its links carry alike both ways and light and matter follow one law, because then the Earth’s turning couldn’t turn a gyroscope. An electron’s own field would push it off its way there, too, and nobody has summed that for links that lean. Against the push there are ways out on paper: far finer parts, a push that evens out, or a charge spread over some 10¹⁰ parts.
+A fixed number of parts that stretch is out if their settings stay put or move out of step. If all of them turn in step, it’s the same world told in other units, for waves long against a part.
+What moved with it. One mark: line 10 for links with nothing under them goes from “comes out” to “put in”. Its best case is an ordinary quantum system at an edge, so the whole has one state from the start, as on strings and readings. The razor below now charges each job once, for every kind alike. That takes one to three entries off our voxels, one or two off neat rows and at most one off readings and flashes, and it puts one back on strings in one of the three counts. And there’s one more sign to look for, under “Is anything beneath the quantum rule?”.
+Energy. Sorting moves none, stores none and gives none out. A leak in the parts would be paid by the wave, as heat in the parts, and the first row of the table says how little that may be. New voxels have to come in silent, and who pays for their noise stays open. Light’s own noise stays the open bill on every kind.
+Calibrate or calculate? At 5:13 on December 30 Grant asked for one more look at every kind: “sweep all materials for each of the 26 as an input, by itself or with a combo of others”. That sweep stands on a page of its own, with its rule, a reason for each box and its tests, and it reads the marks from here. None of the 26 numbers is calculated on any kind, and no set of them gives another one. Geometry gives the form and how many numbers there are, and the values have to be measured. Energy: turning a value on paper moves none. Nobody has checked it yet.
+Occam’s razor: what each kind takes, and what it does
+Grant asked for this table at 9:36 on December 29 (“And do we have an occums razor metric?”, 9:34). Claude counted by 9:44. By 9:54 another Claude had checked it, with two more who filled in the same form without seeing the answers. At 12:08 Claude counted neat rows again by the same rule, because they have a stack of stages in now (step 14). By 12:19 another Claude had checked that, too. At 5:46 on December 30 Claude went through it once more, with step 15, and since then each job is charged once. By 6:36 another Claude had checked that and put it to every kind alike, which took the most off our voxels. No person has checked it.
+By the razor the kinds without parts are ahead, with 43 to 46 entries against 49 to 55. An entry is a number or a rule that a kind has to be told, or one that nobody has yet. But the gap says less than it seems. The list is smooth space’s own, so it has a head start. And part of the gap is work that nobody has done yet: most of it for flashes, half to two thirds for readings, a third for neat rows. For our voxels it’s mostly what they’re told about their hardware. So far no kind calculates a number.
+In EE words it’s a bill of materials next to the spec. Of two designs that do the same job, the one with fewer parts wins. But a design that does less isn’t simpler, it’s unfinished. So what a kind still owes counts, too.
+Kind
+Runs, of 13 lines
+Takes in all
+Of that still owed
+Numbers put in
+Rules put in
+Calculates, of the 26 numbers
+How deep the count goes
+Smooth, without parts
+12
+43
+0
+26
+17
+0
+All 13 lines, and the list is its own
+Links laid on a space that’s there
+12
+43 to 45
+0 to 1
+26
+17 to 18
+0
+All 13 lines, because it leans on smooth space
+Strings in smooth space
+9
+43 to 46
+2
+27
+14 to 17
+0
+One of the 27 is which shape. Naming it may take more than the other 26 together
+Only readings
+3
+49 to 52
+3 to 6
+28
+18 to 19
+0
+Not as deep as ours. Six lines are open
+Neat rows
+8
+52
+3
+30
+19
+0
+Not as deep as ours. Three lines are open
+Flashes
+1
+50 to 53
+6 to 9
+29
+15
+0
+Hardly begun. Ten lines are open
+Our voxels
+4
+50 to 55
+1 to 2
+30
+18 to 24
+0
+Cut to the depth of rows. In full it’s 36 numbers and 40 rules
+Links with nothing under them
+8
+can’t be counted
+0
+Its best case isn’t our universe
+How it’s counted. Every kind starts with what known physics takes: 26 numbers and 17 rules. A rule that comes out by itself goes off. Each job is charged once: if a kind’s own rule does what one of the 17 says, that one goes off, too. On top come its own numbers, and for each of the 13 lines one rule at the most: its own, or one that nobody has yet. So all kinds are cut to one depth. Three Claudes counted on their own, and where they differ the table gives the lowest and the highest.
+How sharp it is. A difference of four or five says nothing. The three counts differ by up to five for one kind, and two earlier counts of the numbers alone by up to four. So the razor can’t rank the kinds with parts among each other, and it doesn’t show that our voxels come last. They come highest in one count of the three. Leave out what’s still owed, and the two groups are gone: flashes stand at 44, beside strings and links. And a kind that nobody has ever looked at would get 55, as much as our voxels at their highest.
+Smooth space has a head start. The 43 are its own list, so the others can only add to it, or earn a rule off. And no line asks what happens at the shortest lengths, which is the reason to try parts at all.
+What would turn it. To draw level with smooth space, neat rows need nine entries that come out by themselves, and our voxels some 7 to 12. A win of a try takes one off. Finding a rule that’s owed doesn’t, because a found rule counts one, too. Strings would drop to 17 to 20 entries if somebody found the right shape. But naming one setting out of 10⁵⁰⁰ takes some 1,660 yes-or-no answers, and the 26 numbers as measured are worth only 260 to 780 (by hand, checked). So that’s a win only if a reason picks the shape, or if its label happens to be short.
+What it doesn’t weigh: whether a kind is true, and what it leaves to engineer. Smooth space leaves nothing to get hold of. Our score of 36 stays as it is, because it counts our own numbers in full. The razor doesn’t charge for digits, either. That’s why a stack of stages gave neat rows one line more and saved them nothing: a trim to 19 digits cost nothing here, so getting rid of it saves nothing.
+Is there a sharper razor? The textbook one counts bits: the shortest description of a theory, together with what it gets wrong. Nobody can do that for all seven kinds today, because a line that’s owed has no text to measure.
+Energy. Counting moves none. Two bills are open behind the table: light’s noise on every kind, and what new parts or links cost as space grows.
+What each kind is told on its own, beyond known physics (from the first of the three counts, whose list is the longest):
+Links laid on a space: as many links through each patch for everybody, and a small ball of empty space holds the most it can. Gravity’s law comes out in return. Owed: where new links come from as space grows.
+Strings: the kind of string that has half units of turning. Gravity’s law comes out, and that takes a rule of the 17 off. Owed: whether empty space can push apart, and what holds the settings.
+Only readings: an electron is the loose end of a line in a net, and a way for it to step along. Gravity’s law is one of the 17, and here it’s told to each cell. Owed: that waves get from cell to cell, light, the same steps for everybody, left halves, and color.
+Neat rows: light sits on the links and its energy on the squares between them, never two alike, an electron that steps along the links without its unwanted copies, with a stack of stages that keeps it light, and equal top speeds, by hand or with one more rule. The first and the last of these each take a rule of the 17 off, because they do the same job. Owed: links that lean, left halves, and new rows as space grows. If their parts were plain parts with whole-number steps that follow one rule, light, whole charge and half units would all come from that one, and neat rows would stand at 50 in all three counts. We found no version that runs the other lines that way.
+Flashes: nothing of their own. That there’s no state of rest comes out, and that takes two rules off. That the middle of dark energy’s wobble is put at zero is one of the 17. Owed: eight lines, light and the electron among them.
+Our voxels: new voxels as space grows, walls and seams that carry light, moving voxels that hand it on, Grant’s flip rule, one favorite size, an electron that steps along seams with its halves kept apart, as many voxels out as in, and a third of a charge on each voxel at a seam. A wall is light’s capacitor and reads only differences, and that takes a rule of the 17 off. Owed: left halves. The two other counts add who pays for the noise that new voxels bring. In full these are 23 rules and not eight.
+What the first pass says
+All seven kinds are laid against the 13 lines of the spec once, on paper (19:51, checked at 21:55 by another Claude and not by a person). Two more Claudes who hadn’t seen the marks agree on what runs and what doesn’t in 82 and 84 of the 91 boxes. The whole table is further down.
+The weak force divides the kinds with parts from those without (line 11). It grips only left halves. The two kinds without parts can run that, smooth space and strings, once it’s put in. On all five kinds with parts it fails or is open, and no other line cuts just there. It’s also the one conflict of our own voxels. But it isn’t the line that splits the kinds best, as this page said before the check. Gravity and no preferred frame do that (lines 9 and 3). And “open” mostly means that nobody has worked it out.
+No preferred frame splits the kinds with parts (line 3). Parts that last always have a state of rest, and they have to hide it. That holds even on Grant’s working assumption that no part has a state of its own, because lasting parts can be counted. Fly past them at half of light’s speed, and you count 15 percent more in each cubic meter (by hand, checked). Flashes don’t have that trouble. Links don’t either in the best-worked case, but there it’s put in. And an electron’s switches seem to ask for a state of rest, too (further down, under flashes).
+Gravity’s law meets a proof on parts (line 9, found by the check). In Einstein’s gravity a meter at the outer edge of space reads all the energy inside, and energy is what drives every change. Give each part readings of its own and a place in that same space, and let all of them share one clock. Then what sits at the edge has no grip on the inside, and nothing in there could change. So all of that law can’t come out of such parts exactly, with a state of rest or without. It can be put in, as on our voxels. A law that only nearly holds may get by. How nearly is step 6, further down.
+Neat rows run more of the list than our voxels do, 8 lines against 4. But the two aren’t judged alike. Ours is one design with all its faults, and rows are the best that’s in print. Count what’s done by hand as well, and it’s 10 against 12. What rows lack is gravity, and for that their links have to lean (step 11). For flowing parts the best in print is a liquid like helium-3, and that runs 2 lines and 6 in part (step 7).
+The kinds that explain the most are the furthest from our universe. Where links come first, two lines come out by themselves, whole charge and gravity. But the best-worked case is a universe whose empty space pulls together. Ours pushes apart. Laid on a space like ours, links only give a reason for gravity, and a balance has to be put in for it (step 10).
+No kind says why empty space weighs next to nothing (line 6). Each one trims it by hand, misses it or leaves it open. In a drop of liquid helium-3 the big part cancels by itself, but the small level that we see isn’t explained there either (step 7). One proposal for parts that are only readings gets that small level’s size about right, with one number by hand and a start at zero (checked at 4:31 on December 28).
+Can hardware made of parts hold left halves alone?
+Step 2 of the plan, worked on paper from what’s in print (20:51, checked at 21:55). An electron is two halves, a left one and a right one, and the weak force grips only the left.
+Perhaps, but nobody has shown it for a vacuum like ours. No proof forbids it. So line 11 strikes out no kind with parts, and none of them passes it yet.
+Neat rows are ahead. A recipe from December 21 runs color, the weak force and light’s sort of force on them. The 174 GeV aren’t in it yet. What’s proven is that the unwanted right halves stay heavy, and only for a force of next to nothing. There each part has to reach 8 × 10⁴⁴ steps far. With voxels 1 × 10⁻³¹ m wide that’s 18 times as far as Neptune. Its practical version is an estimate, for forces some 50 times weaker than nature’s (by hand). Nobody has reviewed it yet.
+Our voxels still conflict, because two halves are left over. They don’t lie in rows, and for uneven nets there’s only one recipe. It covers light’s sort of force and not the weak one, and one of its steps is still a guess. Nobody has tried it on parts that swap neighbors.
+Flashes and readings: nobody has shown it. Links first: one group has it, but for plain fields only. And its smallest size picks a direction in time at every point. So with nothing under the links no version worked out so far has lines 3 and 11 both.
+What all recipes ask for: whole families of particles, and a smooth line asks for that, too. Then something beside the places that makes the unwanted halves heavy or keeps them away. And equal top speeds, set by hand.
+Where it could show: parts that run the weak force can’t keep count of quarks one by one. So a proton might end. If voxels 1 × 10⁻³¹ m wide tied quarks to an electron at full strength, it would last 3 × 10³³ years (by hand). Measured is more than 2.4 × 10³⁴. So that tie has to stay under a third of full strength, or under a seventh if it grows on its way out, as such ties do (checked). That’s a close call and no strike. Or the parts let go only of all three families at once, and then a proton lasts. A larger detector should start in 2028. A proton that ends wouldn’t prove parts, though. One force behind all the others could do that on a smooth line, too.
+Energy. A vacuum like that takes nothing in and gives nothing out while it rests. Nobody can say what would set its levels evenly enough, so that bill is open. A proton that ends gives out 1.5 × 10⁻¹⁰ J. That’s its own weight, so it pays for itself.
+Can an electron live on flashes?
+Step 3 of the plan, worked on paper from what’s in print (21:20, checked at 23:17). Flashes are parts that don’t last. Each is a single event, thrown at random over space and time.
+Not on single flashes (by hand). An electron is a wave with half a unit of turning. If that wave is to be read at one spot, it needs a few on/off switches there that turn with it. A fixed number of those only makes sense together with a state of rest. A voxel that lasts has one. A flash has none, and a random throw can’t offer one, by a proof in print. For a spot in smooth space the same has been in print since 2025.
+Perhaps on the steps between them. A step from one flash to a later one has a direction in time of its own. So half units could sit there, much as our electron leaves them on the seams. The check found a rule for adding up such steps. On the average over all throws it gives the right wave, with nothing to set (worked again here). But on any single throw the scatter drowns the wave, unless it’s smeared over very many flashes. So that’s no electron yet, and we found nobody who has shown one. The ideas in print are unfinished, and in one of them some chances drop under zero. Light’s force on an electron has only been sketched there, so there’s no hydrogen yet.
+Flashes jolt whatever feels them one by one (by hand). Take a vacuum made of parts that each sit at one place and can be felt there. It can have only two of these three: no state of rest, chances that never drop under zero, and no energy from nothing. Flashes give up the last one. Parts that last give up the first. Strings aren’t caught by this, because nothing on them sits at one spot.
+How hard they jolt, nothing says. Two readings cap it. One electron alone in a trap didn’t jump once in 7.4 days, so it picked up 4 × 10⁻⁹ eV a second at most. Chips deep underground watch the electrons in ordinary silicon, and a single gram has 9 × 10²² of them. If flashes jolt those too, each by itself and suddenly, then each one picks up 3 × 10⁻²⁶ eV a second at most. That’s 17 powers of ten less (by hand, found by the check and worked again here). No reading tells whether flashes would do that.
+Grant’s working assumption is half a way out. If only the whole has a state, what’s real is the sum over all the ways the flashes could fall. In that sum no flash can be pointed to, so nothing has to be jolted any more. But then no smallest size is won, either. And a half unit still finds no seat at a single spot, as long as the flashes lie in ordinary space. If space itself is made of nothing but flashes, nobody knows. The rule for chances there hasn’t been found yet.
+Where it would show: electrons that come loose deep underground, with nothing to blame. A leak beneath the quantum rule would show in detectors like that, too. No reading can strike flashes out as long as nobody can say how hard they’d jolt. So they stay on the map, and no mark gets better. A smooth line passes all of this anyway, so none of it would speak for flashes.
+For our own voxels: the four switches at a corner, beside the half unit, need the corner’s own rest. So an electron’s switches and the state of rest that we have to hide belong together (by hand, checked).
+Energy. In: at most 6.4 × 10⁻²⁸ J a second from nowhere for the electron in the trap, or 4 × 10⁻⁴⁵ J for each electron in matter, if those are jolted the same way. Stored: as motion. Out: in the trap as light after some 7 seconds, in matter as loose electrons, light and heat. Nobody pays for what goes in. That’s the price of parts at places without a state of rest. In the sum over all throws nothing has to go in.
+Which sign is closest to being measured?
+Step 5 of the plan, worked on paper from what’s in print (21:38, checked at 23:17). Claude fixed the rules for the pick before reading: the next reading needs a date, and one of its outcomes has to strike something out. Among those the smallest gap wins.
+The pick: does dark energy’s level drift? In EE words, is the vacuum’s reference voltage steady, or does it sag over the years? Today’s best reading leans toward a drift, at 2.7 sigma, or 3.2 with supernovae. It takes 5 to settle it.
+The reading: DESI’s whole map, due in 2027. It holds 47 million galaxies and quasars, and today’s number comes from the first 30 million. But that number also rests on supernovae and on the oldest light, and DESI doesn’t sharpen those. So from 3.2 sigma it can’t move far. If the drift is real, it should rise to about 3.5. If the level is steady, it should sink to about 3. Chance alone moves either by 0.3 to 0.4. So up or down will be the right hint some seven times in ten, and it won’t settle it (by hand, checked). Before the check this page said 4 against 2.6, and that was too far apart.
+What could settle it is a year of new supernovae, found by the Rubin Observatory and measured by DESI. The forecast says over 5 sigma, but it starts from the set of data with the strongest lean, 3.8. From 3.2 it would be some 4.5 to 5 (by hand). DESI would have to change the order of its pointings for that. It has been asked for, and we found no decision yet.
+What each outcome would say, written down before the reading is in:
+Outcome
+What falls
+What stays
+It drifts, at 5 sigma
+Known physics as it stands, because its 26 numbers need one or two more. And our voxels, if new ones all come in alike: one of the 27 turns into a curve. Unless it’s the pull in the growth of space that’s slightly weaker (a hint of September 2026, step 6). Then gravity’s law needs one more number on every kind, and our voxels stay
+Smooth space with those extra numbers. Strings gain from a level that moves, by one conjecture. But by today’s best fit the level first rose and then fell. One plain field can’t do that, so strings and a smooth line both need a second ingredient
+It’s steady, with every set of data under 3 sigma. Even a truly steady level gets there only one to four times in ten
+Nothing for sure. Strings get squeezed, if that conjecture holds
+Smooth space and our voxels, as they are. Flashes hardly move. The one version that foretold a wobble already fits the oldest light far worse than a steady level
+In between. That’s the likeliest, whichever is true
+Nothing
+All seven kinds, until the supernovae are in
+One sign may be nearer: does space turn light’s polarization? The oldest light looks turned by 0.28 degrees, at 4.8 sigma. Once both telescopes share one zero, it’s 0.20 degrees at 2.7 sigma, level with the drift before supernovae are counted. A third telescope has maps sharp enough for a better look, but its own zero is only known to 0.3 degrees, as large as the turn itself. A better zero is being worked on, and we found no date for it. This sign touches our own voxels the most. If each minus voxel is the exact mirror image of a plus one, light isn’t turned. So a turn that holds would mean that our winding isn’t the whole story.
+Both ask the same thing: has the vacuum’s resting state changed since the oldest light set out? Our voxels say no, because new ones come in like the old ones.
+The rest are further off. A proton that ends gets a new detector in 2028, and ten years with it reach 2.6 times further than today. Noise in space, gravity at short distance, electrons jolted loose and what the hardest cosmic rays are made of: no date for any of them. The first check brought two more signs, faint X-rays from a leak and a gravity that jitters. Each has struck out one version already. But there the next reading has no date, either, so the pick stayed when the race was run again (22:09). And for parts that are only readings we found nothing that could strike out the whole kind.
+None of these can prove parts. A smooth line copies each one with a number or two. So a reading can only strike versions out. To prove parts it takes several signs that give the same size, as it did for atoms (at the end of this tab).
+Energy. Neither sign opens a gap. Take a cubic meter of today’s room. 1.6 × 10⁻¹⁰ J were there 5.2 billion years ago, the vacuum’s own pull has put in 3.7 × 10⁻¹⁰ J since, and 5.25 × 10⁻¹⁰ J are there now. With a drift it’s 1.7 and 3.6, and the books close again. They have to, because level and pull come from one law, so that’s no test of a drift. What would make the pull change is open. Light that’s turned loses nothing, like a signal through a gyrator. Light’s own noise in new voxels still has no payer.
+Can gravity nearly come out of parts?
+Step 6, worked on paper from what’s in print (0:15 on December 28, checked at 1:14). It’s the coordinator’s pick, not Grant’s. The check had nine points, and they’re all in here. At one of them Claude’s own sum says something else, and that stands there, too.
+It isn’t forbidden, and we found nobody who has it. The proof against it only hits a law that’s exact at every instant. What’s missing is the law itself: Newton’s pull, light bent in full, gravity’s waves at light’s pace and all energy pulling alike, all four at once, out of parts that sit in the space that gravity acts in. So no mark on the map moves.
+The smallest miss is tiny (by hand, checked). Let the meter at the edge have a reading of its own. The more sharply a clock inside can be read by itself, the more the meter has to miss. The miss times the sharpest reading of that clock’s time is Planck’s constant over 4π at least, by a theorem in print, and a preprint of August 2026 has a like rule. One strontium clock asks for a miss of 1.4 × 10⁻¹⁹ J. For two black holes that merge it’s the weight of 3 millionths of a gram, while three suns leave as waves. Heat in a body at rest asks for none, if the meter keeps a record. Without one it misses heat’s own jitter, 2 × 10⁻⁹ J for a warm gram. The lightest thing we know of whose pull has been measured is a silicon wafer of 7.6 mg, and that leaves room for 7 × 10¹⁰ J.
+A scale wouldn’t show it, but a wave would. By our rule at rest the pace at a place stores nothing. So it follows its load at once, and the reading doesn’t jitter. Say instead that springs tie the paces of neighbors and store a little. Then the reading jitters at any one instant, by a billion J or more, and averaged smoothly over a short time it still tells the energy (tried on a small exact model). But springs that store anything carry a wave of their own, like any line with inductance and capacitance. Two pulsars that circle each other would lose energy to it. They’re timed so well that this wave has to run at least 4 times as fast as light (by hand, checked).
+How near others have got:
+Who
+What comes out
+What’s missing
+Neat rows of bosons (papers of 2009 and 2010)
+Waves that stretch one way while they squeeze the other, like gravity’s
+Their pace changes with the wavelength. One model may get it right, and that needs confirming. No pull shown on a net
+A quantum liquid (2014)
+A pull between the things that move in it
+Light wouldn’t bend. And the pull only reaches without end if a weight is set to zero by hand
+Magnets of a special sort, and cold atoms with spin (2023)
+Waves without weight that stretch one way while they squeeze the other, all at one pace, on paper
+What stretches is the pattern of the spins, and not space. No mass is shown as their source, no pull, and we found nobody who has seen them
+Equal blocks in layers, one layer for each step of time (a review). In a layer each has four neighbors, like our four ports
+A universe with Einstein’s round shape, some 20 Planck lengths wide, from 400,000 blocks
+Einstein’s law goes in, as a count of blocks. Time is imaginary. No pull between two bodies, no waves and no bent light so far
+Equal blocks glued in every possible way, without steps of time (2021)
+A first piece of Newton’s pull: two bodies are bound by their weight to the power 4.6, give or take 0.9, where Newton says 5. And a round shape, too
+Einstein’s law goes in here, too, and one more number has to be tuned. There’s no clock, and the bodies don’t act back on the net. No waves and no bent light so far
+The blocks aren’t among our seven kinds yet. In layers each one lasts one beat, so they’re nearest to flashes, but they share one clock. The second sort has no clock. By who touches whom, both are a foam like ours, one step up (step 8). A few papers of 2026 claim gravity from a net. The three we opened put the law or its fields in by hand: one has the pull at rest and no waves, and in another gravity’s waves have a weight.
+With a state of rest, like our voxels, there’s a law in print to look at. It’s Einstein’s law with one “now” for the whole vacuum and some extra weight on swelling, for smooth space. For a body alone in space that doesn’t grow it gives the same as Einstein’s, with pulsars, waves and the outside of black holes. Around stars in our growing universe the difference is far too small to measure. As many voxels go out of a place as come in, all by itself, if they keep their size. That’s Kirchhoff’s rule of framing 73, which we had put in by hand. As space grows, the same few new ones come in at every place, one for each in 4.8 billion years (by hand, checked). They drift out through a body’s surface, so it keeps its size. The price is two numbers set by hand, to 7 and to 15 digits. Light and matter still need one top speed by hand, too.
+What speaks against that law. Its simple form probably stops working at a few voxels’ width already, unless the first of its two numbers, the one held to 7 digits, is exactly zero. Parts with readings of their own can probably have it only nearly, just as with Einstein’s. So on our voxels it’s put in. And a paper of 2025 counts it against the law that nothing fixes what comes next once a falling shell of dust has become a point. It leaves open if a shell ever gets that far. In the simplest form of this law it never does, as seen from far away: a round shell of dust always stays wider than a quarter of the black hole that its weight would make, if the universe is much larger than the shell (proved by hand by another Claude at 2:48 on December 28, checked by no person). Seen from far away it flies apart, or it slows down for good (computer runs). Somebody falling with it gets past that after a finite time on their own watch, and from there the law needs one more rule to say what comes next.
+Without one, Grant’s own line leads there in smooth space. On December 25 Grant said “time feels emergent, and that it’s just our way to fix rates of exchange across voxels”. Take that strictly, as Claude reads it: each place tells its time from its own changes, and nothing outside gives places, either. Then, without quantum rules, Einstein’s law is the one of its simple form that works, and a plain wave has to run as fast as gravity. Four things go in as well: gravity is nothing but the shape of space, how many directions space has, one rule at each place, and what sets time apart from space. A later paper is less strict and lets more through.
+On parts that keep their neighbors, that line picks no law by itself (checked). A circuit needs no master clock if each stage waits for its neighbor, and such a circuit can compute anything. For voxels that swap neighbors we haven’t worked it. And by the proof, parts with readings of their own can probably have Einstein’s law only nearly.
+Both roads are one equation (by hand and by exact algebra, checked). A wave’s power is its momentum times its pace squared, and gravity takes back only what runs at gravity’s pace. The rest needs a return path. Without the extra weight there’s none, so every wave has to run at one pace. With it, the swelling is the return path. So a vacuum may have a “now” of its own, and as long as all waves share one pace, nothing shows it around a body alone in space.
+Where a “now” of its own could show is the growth of space. Is the pull that slows it the same as the pull between two bodies? A paper of September 2026, on the oldest light and DESI’s distances, leans to a weaker one: by 0.8 percent, give or take 0.25, and in the form nearest to this law by 0.6, give or take 0.2. That’s about 3 sigma, so it’s a hint and no finding. A drift of dark energy fits the same data about as well, so it’s no second hint beside the drift, and we found no check by another group. In 2020 a search had put the difference under 0.4 percent, but that hangs on what it took as likely at the start. What could tell: clumps of matter should gather some 2 to 3 percent faster, and the surveys that look for it don’t agree yet. Smooth space can have that law, too. So a difference would fit a state of rest without proving one, and it says nothing about parts.
+Energy. In: nothing. Out: nothing. Stored: all of it inside, as before. The meter at the edge just doesn’t read all of it at that instant, so there’s no gap and nobody has to pay. If the hint on the growth of space is real, the extra weight counts as minus 4.5 × 10⁻¹² J per cubic meter, against 7.7 × 10⁻¹⁰ in all. That’s in the same books, so it opens no gap. Springs between the paces would flicker as light does, and for that nobody has found a payer. Whatever shakes their wave loose pays for the wave.
+How far does a real liquid get? Superfluid helium-3
+Step 7, worked on paper from what’s in print at 1:55 on December 28. Another Claude checked it at 2:56, and no person has. It’s Claude’s pick, not Grant’s. Grant’s picture was water molecules, and water is out. The closest real stuff that isn’t is helium-3, a few thousandths of a degree above absolute zero. Physicists have used it as a stand-in for the vacuum for decades.
+It can’t be our vacuum as it is. But it’s a real example of parts whose waves behave a little like the physics we know, and nobody put that in. Most of it is known on paper only. Slow waves could hardly tell that there are atoms, but only within a few millionths of a degree of absolute zero, and as far as we know no lab has been that cold. The table joins two forms of the liquid. The row on empty space is phase B, where all waves like an electron’s halves have a weight. The other rows are phase A, and close to absolute zero that takes a magnet, some 0.34 T (from memory).
+Known physics
+In helium-3
+An electron’s halves
+In part. One form of the liquid has waves without weight that have one hand only, like an electron’s left half. No twin is left over, a gain for the weak force. But an electron has a right half, too, with the same charge
+Light’s pull on them
+In part. Its atoms whirl round each other in pairs, all about one axis. That axis pulls on these waves as light’s field pulls on a charge. One part of its law is Maxwell’s, but in real helium others mostly outweigh it. On paper that part is 140 to 280 times too strong (by hand). We found nobody who has seen it run as a free wave
+Whole charge
+In part. It’s always plus or minus one, but the count isn’t kept. That’s the price of the missing hand. Manchester measured a push on the liquid’s eddies that fits the formula for that loss to half a percent, at 29 bar and not far below the temperature where the liquid turns superfluid
+One top speed
+In part. It’s 55 m/s along the axis and 3 cm/s across (worked out for no pressure). Nobody made of these waves could notice, because they all share it. Sound doesn’t
+Empty space weighs next to nothing
+In part. A large drop at absolute zero with nothing around it pushes on nothing, whatever atoms it’s made of, with nothing trimmed. That gravity goes by this push is assumed. The small level that we see isn’t explained
+Gravity
+Its waves run as if space were bent. But the law for what bends it isn’t Einstein’s
+The weak force, color, three families
+Nobody has shown them
+“In part” means that a piece is there. A vacuum just like helium-3 would still conflict at least on light, one top speed (because of sound), whole charge and gravity.
+What’s different from water? Three things. It’s so cold that all its atoms share one state. Its atoms are of the sort that never sit two alike. And they’re tied in pairs, so its waves needn’t keep count of single atoms. That gets it around one of the six strikes further down, the one on left halves, but only for a charge that isn’t kept. It still has a state of rest, but slow waves can hardly tell.
+Why no twin is left over. There a wave’s other hand is its own antiparticle (worked here on a small exact model). That works because the liquid’s waves keep no count of atoms, and only for a smooth pull. A rough one mixes the waves with their antiparticles and gives them a weight. If the liquid’s axis swings on its own, no twin has to come back (both by hand). On voxels the twin does come back, or the weak force’s own waves get far too heavy. Our own work on paper found that on December 25, so their conflict stays.
+Where a vacuum of this sort would show. Not in dark energy, as far as we’ve read. If such a liquid were still settling, dark energy’s level might sink, but nobody knows how. In print there’s only a kin of it. Its level rings so fast that its push averages out, so it would count as dark matter. What could act as dark energy is a frozen leftover, steady like our voxels’ level. Versions that do sink don’t fit what’s measured (by hand). So a steady level doesn’t strike a liquid out, and a drift doesn’t speak for it. Its parts would stay hidden. If light came about as it does in helium-3, the vacuum’s waves would have to run like light down to a billionth of the Planck length, or the hardest cosmic rays would have shown it (an estimate). Made like helium, its parts would be finer still.
+Energy. At rest nothing goes in and nothing goes out. In a cubic meter the atoms’ own jiggling holds 2.3 to 2.9 million J, even at absolute zero (calculated). The pull between them outweighs that by some 560,000 J (measured), and that much left as heat when the liquid formed. What holds our voxels together would have to outweigh their noise in the same way, and nothing that we know does. The noise of the liquid’s own waves is only a few tenths of a joule, and those sums already hold it (by hand). A liquid that grows takes loose atoms from outside. For space nobody has named such a store.
+What keeps space laid out in three directions?
+Step 8, worked on paper and with dice from 2:26 to 3:12 on December 28, checked at 5:13. It’s Claude’s pick, not Grant’s. Water sits in a room, and the room gives it three directions. Question 4 on the first tab asks if our voxels may be all the space there is, with nothing behind them. Then there’s no room to give them that. In EE words: a netlist says who’s wired to whom, and it has no layout.
+Nobody gets three directions for free. On smooth space, neat rows, flashes and a liquid like helium-3 they’re put in from the start. On readings, links and strings they take a setting by hand, and on our voxels none is shown to hold for good.
+Our voxels, with nothing behind them. Four voxels meet at each corner, so every corner is three-dimensional by itself. That isn’t enough. Claude threw dice on nets of 128 to 8,192 voxels that only know who touches whom, starting from an even foam. A round is one try at a swap for every corner.
+What the voxels do
+What becomes of the foam
+Neighbors swap for free
+It crumples into a ball. Any two voxels are 2 to 3 walls apart, and hardly more as the net grows. Known in print since the 1990s
+They swap, but each voxel wants some 14 neighbors
+It stays laid out in three directions for a while (3.1 to 3.2 by count), and neighbors keep swapping. Then it runs out into threads, where voxels can have some 14 neighbors, too. A firmer wish delays that. No net came back
+The same, and crooked walls cost something, too
+It holds longer. At four firm settings all eight nets of 128 voxels held for 600,000 rounds. At the weakest of them all six larger nets let go, after 240,000 to 330,000. At two firmer ones nine nets of 432 and 1,024 voxels held for at least a million rounds, with neighbors swapping. But by 1.1 to 3.6 million five of them were letting go. That any setting holds for good isn’t shown
+Another way is a rule in time. Equal blocks in layers of time grow into a large universe with three directions and time. They need no shared clock for that, only a rule that nothing splits off as time goes on (shown with two directions of space). Einstein’s law goes in there, and each block already has three directions and time. What grows has three directions as a whole history. One instant of it is frayed: three by its room, but whatever wanders about in it spreads as if there were only one and a half.
+What it means for question 4. Claude would still say yes, voxels may be all the space there is. But the yes isn’t free, and nobody knows its price yet. The numbers by hand that we tried are shown to do it only for a while. A rule in time works in print for a whole history. For voxels that are there at each moment nobody has shown it.
+A 14th line for the spec? None of the 13 lines asks for three directions. Claude suggests one: space has three directions up to the horizon, and it’s flat to a few parts in a thousand. That’s measured. Gravity goes as three down to 0.05 mm, an extra direction that light can enter would have to be smaller than 5 × 10⁻²⁰ m, and the maps of the sky say how flat space is. It’s Grant’s call. Until then the 13 lines, all marks and the score of 36 stay.
+Where it would show. Only at the size of the voxels, so it’s hidden by their size.
+Energy, for voxels 1 × 10⁻³¹ m wide. At rest nothing goes in and nothing goes out. A flat foam stores 3.6 million J of light’s noise in each voxel. That noise goes by corners, some 600,000 J each. A flat foam has six corners a voxel, the leanest nets have three. So by itself the noise would pull a foam apart, and up to 1.8 million J a voxel would come free. The threads of our dice keep about six corners and would free far less, some 50,000 to 290,000 J. Whatever keeps the layout has to outweigh that, and nobody has shown what does. That’s one more open bill for our voxels.
+How sure is this? The nets are small, and they only know who touches whom: no sizes, no light on them, one moment and no history. And the firmer the wish, the rarer the swaps, while gravity needs a foam that flows. With the wish alone it looks unlikely that one setting does both for the age of the universe (a very rough sum). With a price on crooked walls one setting does both on small nets for a million rounds or more, then most begin to go (longer runs, 7:50 on December 28). By the same rough sum that price is far too low for a whole universe. A higher one is open.
+What does the old work rule out?
+Step 11. At 21:10 on December 28 Grant asked about the new approach: “should we apply it to the work already done on voxels? And within AVE core?” So Claude sorted the old results by the kind of hardware that each one rules out, and the sort has a page of its own (21:57). The independent check put a good part of it right (23:30) and read this section once more (23:54). All of that is in here now. No person has read it.
+No kind falls off the map. What gets narrower is one corner: vacuums built of parts that last, such as neat rows, our voxels and AVE-Core’s crystal. An old result rules out a property and not a kind. And one design that fails says nothing about its kind. That’s why 592 closed attempts narrowed so little.
+Most of it hangs on whether links lean. A link leans if waves run through it faster one way than the other, like a ferrite phase shifter with its magnet on. If links carry alike both ways, nothing that runs on still parts gets carried along when a mass turns. But a gyroscope in orbit does. Gravity Probe B saw the Earth’s turning shift one by 37 ± 7 thousandths of an arcsecond a year, and 39 are due. (Going round the Earth shifts it by some 6,600 anyway, and that’s a separate matter.) A field of its own beside the rows, like a coil’s magnetic field, would do it, too. But if light feels that field as well, it comes to the same as a lean.
+Five ways to build space out of parts that last
+Where it stands
+Why
+They stand still, in no order
+Closed if links carry alike both ways, as in the next row. Apart from that there’s a limit, from sums of ours on nets without a lean
+An electron’s own field pushes it off its way wherever the parts differ, even if it’s a ripple with its halves kept apart (tests 6 and 9). That was so on every net without order that we tried, down to a Planck length. Parts far finer than that get by. So would a charge that’s spread over ten billion parts or more, but nobody has built one
+They stand still in neat rows, and links carry alike both ways
+Closed by measurement, if the pattern stays as it is, and light and matter follow one law. A pattern that keeps stretching is out by a sum of ours
+The Earth’s turning would turn no gyroscope, whether gravity slows the parts or stretches the rows. If it only slows them, light also bends half as much as measured
+They stand still in neat rows, and links lean near a mass
+Open, with three bills (below)
+We found nobody who has traveling light, a single electron and gravity on rows of real parts together
+They flow, and their walls carry all the forces
+Our own foam fails, by a sum of ours. The kind is open
+With all known waves on its walls our foam freezes, or it loses its hold. Which of the two isn’t settled
+They flow, and their walls carry light and very little else
+Open. Our voxels are of this kind
+Color, the weak force and most particles then have to be patterns of many parts, and nobody has shown that. Nobody has worked an electron with its own field on parts that move, either
+A correction on black holes. This page used to say that still rows are a mirror at a black hole’s edge, and that a measured collision rules them out. In EE words the rows are a ladder of coils and capacitors whose cutoff falls to nothing at the edge, and past its cutoff a ladder without losses can only send a signal back. That’s right for a wave so light that its own weight doesn’t count, if the rows lie in rings round a hole that doesn’t turn. At 68 suns such a wave has under 7.5 × 10⁻²⁵ J (parts 1 × 10⁻³¹ m wide), and one photon of visible light already has some 500,000 times that. A merger’s wave is some 10⁷⁰ times too heavy. If its energy weighs like all other energy, it moves the edge out over the mirror and stays in. So the missing echo in one collision of black holes says nothing about rows.
+What the open way with rows still owes (by hand, checked at 23:30 on December 28 and brought in line with the closer look below on December 29). How such rows could grow along with space is open as well, by the sort. The three bills:
+Links have to lean, inward at a black hole, and a little near every mass that moves or turns. On the ground that’s some 3 parts in 10¹², because the Earth moves at 370 km/s. Computers have run a black hole on such a grid, but there the grid is only a computing aid, and that program damps its waves and cuts the inside off. On two small nets in print a wave that runs against the lean gets through on one and is thrown back on the other.
+What falls in has to stay in. If the rows lie in rings around the hole, all of a wave comes back out of the middle, at 68 suns after about a tenth of a second, as long as the wave’s own weight doesn’t count. And if the links lean so far that light gets carried inward whichever way it runs, waves build up by themselves, like an amplifier with too much feedback. At a hole of 68 suns that’s 2.7 times every 10 milliseconds if the lean is gentle, and faster if it’s steep, as in Einstein’s law. In print it’s known from black hole lasers. On straight rows a few lone waves stay for ages. For real matter it’s open (next section).
+Light’s own noise must not hold the rows stiff. Gravity’s waves have to change how the rows carry light, or nothing would bend. If each part stays tied to its nearest neighbors, the noise resists a stretch, and gravity’s waves get a weight, some 7 × 10⁴² times over the limit for rows 3.7 × 10⁻³¹ m wide, the widest that may stand still (that width isn’t checked). That’s by the simplest rule for what cancels empty space’s energy, and by another it’s a runaway. To trim it away by hand takes 71 to 103 digits, by how wide the parts are. With longer links there’s a rule that gets around it, and nobody has a reason for that rule (next section). Matter’s noise counts the other way, and which of the two outweighs the other isn’t settled. Waves that are a shaking of the rows themselves don’t have this bill. A liquid doesn’t, either, because it doesn’t hold a stretch.
+A lean that stops might pay the second bill (added at 23:45 on December 28, read by another Claude at 23:54 and mended since). Say the links lean just so far that light stands still, and no farther. Then nothing builds up, and waves come back much later. On paper engineers know such a row. It’s the frozen mode of a stack with magnetized layers, where light stands still one way and runs the other way. In smooth space there’s a frozen star in print, a star at rest with slowed clocks, and that comes to the same there. Its authors say it closely resembles a black hole from outside. On rows three things stand in the way. The lean has to stop at that point to some 21 digits. Around a hole that turns it can’t stop there, because just outside such a hole even light that runs against the turning gets carried along. And what fell in may come out too soon. Alone on a single row a proton would be back after some 85 days (68 suns, parts 1 × 10⁻³¹ m wide). If it spreads in all three directions it may stay a billion years, by another Claude’s rough sum. We found nobody who has put a frozen star on rows. On straight rows the lean doesn’t have to stop, because there waves build up only over ages (next section).
+Where AVE-Core sits. Its books describe a crystal with a state of rest, and gravity is that crystal’s own strain. Near a turning mass they let its links lean, by a law taken over from Einstein, sign and size, and not worked out from the crystal. So it stands right between the second way and the third, and owes the first two bills above. For a mass that moves along we found no lean in the books, and without one the orbits of pulsars speak against them, some 200,000 times over the limit. They do bend light in full. But two of their own pages don’t fit what’s measured (read again here, nothing changed there). On a test net an electron’s top speed isn’t light’s, and Grant hasn’t confirmed that page. And no star may be smaller than 3.5 times the radius that a black hole’s edge has at the same weight. That would be 14.7 km for one pulsar, and 11.4 km are measured. Their answer is that such a star is torn inside, under a crust, and that isn’t checked against a real one. At the same radius a black hole throws gravity’s waves back in their books, while light goes in. No measurement has settled that one yet. To keep the crystal, the lean has to come out of the crystal itself, also for a mass that moves along, and something has to keep what falls in.
+Energy. Sorting moves none. On still rows laid in rings a wave so light that its own weight doesn’t count goes into a black hole, is stored for up to 0.3 seconds, and all of it comes out again, so there’s no gap. A merger’s wave goes in and stays, stored as the hole’s added weight. That fits what’s measured: after one merger no echo over 0.35 to 0.5 percent of the energy was seen between 12 and 300 thousandths of a second (90 percent sure). With a lean and no losses such a light wave goes in, is stored for a while and comes out again. On straight rows a lone heavier one stays in (next section). If the lean goes on past the point where light stands still, more comes out than went in, and the inside goes below zero by as much. Whoever holds up the lean pays for that, and on rows nobody has said who. If the lean stops right there, such a light wave goes in, is stored for long, and all of it comes out. So there’s no gap, and nobody has to pay. One bill stays open on all five ways: light’s noise in each part. We found nothing within reach that pays for it.
+Neat rows whose links lean, up close
+Steps 12 and 13. At 6:49 on December 29 Grant picked this kind for a closer look. Claude worked it on paper by 9:14 and the question it left by 10:00, and it has a page of its own. Another Claude has checked both (10:54), and what that put right is in here. No person has checked them. No mark on the map moves.
+One root sits behind the three bills, in three ways. Rows are a fixed thing with a shortest wave, so it makes a real difference when something slides against them, turns against them or stretches them. Sliding makes it hard to lean the links, and stretching lets light’s noise hold the rows stiff. Turning helps: it’s why a short wave loses its way inside a black hole. Those are three different things, so no single cure pays all three bills.
+What makes links lean? Whatever simply gives way, like a ferrite that turns its magnet, leans them against a mass’s motion, and satellites measure a lean that goes along with it. What’s left is something that takes the momentum in, as a capacitor takes in charge. It can’t do that exactly if the parts have readings of their own, because then a wave in the middle could be turned round and nothing outside would notice. So it works only nearly, and only if it costs energy to break the tie between the parts and what takes the momentum in. Nobody has that on rows that carry light and matter, too.
+What keeps in what falls in? On straight rows a few lone waves stay. What falls in gets squeezed to waves as short as a part, and it loses its way. At 68 suns a lone proton would stay for over 10¹⁸ years, with parts 1 × 10⁻³¹ m wide and links that lean at least 3 percent past the point where light stands still. (Parts ten times as wide hold it a hundredth as long.) A wave that builds up by itself would take 10¹³ to 10¹⁴ years for 2.7 times more. For real matter this bill is open. Lost waves meet, and nearly every one of them can split in two with nothing missing. And there are a lot of them. On the spot each one runs against the lean with some 300,000 J, so 6 × 10¹⁶ kg of protons come to as much as all 68 suns weigh, and such a hole was made from 10³² kg. What the thing that leans the links does then, nobody has worked out.
+Why does light’s noise add no weight? On rows tied to their nearest neighbors it does. To trim that away takes 71 to 103 digits by hand, 88 for parts 1 × 10⁻³¹ m wide. Longer links allow a rule that gets around it: each beat feels a stretch only through the stretched lengths, and all waves nearly as short as a part beat alike. Then a stretch costs nothing. But nobody has a reason for the rule, and it has to hold to 52 to 103 digits. Such rows aren’t hidden, either. However fine they are, electrons would miss light’s pace by 1 part in 10,000 to a few in 1,000, one way or the other. So each charged kind of particle takes some 15 to 17 more digits by hand, and gravity’s waves take 7 or 8 if the parts are 1 × 10⁻³¹ m wide. What’s left of the noise then comes in two amounts, one that goes with the volume and one with the number of parts. So it takes two numbers by hand to cancel its pull, where smooth space takes one.
+Can rows keep momentum exactly, part by part? Not rows of the usual sort, but it isn’t proved impossible (step 13). When two waves as short as a part meet, a whole turn can go missing. With parts 1 × 10⁻³¹ m wide that’s a kick of 0.0066 kg m/s. Nothing we’ve measured would show it, because no wave that anybody has seen is nearly that short. But light’s noise is full of such waves, and so is the inside of a black hole. Five ways around the loss are known, and none of them is a set of rows that carries light and matter as we know them. And if the kick does go missing, who takes it? There are four answers:
+Nobody. Then light’s noise keeps the rows stiff, and the third bill stays, with its 71 to 103 digits or the rule by hand.
+The rows recoil. Then they’re a solid that lies in a smooth space, and a solid that resists a slow stretch gives gravity’s waves a weight. That’s the third bill again.
+There is no kick, because no wave is ever as short as a part. Then each part needs infinitely many waves, and that’s smooth space with names on its places.
+It costs nothing, because nothing in the rows holds against a slow shear. Then they’ve melted, and that’s parts that flow.
+So keeping momentum wouldn’t pay any of the three bills by itself. For our voxels’ kind there’s a pointer in it that nobody has worked. Parts that flow can take the kick, but then they have to change places nearly without friction. All of space together may be no thicker than some 3 to 4 × 10⁹ Pa s, about 15 times as thick as pitch, or gravity’s waves would fade on their way here (a limit in print, turned into this number by hand, from the one event whose galaxy is known).
+What does such a black hole weigh when it moves? Real ones don’t stand still on the rows. In smooth space a wave inside adds its own energy to the hole’s inertia and nothing else. On rows tied to their nearest neighbors that goes wrong. Each lost wave shifts the inertia by up to a few 10¹⁵ times what a proton weighs, up or down, however little energy it has. And when such a hole changes its pace by 370 km/s, what’s lost can get out again within 3 to 900 years. Three rules by hand put it right (10:29 on December 29, and the check couldn’t break them). Inside the hole the rows are only carried along, and everything else is as at rest. The lean’s links hold each lost wave by its whole momentum, so they reach a dozen parts or more. And only waves nearly as short as a part outrun light. The rules have to hold to some 9 digits, and nobody says what would make them hold. The third one has a price: short waves can then split even without a lean. It also pulls against the rule for light’s noise, where the shortest waves have to beat alike.
+Energy. What falls in brings its energy, all of it is stored in waves as short as a part, and next to nothing comes out. So there’s no gap as long as a lost wave stays alone. If lost waves split, the same energy sits in more waves, and if the lean gives way, whoever holds it up pays. Nobody has a name for who that is. Speeding a hole up to 370 km/s should take 1.1 × 10⁻¹⁶ J for each proton inside, and with the three rules it does. On rows tied to their nearest neighbors it’s −0.24 to +0.5 J for each lost wave. No energy goes missing there, but the hole’s inertia is wrong. When two waves as short as a part meet, all their energy goes on in new waves. Only the kick goes missing, and nobody pays that. Light’s noise stays an open bill, as on every kind.
+What could metamaterials do?
+Step 14. Grant asked at 9:33 on December 29: “And are you factoring in ideal materials? Or meta materials?” Claude held thirteen classes of them against the 13 lines, on paper by 10:25 that day, and they have a page of their own. Another Claude checked it at 12:01, and no person has. One mark on the map moves, line 7 for neat rows.
+They’re no eighth kind. What a metamaterial does comes from how its cells are built and joined, and this map sorts kinds by what the parts are. So each class is neat rows with a trick. It keeps what rows owe, a state of rest and new rows as space grows, and none calculates one of the 26 numbers. The tricks were tried on neat rows. On parts that flow, like our voxels, only depth was looked at.
+Depth moves line 7 for neat rows, from by hand to put in. Put a stack of 60 to 90 stages behind each place, and an electron’s two halves on its two ends. They hardly meet, so the electron stays light without a trim to 19 digits. Its weight then hangs on what gets lost per stage, about as strongly as a proton’s weight hangs on the strong force. That’s with light’s force and color only, and nobody knows a reason for the stages. With the weak force on, two partners are left over. The stack then has to be longer, 82 stages at 6 dB each, or the left neutrino gets too heavy (worked again here). For our voxels the line stays by hand. We set this row of stages aside for them on December 25, because nothing known builds the stages. So our design has none. By the razor the stack isn’t free, either: three things go in where smooth space has one.
+In light’s own line there’s next to no room left for a trick, except for what gravity and the growth of space do already, and for a slow twist. Light runs alike in all directions to about 1 part in 10¹⁸, and its two sideways waves run alike to about 1 part in 10³⁷. At the scale of a single part nothing is closed.
+Three light electrons come out of four ports. On the net where every place has four ports, the plainest rule with spin holds exactly three copies, one for each direction (in print). That looked like a reason for three families. But the copies weigh differently, so the directions would have to differ, too, and an electron runs alike in all of them, to about 1 part in 10²⁰. Parts 1 × 10⁻³¹ m wide miss that 30 times over at best (worked again here). Longer links can trim it away, but only by hand, to some 20 digits. The check found another way: with a stack behind each place, cubes with one more part in the middle can hold three copies that don’t need different directions. Nobody has a reason for that one, either. So line 13 stays put in.
+A pumped net can seem to carry a left half alone, as long as no forces act. Its slow waves do, and the partners sit out of sight in its fast ones. So it’s no way around the proof for plain nets. With forces on, it should heat up without end (argued in print, not proved). Line 11 stays open.
+Long links can hide the rows from a single wave. That takes an endless list of strengths, and it’s smooth space written on rows. So line 3 stays by hand.
+Parts that stretch along with space aren’t out in every case (found by the check). Take a fixed number of parts. If their settings stay put, atoms stretch along, too, and no light would get redder. If the settings move out of step, 1/137 drifts. Both are out. But if all of them move in step, it’s the same world told in other units, and no reading can tell. The price: at least six settings turn on one schedule, and nobody turns them. And parts 1 × 10⁻³¹ m wide today were some 3 × 10⁻⁴⁰ m wide in the first minutes, 50,000 times finer than the Planck length (worked again here). So line 1 stays by hand for neat rows.
+Energy. A structure that stands still takes nothing in and gives nothing out, and light’s noise in its parts stays the open bill. A stack makes matter’s share of that noise larger, for one electron alone from 2 to 147 million J a cube (worked here). Pumping all of space in step costs nothing as long as its ohms hold still, as they do when space grows. If they swing, it makes light out of light’s own noise, and the pump pays for that without end. The dark sky leaves such a swing 1 part in 10²⁵ at most, at twice the beat of visible light (worked again here). An uneven pattern that runs faster than light makes light even with steady ohms, and a steady one that runs slower makes none. If parts stretch with all settings in step, matter gains 6 million J a kilogram a year as counted on the rows, and nobody is named who pays. In our own units there’s no gap.
+What Grant decided at 20:00
+The card asked if the draft should become the goal and the plan. Grant’s pick on it: “Yes, with the suggestions”. So this holds now.
+The goal above is on the first tab, next to Grant’s own words from December 25.
+The five tries stay for sums that could turn one of the 27 numbers into a calculated one. Three are left, and the third is on hold. Work on the map spends none.
+The score of 36 and the scorecard stay, as the page for one kind, our voxels. Each other kind gets its own. Those pages are here since 3:40 on December 28, checked at 4:31.
+First verify, then engineer. That order stays. One thing to know: hardware that’s perfectly hidden can’t be engineered, because anything we could do to it would be a sign of it. So the map also tells which kinds leave something to engineer. So far we’ve found nothing within reach, on any kind. Each kind’s page has the reasons.
+Plasma, autoresonance and phased arrays stay parked until some kind predicts a sign. Then they may help to look for it.
+Test 14 waits for the map. It’s a simulation of our voxels in a foam that’s slowly stretched.
+The steps
+Lay all kinds against the 13 lines, on paper. A first pass is done (19:51, checked at 21:55). What it says stands above, and the whole table is further down.
+Can a net of parts hold left halves alone? That’s line 11, the weak force. Worked on paper (20:51, checked at 21:55): perhaps, but nobody has shown it. The answer stands above. Claude put this question before the next one, because it parts five kinds from two.
+Can an electron live on flashes? Worked on paper (21:20, checked at 23:17): not on single ones, perhaps on the steps between them. So that kind isn’t out. The answer stands above.
+Have the independent check read the tables, and then each answer. That’s done: the tables and the left halves at 21:55, flashes and the closest sign at 23:17. They had 23 points. Step 6 was checked at 1:14 on December 28 and step 7 at 2:56, with nine more each, step 9 at 4:31, with ten, step 8 at 5:13, with eight, step 10 at 17:34, with ten, step 11 at 23:30, steps 12 and 13 together at 10:54 on December 29, with ten, and step 14 at 12:01, with nine. Step 15 was checked at 6:36 on December 30, with seven points and eleven boxes. All of them are in these pages now.
+Which sign is closest to being measured? Worked on paper (21:38, checked at 23:17): whether dark energy’s level drifts. DESI’s whole map reads it next, in 2027, and probably won’t settle it. The answer stands above. With that all five steps are done.
+Can gravity nearly come out of parts? Worked on paper (0:15 on December 28, checked at 1:14): it isn’t forbidden, and we found nobody who has it. For hardware with a state of rest there’s a law in print to look at, and some things speak against it. The answer stands above. This step wasn’t in the plan that Grant approved. It’s the coordinator’s pick, on Claude’s suggestion, and Grant can change it.
+How far does a real liquid get? Worked on paper at 1:55 on December 28 and checked at 2:56: the best in print for a liquid like helium-3 runs 2 of the 13 lines, both put in, and 6 more in part. No whole line comes out by itself, but pieces of several do. The answer stands above. This step is Claude’s own pick, made while Grant was away, and Grant can change it.
+What keeps space laid out in three directions? Worked on paper and with dice (3:12 on December 28, checked at 5:13): nobody gets them for free, and on our voxels no setting is shown to keep them for good. The answer stands above. This step is Claude’s own pick, made while Grant was away.
+Give each other kind a page of its own. That’s the last piece of the plan that Grant said yes to. Done on paper (3:40 on December 28, checked at 4:31): a page for each kind, with its score, its scorecard, its energy bill and what would be left to engineer.
+Look at one kind up close. Grant picked that way at 16:12 on December 28 (“Ok let’s go with 1”), and Claude took space made of links, as it had suggested. Worked on paper at 16:40 and checked at 17:34: the page. That kind is two kinds in one, as “In short” says. No mark on the map moved, and counting links gives no second way to size our voxels (framing 12). At 9:34 on December 29 Grant asked for more (“Space made of links, what’s the walk we should do, give me the physical picture”). That walk has four points in the chat, and it waits for Grant’s word. Energy: at rest nothing goes in or out, and a link stores nothing. Two bills stay open in our universe: light’s noise, and the new links that growing space needs.
+What does the old work rule out? That’s Grant’s question of 21:10 on December 28. Claude sorted the old results by hardware (21:57), and the independent check put a good part of it right (23:30). No kind falls off, and no mark on the map moves. One way to build space out of parts that last is closed by a measurement: still parts whose links carry alike both ways. The answer stands above. Energy: sorting moves none.
+Look at neat rows whose links lean, up close. Grant picked that at 6:49 on December 29. Worked on paper (9:14) and checked at 10:54: the page. They stay possible with a set of rules by hand, and whether a black hole on them keeps in real matter is open. No mark on the map moves. The answer stands above. Energy: a lone wave that falls into a hole stays stored there, and light’s noise stays an open bill.
+Can rows keep momentum exactly, part by part? That’s the question that step 12 left. Claude offered it together with step 14, and Grant said yes to both at 9:33 on December 29 (“Let’s do them both”). Worked on paper by 10:00 that day and checked at 10:54: rows of the usual sort can’t, but it isn’t proved impossible, and a yes wouldn’t pay any of the three bills by itself. The page has the reasons, and the short answer stands above. No mark on the map moves. Energy: nothing goes missing when two short waves meet, only a kick does, and nobody pays that.
+What could metamaterials do? Grant asked at 9:33 on December 29: “And are you factoring in ideal materials? Or meta materials?” The map takes each kind at its ideal. But it sorts kinds by what the parts are, and not by what can be built out of them. So thirteen classes of metamaterials went against the 13 lines, in a thread of their own. Worked on paper by 10:25 that day, and checked at 12:01: they’re tricks that neat rows can play, and no eighth kind. The page has all thirteen, and the short answer stands above. One mark on the map moves, line 7 for neat rows, from by hand to put in. Energy: a structure that stands still costs nothing to hold, and whoever pumps one pays for the light it makes.
+Which lines are local and which are bulk, and which have to be told? Grant asked at 17:45 on December 29 whether the last answer had that in mind, and said at 5:10 on December 30: “Let’s implement any changes that are logical from this”. The questions were fixed at 5:27, all 91 boxes were filled in at 5:32, and one mark and the razor changed at 5:46. At 6:36 another Claude had checked it. The sort stands, eleven boxes moved, and no count of lines did. The short answer stands right after the seven kinds, and the boxes under the first big table. Energy: sorting moves none. A leak in each part would add up to a leak in the bulk, and the wave would pay for it.
+Behind it: seven kinds against the 13 lines
+Comes out: with nothing to set. Put in: it works once a rule or a number is put in. By hand: in part, or only with something trimmed or hidden by hand. Fails: it conflicts today. Open: nobody has shown it. Between “put in” and “by hand” it’s a judgment. Where a kind comes in versions, its boxes can come from different ones. The column for links is about links with nothing under them, and two theories stand side by side there that nobody has joined. Links laid on a space that’s already there run the same 12 lines as smooth space (step 10). The column for our voxels judges one design with all its faults, and the others judge the best that’s in print. The last column is a liquid like superfluid helium-3, of the same kind as our voxels. Nobody has joined the versions behind its boxes. Where its waves have one hand alone, the count of the charge isn’t kept, so lines 4 and 11 don’t go together there. A vacuum just like helium-3 itself would conflict at least on lines 2, 3, 4 and 9 (step 7). Seven marks changed with the checks: lines 3 and 13 for links, line 4 for readings, line 13 for strings and for our voxels, line 8 for the liquid, and line 7 for neat rows. That last one went from by hand to put in on December 29, because the best in print keeps an electron light with a stack of stages and without a trim (step 14). It takes neat rows from 7 lines to 8. It’s judged with light’s force and color only, and our own design has no such stages. Line 13 for our voxels went from open to by hand on December 29. That’s an even yardstick and not a new result: copies of the particles can be put in, as on readings and strings, and nobody has shown that they run with their weights. Six boxes that nobody had looked at were filled at 3:40 on December 28 and checked at 4:31: lines 1, 7, 8 and 13 for readings, and line 8 for links and for strings. The check moved one of them, line 7 for readings, from open to by hand. No count of lines changed with those six. An eighth mark moved at 5:46 on December 30: line 10 for links, from comes out to put in, because its best case is an ordinary quantum system at an edge, where the whole has one state from the start (step 15, checked at 6:36 that day). Links still run 8 lines. The reason and the source for each box are in the project files.
+Line
+Smooth
+Our voxels
+Neat rows
+Flashes
+Only readings
+Links first
+Strings
+A liquid like helium-3
+1. Lossless
+put in
+by hand
+by hand
+by hand
+open
+put in
+put in
+by hand
+2. Light, 377 Ω
+put in
+put in
+put in
+open
+open
+put in
+put in
+by hand
+3. No preferred frame
+put in
+by hand
+by hand
+comes out
+open
+put in
+put in
+by hand
+4. Whole charge
+put in
+put in
+put in
+open
+put in
+comes out
+put in
+by hand
+5. Two turns, never two alike
+put in
+put in
+put in
+open
+put in
+put in
+put in
+put in
+6. Reads only differences
+by hand
+by hand
+open
+by hand
+by hand
+fails
+open
+by hand
+7. Weight and motion
+put in
+by hand
+put in
+open
+by hand
+put in
+open
+by hand
+8. Hydrogen and the magnet
+comes out
+by hand
+comes out
+open
+open
+open
+by hand
+open
+9. Gravity
+put in
+by hand
+open
+open
+by hand
+comes out
+comes out
+open
+10. Links
+put in
+put in
+put in
+open
+put in
+put in
+put in
+put in
+11. The weak force
+put in
+fails
+open
+open
+open
+open
+put in
+open
+12. Color
+put in
+by hand
+put in
+open
+open
+open
+put in
+open
+13. Three families
+put in
+by hand
+put in
+open
+by hand
+open
+by hand
+open
+The same boxes: local or bulk, fundamental or emergent
+Step 15, filled in at 5:32 on December 30 by Claude. The check at 6:36 moved eleven boxes. Each box answers two questions.
+Where does the kind have it? Local: one part already has it. Bulk: only many together. Edge: it’s set at the far end. Whole: only everything together has it, and no place does. Everywhere: smooth space, with no part to ask.
+Where does it come from? Fundamental: the kind is told it by name. Emergent: nobody told it. Half: its shape comes out, and a number, a trim or a rest has to be told.
+The second question is about the behavior and not about its numbers. Light is emergent on neat rows, and 1/137 is put in there all the same. So “put in” in the table above meant two things. Of its 39 boxes 18 are told outright and 13 are half. In eight the behavior grows out of rules that are told to the parts: light on our voxels, neat rows, links and strings, half units on neat rows, and that nothing is lost on smooth space, links and strings. “Bulk, fundamental” is a promise: the law is told to the bulk, and nobody has said what one part does for it. Many of these boxes are close calls. Two more Claudes filled in 64 of them without seeing these. They agree on where a line comes from in 51 and 50, and each called about half of the 64 a toss-up. This is no score. A kind isn’t better because more of it grows.
+Line
+Smooth
+Our voxels
+Neat rows
+Flashes
+Only readings
+Links first
+Strings
+1. Lossless
+everywhere, emergent
+local, fundamental
+local, fundamental
+local, half
+open
+edge, emergent
+everywhere, emergent
+2. Light, 377 Ω
+everywhere, fundamental
+bulk, emergent
+bulk, emergent
+open
+open
+bulk, emergent
+local, emergent
+3. No preferred frame
+everywhere, fundamental
+bulk, half
+bulk, half
+bulk, emergent
+open
+edge, fundamental
+everywhere, fundamental
+4. Whole charge
+everywhere, fundamental
+local, fundamental
+local, fundamental
+open
+local, fundamental
+bulk, emergent
+everywhere, half
+5. Two turns, never two alike
+everywhere, half
+local, half
+bulk, emergent
+open
+local, half
+edge, half
+local, half
+6. Reads only differences
+everywhere, half
+bulk, half
+open
+bulk, half
+bulk, half
+bulk, fails
+open
+7. Weight and motion
+everywhere, half
+bulk, half
+bulk, half
+open
+local, fundamental
+edge, half
+open
+8. Hydrogen and the magnet
+everywhere, emergent
+bulk, emergent
+bulk, emergent
+open
+open
+open
+open
+9. Gravity
+everywhere, fundamental
+bulk, fundamental
+open
+open
+bulk, fundamental
+bulk, emergent
+local, emergent
+10. Links
+whole, fundamental
+whole, fundamental
+whole, fundamental
+open
+whole, fundamental
+whole, fundamental
+whole, fundamental
+11. The weak force
+everywhere, fundamental
+local, fails
+open
+open
+open
+open
+local, half
+12. Color
+everywhere, half
+bulk, half
+bulk, half
+open
+open
+open
+local, half
+13. Three families
+everywhere, fundamental
+local, fundamental
+local, fundamental
+open
+local, fundamental
+open
+local, half
+One string counts as one part here. Links laid on a space that’s already there have the marks of smooth space, except that gravity’s law comes out of them in bulk once a balance is told. The reason and the source for each box are in the project files.
+Behind it: six strikes against parts just like water molecules
+Grant’s picture at 19:05 was “water molecules”. Six results stand against parts that are just like them, and the last one came in with the check. Every kind on the map is a way around some of the six.
+Strike
+Where it comes from
+Who gets around it
+Does it hold in bulk, too? (step 15)
+Parts that each have a state of their own and only talk to their neighbors
+Measured
+All seven kinds, because only the whole has a state
+Yes. It’s about single parts, but it’s a hard limit on anything built from them, as long as no signal between them outruns light
+Parts that last always have a state of rest
+A count worked here by hand (checked at 21:55). Close to it in print: nets with a finite number of links in each region
+Flashes, links, strings and smooth space. For readings it’s disputed. Our voxels and neat rows have to hide it
+Yes, but there it can hide. It’s about the parts, and long waves hardly notice them
+Waves of the parts themselves bring a push-pull wave, and light has none
+Textbook
+All of them. Light is a phase between the parts, and not their own shifting
+Not by the count of waves alone. A solid that can’t be squeezed, or one that only resists turning, has just light’s two on paper. But neither has a charge with its pull
+Left halves on a plain net always bring right ones
+A proof
+Smooth space and strings. On neat rows there’s a recipe on paper, still without the 174 GeV, and on uneven nets a part of one. Liquid helium-3 does, but only where the charge isn’t kept and for a smooth pull (step 7)
+Open. It’s about a rule that’s told to each part of a regular net. A label spread over several parts, or the edge of a deep stack, may get by
+Gravity’s waves can’t come out of a medium in a fixed space, if it has no state of rest and its energy can be told place by place
+A proof
+Our voxels and neat rows, by having a state of rest. Flashes, readings and links, by making space itself
+It’s about the bulk itself, so it holds whatever the parts do
+All of Einstein’s gravity can’t come out of parts that keep readings of their own, share one clock and sit in the space that gravity acts in
+A proof, for the law as a whole and exact at every instant. One that only nearly holds gets by (step 6, checked at 1:14 on December 28)
+Links, strings and smooth space. Our voxels, because the law is put in. Weak waves of gravity aren’t hit. For flashes and readings it’s open
+Only for the exact law. It’s about parts with readings of their own, and a bulk that only nearly follows the law gets by
+Behind it: the choices that make a kind
+Choice
+Out
+Still in
+Does each part have a state of its own?
+Yes, if parts only talk to their neighbors, as water molecules do
+No, only the whole has one. That’s Grant’s working assumption. Or yes, at a price: hidden links with no speed limit at all, which we set aside on December 25, or everything fixed beforehand
+Or yes, at the edge of a deep stack of plain bits, where the quantum rule nearly grows (step 15)
+Is anything beneath the quantum rule?
+A leak as strong as proposed in 1986, if its noise is alike at every frequency. It would give X-rays from matter at rest, and none were seen. One sort that gravity would cause is out the same way
+Nothing, as in known physics. A weaker leak, or one whose noise dies out below X-rays. A hidden guide, or everything fixed beforehand, as in the row above
+What swings when light passes?
+The parts themselves, as with sound in a solid. That brings a push-pull wave with a pace of its own, and light has none. Solids without such a wave have no charge with its pull (step 15)
+A phase across each wall, as in a grid of Josephson junctions. That gives light’s two waves and whole charge
+Are the phases of neighbors locked in step?
+Yes, even weakly. Such a vacuum throws light back, as a superconductor does. A lock that nobody has noticed would have to sit within 1 part in 10⁷⁶ of letting go (by hand, not checked)
+No, they’re loose. On our voxels the vacuum is 82 to 280 times away from locking (by hand, not checked)
+Do the parts last?
+Lasting parts without a state of rest. Count them, and one is always picked (by hand, checked). In print it’s the same for nets with a finite number of links in each region
+Lasting parts that hide it, by numbers set by hand or in one of two ways on paper that we haven’t tried. Or parts that don’t last
+How do lasting parts lie?
+Still, in a pattern that keeps its shape, with links that carry alike both ways. Then the Earth’s turning would turn no gyroscope, and it does (measured, checked at 23:30 on December 28). Step 11 has all five ways side by side
+Neat rows, if their links lean, the three bills get paid and masses don’t drag the parts along. Or a liquid. With light and very little else on its walls that’s like our voxels, and the pace of gravity’s waves is set by hand there. With all the forces on its walls our own foam fails, but the kind is open. Uneven parts that stand still are left only if their links lean and they get past the push on a fast electron (tests 6 and 9)
+What’s behind the parts?
+For parts that flow, another space that they move through. Then no weight for a part fits what’s measured, by 5 × 10²⁴ times at best (framing 42, by hand)
+Nothing, if something else keeps space laid out in three directions (step 8). Parts that stand still may have a space behind them","complete":false,"next":{"kind":"view","parentId":"mm6qw1xdwaj.4740","from":"mm6qw1xdwaj.76005","then":{"from":"mm6qw1xdwaj.6494"}}},"frame":{"slug":"6d09e4f0-18cc-4e65-b949-267f92b2c098","url":"https://claude.ai/artifact/ETwmhtFEDzUKDuuJcZnPZR","artifactUrl":"https://claude.ai/artifact/ETwmhtFEDzUKDuuJcZnPZR"}}
+REV []

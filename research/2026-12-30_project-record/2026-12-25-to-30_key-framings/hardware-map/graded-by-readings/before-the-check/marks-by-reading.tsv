@@ -1,0 +1,414 @@
+line	reading	kind	mark	why
+1	old_light_lost	smooth	in	no resistance is put in
+1	old_light_lost	ours	open	lasting parts lose nothing, but nearly all of today's parts came in since that light set out, and nobody has worked out how each comes in without touching it
+1	old_light_lost	rows	open	lasting parts lose nothing, but nearly all of today's parts came in since that light set out, and nobody has worked out how each comes in without touching it
+1	old_light_lost	flashes	line 2	whether a grain of light can get lost there asks for a law for light
+1	old_light_lost	readings	open	whether waves get from cell to cell is shown in a simplified version only
+1	old_light_lost	links	in	an ordinary quantum system at the edge, and that loses nothing. Its space doesn't grow as ours does, charged on line 6
+1	old_light_lost	strings	in	built in. Growing space is charged on line 6
+1	old_light_curve	smooth	in	no resistance is put in
+1	old_light_curve	ours	open	lasting parts lose nothing, but nearly all of today's parts came in since that light set out, and nobody has worked out how each comes in without touching it
+1	old_light_curve	rows	open	lasting parts lose nothing, but nearly all of today's parts came in since that light set out, and nobody has worked out how each comes in without touching it
+1	old_light_curve	flashes	hand	flashes jolt whatever feels them one by one. How hard is set by hand until it doesn't show
+1	old_light_curve	readings	open	whether waves get from cell to cell is shown in a simplified version only
+1	old_light_curve	links	in	an ordinary quantum system at the edge, and that loses nothing. Its space doesn't grow as ours does, charged on line 6
+1	old_light_curve	strings	in	built in. Growing space is charged on line 6
+1	lone_electron	smooth	in	no resistance is put in
+1	lone_electron	ours	in	lasting parts hand nothing out, by rule. Whether new ones also come in where a trap stands isn't settled (test 17, checked)
+1	lone_electron	rows	in	lasting parts hand nothing out, by rule. Whether new ones also come in where a trap stands isn't settled
+1	lone_electron	flashes	hand	flashes jolt whatever feels them one by one. How hard is set by hand until it doesn't show
+1	lone_electron	readings	open	whether waves get from cell to cell is shown in a simplified version only
+1	lone_electron	links	in	an ordinary quantum system at the edge, and that loses nothing. Its space doesn't grow as ours does, charged on line 6
+1	lone_electron	strings	in	built in. Growing space is charged on line 6
+2	ohms	smooth	in	light's law is put in, and 1/137 is a setting
+2	ohms	ours	in	how stiff a wall is, is a setting
+2	ohms	rows	in	a setting
+2	ohms	flashes	open	light has only been written down there
+2	ohms	readings	open	nobody has light's long waves there. In some versions its pace hangs on its color
+2	ohms	links	in	forces like light live inside the best-worked case
+2	ohms	strings	in	a setting: the size and shape of the rolled-up directions
+2	two_waves	smooth	in	light's law is put in, and 1/137 is a setting
+2	two_waves	ours	in	two rules: one pace runs all of a voxel, and walls stand square or pull alike wherever they look (test 17, checked)
+2	two_waves	rows	in	light sits on the links, and a full turn of its phase is no turn. Long waves only
+2	two_waves	flashes	open	light has only been written down there
+2	two_waves	readings	open	nobody has light's long waves there. In some versions its pace hangs on its color
+2	two_waves	links	in	forces like light live inside the best-worked case
+2	two_waves	strings	in	light is one of a string's notes
+2	one_pace_colors	smooth	in	light's law is put in, and 1/137 is a setting
+2	one_pace_colors	ours	in	long waves only. At 1e-31 m light of 1e12 eV falls behind by some 1e-26 (by hand), and 8e-18 is allowed
+2	one_pace_colors	rows	in	light sits on the links, and a full turn of its phase is no turn. Long waves only
+2	one_pace_colors	flashes	open	light has only been written down there
+2	one_pace_colors	readings	open	nobody has light's long waves there. In some versions its pace hangs on its color
+2	one_pace_colors	links	in	forces like light live inside the best-worked case
+2	one_pace_colors	strings	in	light is one of a string's notes
+2	light_weight	smooth	in	light's law is put in, and 1/137 is a setting
+2	light_weight	ours	in	a full turn of the phase is no turn
+2	light_weight	rows	in	light sits on the links, and a full turn of its phase is no turn. Long waves only
+2	light_weight	flashes	open	light has only been written down there
+2	light_weight	readings	open	nobody has light's long waves there. In some versions its pace hangs on its color
+2	light_weight	links	in	forces like light live inside the best-worked case
+2	light_weight	strings	in	light is one of a string's notes
+2	ohms_near_mass	smooth	in	light's law is put in, and 1/137 is a setting
+2	ohms_near_mass	ours	in	two rules: one pace runs all of a voxel, and walls stand square or pull alike wherever they look (test 17, checked)
+2	ohms_near_mass	rows	line 9	no gravity there
+2	ohms_near_mass	flashes	line 9	no gravity of its own there
+2	ohms_near_mass	readings	open	nobody has light's long waves there. In some versions its pace hangs on its color
+2	ohms_near_mass	links	in	forces like light live inside the best-worked case
+2	ohms_near_mass	strings	in	light is one of a string's notes
+3	turn_light_clock	smooth	in	the law is built alike for everybody who moves steadily
+3	turn_light_clock	ours	in	long waves of light run alike all ways, by the rules of line 2
+3	turn_light_clock	rows	in	long waves of light run alike all ways on cubes
+3	turn_light_clock	flashes	itself	a random throw picks no direction and no state of rest, for whatever runs there and feels nothing else
+3	turn_light_clock	readings	open	disputed: a sum over nets doesn't get rid of a state of rest if each net fits large things badly for somebody
+3	turn_light_clock	links	in	somebody picks an edge that has the symmetry, and space takes it over
+3	turn_light_clock	strings	in	built in
+3	turn_electrons	smooth	in	the law is built alike for everybody who moves steadily
+3	turn_electrons	ours	hand	lasting parts have a state of rest. It hides behind the size of the parts and behind equal top speeds, set by hand to 18 to 21 digits
+3	turn_electrons	rows	hand	lasting parts have a state of rest. It hides behind the size of the parts and behind equal top speeds, set by hand to 18 to 21 digits
+3	turn_electrons	flashes	itself	a random throw picks no direction and no state of rest, for whatever runs there and feels nothing else
+3	turn_electrons	readings	open	disputed: a sum over nets doesn't get rid of a state of rest if each net fits large things badly for somebody
+3	turn_electrons	links	in	somebody picks an edge that has the symmetry, and space takes it over
+3	turn_electrons	strings	in	built in
+3	top_speeds	smooth	in	the law is built alike for everybody who moves steadily
+3	top_speeds	ours	hand	light and electrons get one top speed by hand, to 19 digits
+3	top_speeds	rows	hand	light and electrons get one top speed by hand, to 19 digits
+3	top_speeds	flashes	itself	a random throw picks no direction and no state of rest, for whatever runs there and feels nothing else
+3	top_speeds	readings	open	disputed: a sum over nets doesn't get rid of a state of rest if each net fits large things badly for somebody
+3	top_speeds	links	in	somebody picks an edge that has the symmetry, and space takes it over
+3	top_speeds	strings	in	built in
+3	fast_ions	smooth	in	the law is built alike for everybody who moves steadily
+3	fast_ions	ours	hand	lasting parts have a state of rest. It hides behind the size of the parts and behind equal top speeds, set by hand to 18 to 21 digits
+3	fast_ions	rows	hand	lasting parts have a state of rest. It hides behind the size of the parts and behind equal top speeds, set by hand to 18 to 21 digits
+3	fast_ions	flashes	itself	a random throw picks no direction and no state of rest, for whatever runs there and feels nothing else
+3	fast_ions	readings	open	disputed: a sum over nets doesn't get rid of a state of rest if each net fits large things badly for somebody
+3	fast_ions	links	in	somebody picks an edge that has the symmetry, and space takes it over
+3	fast_ions	strings	in	built in
+3	fast_muons	smooth	in	the law is built alike for everybody who moves steadily
+3	fast_muons	ours	hand	lasting parts have a state of rest. It hides behind the size of the parts and behind equal top speeds, set by hand to 18 to 21 digits
+3	fast_muons	rows	hand	lasting parts have a state of rest. It hides behind the size of the parts and behind equal top speeds, set by hand to 18 to 21 digits
+3	fast_muons	flashes	itself	a random throw picks no direction and no state of rest, for whatever runs there and feels nothing else
+3	fast_muons	readings	open	disputed: a sum over nets doesn't get rid of a state of rest if each net fits large things badly for somebody
+3	fast_muons	links	in	somebody picks an edge that has the symmetry, and space takes it over
+3	fast_muons	strings	in	built in
+3	gravity_rest_2	smooth	in	the law is built alike for everybody who moves steadily
+3	gravity_rest_2	ours	hand	the terms that would show it in gravity are set to nought by hand
+3	gravity_rest_2	rows	line 9	no gravity there
+3	gravity_rest_2	flashes	itself	a random throw picks no direction and no state of rest, for whatever runs there and feels nothing else
+3	gravity_rest_2	readings	open	disputed: a sum over nets doesn't get rid of a state of rest if each net fits large things badly for somebody
+3	gravity_rest_2	links	in	somebody picks an edge that has the symmetry, and space takes it over
+3	gravity_rest_2	strings	in	built in
+4	atoms_neutral	smooth	in	a full turn of the phase is no turn, so charge comes in whole steps. Which particle carries how many is a told count
+4	atoms_neutral	ours	in	a full turn of the phase is no turn, so charge comes in whole steps. Which particle carries how many is a told count
+4	atoms_neutral	rows	in	a full turn of the phase is no turn, so charge comes in whole steps. Which particle carries how many is a told count
+4	atoms_neutral	flashes	open	no force on an electron there yet
+4	atoms_neutral	readings	in	a full turn of the phase is no turn, so charge comes in whole steps. Which particle carries how many is a told count
+4	atoms_neutral	links	itself	in the best-worked case charge has to come in whole steps. Which particle carries how many is picked with the particles
+4	atoms_neutral	strings	in	a version without loose parts of a charge is picked
+4	neutron_neutral	smooth	in	a full turn of the phase is no turn, so charge comes in whole steps. Which particle carries how many is a told count
+4	neutron_neutral	ours	in	a full turn of the phase is no turn, so charge comes in whole steps. Which particle carries how many is a told count
+4	neutron_neutral	rows	in	a full turn of the phase is no turn, so charge comes in whole steps. Which particle carries how many is a told count
+4	neutron_neutral	flashes	open	no force on an electron there yet
+4	neutron_neutral	readings	in	a full turn of the phase is no turn, so charge comes in whole steps. Which particle carries how many is a told count
+4	neutron_neutral	links	itself	in the best-worked case charge has to come in whole steps. Which particle carries how many is picked with the particles
+4	neutron_neutral	strings	in	a version without loose parts of a charge is picked
+4	loose_thirds	smooth	itself	color holds them, and color is put in for line 12
+4	loose_thirds	ours	line 12	whether color holds them hasn't been run
+4	loose_thirds	rows	itself	color holds them, run by computer
+4	loose_thirds	flashes	open	no force on an electron there yet
+4	loose_thirds	readings	line 12	no color there yet
+4	loose_thirds	links	line 12	no color with our quarks there
+4	loose_thirds	strings	in	a version without loose parts of a charge is picked
+4	electron_life	smooth	in	charge is kept, and nothing lighter carries any
+4	electron_life	ours	in	charge is kept, and nothing lighter carries any
+4	electron_life	rows	in	charge is kept, and nothing lighter carries any
+4	electron_life	flashes	open	no force on an electron there yet
+4	electron_life	readings	in	charge is kept, and nothing lighter carries any
+4	electron_life	links	itself	charge is kept, and nothing lighter carries any
+4	electron_life	strings	in	charge is kept, and nothing lighter carries any
+5	two_turns	smooth	in	half a unit of turning is put in, and never two alike follows from it
+5	two_turns	ours	in	on paper, with six rules and one number
+5	two_turns	rows	in	put on the net, or out of plain parts that follow Levin and Wen's rule
+5	two_turns	flashes	open	not at a single flash (by hand, checked). On the steps between flashes nobody has tried
+5	two_turns	readings	in	an electron is the loose end of a line in the net, and it takes a simple rule
+5	two_turns	links	in	put in
+5	two_turns	strings	in	comes with the kind of string that's used
+5	never_alike	smooth	in	half a unit of turning is put in, and never two alike follows from it
+5	never_alike	ours	in	on paper, with six rules and one number
+5	never_alike	rows	in	put on the net, or out of plain parts that follow Levin and Wen's rule
+5	never_alike	flashes	open	not at a single flash (by hand, checked). On the steps between flashes nobody has tried
+5	never_alike	readings	in	an electron is the loose end of a line in the net, and it takes a simple rule
+5	never_alike	links	in	put in
+5	never_alike	strings	in	comes with the kind of string that's used
+6	sun_depth	smooth	in	one geometry for everything, so 1/137 is the same at every depth
+6	sun_depth	ours	in	one pace runs all of a voxel, so everything shifts alike
+6	sun_depth	rows	line 9	both readings are gravity's, and it isn't there
+6	sun_depth	flashes	line 9	no gravity of its own there
+6	sun_depth	readings	open	asks for the long waves of line 9
+6	sun_depth	links	in	inside, everything shares one geometry
+6	sun_depth	strings	open	1/137 is the size and shape of the rolled-up directions, and what holds them stiff belongs to the same dispute
+6	dark_level	smooth	hand	one number, turned by hand against light's noise until only 5e-10 J/m3 are left
+6	dark_level	ours	hand	the same trim. A foam doesn't do it by itself (test 17, checked)
+6	dark_level	rows	line 9	both readings are gravity's, and it isn't there
+6	dark_level	flashes	hand	the leftover has about the right size by itself, but it wobbles, and its middle is put at nought
+6	dark_level	readings	hand	one number, set so that it fits
+6	dark_level	links	fails	this version: empty space pulls together in the best-worked case. The reading has the other sign
+6	dark_level	strings	open	whether our sign is possible at all is disputed
+7	electron_weight	smooth	in	one number
+7	electron_weight	ours	hand	one number, trimmed to 19 digits. A stack of stages would do without the trim, and this design has none
+7	electron_weight	rows	in	one share, with a stack of 60 to 90 stages behind each place that keeps it small without a trim (step 14, checked)
+7	electron_weight	flashes	open	a wave without spin has weight there, an electron doesn't yet
+7	electron_weight	readings	hand	a weight can be written in, and nothing is named that keeps the size of the parts out of it (C3)
+7	electron_weight	links	in	in the best-worked case a weight is given by hand, as far apart as two sheets are put
+7	electron_weight	strings	open	no version has the measured weight
+7	flash_for_weight	smooth	itself	follows from line 3
+7	flash_for_weight	ours	itself	follows from line 3, whose trim is charged there
+7	flash_for_weight	rows	itself	follows from line 3, whose trim is charged there
+7	flash_for_weight	flashes	open	a wave without spin has weight there, an electron doesn't yet
+7	flash_for_weight	readings	open	that it then moves as it should isn't shown
+7	flash_for_weight	links	itself	follows from line 3
+7	flash_for_weight	strings	itself	follows from line 3
+8	hydrogen_line	smooth	itself	a sum from lines 2, 4, 5 and 7
+8	hydrogen_line	ours	hand	hangs on line 7, which is trimmed by hand
+8	hydrogen_line	rows	itself	for waves long against the rows it's the same sum. Hydrogen hasn't been looked up
+8	hydrogen_line	flashes	open	lines 2, 4, 5 and 7 are open
+8	hydrogen_line	readings	open	line 2 is open
+8	hydrogen_line	links	open	no edge has our electron, our charge and the pull between them side by side
+8	hydrogen_line	strings	hand	hangs on line 7
+8	magnet	smooth	itself	a sum from lines 2, 4, 5 and 7
+8	magnet	ours	open	the first step comes out (checked). Nobody has done the further ones here
+8	magnet	rows	itself	the same sum. By computer so far three steps, each within some 15 percent
+8	magnet	flashes	open	lines 2, 4, 5 and 7 are open
+8	magnet	readings	open	line 2 is open
+8	magnet	links	open	no edge has our electron, our charge and the pull between them side by side
+8	magnet	strings	itself	for long waves a string is an ordinary particle, so it's the same sum
+9	fall_alike	smooth	in	Einstein's law is put in
+9	fall_alike	ours	in	rules put in: one pace runs all of a voxel, and light slows by twice the offset
+9	fall_alike	rows	open	waves of the right kind may turn up in one model, and its authors say that needs confirming
+9	fall_alike	flashes	open	the law is there as an average if the flashes already look like space
+9	fall_alike	readings	open	built from gravity's law. For strong fields and near a mass nobody has the long waves
+9	fall_alike	links	itself	follows from how linked the parts are, for small ripples, and to second order for one class of edges. In an empty space that pulls together, charged on line 6
+9	fall_alike	strings	itself	a wave just like gravity's is among the notes. Its company, waves of the rolled-up shape, has to be held stiff, charged on line 6
+9	clocks_up	smooth	in	Einstein's law is put in
+9	clocks_up	ours	in	rules put in: one pace runs all of a voxel, and light slows by twice the offset
+9	clocks_up	rows	open	waves of the right kind may turn up in one model, and its authors say that needs confirming
+9	clocks_up	flashes	open	the law is there as an average if the flashes already look like space
+9	clocks_up	readings	open	built from gravity's law. For strong fields and near a mass nobody has the long waves
+9	clocks_up	links	itself	follows from how linked the parts are, for small ripples, and to second order for one class of edges. In an empty space that pulls together, charged on line 6
+9	clocks_up	strings	itself	a wave just like gravity's is among the notes. Its company, waves of the rolled-up shape, has to be held stiff, charged on line 6
+9	light_late	smooth	in	Einstein's law is put in
+9	light_late	ours	in	rules put in: one pace runs all of a voxel, and light slows by twice the offset
+9	light_late	rows	open	waves of the right kind may turn up in one model, and its authors say that needs confirming
+9	light_late	flashes	open	the law is there as an average if the flashes already look like space
+9	light_late	readings	open	built from gravity's law. For strong fields and near a mass nobody has the long waves
+9	light_late	links	itself	follows from how linked the parts are, for small ripples, and to second order for one class of edges. In an empty space that pulls together, charged on line 6
+9	light_late	strings	itself	a wave just like gravity's is among the notes. Its company, waves of the rolled-up shape, has to be held stiff, charged on line 6
+9	dragged_gyro	smooth	in	Einstein's law is put in
+9	dragged_gyro	ours	in	the law is put in as Einstein's
+9	dragged_gyro	rows	open	missed if the links carry alike both ways, open if they lean, with three bills (step 11, checked)
+9	dragged_gyro	flashes	open	the law is there as an average if the flashes already look like space
+9	dragged_gyro	readings	open	built from gravity's law. For strong fields and near a mass nobody has the long waves
+9	dragged_gyro	links	itself	follows from how linked the parts are, for small ripples, and to second order for one class of edges. In an empty space that pulls together, charged on line 6
+9	dragged_gyro	strings	itself	a wave just like gravity's is among the notes. Its company, waves of the rolled-up shape, has to be held stiff, charged on line 6
+9	pulsar_loss	smooth	in	Einstein's law is put in
+9	pulsar_loss	ours	in	the law is put in as Einstein's
+9	pulsar_loss	rows	open	waves of the right kind may turn up in one model, and its authors say that needs confirming
+9	pulsar_loss	flashes	open	the law is there as an average if the flashes already look like space
+9	pulsar_loss	readings	open	built from gravity's law. For strong fields and near a mass nobody has the long waves
+9	pulsar_loss	links	itself	follows from how linked the parts are, for small ripples, and to second order for one class of edges. In an empty space that pulls together, charged on line 6
+9	pulsar_loss	strings	itself	a wave just like gravity's is among the notes. Its company, waves of the rolled-up shape, has to be held stiff, charged on line 6
+9	gravity_pace	smooth	in	Einstein's law is put in
+9	gravity_pace	ours	hand	the pace of its waves is set by hand to 15 digits
+9	gravity_pace	rows	open	waves of the right kind may turn up in one model, and its authors say that needs confirming
+9	gravity_pace	flashes	open	the law is there as an average if the flashes already look like space
+9	gravity_pace	readings	in	weak waves come back in one model
+9	gravity_pace	links	itself	follows from how linked the parts are, for small ripples, and to second order for one class of edges. In an empty space that pulls together, charged on line 6
+9	gravity_pace	strings	itself	a wave just like gravity's is among the notes. Its company, waves of the rolled-up shape, has to be held stiff, charged on line 6
+9	gravity_two_waves	smooth	in	Einstein's law is put in
+9	gravity_two_waves	ours	hand	one price for swelling and one for an uneven beat, both by hand (framing 73)
+9	gravity_two_waves	rows	open	waves of the right kind may turn up in one model, and its authors say that needs confirming
+9	gravity_two_waves	flashes	open	the law is there as an average if the flashes already look like space
+9	gravity_two_waves	readings	in	weak waves come back in one model
+9	gravity_two_waves	links	itself	follows from how linked the parts are, for small ripples, and to second order for one class of edges. In an empty space that pulls together, charged on line 6
+9	gravity_two_waves	strings	itself	a wave just like gravity's is among the notes. Its company, waves of the rolled-up shape, has to be held stiff, charged on line 6
+10	bell_electrons	smooth	in	the whole has one state, told
+10	bell_electrons	ours	in	the same, told. It's Grant's working assumption
+10	bell_electrons	rows	in	the same, told
+10	bell_electrons	flashes	open	the rule for chances with links isn't found yet
+10	bell_electrons	readings	in	the same, told
+10	bell_electrons	links	in	the same, told: an ordinary quantum system at an edge
+10	bell_electrons	strings	in	the same, told
+10	bell_chips	smooth	in	the whole has one state, told
+10	bell_chips	ours	in	the same, told. It's Grant's working assumption
+10	bell_chips	rows	in	the same, told
+10	bell_chips	flashes	open	the rule for chances with links isn't found yet
+10	bell_chips	readings	in	the same, told
+10	bell_chips	links	in	the same, told: an ordinary quantum system at an edge
+10	bell_chips	strings	in	the same, told
+10	bell_light	smooth	in	the whole has one state, told
+10	bell_light	ours	in	the same, told. It's Grant's working assumption
+10	bell_light	rows	in	the same, told
+10	bell_light	flashes	open	the rule for chances with links isn't found yet
+10	bell_light	readings	in	the same, told
+10	bell_light	links	in	the same, told: an ordinary quantum system at an edge
+10	bell_light	strings	in	the same, told
+11	muon_life	smooth	in	the force is put on left halves only, with three numbers
+11	muon_life	ours	in	the 174 GeV and the force are put in
+11	muon_life	rows	open	a recipe since December 21, an estimate at the strengths we measure, and without the 174 GeV
+11	muon_life	flashes	open	no force on an electron there at all
+11	muon_life	readings	open	one sum finds the twin, another sees it fade, with no light in it
+11	muon_life	links	open	one group has a force on left halves only, for plain fields. Nobody has it in quantum form
+11	muon_life	strings	open	the 174 GeV and their ripple haven't been shown
+11	one_sided	smooth	in	the force is put on left halves only, with three numbers
+11	one_sided	ours	in	the 174 GeV and the force are put in
+11	one_sided	rows	open	a recipe since December 21, an estimate at the strengths we measure, and without the 174 GeV
+11	one_sided	flashes	open	no force on an electron there at all
+11	one_sided	readings	open	one sum finds the twin, another sees it fade, with no light in it
+11	one_sided	links	open	one group has a force on left halves only, for plain fields. Nobody has it in quantum form
+11	one_sided	strings	in	at least a quadrillion versions have the right one-sided particles
+11	no_second_w	smooth	in	the force is put on left halves only, with three numbers
+11	no_second_w	ours	in	the 174 GeV and the force are put in
+11	no_second_w	rows	open	a recipe since December 21, an estimate at the strengths we measure, and without the 174 GeV
+11	no_second_w	flashes	open	no force on an electron there at all
+11	no_second_w	readings	open	one sum finds the twin, another sees it fade, with no light in it
+11	no_second_w	links	open	one group has a force on left halves only, for plain fields. Nobody has it in quantum form
+11	no_second_w	strings	in	versions with just the known forces are picked
+11	no_twin	smooth	in	the force is put on left halves only, with three numbers
+11	no_twin	ours	fails	this version, if the bias gives the partner halves their weight: 360 GeV at most, 657 by the loosest sum, and a twin that the W grips would have to weigh over 1220
+11	no_twin	rows	open	a recipe since December 21, an estimate at the strengths we measure, and without the 174 GeV
+11	no_twin	flashes	open	no force on an electron there at all
+11	no_twin	readings	open	one sum finds the twin, another sees it fade, with no light in it
+11	no_twin	links	open	one group has a force on left halves only, for plain fields. Nobody has it in quantum form
+11	no_twin	strings	open	whether pairs of heavy twins come along isn't settled for these versions
+11	w_weight	smooth	in	the force is put on left halves only, with three numbers
+11	w_weight	ours	in	the 174 GeV and the force are put in
+11	w_weight	rows	open	a recipe since December 21, an estimate at the strengths we measure, and without the 174 GeV
+11	w_weight	flashes	open	no force on an electron there at all
+11	w_weight	readings	open	one sum finds the twin, another sees it fade, with no light in it
+11	w_weight	links	open	one group has a force on left halves only, for plain fields. Nobody has it in quantum form
+11	w_weight	strings	open	the 174 GeV and their ripple haven't been shown
+11	z_weight	smooth	in	the force is put on left halves only, with three numbers
+11	z_weight	ours	in	the 174 GeV and the force are put in
+11	z_weight	rows	open	a recipe since December 21, an estimate at the strengths we measure, and without the 174 GeV
+11	z_weight	flashes	open	no force on an electron there at all
+11	z_weight	readings	open	one sum finds the twin, another sees it fade, with no light in it
+11	z_weight	links	open	one group has a force on left halves only, for plain fields. Nobody has it in quantum form
+11	z_weight	strings	open	the 174 GeV and their ripple haven't been shown
+11	ripple_weight	smooth	in	the force is put on left halves only, with three numbers
+11	ripple_weight	ours	in	a setting of the bias
+11	ripple_weight	rows	open	a recipe since December 21, an estimate at the strengths we measure, and without the 174 GeV
+11	ripple_weight	flashes	open	no force on an electron there at all
+11	ripple_weight	readings	open	one sum finds the twin, another sees it fade, with no light in it
+11	ripple_weight	links	open	one group has a force on left halves only, for plain fields. Nobody has it in quantum form
+11	ripple_weight	strings	open	the 174 GeV and their ripple haven't been shown
+11	ripple_rate	smooth	in	the force is put on left halves only, with three numbers
+11	ripple_rate	ours	fails	this version, if the bias gives the partner halves their weight: one heavy pair of quarks more would make the ripple some nine times as often
+11	ripple_rate	rows	open	a recipe since December 21, an estimate at the strengths we measure, and without the 174 GeV
+11	ripple_rate	flashes	open	no force on an electron there at all
+11	ripple_rate	readings	open	one sum finds the twin, another sees it fade, with no light in it
+11	ripple_rate	links	open	one group has a force on left halves only, for plain fields. Nobody has it in quantum form
+11	ripple_rate	strings	open	the 174 GeV and their ripple haven't been shown
+12	proton_weight	smooth	in	color's law is put in, with one number
+12	proton_weight	ours	open	color hasn't been run on this design
+12	proton_weight	rows	in	computers run color on neat rows
+12	proton_weight	flashes	open	only written down
+12	proton_weight	readings	open	on paper such forces can follow from the electrons on the net
+12	proton_weight	links	open	one version has it with the families put in, for plain fields
+12	proton_weight	strings	in	the versions of line 11 have it, and its strength is a setting
+12	proton_reach	smooth	in	color's law is put in, with one number
+12	proton_reach	ours	open	color hasn't been run on this design
+12	proton_reach	rows	in	computers run color on neat rows
+12	proton_reach	flashes	open	only written down
+12	proton_reach	readings	open	on paper such forces can follow from the electrons on the net
+12	proton_reach	links	open	one version has it with the families put in, for plain fields
+12	proton_reach	strings	in	the versions of line 11 have it, and its strength is a setting
+12	bursts_low	smooth	in	color's law is put in, with one number
+12	bursts_low	ours	in	three kinds of thirds and two of the eight waves come out at a seam, the rest is put in
+12	bursts_low	rows	in	computers run color on neat rows
+12	bursts_low	flashes	open	only written down
+12	bursts_low	readings	open	on paper such forces can follow from the electrons on the net
+12	bursts_low	links	open	one version has it with the families put in, for plain fields
+12	bursts_low	strings	in	the versions of line 11 have it, and its strength is a setting
+12	bursts_high	smooth	in	color's law is put in, with one number
+12	bursts_high	ours	in	three kinds of thirds and two of the eight waves come out at a seam, the rest is put in
+12	bursts_high	rows	in	computers run color on neat rows
+12	bursts_high	flashes	open	only written down
+12	bursts_high	readings	open	on paper such forces can follow from the electrons on the net
+12	bursts_high	links	open	one version has it with the families put in, for plain fields
+12	bursts_high	strings	in	the versions of line 11 have it, and its strength is a setting
+12	pion_flashes	smooth	in	color's law is put in, with one number
+12	pion_flashes	ours	in	three kinds of thirds and two of the eight waves come out at a seam, the rest is put in
+12	pion_flashes	rows	in	computers run color on neat rows
+12	pion_flashes	flashes	open	only written down
+12	pion_flashes	readings	open	on paper such forces can follow from the electrons on the net
+12	pion_flashes	links	open	one version has it with the families put in, for plain fields
+12	pion_flashes	strings	in	the versions of line 11 have it, and its strength is a setting
+12	color_waves_push	smooth	in	color's law is put in, with one number
+12	color_waves_push	ours	in	three kinds of thirds and two of the eight waves come out at a seam, the rest is put in
+12	color_waves_push	rows	in	computers run color on neat rows
+12	color_waves_push	flashes	open	only written down
+12	color_waves_push	readings	open	on paper such forces can follow from the electrons on the net
+12	color_waves_push	links	open	one version has it with the families put in, for plain fields
+12	color_waves_push	strings	in	the versions of line 11 have it, and its strength is a setting
+13	muon_electron	smooth	in	copies and their numbers are put in
+13	muon_electron	ours	hand	copies can be put in, each weight with a trim of its own. That they run isn't shown
+13	muon_electron	rows	in	copies are put in, each with a share of its own
+13	muon_electron	flashes	open	nobody has shown it
+13	muon_electron	readings	hand	copies and their weights can be written in, and nothing is named that keeps the size of the parts out of them (C3)
+13	muon_electron	links	in	in the best-worked case two copies with weights that differ are worked out, and any difference can be chosen by hand
+13	muon_electron	strings	open	no version has the measured weights
+13	tau_electron	smooth	in	copies and their numbers are put in
+13	tau_electron	ours	hand	copies can be put in, each weight with a trim of its own. That they run isn't shown
+13	tau_electron	rows	in	copies are put in, each with a share of its own
+13	tau_electron	flashes	open	nobody has shown it
+13	tau_electron	readings	hand	copies and their weights can be written in, and nothing is named that keeps the size of the parts out of them (C3)
+13	tau_electron	links	in	in the best-worked case two copies with weights that differ are worked out, and any difference can be chosen by hand
+13	tau_electron	strings	open	no version has the measured weights
+13	light_neutrinos	smooth	in	copies and their numbers are put in
+13	light_neutrinos	ours	line 11	neutrinos with left halves only fall under line 11
+13	light_neutrinos	rows	line 11	neutrinos with left halves only fall under line 11
+13	light_neutrinos	flashes	open	nobody has shown it
+13	light_neutrinos	readings	line 11	neutrinos with left halves only fall under line 11
+13	light_neutrinos	links	line 11	neutrinos with left halves only fall under line 11
+13	light_neutrinos	strings	in	three families by picking a flux and a shape
+13	swap_short	smooth	in	copies and their numbers are put in
+13	swap_short	ours	line 11	neutrinos with left halves only fall under line 11
+13	swap_short	rows	line 11	neutrinos with left halves only fall under line 11
+13	swap_short	flashes	open	nobody has shown it
+13	swap_short	readings	line 11	neutrinos with left halves only fall under line 11
+13	swap_short	links	line 11	neutrinos with left halves only fall under line 11
+13	swap_short	strings	open	no version has the measured weights
+13	swap_long	smooth	in	copies and their numbers are put in
+13	swap_long	ours	line 11	neutrinos with left halves only fall under line 11
+13	swap_long	rows	line 11	neutrinos with left halves only fall under line 11
+13	swap_long	flashes	open	nobody has shown it
+13	swap_long	readings	line 11	neutrinos with left halves only fall under line 11
+13	swap_long	links	line 11	neutrinos with left halves only fall under line 11
+13	swap_long	strings	open	no version has the measured weights
+14	directions_far	smooth	in	the law is written for three directions and time
+14	directions_far	ours	hand	four voxels at each corner aren't enough. A wish for 14 neighbors and a price on crooked walls hold it for a while (own dice, checked)
+14	directions_far	rows	in	laid out in three directions from the start, for whatever runs there
+14	directions_far	flashes	in	scattered over a space that's given, for whatever runs there
+14	directions_far	readings	hand	six links to a point give three directions nearly, on 100 to 280 points
+14	directions_far	links	in	two directions are put in on the edge, and the third comes out as depth
+14	directions_far	strings	hand	nine directions go in, and six are rolled up by choice, small enough not to show
+14	directions_near	smooth	in	the law is written for three directions and time
+14	directions_near	ours	hand	four voxels at each corner aren't enough. A wish for 14 neighbors and a price on crooked walls hold it for a while (own dice, checked)
+14	directions_near	rows	in	laid out in three directions from the start, for whatever runs there
+14	directions_near	flashes	in	scattered over a space that's given, for whatever runs there
+14	directions_near	readings	open	gravity's fall at short range hasn't been worked out there
+14	directions_near	links	open	versions with Einstein's gravity bring more directions along, nearly always as large as space's own bend, so gravity wouldn't fall with the square. Versions without them have another gravity. Small ones are proposed and disputed
+14	directions_near	strings	hand	nine directions go in, and six are rolled up by choice, small enough not to show
+15	galaxies_pull	smooth	open	starts open. With the matter that's seen the law falls short. With unseen stuff put in, computed galaxies follow one curve at a pull 2.5 times too strong
+15	galaxies_pull	ours	open	starts open on every kind
+15	galaxies_pull	rows	open	starts open on every kind
+15	galaxies_pull	flashes	open	starts open on every kind
+15	galaxies_pull	readings	open	starts open on every kind
+15	galaxies_pull	links	open	starts open on every kind
+15	galaxies_pull	strings	open	starts open on every kind
+16	matter_left	smooth	open	starts open on every kind. The number can be told as a start, and nobody gets it out
+16	matter_left	ours	open	starts open on every kind. The number can be told as a start, and nobody gets it out
+16	matter_left	rows	open	starts open on every kind. The number can be told as a start, and nobody gets it out
+16	matter_left	flashes	open	starts open on every kind. The number can be told as a start, and nobody gets it out
+16	matter_left	readings	open	starts open on every kind. The number can be told as a start, and nobody gets it out
+16	matter_left	links	open	starts open on every kind. The number can be told as a start, and nobody gets it out
+16	matter_left	strings	open	starts open on every kind. The number can be told as a start, and nobody gets it out

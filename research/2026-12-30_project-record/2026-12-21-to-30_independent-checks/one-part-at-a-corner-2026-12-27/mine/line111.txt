@@ -1,0 +1,6 @@
+111 line, box 4 1 corners 144 price 3.0 level -1.33029 one line, for each voxel passed: 0.1010 pairs (lowest 0.368, flipped 12)
+111 line, box 4 1 corners 144 price 6.0 level -0.66525 one line, for each voxel passed: 0.0028 pairs (lowest 3.115, flipped 12)
+111 line, box 4 2 corners 288 price 3.0 level -1.33029 one line, for each voxel passed: 0.1029 pairs (lowest 0.338, flipped 12)
+111 line, box 4 2 corners 288 price 6.0 level -0.66525 one line, for each voxel passed: 0.0028 pairs (lowest 3.077, flipped 12)
+111 line, box 6 2 corners 432 price 3.0 level -1.33036 one line, for each voxel passed: 0.0994 pairs (lowest 0.447, flipped 18)
+111 line, box 6 2 corners 432 price 6.0 level -0.66525 one line, for each voxel passed: 0.0028 pairs (lowest 3.103, flipped 18)

@@ -1,0 +1,26 @@
+Planck length 1.616e-35 m, Planck energy 1.956e+09 J
+A) least miss = hbar/(2 dt) = root(F)/2
+  strontium clock: step 2.844e-19 J, half of it 1.42e-19 J = 1.6e-36 kg
+  1e+05 strontium atoms, each locked by itself: 4.5e-17 J = 5.0e-34 kg, timing 1.2e-18 s
+  a laser shot of 2 MJ at 351 nm, if it were one perfect wave: 1.1e-06 J = 1.2e-23 kg
+  1 J of green light (532 nm), one perfect wave: 6.1e-10 J
+  merging black holes, 3 suns in waves at 150 Hz: 2.3e+08 J = 2.6 micrograms, of 5.4e+47 J
+  13.6 TeV as one step, half: 1.1e-06 J
+  cap for the whole Earth: natural spread of its energy. heat: kT*root(3N) with N~1.3e50 atoms, 4000 K: 1.1e+06 J; its ride round the Sun: v*root(m k T) = 4.7e+06 J; rest energy 5.4e+41 J
+B) what has been weighed by its pull
+  smallest: 92 mg to about 10 percent: 8.3e+11 J; against a laser's 1.1e-6 J: 8e+17 times; against the clock's 1.4e-19: 6e+30
+  Al against Fe: binding differs by 4.92e-04 of the weight; 3.9e-14 / that = 7.9e-11, so binding energy pulls like the rest to about 1 part in 1e+10
+C) waves of the pace, if they run at s times light's speed: loss = 1/6 of the standard one over s^5, room 1.3e-4
+  at light's speed 1282 times too much; needs s > 4.18
+D) a breach fed by loops on a grain a: (lP/a)^2 / pi per kind of wave, by order of magnitude, against the tightest limits
+  a=1.0e-31 m: (lP/a)^2 = 2.6e-08, /pi = 8.3e-09; over 1e-15 (pace): 8e+06; over 1e-7 (tie between paces): 8.3e-02; over 1e-20: 8e+11
+  a=3.5e-29 m: (lP/a)^2 = 2.1e-13, /pi = 6.8e-14; over 1e-15 (pace): 7e+01; over 1e-7 (tie between paces): 6.8e-07; over 1e-20: 7e+06
+  a=3.7e-31 m: (lP/a)^2 = 1.9e-09, /pi = 6.1e-10; over 1e-15 (pace): 6e+05; over 1e-7 (tie between paces): 6.1e-03; over 1e-20: 6e+10
+E) price on swelling lambda = 1 + d: pull that slows growth / pull between bodies = 1/(1+1.5 d)
+  d=0.00063: -0.09%
+  d=0.0016: -0.24%
+  d=0.01: -1.48%
+  d=0.1: -13.04%
+  today's critical energy 7.67e-10 J per m^3; extra part 1.5 d of it at d=6.3e-4: 7.2e-13 J per m^3
+  choke: 3GM/2c^2 over the edge 2GM/c^2 = 0.75
+F) scandium: 1 mol lifted by 12.4 keV each, half up: 6.0e+08 J = 6.7 micrograms

@@ -1,0 +1,9 @@
+five corners, own directions, at most 6 ends x 3 t' +0.75: right -8.6456  one wrong -6.8973  one right -5.1109  wrong -4.7396 | one right among wrong -0.3713, one wrong among right +1.7483
+five corners, own directions, at most 6 ends x 3 t' -0.75: right -6.1228  one wrong -5.7248  one right -5.0622  wrong -5.0018 | one right among wrong -0.0604, one wrong among right +0.3980
+five corners, own directions, at most 6 ends x 6 t' +0.75: right -4.2557  one wrong -3.5833  one right -3.0728  wrong -2.9413 | one right among wrong -0.1316, one wrong among right +0.6723
+five corners, own directions, at most 6 ends x 6 t' -0.75: right -3.2677  one wrong -3.1815  one right -3.0282  wrong -3.0222 | one right among wrong -0.0060, one wrong among right +0.0862
+five corners, own directions, at most 6 ends x 12 t' +0.75: right -1.9225  one wrong -1.7507  one right -1.6420  wrong -1.6068 | one right among wrong -0.0352, one wrong among right +0.1717
+five corners, own directions, at most 6 ends x 12 t' -0.75: right -1.6582  one wrong -1.6457  one right -1.6218  wrong -1.6216 | one right among wrong -0.0002, one wrong among right +0.0125
+five corners, one frame, at most 6 ends x 3 t' +0.75: right -6.5002  one wrong -6.0595  one right -5.0300  wrong -4.7718 | one right among wrong -0.2582, one wrong among right +0.4407
+five corners, one frame, at most 6 ends x 3 t' -0.75: right -6.1101  one wrong -5.7185  one right -5.0314  wrong -4.8775 | one right among wrong -0.1539, one wrong among right +0.3917
+five corners, one frame, at most 6 ends x 6 t' +0.75: right -3.4847  one wrong -3.3146  one right -3.0280  wrong -2.9495 | one right among wrong -0.0785, one wrong among right +0.1701

@@ -1,0 +1,42 @@
+== as written
+  1  runs 3  any difference 15  both filled  9  runs-or-not 12
+  2  runs 5  any difference 10  both filled  0  runs-or-not 10
+  3  runs 4  any difference 18  both filled 12  runs-or-not 12
+  4  runs 6  any difference 14  both filled  8  runs-or-not  6
+  5  runs 6  any difference  6  both filled  0  runs-or-not  6
+  6  runs 0  any difference 14  both filled  4  runs-or-not  0
+  7  runs 2  any difference 16  both filled  4  runs-or-not 10
+  8  runs 2  any difference 14  both filled  2  runs-or-not 10
+  9  runs 3  any difference 18  both filled  8  runs-or-not 12
+ 10  runs 6  any difference 11  both filled  5  runs-or-not  6
+ 11  runs 2  any difference 14  both filled  2  runs-or-not 10
+ 12  runs 3  any difference 15  both filled  3  runs-or-not 12
+ 13  runs 4  any difference 12  both filled  0  runs-or-not 12
+  smooth    runs 12 (itself 1, put in 11) hand 1 fails 0 open 0 notlooked 0
+  ours      runs  4 (itself 0, put in 4) hand 7 fails 1 open 1 notlooked 0
+  rows      runs  7 (itself 1, put in 6) hand 3 fails 0 open 3 notlooked 0
+  flashes   runs  1 (itself 1, put in 0) hand 2 fails 0 open 10 notlooked 0
+  readings  runs  3 (itself 1, put in 2) hand 2 fails 0 open 4 notlooked 4
+  links     runs  9 (itself 4, put in 5) hand 0 fails 1 open 2 notlooked 1
+  strings   runs 10 (itself 1, put in 9) hand 0 fails 0 open 2 notlooked 1
+== with the four changes
+  1  runs 3  any difference 15  both filled  9  runs-or-not 12
+  2  runs 5  any difference 10  both filled  0  runs-or-not 10
+  3  runs 4  any difference 17  both filled 11  runs-or-not 12
+  4  runs 6  any difference 11  both filled  5  runs-or-not  6
+  5  runs 6  any difference  6  both filled  0  runs-or-not  6
+  6  runs 0  any difference 14  both filled  4  runs-or-not  0
+  7  runs 2  any difference 16  both filled  4  runs-or-not 10
+  8  runs 2  any difference 14  both filled  2  runs-or-not 10
+  9  runs 3  any difference 18  both filled  8  runs-or-not 12
+ 10  runs 6  any difference 11  both filled  5  runs-or-not  6
+ 11  runs 2  any difference 14  both filled  2  runs-or-not 10
+ 12  runs 3  any difference 15  both filled  3  runs-or-not 12
+ 13  runs 2  any difference 14  both filled  2  runs-or-not 10
+  smooth    runs 12 (itself 1, put in 11) hand 1 fails 0 open 0 notlooked 0
+  ours      runs  4 (itself 0, put in 4) hand 7 fails 1 open 1 notlooked 0
+  rows      runs  7 (itself 1, put in 6) hand 3 fails 0 open 3 notlooked 0
+  flashes   runs  1 (itself 1, put in 0) hand 2 fails 0 open 10 notlooked 0
+  readings  runs  3 (itself 0, put in 3) hand 2 fails 0 open 4 notlooked 4
+  links     runs  8 (itself 3, put in 5) hand 0 fails 1 open 3 notlooked 1
+  strings   runs  9 (itself 1, put in 8) hand 1 fails 0 open 2 notlooked 1

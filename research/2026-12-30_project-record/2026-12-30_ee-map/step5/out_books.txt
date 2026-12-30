@@ -1,0 +1,10 @@
+at rest, MeV                     lepton    its neutral      the other          sum    weight in
+muon to electron                36.9843        36.9781        31.6960   105.658375   105.658376
+tau to electron                621.9257       621.9254       533.0789  1776.930034  1776.930000
+tau to muon                    631.1904       616.2724       529.4671  1776.930000  1776.930000
+positronium: in 2 x 0.51099895 MeV, 6.803 eV given off when the two meet, 1.02199110 MeV out as two or three lights
+Z: 91,187.9 MeV in; of 100: 10.1 to charged leptons, 20.1 to neutrals, 69.8 to color; sum 100.0
+tau: of 100: 17.9 to an electron, 17.4 to a muon, 64.7 to color
+W: of 100: 32.5 to leptons, 67.5 to color
+loads (light's line, the filter, the magnets): lent and given back, nothing leaves
+mean power while it lasts: muon 7.70 microwatts, tau 981 watts, Z 5.5e+16 watts

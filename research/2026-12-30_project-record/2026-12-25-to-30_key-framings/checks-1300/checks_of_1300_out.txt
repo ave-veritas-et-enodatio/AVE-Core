@@ -1,0 +1,39 @@
+a pair: 1769 J and 619150 J
+the small part, one kind of particle
+  window for the first half unit, lower end                      0.065 pairs =    115 J at the widest,    40245 J at 1e-31 m
+  upper end                                                      0.120 pairs =    212 J at the widest,    74298 J at 1e-31 m
+  the price that was tried                                       0.100 pairs =    177 J at the widest,    61915 J at 1e-31 m
+  a full turn, as tried                                          0.050 pairs =     88 J at the widest,    30957 J at 1e-31 m
+  stored                                                         0.111 pairs =    196 J at the widest,    68726 J at 1e-31 m
+  two kinds at that price: stuck at a whole unit, higher by      0.330 pairs =    584 J at the widest,   204319 J at 1e-31 m
+  two kinds, one price a port for all: lower end                 0.175 pairs =    310 J at the widest,   108351 J at 1e-31 m
+  upper end                                                      0.205 pairs =    363 J at the widest,   126926 J at 1e-31 m
+  two kinds end right at (first half unit)                       0.200 pairs =    354 J at the widest,   123830 J at 1e-31 m
+  and stick at                                                   0.150 pairs =    265 J at the widest,    92872 J at 1e-31 m
+  without a quarter of a cycle: beside the exact rule by up to   0.030 pairs =     53 J at the widest,    18574 J at 1e-31 m
+  among plain neighbors, beside it even with the quarter         0.017 pairs =     30 J at the widest,    10526 J at 1e-31 m
+  their own run                                                  0.019 pairs =     34 J at the widest,    11764 J at 1e-31 m
+  the flicker's gain with two kinds: 2.62 times
+  the flicker's gain with two kinds: 3.12 times
+  a line of wrong walls, as a cosmic string, G x pull / c^4:
+     1 kind(s): 5.5e-09 to 8.3e-09 at 1e-31 m, 4.5e-14 to 6.8e-14 at the widest
+    24 kind(s): 1.3e-07 to 2.0e-07 at 1e-31 m, 1.1e-12 to 1.6e-12 at the widest
+crooked corners, step over the length
+  cheapest single corner                                         0.020 pairs =     35 J at the widest,    12383 J at 1e-31 m
+  cheapest on the author's own foams                             0.033 pairs =     58 J at the widest,    20432 J at 1e-31 m
+  mean, low                                                      0.210 pairs =    371 J at the widest,   130021 J at 1e-31 m
+  mean, high                                                     0.350 pairs =    619 J at the widest,   216702 J at 1e-31 m
+  two corners of one strong seam gain                            0.051 pairs =     90 J at the widest,    31577 J at 1e-31 m
+  second seam                                                    0.038 pairs =     67 J at the widest,    23528 J at 1e-31 m
+  third seam                                                     0.027 pairs =     48 J at the widest,    16717 J at 1e-31 m
+  the first one at a thousand times the step                     0.117 pairs =    207 J at the widest,    72441 J at 1e-31 m
+  the positron turned instead, first seam                        0.066 pairs =    117 J at the widest,    40864 J at 1e-31 m
+  second                                                         0.430 pairs =    761 J at the widest,   266234 J at 1e-31 m
+  third                                                          0.190 pairs =    336 J at the widest,   117638 J at 1e-31 m
+  lead, low                                                      0.018 pairs =     32 J at the widest,    11145 J at 1e-31 m
+  lead, high                                                     0.079 pairs =    140 J at the widest,    48913 J at 1e-31 m
+  ring signs the wrong way, low                                  0.001 pairs =      2 J at the widest,      619 J at 1e-31 m
+  high                                                           0.080 pairs =    142 J at the widest,    49532 J at 1e-31 m
+  corners tried one by one: 311 + 361 + 186 = 858
+  joules at 3.7e-31 m against the widest: 94.6 times
+  an electron at rest: 4.6e-17 pairs at the widest, 1.3e-19 at 1e-31 m

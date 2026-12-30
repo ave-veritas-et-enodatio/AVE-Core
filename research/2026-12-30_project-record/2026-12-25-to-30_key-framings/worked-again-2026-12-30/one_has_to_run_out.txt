@@ -1,0 +1,21 @@
+1. FILM BACKWARD, IN TWO LINES. Light's law: d/dt (E, B) = J curl (E, B), J = [[0, 1], [-1, 0]] (c = 1)
+   A film run backward mixes E and B by a table M. It obeys the same law only if M J = -J M, so M = [[a, b], [b, -a]].
+   free entries left: 2. With the energy kept a^2 + b^2 = 1, so M is a mirror: one mix of the two stays, the other turns (off by 2e-16 in 1,000 tries).
+   No magnet with one pole: div B = 0 has to stay so, so b = 0. Either E stays and B turns, or E turns and B stays.
+   What turns when the film runs backward is nought when nothing moves. So one of the two is a motion.
+2. DO HIDDEN PARTS HELP? Give light any number of hidden twins of the same beat, and let the film backward trade them
+   10,000 media with 1 to 8 such waves: the standing share of E and the standing share of B add up to 1.000000000000 to 1.000000000000
+   the most that both stand at once: 0.500 and 0.500. So hidden parts can share the motion out, and never do without it.
+3. CONTROL, a medium with a motion built in: two kinds of charge that push each other round by gyrators
+   both fields are held charges (standing shares 1 and 1), and it swings: 0.765, -0.644 after 0.7 of a beat's radian
+   film backward with the gyrators left as they are: off by 0.985. With them turned round, too: off by 2e-17
+4. THE WEAK FORCE LEANS. It grips left-handed electrons and right-handed positrons
+   if the magnet's field runs, the film backward shows it gripping +R and -L: the same
+   if the charge's field runs, the film backward shows it gripping +L and -R: the other ones
+   (then a built-in motion has to tell left from right. What's left over in the first case: some 3 parts in 100,000, seen in kaons and B's)
+5. HOW MANY WAYS TO SWING, by what the medium minds
+   squeezed only: 1. Squeezed and sheared: 3. Turned only: 2
+   bent only, the six ways to stretch space cost [-0.25  0.    0.    0.    0.25  0.25] : one under nought, three nothing, two left
+6. NUMBERS
+   a phase goes round 241.8 million million times a second for each volt
+   the Earth's drag: 2.1e-07 m/s at the equator, 3.3e+19 J in it outside the Earth (J of turning 5.86e+33 kg m2/s, put in)

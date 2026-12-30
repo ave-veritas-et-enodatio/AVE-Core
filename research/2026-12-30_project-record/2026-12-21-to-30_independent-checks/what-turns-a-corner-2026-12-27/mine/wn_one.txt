@@ -1,0 +1,10 @@
+diamond3 54 one new, seams between new ones 0 to old ones 4
+k=0.000 level -1.2136 | start +1.656 end +0.0000 turns 115-126 new-new - new-old -1.00--1.00 (22) | start +1.658 end +0.0000 turns 117-122 new-new - new-old 1.00-1.00 (22)
+k=0.010 level -1.1937 | start +1.629 end +0.0351 turns 119-119 new-new - new-old -1.00-1.00 (824) | start +1.656 end +0.0000 turns 119-119 new-new - new-old -1.00--1.00 (961)
+k=0.030 level -1.1548 | start +1.593 end +-0.0000 turns 117-117 new-new - new-old 1.00-1.00 (433) | start +1.587 end +-0.0000 turns 117-117 new-new - new-old -1.00--1.00 (478)
+k=0.100 level -1.0264 | start +1.468 end +0.0363 turns 111-111 new-new - new-old -0.99-0.99 (151) | start +1.445 end +-0.0000 turns 112-112 new-new - new-old -0.99--0.99 (137)
+k=0.200 level -0.8630 | start +1.256 end +-0.0000 turns 103-103 new-new - new-old -0.98--0.98 (70) | start +1.258 end +0.0370 turns 103-103 new-new - new-old -0.98-0.98 (91)
+k=0.300 level -0.7216 | start +1.065 end +0.0492 turns 95-95 new-new - new-old -0.95-0.95 (66) | start +1.059 end +0.0354 turns 95-95 new-new - new-old -0.95-0.95 (55)
+k=0.400 level -0.6008 | start +0.862 end +0.0318 turns 87-87 new-new - new-old -0.92-0.92 (54) | start +0.840 end +0.0318 turns 87-87 new-new - new-old -0.92-0.92 (46)
+k=0.500 level -0.4997 | start +0.671 end +0.0454 turns 0-73 new-new - new-old 0.01-0.90 (63) | start +0.659 end +0.0271 turns 78-79 new-new - new-old -0.87-0.88 (54)
+k=0.600 level -0.4178 | start +0.470 end +-0.0071 turns 0-66 new-new - new-old -0.86--0.01 (52) | start +0.497 end +-0.0071 turns 0-66 new-new - new-old -0.86--0.01 (41)

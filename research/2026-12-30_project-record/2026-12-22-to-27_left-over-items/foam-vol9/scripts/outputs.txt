@@ -1,0 +1,122 @@
+##### foam_waves.py
+== 1. counts per bubble, and walls round each seam
+Kelvin (bcc)               walls/bubble seen 14.000 | own share: walls  7.000 seams 12.000 corners  6.000 | walls round a seam {3} seams at a corner {4} ends of a seam {2} | mean sides 5.1429 (6-12/F = 5.1429), fewest 4 | Euler 0
+Weaire-Phelan (A15)        walls/bubble seen 13.500 | own share: walls  6.750 seams 11.500 corners  5.750 | walls round a seam {3} seams at a corner {4} ends of a seam {2} | mean sides 5.1111 (6-12/F = 5.1111), fewest 5 | Euler 0
+uneven, 60 random seeds    walls/bubble seen 15.633 | own share: walls  7.817 seams 13.633 corners  6.817 | walls round a seam {3} seams at a corner {4} ends of a seam {2} | mean sides 5.2324 (6-12/F = 5.2324), fewest 3 | Euler 0
+
+== 2. chain rule d2 d1 = d1 d0 = 0 at a random wave number
+Kelvin (bcc)               1.6e-16 1.6e-16
+Weaire-Phelan (A15)        1.8e-16 1.2e-16
+uneven, 60 random seeds    1.3e-16 1.3e-16
+
+== 3. waves on the foam frame, all parts alike
+Kelvin (bcc)               A node=corner, bond=seam : long waves [1, 1, 1, 1]  speeds 0.2887; 0.2887; 0.2887; 0.2887
+Kelvin (bcc)               A node=bubble, bond=wall : long waves [1, 1, 1, 1]  speeds 1.4142; 1.4142; 1.4142; 1.4142
+Kelvin (bcc)               C seam number, wall store: long waves [2, 2, 2, 2]  speeds 0.5000 0.5000; 0.5000 0.5000; 0.5000 0.5000; 0.5000 0.5000
+Kelvin (bcc)               C wall number, seam store: long waves [2, 2, 2, 2]  speeds 0.5000 0.5000; 0.5000 0.5000; 0.5000 0.5000; 0.5000 0.5000
+Weaire-Phelan (A15)        A node=corner, bond=seam : long waves [1, 1, 1, 1]  speeds 0.1891; 0.1891; 0.1891; 0.1891
+Weaire-Phelan (A15)        A node=bubble, bond=wall : long waves [1, 1, 1, 1]  speeds 0.8660; 0.8660; 0.8660; 0.8660
+Weaire-Phelan (A15)        C seam number, wall store: long waves [2, 2, 2, 2]  speeds 0.3184 0.3184; 0.3184 0.3184; 0.3184 0.3184; 0.3184 0.3184
+Weaire-Phelan (A15)        C wall number, seam store: long waves [2, 2, 2, 2]  speeds 0.3184 0.3184; 0.3184 0.3184; 0.3184 0.3184; 0.3184 0.3184
+uneven, 60 random seeds    A node=corner, bond=seam : long waves [1, 1, 1, 1]  speeds 0.0840; 0.0811; 0.0842; 0.0875
+uneven, 60 random seeds    A node=bubble, bond=wall : long waves [1, 1, 1, 1]  speeds 0.5134; 0.5001; 0.5182; 0.5384
+uneven, 60 random seeds    C seam number, wall store: long waves [2, 2, 2, 2]  speeds 0.1345 0.1354; 0.1305 0.1313; 0.1350 0.1366; 0.1402 0.1420
+uneven, 60 random seeds    C wall number, seam store: long waves [2, 2, 2, 2]  speeds 0.1345 0.1354; 0.1305 0.1313; 0.1350 0.1366; 0.1402 0.1420
+
+== 4. waves on Volume 9's own nets, all parts alike
+diamond: nodes 8, bonds 16, shortest ring 6 (none shorter), rings 16, rings round each bond {6}, chain rule 1.1e-16
+   A number per node, coil per bond: long waves [1, 1, 1, 1]  speeds 0.3536; 0.3536; 0.3536; 0.3536
+   B arrow per node, spring per bond: long waves [3, 3, 3, 3]  speeds 0.2795 0.2795 0.2887; 0.2500 0.2795 0.3146; 0.2602 0.2602 0.3227; 0.2554 0.2723 0.3166
+   C number per bond, store per ring: long waves [2, 2, 2, 2]  speeds 1.0000 1.0000; 1.0000 1.0000; 1.0000 1.0000; 1.0000 1.0000
+srs: nodes 8, bonds 12, shortest ring 10 (none shorter), rings 12, rings round each bond {10}, chain rule 1.2e-16
+   A number per node, coil per bond: long waves [1, 1, 1, 1]  speeds 0.2500; 0.2500; 0.2500; 0.2500
+   B arrow per node, spring per bond: long waves [3, 3, 3, 3]  speeds 0.1909 0.1909 0.2113; 0.1830 0.1909 0.2182; 0.1857 0.1857 0.2205; 0.1847 0.1890 0.2184
+   C number per bond, store per ring: long waves [2, 2, 2, 2]  speeds 2.0000 2.0000; 2.0000 2.0000; 2.0000 2.0000; 2.0000 2.0000
+
+##### foam_checks2.py
+== 1. matched lines and joints that store nothing (Volume 9's bond at its word)
+diamond                  long waves [1, 1, 1, 1, 1]  speed over the line's own speed [0.5774, 0.5774, 0.5774, 0.5774, 0.5774]  (1/sqrt3 = 0.5774)
+srs                      long waves [1, 1, 1, 1, 1]  speed over the line's own speed [0.5773, 0.5773, 0.5773, 0.5773, 0.5773]  (1/sqrt3 = 0.5774)
+Kelvin frame             long waves [1, 1, 1, 1, 1]  speeds [0.2041, 0.2041, 0.2041, 0.2041, 0.2041]
+uneven frame             long waves [1, 1, 1, 1, 1]  speeds [0.0729, 0.0714, 0.0674, 0.0759, 0.0745]
+
+== 2 to 4. uneven foams
+bubbles 40: volume check sum A d/3 = 1.0000000000, seams L T check 1.0000000000
+   alike parts:   speeds 0.1565 to 0.1757 (spread 11.4%), two waves apart by up to 3.48%
+   area over gap: speeds 0.999999 to 0.999999 (spread 4.4e-07), light's speed put in 1
+   lines through walls against lines along seams: 262 and 262 waves, largest difference of rates 1.3e-15
+   even field, alike        : left over at a bubble, rms over what passes it 5.2e-01
+   even field, area over gap: left over at a bubble, rms over what passes it 1.4e-12
+bubbles 80: volume check sum A d/3 = 1.0000000000, seams L T check 1.0000000000
+   alike parts:   speeds 0.1234 to 0.1356 (spread 9.4%), two waves apart by up to 3.21%
+   area over gap: speeds 0.999999 to 0.999999 (spread 1.5e-07), light's speed put in 1
+   lines through walls against lines along seams: 546 and 546 waves, largest difference of rates 2.3e-15
+   even field, alike        : left over at a bubble, rms over what passes it 6.0e-01
+   even field, area over gap: left over at a bubble, rms over what passes it 1.6e-12
+
+##### foam_checks3.py
+== Kelvin: rates over k: [0.99999635 0.9999974 ]
+   an even field fits the walls' flux to ['2.2e-03', '4.5e-03'] (first order in k times size)
+   seam along the light: cos 1.0000; walls stand at [109.47 125.26 125.26] degrees, their fluxes run [109.47 125.23 125.3 ] degrees apart; sizes [1.    0.999 1.   ]
+   sum of the three (flux times gap over area) over the largest: 4.2e-06
+   four seams at a corner add to 2.5e-14 of the largest; a voxel's walls add to 1.8e-10
+   energy: seams 0.500000, walls 0.500000
+   one unit on one seam leaves [ 1. -1.] at its ends, nothing at the other 94 corners
+== uneven: rates over k: [0.99999884 0.99999894]
+   an even field fits the walls' flux to ['1.1e-03', '1.1e-03'] (first order in k times size)
+   seam along the light: cos 0.9999; walls stand at [145.99 130.41  83.6 ] degrees, their fluxes run [146.   130.39  83.61] degrees apart; sizes [1. 1. 1.]
+   sum of the three (flux times gap over area) over the largest: 1.5e-05
+   four seams at a corner add to 6.3e-14 of the largest; a voxel's walls add to 3.1e-07
+   energy: seams 0.500000, walls 0.500000
+   one unit on one seam leaves [ 1. -1.] at its ends, nothing at the other 277 corners
+
+##### foam_checks4.py
+
+=== diamond net, neighbors along a bond opposite: 64 voxels, Euler 0, fills space: sum of area times gap over 3 = 1.000000
+   gap 0.4330  other sign  walls a voxel  4.00  area each 0.3248 (spread 7.2e-06)  share of the voxel's skin 0.830
+   gap 0.7071  same sign   walls a voxel 12.00  area each 0.0221 (spread 4.5e-06)  share of the voxel's skin 0.170
+   seams by how many of their three walls flip the sign: {0: 256, 2: 896}
+   surface between plus and minus: 1 piece(s), runs on in [3] directions, Euler number a cube -16
+   plus side: pieces (voxels, directions it runs on in) [(32, 3)]
+   minus side: pieces (voxels, directions it runs on in) [(32, 3)]
+   store at each voxel, coil in each wall: long waves [1, 1, 1, 1]
+   capacitor on each wall, coil round each seam: long waves [2, 2, 2, 2], speeds 0.99991 to 0.99994
+
+srs and its mirror image: nearest distance between the two nets 0.433 against 0.3536 along a bond
+
+=== srs net (plus) and its mirror image (minus): 16 voxels, Euler 0, fills space: sum of area times gap over 3 = 1.000000
+   gap 0.3535  same sign   walls a voxel  0.25  area each 0.1670 (spread 2.6e-07)  share of the voxel's skin 0.046
+   gap 0.3536  same sign   walls a voxel  2.75  area each 0.1670 (spread 1.9e-06)  share of the voxel's skin 0.508
+   gap 0.4330  other sign  walls a voxel  2.00  area each 0.1083 (spread 2.8e-06)  share of the voxel's skin 0.240
+   gap 0.5590  other sign  walls a voxel 12.00  area each 0.0155 (spread 2.2e-06)  share of the voxel's skin 0.206
+   seams by how many of their three walls flip the sign: {2: 240}
+   surface between plus and minus: 1 piece(s), runs on in [3] directions, Euler number a cube -8
+   plus side: pieces (voxels, directions it runs on in) [(8, 3)]
+   minus side: pieces (voxels, directions it runs on in) [(8, 3)]
+   store at each voxel, coil in each wall: long waves [1, 1, 1, 1]
+   capacitor on each wall, coil round each seam: long waves [2, 2, 2, 2], speeds 0.99997 to 0.99997
+
+=== the same, two cubes each way: 128 voxels, Euler 0, fills space: sum of area times gap over 3 = 1.000000
+   gap 0.3535  same sign   walls a voxel  0.02  area each 0.1670 (spread 0.0e+00)  share of the voxel's skin 0.003
+   gap 0.3536  same sign   walls a voxel  2.98  area each 0.1670 (spread 2.3e-06)  share of the voxel's skin 0.551
+   gap 0.4330  other sign  walls a voxel  2.00  area each 0.1083 (spread 3.7e-06)  share of the voxel's skin 0.240
+   gap 0.5590  other sign  walls a voxel 12.00  area each 0.0155 (spread 2.6e-06)  share of the voxel's skin 0.206
+   seams by how many of their three walls flip the sign: {2: 1920}
+   surface between plus and minus: 1 piece(s), runs on in [3] directions, Euler number a cube -8
+   plus side: pieces (voxels, directions it runs on in) [(64, 3)]
+   minus side: pieces (voxels, directions it runs on in) [(64, 3)]
+   store at each voxel, coil in each wall: long waves [1, 1, 1, 1]
+   capacitor on each wall, coil round each seam: long waves [2, 2, 2, 2], speeds 0.99997 to 0.99997
+srs: bonds 12, bond-to-bond turn [-109.47, 70.53] degrees
+its mirror image: bonds 12, bond-to-bond turn [-70.53, 109.47] degrees
+diamond: turn [-60.0, 60.0, 180.0] degrees
+
+##### foam_checks5.py
+gyroid's function at the nodes: srs [1.5]  mirror image [-1.5]
+walls between the two nets: area 3.2228 a cube (smooth gyroid 3.103), distance from the smooth gyroid rms 0.027, most 0.065 of a bond
+
+light's two hands, relative difference of speed, capacitor on each wall (area over gap), coil round each seam
+   srs alone                                                      3.77e-05 9.46e-06 2.37e-06  at 0.4, 0.2, 0.1 radian a cube
+   srs with its mirror image                                      2.85e-05 7.11e-06 1.78e-06  at 0.4, 0.2, 0.1 radian a cube
+   the same, walls inside the plus side 1.5 times the capacity    3.24e-05 8.21e-06 2.20e-06  at 0.4, 0.2, 0.1 radian a cube
+

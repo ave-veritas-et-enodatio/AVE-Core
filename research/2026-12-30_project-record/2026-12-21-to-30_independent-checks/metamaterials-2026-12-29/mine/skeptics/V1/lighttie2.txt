@@ -1,0 +1,5 @@
+test N=8 whole zone: -5.3708e-05, by the matrix program -1.7126e-05 8s
+light's own tie near the faces, M there -1.50: ['N=30 -2.27e-12', 'N=45 -3.66e-15', 'N=60 -4.47e-18', 'N=66 -3.20e-19'] plain tie with share 0.467: ['9.39e-11', '1.03e-15', '1.13e-20', '1.17e-22'] wanted 2.59e-19 62s
+   light's tie reaches the electron's weight at N=66.5, share per stage there 0.644
+light's own tie near the faces, M there -1.54: ['N=30 -2.93e-13', 'N=45 -1.33e-15', 'N=60 -1.08e-18', 'N=66 -6.62e-20'] plain tie with share 0.467: ['9.39e-11', '1.03e-15', '1.13e-20', '1.17e-22'] wanted 2.59e-19 119s
+   light's tie reaches the electron's weight at N=63.1, share per stage there 0.628

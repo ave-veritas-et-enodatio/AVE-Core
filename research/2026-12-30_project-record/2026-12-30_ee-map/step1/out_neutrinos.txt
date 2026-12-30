@@ -1,0 +1,32 @@
+1. THE BEATS
+  second, at least             0.0086 eV: 2.08 THz, one turn of the tie 23 micrometers
+  third, at least              0.0501 eV: 12.1 THz, one turn of the tie 3.94 micrometers
+  any, at most (KATRIN 2024)   0.4500 eV: 109 THz, one turn of the tie 0.439 micrometers
+  the three together: at least 0.0587 eV
+2. THE SWAP: rate offset weight^2/(2 energy). Beat lengths at 1 GeV: 988 and 33564 km
+  ok     energy kept, all exits: 1 (wanted 1)
+  ok   sun, pp: circuit 0.546, measured 0.570 +- 0.090, -0.3 uncertainties
+  ok   sun, 7Be: circuit 0.526, measured 0.530 +- 0.050, -0.1 uncertainties
+  ok   sun, pep: circuit 0.511, measured 0.430 +- 0.110, 0.7 uncertainties
+  ok   sun, 8B, SNO: circuit 0.318, measured 0.317 +- 0.018, 0.1 uncertainties
+  without the sun's load on the electron's line all four would read 0.552
+3. ONE PHASE OR TWO. The real form of the line in three directions: four real amounts a phase
+  a voltage would add a part that is all imaginary: real part 0.0e+00. A magnet of its own the same: real part 0.0e+00
+  ok     so in one phase there is no place for charge: 0 (wanted 0)
+  ok     nor for a magnet of its own: 0 (wanted 0)
+  the j is the second phase. In one phase neither can grip: no whole charge, no magnet, and forward and backward turning are one and the same
+  measured: charge of the electron's kind between -1.3 and +6.4e-13 e (arXiv 2208.06415), magnet under 6.4e-12 of the electron's (XENONnT). Two phases would give 1.6e-20 of it at 0.05 eV, far below
+4. THE TEST THAT TELLS: two electrons out, no neutrinos. Only a one-phase line lets one nucleus' neutrino be swallowed as its opposite
+  normal   order, lightest at nought: 1.4 to 3.7 meV
+  inverted order, lightest at nought: 18.9 to 48.9 meV
+  KamLAND-Zen: over 3.8e26 years, under 28 to 122 meV (arXiv 2406.11438). The inverted order is being cut into, the normal one lies some ten times lower, so a hundred times longer
+  that is under one such leak a year in 124 kg of xenon-136
+5. HOW SMALL A TIE
+  as a plain step-up on the bias: 2.88e-13 = -250.8 dB ; through two links of the bias and one stiff stage: stage at 6.1e+14 GeV
+6. COUNT OF SETTINGS: three beats + three angles + one twist = 7 with two phases ; with one phase two more twists = 9
+7. PACE
+  a 10 MeV wave of 0.45 eV lags light by 1e-15 ; measured within 2e-9 (supernova 1987A)
+8. KINDS: the Z's door counts 2.9963 +- 0.0074 of them (arXiv 1912.02067)
+9. ENERGY at rest 8.0e-21 J for 0.05 eV. Beta decay's missing energy, 1930, is how it was found
+
+7 of 7 checks pass

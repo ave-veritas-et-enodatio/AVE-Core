@@ -1,0 +1,7 @@
+split: 203.3942 GHz x ratio = 42.055 THz
+even twin: 125.14 ps over the ratio = 0.6052 ps
+odd twin: 142.0 ns over the ratio = 687 ps, if it had no new door
+odd twin into an electron and its mirror, first order: rate alpha^5 m/6, life 1.806 ps
+first step 1S to 2S: 1233607.2164 GHz x ratio = 255.071 PHz = 1054.9 eV
+tie: 1406.6 eV, positronium 6.8028 eV x ratio = 1406.6
+weight: 211.3153 MeV

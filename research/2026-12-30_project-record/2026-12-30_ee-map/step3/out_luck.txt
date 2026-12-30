@@ -1,0 +1,29 @@
+closeness of the ring: 5.08e-06; 46 fractions with denominators up to 12
+A. one formula and one fraction fixed beforehand: 1.6e-05. One formula, any of 32 fractions: 4.6e-04. 1,000 such formulas tried: 0.37
+B. 504 formulas x 46 fractions. The real three weights give 2 hit(s) as close as the ring:
+     powers 1.0 over 0.5, signs (1, 1, 1), version 1: 0.6666645 near 0.66667
+     powers 3.0 over 0.75, signs (1, 1, 1), version 1: 0.8571414 near 0.85714
+   within their own reading's uncertainty: 2
+      (1.0, 0.5, (1, 1, 1), '1') 0.6666645 near 0.66667, off 2.2e-06, uncertainty 5.1e-06
+      (3.0, 0.75, (1, 1, 1), '1') 0.8571414 near 0.85714, off 1.5e-06, uncertainty 4.7e-06
+   dice: 7.213 hits on average, at least one in 0.386 of all throws. Plus signs only (126 formulas): 1.713, at least one in 0.349
+C. quark triples within 1 % of 2/3, own rates: 1 of 80: [('cbt', (1, 1, 1), 0.6692)]
+C. quark triples within 1 % of 2/3, one common rate, the Z's: 0 of 80: []
+   dice with six weights: 0.73 on average; as many as the quarks have at their own rates in 0.47 of throws
+D. Barut 1979: muon 105.55, tau 1786.2 MeV, today 102 uncertainties off. In 1982 the tau read 1784.2 +- 3.2: Barut 0.6 and the ring -2.3 uncertainties off
+   a wrong rule spread evenly within 10 MeV of the old reading lands within 0.09 of today's: 0.0090. 2 such rules: 0.018, 10: 0.086, 100: 0.60
+E. candidate 3 lands -2.2 % off. As close among the 216: 4: [(('d/s', 0.5, 'sine', 'first'), 0.3), (('d/s', 0.5, 'tangent', 'first'), -2.2), (('u/c', 0.5, 'sine', 'second'), 1.2), (('u/c', 0.5, 'tangent', 'second'), 1.1)]
+   dice: 1.19 on average, at least one in 0.58 of throws
+F. candidate 4: 0.3180, 2.25 uncertainties off. One pattern thrown evenly between 0.25 and 0.5 lands as close: 0.115; one of eight: 0.62
+
+=== added after the freeze (18:34Z, see after-the-freeze.md) ===
+the second hit: powers 3 and 3/4, fraction 6/7: it gives the tau 1776.958 MeV, the ring gives 1776.969, read 1776.93 +- 0.09. Nobody proposes it
+dice, plus signs only and without the trivial fraction 1: at least one hit in 0.047 of throws, average 0.05
+dice on the tau alone, electron and muon as they are, tau between 200 MeV and 20 GeV: at least one hit in 0.091 of throws
+   the same, plus signs only: 0.047
+in yes-or-no questions: knowing the tau this well is worth 15.9; picking one of 504 formulas and 46 fractions costs 14.5; left over 1.4
+simplest corner of the family, powers 1/2, 1, 2, plus signs, fractions 1/3 1/2 2/3 3/4: 32 combinations, 5.0 questions, left over 10.9
+D for more rules: 5: 0.044, 10: 0.086, 30: 0.238, 100: 0.595
+E. candidate 3 with the SINE (another relation, not on the list): 0.2249 against 0.2243(8)
+F. eight patterns and how far each is from JUNO, in uncertainties: {'hexagonal': (0.25, -8.4), 'golden': (0.2764, -4.3), 'forty_five_less_the_quark_angle': (0.2814, -3.5), 'alpha_mode': (0.318, 2.3), 'tri_bimaximal': (0.3333, 4.6), 'common_mode': (0.341, 5.8), 'golden_second': (0.3455, 6.5), 'bimaximal': (0.5, 30.7)}
+ten circuits, eight fractions: at least one lands on 2/3 with a chance of 0.74

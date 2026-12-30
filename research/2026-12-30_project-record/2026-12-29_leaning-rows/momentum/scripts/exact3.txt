@@ -1,0 +1,17 @@
+plane, near, 60 parts, pace 0.00: levels below nought 251.5 251.5 251.5  mean 251.50  change +0.00  (1s)
+plane, near, 60 parts, pace 0.10: levels below nought 253.5 253.5 253.5  mean 253.50  change +2.00  (3s)
+plane, near, 60 parts, pace 0.20: levels below nought 259.5 259.5 259.5  mean 259.50  change +8.00  (3s)
+plane, near, 120 parts, pace 0.00: levels below nought 1005.0  mean 1005.00  change +0.00  (1s)
+plane, near, 120 parts, pace 0.10: levels below nought 1014.5  mean 1014.50  change +9.50  (4s)
+plane, near, 120 parts, pace 0.20: levels below nought 1040.0  mean 1040.00  change +35.00  (4s)
+  links reach 8 parts: lean misses the momentum of a lost wave by at most 1.7e-01, light's own beat^2 off by at most 2.0e-01
+plane, whole, 60 parts, pace 0.00: levels below nought 424.5 424.5 424.5  mean 424.50  change +0.00  (14s)
+plane, whole, 60 parts, pace 0.10: levels below nought 424.5 424.5 424.5  mean 424.50  change +0.00  (16s)
+plane, whole, 60 parts, pace 0.20: levels below nought 425.0 424.5 425.0  mean 424.83  change +0.33  (15s)
+  links reach 12 parts: lean misses the momentum of a lost wave by at most 8.0e-02, light's own beat^2 off by at most 2.0e-01
+plane, whole, 90 parts, pace 0.00: levels below nought 1138.0  mean 1138.00  change +0.00  (32s)
+plane, whole, 90 parts, pace 0.20: levels below nought 1138.5  mean 1138.50  change +0.50  (31s)
+space, near, 17 parts, pace 0.00: levels below nought 63.0  mean 63.00  change +0.00  (6s)
+space, near, 17 parts, pace 0.20: levels below nought 67.5  mean 67.50  change +4.50  (9s)
+space, near, 20 parts, pace 0.00: levels below nought 106.0  mean 106.00  change +0.00  (12s)
+space, near, 20 parts, pace 0.20: levels below nought 108.0  mean 108.00  change +2.00  (27s)

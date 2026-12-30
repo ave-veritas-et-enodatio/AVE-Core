@@ -1,0 +1,17 @@
+Planck length 1.616e-35 m; widest voxel 2.17e+06 of them
+light alone: spring 13 to 22 beats a voxel; a pattern lasts 2 to 20 beats
+only bending set by hand (0.0035 left over)
+  pattern lasts  2 beats: voxels wider than   137.5 to   178.9 Planck lengths = 2.2e-33 to 2.9e-33 m
+  pattern lasts  5 beats: voxels wider than   343.8 to   447.3 Planck lengths = 5.6e-33 to 7.2e-33 m
+  pattern lasts 20 beats: voxels wider than  1375.4 to  1789.2 Planck lengths = 2.2e-32 to 2.9e-32 m
+all three of gravity's terms set by hand (up to all of gravity, 1)
+  pattern lasts  2 beats: voxels wider than     8.1 to    10.6 Planck lengths = 1.3e-34 to 1.7e-34 m
+  pattern lasts  5 beats: voxels wider than    20.3 to    26.5 Planck lengths = 3.3e-34 to 4.3e-34 m
+  pattern lasts 20 beats: voxels wider than    81.4 to   105.9 Planck lengths = 1.3e-33 to 1.7e-33 m
+Where light's noise in a foam that stands still would be as stiff as gravity itself:
+  spring 13: 26 Planck lengths, 4.1e-34 m
+  spring 22: 33 Planck lengths, 5.4e-34 m
+cosmic ray: 0.2 to 3 Planck lengths, so the gap is a factor of
+  2.7 at best, 8946 at worst; with only bending by hand 46 at best
+  still cube net, light's noise 0.119: equals gravity at 2.4 Planck lengths
+  still cube net, light's noise 0.443: equals gravity at 4.7 Planck lengths

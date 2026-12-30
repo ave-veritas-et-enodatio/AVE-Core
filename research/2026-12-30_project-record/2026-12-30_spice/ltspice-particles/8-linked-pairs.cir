@@ -1,0 +1,27 @@
+* 8-linked-pairs.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* 8-linked-pairs.asc
+B1 dial 0 V=time
+XSA1 dial A1 STATION knob={half_units*a1} flip=1
+XSA2 dial A2 STATION knob={half_units*a2} flip=1
+XSB1 dial B1 STATION knob={half_units*b1} flip=-1
+XSB2 dial B2 STATION knob={half_units*b2} flip=-1
+B2 Sdial 0 V=-(V(A1)*(V(B1)-V(B2))+V(A2)*(V(B1)+V(B2)))
+B3 mean 0 I=-V(Sdial)
+C1 mean 0 1
+XL1 E1 LINKED4 one={a1} two={b1}
+R1 E1 0 1
+XL2 E2 LINKED4 one={a1} two={b2}
+R2 E2 0 1
+XL3 E3 LINKED4 one={a2} two={b1}
+R3 E3 0 1
+XL4 E4 LINKED4 one={a2} two={b2}
+R4 E4 0 1
+B4 Slines 0 V=-(V(E1)-V(E2)+V(E3)+V(E4))
+.include vacuum.lib
+.include particle-electron.txt
+.param a1=0 a2={90/half_units} b1={45/half_units} b2={135/half_units}      ; the four knob settings, degrees. An answer turns half_units times as fast as its knob
+.tran 0 1 0 0.2m uic
+.options plotwinsize=0
+.meas tran S_dial FIND V(mean) AT=1
+.meas tran S_lines FIND V(Slines) AT=1
+.end

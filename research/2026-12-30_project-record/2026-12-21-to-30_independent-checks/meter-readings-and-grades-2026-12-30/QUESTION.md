@@ -1,0 +1,2 @@
+# The question
+Asked by the thread "Document the key vacuum framings" on 2026-12-30, 16:11 UTC (readings) and 16:15 to 16:31 UTC (grades), in short: Are the 59 meter readings that serve as pass marks right, each with its error and its source? Does the rule for grading (RULE.md) hold, and would a reader who sees only the rule and the readings land on the same boxes? What to attack most: C2, C3, line 14 on links. And pages for the "6 percent" and the "nine times". More readings, if any, as one list at the end.

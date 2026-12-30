@@ -1,0 +1,7 @@
+signs 1 1 -> leftover is zero: False
+signs 1 -1 -> leftover is zero: True
+signs -1 1 -> leftover is zero: False
+signs -1 -1 -> leftover is zero: False
+found (1, -1)
+So with the momentum rule (gravity + wave = 0) what stays is, for every M:
+   (N M' - M N')/a^2 * [ (c^2-1) * wave momentum  -  2(1-lam)/(3 lam-1) * sqrt(g) (trace/sqrt(g))' ] = 0

@@ -1,0 +1,8 @@
+# 157q, my guess, Sun Dec 27 11:29:11 UTC 2026. Test note, result note, section 9MF, row 154 and the picture NOT opened. Seen: the sheet and the author's covering note ("one comparison of my own wasn't fair to the rivals", "one step of my derivation was wrong")
+1. Each pair of seams a, b at a corner: a rival loses about g_a^2 g_b^2/x^3 for two alike, 2 g_a^2 g_b^2/x^3 for electron with positron; a term with the steps g_a g_b t_a t_b (n_a.n_b) that adds up to nought or the same for all ways when the four directions add to nought. So a corner goes wrong when steps are strong against pulls and two strong seams stand close (n_a.n_b not -1/3): roughly t_a t_b over g_a g_b above 1 or so.
+2. A few in a hundred corners with t = 0.75 g; more with t over the length, as short seams step strongly.
+3. Lead 0.1 to 0.2 of a pair times the mean pull squared, flip rule still lowest everywhere, single corners not told apart. Errors of sums over pieces with rivals as big as a fifth of the lead at price 3.
+4. Right angles between the four dials, whatever directions and strengths (triangle rule for the nuclear norm holds for any pulls): so ports end NOT at a third of a turn about their own crooked seams; frame free. Cost of holding: grows with the square of how far the directions are from the regular corner, 0.02 to 0.1 of a pair.
+5. Turning one positron's sign: pays where a wall ring gains (odd walls), else costs; slow electron and positron no longer light both.
+6. One strong seam: two corners become one with six ports; with its sign free the rival may win there.
+7. Nobody pays: heat, as in 157k.

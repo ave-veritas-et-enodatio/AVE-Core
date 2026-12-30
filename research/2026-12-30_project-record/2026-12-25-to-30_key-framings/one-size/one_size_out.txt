@@ -1,0 +1,26 @@
+1. Gravity's end: a slide between voxels costs 2.97 (their number), gravity's own term is s^2/16 pi with s in Planck lengths
+   all three terms alike: 12.2   (thread: 12.2)
+   only bending matched, growth against pull 1.011 +- 0.018, two errors: 56   (thread: 56)
+   only bending matched, the closest limit, 0.0035: 207   (thread: 206)
+2. The ray's end, where light falls behind. A particle of weight m gives off light of a share x of its energy once b (x E s)^2 > (m/E)^2 / 2(1-x); easiest at x = 2/3
+   proton, b = 0.048, 0.0266 (voxels at rest) and 0.0065: 0.0009, 0.0013, 0.0025   (thread: 0.0009 to 0.0026)
+   iron, each nucleon with its even share: 2.9, 4.0, 8.0   (thread: its kindest reading, with nucleons that carry more now and then, 2.6)
+   so that reading's nucleon carries: 1.75 times its even share   (thread: -)
+   one error less energy, 2.26e20: 5.2   (thread: 5.1)
+   at 1e20 eV: 3.5 to 27   (thread: 3.4 to 26)
+   the gap to gravity's 12.2: 4.7 times at the kindest, 36 at the strictest; to the ray one error lower 2.4
+3. By hand: how close to nought the slowing has to be brought, so that the ray allows gravity's least width (the width goes with 1/sqrt b)
+   iron, 12.2 Planck lengths, 1 part in: 90 to 714   (thread: 94 to 730)
+   iron, 56 Planck lengths, 1 part in: 1,898 to 15,033   (thread: 2,000 to 16,000)
+   iron, 206 Planck lengths, 1 part in: 25,690 to 203,431   (thread: 27,000 to 210,000)
+   proton, 12.2 Planck lengths, 1 part in: 9.4e+07   (thread: 100 million)
+   iron, the widest voxel, 1 part in: 2.8e+12, 2.17 million Planck lengths   (thread: 3e12, 2.2 million)
+4. Where light runs ahead: the widths go with 1/sqrt |b| again
+   iron breaks up, b = -0.04, -0.125, -0.216: 28, 16, 12   (thread: 28, 16, 12)
+   light of 3.7 PeV splits, b = -0.01, -0.04, -0.125: 500, 250, 141   (thread: 500, 250, 140)
+5. The trembling: each voxel a mass on a spring of 95 beats/s^2, with 0.9 to 3 beats/c^2 of inertia, in three directions
+   inertia 0.9: 10.3 c/s, sways 0.23 of a width each way, holds 15.4 beats, 13,921 J at the widest voxel, 2.5e+09 J at 12.2 Planck lengths   (thread: 10.3, 0.23, 13,900 J, 2.5e9 J)
+   inertia 3: 5.6 c/s, sways 0.17 of a width each way, holds 8.4 beats, 7,625 J at the widest voxel, 1.4e+09 J at 12.2 Planck lengths   (thread: 5.6, 0.17, 7,600 J, 1.3e9 J)
+6. Energy
+   the ray brings: 51 J   (thread: 51)
+   it keeps 19 to 46 percent: 10 to 24 J, so 28 to 42 J go off as light   (thread: 10 to 23, 28 to 41)

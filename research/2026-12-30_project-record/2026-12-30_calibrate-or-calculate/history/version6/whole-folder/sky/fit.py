@@ -1,0 +1,44 @@
+"""Fits every form to DESI's 13 distances with three numbers of the early sky, and with each of three supernova sets on top. Writes sky/fits.json.
+Needs the four public clones named in dr_sky.py under DRIFT_DATA (default /home/user). About a minute.   python3 sky/fit.py"""
+import json, math, os, sys, time, hashlib
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import numpy as np
+import forms as F, dr_sky as D, lumps as Lu
+from multiprocessing import Pool
+SETS = [None, 'Pantheon+', 'Union3.1', 'DES-Dovekie']
+FORMS = [  # id, make, start of the free numbers, low, high, other starts
+    ('battery', 'steady', (), None, None, ()), ('resistor', 'late', (1.0,), None, None, ('fixed',)), ('power', 'late', (0.0,), None, None, ()), ('square', 'square', (), None, None, ()),
+    ('coil_leaky', 'coil_leaky', (0.49,), [0.3], [0.8], ()), ('coil_leaky_clumps', 'coil_leaky', (0.45,), [0.02], [0.9], ((0.3,), (0.1,))), ('future', 'future', (0.8,), [0.2], [6], ((0.6,), (1.2,))),
+    ('past', 'past', (30.0,), [0.3], [1000], ()), ('age', 'age', (), None, None, ()), ('transformer', 'fed', (0.0,), None, None, ()), ('friction', 'friction', (), None, None, ()),
+    ('w', 'w', (-1.0,), None, None, ()), ('two', 'two', (-0.9, -0.3), None, None, ())]
+def job(sn):
+    s = F.Sky(sn); b = s.best('steady'); out = {}
+    for id, make, start, low, high, more in FORMS:
+        F.READ = 'clumps' if id.endswith('clumps') else 'growth'; best = None; fixed = more == ('fixed',)
+        for st in (start,) + (() if fixed else more):
+            for p0 in ((b['p'],) if make not in ('square', 'past') else ([0.6, 0.142, 0.0222], [0.9, 0.16, 0.02], [1.4, 0.19, 0.016])):
+                try: f = s.best(make, st, fixed=fixed, p0=p0, low=low, high=high)
+                except Exception as e: continue
+                if best is None or f['chi2'] < best['chi2']: best = f
+        d = [float(x) for x in best['dials']]; q, turn = F.pace(make, best['dials'], best['p']); n = 0 if fixed else len(start)
+        r = dict(chi2=best['chi2'], worse=best['chi2'] - b['chi2'], dials=d, err=[float(math.sqrt(best['cov'][3 + i, 3 + i])) for i in range(n)], p=[float(x) for x in best['p']], q0=q, turned=turn, matter=float(D.matter(best['p'])))
+        if id == 'age': r['n'] = F.age(float(best['p'][0]), float(best['p'][1]))[1]
+        if id == 'friction': r['z'] = F.friction(*[float(x) for x in best['p']])[1]
+        if id.startswith('coil_leaky'): r['more_matter'] = F.early_share('coil_leaky', d, *best['p'][:2])[0]; r['s'] = 2/d[0] - 4
+        out[id] = r
+    F.READ = 'growth'; k = {}
+    for bao in (True, False):
+        if not bao and not sn: continue
+        a, l = Lu.fit(Lu.steady, sn, bao=bao), Lu.fit(Lu.timescape, sn, start=(0.76, 30.0), bao=bao); k['with galaxies' if bao else 'supernovae alone'] = dict(steady=a, lumps=l, worse=l['chi2'] - a['chi2'])
+    return sn or 'no supernovae', dict(count=s.count, forms=out, lumps=k)
+if __name__ == '__main__':
+    t = time.time()
+    with Pool(4) as p: res = dict(p.map(job, SETS, 1))
+    res = dict(made=time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()), seconds=round(time.time() - t, 1), data={k: D.digest(k) for k in ('bao', 'baocov', 'ppnew', 'ppcov', 'u31', 'dov', 'dovinv')},
+               program={f: hashlib.sha256(open(os.path.join(HERE, f), 'rb').read()).hexdigest()[:12] for f in ('dr_sky.py', 'forms.py', 'lumps.py', 'fit.py')}, sets=res)
+    json.dump(res, open(os.path.join(HERE, 'fits.json'), 'w'), indent=1)
+    for sn, r in res['sets'].items():
+        print(sn, r['count'])
+        for id, f in r['forms'].items(): print('   %-18s worse by %9.2f  %s +- %s  h %.4f matter %.4f q0 %.3f turned %s %s' % (id, f['worse'], [round(x, 4) for x in f['dials']], [round(x, 4) for x in f['err']], f['p'][0], f['matter'], f['q0'], None if f['turned'] is None else round(f['turned'], 2), {k: round(f[k], 3) for k in ('n', 'z', 'more_matter', 's') if k in f}))
+        for w, l in r['lumps'].items(): print('   lumps, %-18s worse by %7.2f  share of empty %.3f' % (w, l['worse'], l['lumps']['dial']))
+    print(res['seconds'], 's')

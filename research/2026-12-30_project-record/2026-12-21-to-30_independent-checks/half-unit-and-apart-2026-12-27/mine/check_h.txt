@@ -1,0 +1,33 @@
+a) S=3/2, long waves of 1e-3, speeds over the fastest, five directions
+   S.n [1. 0. 0.] [0.198  0.198  0.5939 0.5939]
+   S.n [0.71 0.71 0.  ] [0.198  0.198  0.5939 0.5939]
+   S.n [0.58 0.58 0.58] [0.198  0.198  0.5939 0.5939]
+   S.n [0.36 0.48 0.8 ] [0.198  0.198  0.5939 0.5939]
+   7/3 S.n - 4/3 (S.n)^3 [1. 0. 0.] [1372.2813 1372.2813 1372.2813 1372.2813]
+   7/3 S.n - 4/3 (S.n)^3 [0.71 0.71 0.  ] [1372.2813 1372.2813 1372.2814 1372.2814]
+   7/3 S.n - 4/3 (S.n)^3 [0.58 0.58 0.58] [1372.2813 1372.2813 1372.2814 1372.2814]
+   7/3 S.n - 4/3 (S.n)^3 [0.36 0.48 0.8 ] [1372.2813 1372.2813 1372.2814 1372.2814]
+   best pull S.n + q (S.n)^3: q = -0.47738, spread of the four speeds over six directions 1.4e-08 of their mean
+   all minima [(np.float64(-0.5), np.float64(0.0))]
+b) sharing ends, pull along the seam: price above the steps x; lowest level over a grid of waves against the level at rest
+   S=0.5 x=1.05 at rest 1.0500, lowest of all waves 0.4580, largest unreal 7e-15
+   S=0.5 x=1.40 at rest 1.4000, lowest of all waves 1.3068, largest unreal 4e-15
+   S=0.5 x=1.80 at rest 1.8000, lowest of all waves 1.7972, largest unreal 6e-15
+   S=0.5 x=1.85 at rest 1.8500, lowest of all waves 1.8492, largest unreal 4e-15
+   S=0.5 x=1.90 at rest 1.9000, lowest of all waves 1.9000, largest unreal 4e-15
+   S=0.5 x=1.95 at rest 1.9500, lowest of all waves 1.9500, largest unreal 5e-15
+   S=0.5 x=2.00 at rest 2.0000, lowest of all waves 2.0000, largest unreal 5e-15
+   S=1 x=1.05 at rest 1.0500, lowest of all waves 0.7089, largest unreal 3e-15
+   S=1 x=1.40 at rest 1.4000, lowest of all waves 1.3547, largest unreal 2e-15
+   S=1 x=1.80 at rest 1.8000, lowest of all waves 1.7987, largest unreal 4e-15
+   S=1 x=1.85 at rest 1.8500, lowest of all waves 1.8497, largest unreal 3e-15
+   S=1 x=1.90 at rest 1.9000, lowest of all waves 1.9000, largest unreal 4e-15
+   S=1 x=1.95 at rest 1.9500, lowest of all waves 1.9500, largest unreal 3e-15
+   S=1 x=2.00 at rest 2.0000, lowest of all waves 2.0000, largest unreal 6e-15
+   S=1.5 x=0.80 at rest 0.8000, lowest of all waves 0.2929, largest unreal 8e-15
+   S=1.5 x=1.40 at rest 1.4000, lowest of all waves 1.3587, largest unreal 4e-15
+   S=1.5 x=1.80 at rest 1.8000, lowest of all waves 1.7989, largest unreal 4e-15
+   S=1.5 x=1.85 at rest 1.8500, lowest of all waves 1.8498, largest unreal 4e-15
+   S=1.5 x=1.90 at rest 1.9000, lowest of all waves 1.9000, largest unreal 4e-15
+   S=1.5 x=1.95 at rest 1.9500, lowest of all waves 1.9500, largest unreal 4e-15
+   S=1.5 x=2.00 at rest 2.0000, lowest of all waves 2.0000, largest unreal 5e-15

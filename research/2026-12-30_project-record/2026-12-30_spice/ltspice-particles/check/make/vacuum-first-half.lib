@@ -1,0 +1,286 @@
+* vacuum.lib   parts for putting particles on an LTspice bench.  Version 1, 2026-12-30
+*
+* WHAT THIS IS   Known physics in circuit words. Nothing here is fitted and nothing here is evidence for a kind of vacuum.
+* UNITS          Volts, amperes and ohms are the real ones.
+*                Seconds, henries, farads and joules are the real ones times SLOW. Hertz are the real ones divided by SLOW.
+*                SLOW is a power of ten, so every digit you read is the digit of the real number.
+*                Real joules = SPICE joules / SLOW. The meters below do that for you and show energy in units of UNIT (real joules).
+* LOSS           All parts are lossless unless their name says LOSSY. Every coil says Rser=1u Rpar=1e15 out loud: LTspice otherwise gives a
+*                coil 1 milliohm and some damping of its own, and with no ohms at all it refuses rings of coils and ideal windings. A
+*                millionth of an ohm on a line of 4,108 ohms is a loss of 1 part in 4 billion a stretch. Keep method=trap: gear eats energy.
+* TWO ENGINES    Written so that LTspice and ngspice read it alike. In a B source only plain names stand in braces: ngspice pastes
+*                {x*y} in without parentheses, and then 1/{x*y} goes wrong. Start .tran runs with uic.
+* LUMPED OR NOT  T lines are distributed. LINE cells are lumps of length dx, a shortcut for a smooth line: their error falls as dx squared.
+*
+.param Pl=6.62607015e-34      ; Planck's constant, J s, exact. LTspice's own PLANCK is an old value, 2 parts in 100,000 off
+.param Qe=1.602176634e-19     ; one charge, C, exact
+.param Cl=299792458           ; light's pace, m/s, exact
+.param TwoPi=6.283185307179586
+.param Zown={Pl/(TwoPi*Qe*Qe)}   ; 4108.236 ohm, the ohms of a particle's own line when one count swings one charge. A choice of scale, not a finding
+.global Jstore
+
+* ------------------------------------------------------------------------------------------------ general parts
+* WIND   ideal winding pair, works from DC up. V(s1,s2) = n V(p1,p2), and n times the secondary's current is drawn at the primary.
+.subckt WIND p1 p2 s1 s2 params: n=1
+E1 s1 m p1 p2 {n}
+Vs s2 m 0
+F1 p1 p2 Vs {n}
+.ends WIND
+
+* GYR    gyrator. Port 1 draws g V2, port 2 draws -g V1. Stores nothing, loses nothing, and is not the same both ways.
+.subckt GYR p1 p2 s1 s2 params: g=1m
+G1 p1 p2 s1 s2 {g}
+G2 s2 s1 p1 p2 {g}
+.ends GYR
+
+* COIL   a coil without the loss that LTspice adds by itself.   VAC-side values: give henries already times SLOW
+.subckt COIL a b params: henry=1
+L1 a b {henry} Rser=1u Rpar=1e15
+.ends COIL
+
+* ------------------------------------------------------------------------------------------------ a particle's line
+* LINE1  one stretch dx of a particle's line.
+*        Line A and line B are two ordinary lossless lines (coil L, capacitor C each stretch). Facing parts sit side by side:
+*        A's capacitor at the same place as B's coil, and the other way round.
+*        TIE:  the voltage across each capacitor is fed in series into the facing coil, turned down by dx/width.  That is the weight.
+*        PORT: light's voltage makes one tie stronger and the other weaker.                                        That is the charge.
+* settings used: f0 (rest rate, Hz), charge (whole charges), dx (m), SLOW, UNIT (J).   volts = light's voltage here, real volts
+.subckt LINE1 a1 b1 a2 b2 params: volts=0
+.param tie={TwoPi*f0*dx/Cl}
+.param port={TwoPi*Qe*charge*volts*dx/(Pl*Cl)}
+.param Lx={dx*Zown/Cl*SLOW}
+.param Cx={dx/(Zown*Cl)*SLOW}
+CA a1 0 {Cx}
+LB b1 x1 {Lx} Rser=1u Rpar=1e15
+VB x1 x2 0
+EB b2 x2 a1 0 {tie+port}
+FA a1 0 VB {tie+port}
+CB b2 0 {Cx}
+LA a1 x3 {Lx} Rser=1u Rpar=1e15
+VA x3 x4 0
+EA a2 x4 b2 0 {tie-port}
+FB b2 0 VA {tie-port}
+BJ 0 Jstore I=(0.5*{Cx}*(V(a1)*V(a1)+V(b2)*V(b2))+0.5*{Lx}*(I(VA)*I(VA)+I(VB)*I(VB)))/({UNIT}*{SLOW})
+.ends LINE1
+
+.subckt LINE5 a1 b1 a2 b2 params: volts=0
+X1 a1 b1 p1 q1 LINE1 params: volts={volts}
+X2 p1 q1 p2 q2 LINE1 params: volts={volts}
+X3 p2 q2 p3 q3 LINE1 params: volts={volts}
+X4 p3 q3 p4 q4 LINE1 params: volts={volts}
+X5 p4 q4 a2 b2 LINE1 params: volts={volts}
+.ends LINE5
+.subckt LINE20 a1 b1 a2 b2 params: volts=0
+X1 a1 b1 p1 q1 LINE5 params: volts={volts}
+X2 p1 q1 p2 q2 LINE5 params: volts={volts}
+X3 p2 q2 p3 q3 LINE5 params: volts={volts}
+X4 p3 q3 a2 b2 LINE5 params: volts={volts}
+.ends LINE20
+
+* LOSSY1  the same stretch with loss, for the dummy load. Series ohms and shunt mhos in the ratio that keeps the match (Heaviside)
+*         damp = share of a wave's energy lost over dx at light's pace
+.subckt LOSSY1 a1 b1 a2 b2 params: volts=0 damp=0
+.param tie={TwoPi*f0*dx/Cl}
+.param port={TwoPi*Qe*charge*volts*dx/(Pl*Cl)}
+.param Lx={dx*Zown/Cl*SLOW}
+.param Cx={dx/(Zown*Cl)*SLOW}
+.param Rx={Zown*(damp/2+1e-12)}
+.param Px={Zown/(damp/2+1e-12)}
+CA a1 0 {Cx}
+RA a1 0 {Px}
+LB b1 x1 {Lx} Rser=1u Rpar=1e15
+RB x1 x5 {Rx}
+VB x5 x2 0
+EB b2 x2 a1 0 {tie+port}
+FA a1 0 VB {tie+port}
+CB b2 0 {Cx}
+RC b2 0 {Px}
+LA a1 x3 {Lx} Rser=1u Rpar=1e15
+RD x3 x6 {Rx}
+VA x6 x4 0
+EA a2 x4 b2 0 {tie-port}
+FB b2 0 VA {tie-port}
+.ends LOSSY1
+
+* DUMMYR, DUMMYL   dummy loads for the right and the left end: forty stretches whose loss grows as the square, so a wave runs in and
+*         nothing comes back (under 2 parts in 100,000 at the test beat, up to a few percent within a tenth of the rest beat).
+*         The line has a direction (line A's capacitor first, then its coil), so each end has its own load. Turned the wrong way round
+*         the weight changes sign at the joint, and the joint rings by itself.
+.subckt DUMMYR a0 b0 params: volts=0
+X01 a0 b0 a1 b1 LOSSY1 params: volts={volts} damp=4.6875e-05
+X02 a1 b1 a2 b2 LOSSY1 params: volts={volts} damp=0.000421875
+X03 a2 b2 a3 b3 LOSSY1 params: volts={volts} damp=0.00117187
+X04 a3 b3 a4 b4 LOSSY1 params: volts={volts} damp=0.00229687
+X05 a4 b4 a5 b5 LOSSY1 params: volts={volts} damp=0.00379687
+X06 a5 b5 a6 b6 LOSSY1 params: volts={volts} damp=0.00567188
+X07 a6 b6 a7 b7 LOSSY1 params: volts={volts} damp=0.00792188
+X08 a7 b7 a8 b8 LOSSY1 params: volts={volts} damp=0.0105469
+X09 a8 b8 a9 b9 LOSSY1 params: volts={volts} damp=0.0135469
+X10 a9 b9 a10 b10 LOSSY1 params: volts={volts} damp=0.0169219
+X11 a10 b10 a11 b11 LOSSY1 params: volts={volts} damp=0.0206719
+X12 a11 b11 a12 b12 LOSSY1 params: volts={volts} damp=0.0247969
+X13 a12 b12 a13 b13 LOSSY1 params: volts={volts} damp=0.0292969
+X14 a13 b13 a14 b14 LOSSY1 params: volts={volts} damp=0.0341719
+X15 a14 b14 a15 b15 LOSSY1 params: volts={volts} damp=0.0394219
+X16 a15 b15 a16 b16 LOSSY1 params: volts={volts} damp=0.0450469
+X17 a16 b16 a17 b17 LOSSY1 params: volts={volts} damp=0.0510469
+X18 a17 b17 a18 b18 LOSSY1 params: volts={volts} damp=0.0574219
+X19 a18 b18 a19 b19 LOSSY1 params: volts={volts} damp=0.0641719
+X20 a19 b19 a20 b20 LOSSY1 params: volts={volts} damp=0.0712969
+X21 a20 b20 a21 b21 LOSSY1 params: volts={volts} damp=0.0787969
+X22 a21 b21 a22 b22 LOSSY1 params: volts={volts} damp=0.0866719
+X23 a22 b22 a23 b23 LOSSY1 params: volts={volts} damp=0.0949219
+X24 a23 b23 a24 b24 LOSSY1 params: volts={volts} damp=0.103547
+X25 a24 b24 a25 b25 LOSSY1 params: volts={volts} damp=0.112547
+X26 a25 b25 a26 b26 LOSSY1 params: volts={volts} damp=0.121922
+X27 a26 b26 a27 b27 LOSSY1 params: volts={volts} damp=0.131672
+X28 a27 b27 a28 b28 LOSSY1 params: volts={volts} damp=0.141797
+X29 a28 b28 a29 b29 LOSSY1 params: volts={volts} damp=0.152297
+X30 a29 b29 a30 b30 LOSSY1 params: volts={volts} damp=0.163172
+X31 a30 b30 a31 b31 LOSSY1 params: volts={volts} damp=0.174422
+X32 a31 b31 a32 b32 LOSSY1 params: volts={volts} damp=0.186047
+X33 a32 b32 a33 b33 LOSSY1 params: volts={volts} damp=0.198047
+X34 a33 b33 a34 b34 LOSSY1 params: volts={volts} damp=0.210422
+X35 a34 b34 a35 b35 LOSSY1 params: volts={volts} damp=0.223172
+X36 a35 b35 a36 b36 LOSSY1 params: volts={volts} damp=0.236297
+X37 a36 b36 a37 b37 LOSSY1 params: volts={volts} damp=0.249797
+X38 a37 b37 a38 b38 LOSSY1 params: volts={volts} damp=0.263672
+X39 a38 b38 a39 b39 LOSSY1 params: volts={volts} damp=0.277922
+X40 a39 b39 a40 b40 LOSSY1 params: volts={volts} damp=0.292547
+R1 a40 0 {Zown}
+R2 b40 0 {Zown}
+.ends DUMMYR
+.subckt DUMMYL a0 b0 params: volts=0
+X01 a1 b1 a0 b0 LOSSY1 params: volts={volts} damp=4.6875e-05
+X02 a2 b2 a1 b1 LOSSY1 params: volts={volts} damp=0.000421875
+X03 a3 b3 a2 b2 LOSSY1 params: volts={volts} damp=0.00117187
+X04 a4 b4 a3 b3 LOSSY1 params: volts={volts} damp=0.00229687
+X05 a5 b5 a4 b4 LOSSY1 params: volts={volts} damp=0.00379687
+X06 a6 b6 a5 b5 LOSSY1 params: volts={volts} damp=0.00567188
+X07 a7 b7 a6 b6 LOSSY1 params: volts={volts} damp=0.00792188
+X08 a8 b8 a7 b7 LOSSY1 params: volts={volts} damp=0.0105469
+X09 a9 b9 a8 b8 LOSSY1 params: volts={volts} damp=0.0135469
+X10 a10 b10 a9 b9 LOSSY1 params: volts={volts} damp=0.0169219
+X11 a11 b11 a10 b10 LOSSY1 params: volts={volts} damp=0.0206719
+X12 a12 b12 a11 b11 LOSSY1 params: volts={volts} damp=0.0247969
+X13 a13 b13 a12 b12 LOSSY1 params: volts={volts} damp=0.0292969
+X14 a14 b14 a13 b13 LOSSY1 params: volts={volts} damp=0.0341719
+X15 a15 b15 a14 b14 LOSSY1 params: volts={volts} damp=0.0394219
+X16 a16 b16 a15 b15 LOSSY1 params: volts={volts} damp=0.0450469
+X17 a17 b17 a16 b16 LOSSY1 params: volts={volts} damp=0.0510469
+X18 a18 b18 a17 b17 LOSSY1 params: volts={volts} damp=0.0574219
+X19 a19 b19 a18 b18 LOSSY1 params: volts={volts} damp=0.0641719
+X20 a20 b20 a19 b19 LOSSY1 params: volts={volts} damp=0.0712969
+X21 a21 b21 a20 b20 LOSSY1 params: volts={volts} damp=0.0787969
+X22 a22 b22 a21 b21 LOSSY1 params: volts={volts} damp=0.0866719
+X23 a23 b23 a22 b22 LOSSY1 params: volts={volts} damp=0.0949219
+X24 a24 b24 a23 b23 LOSSY1 params: volts={volts} damp=0.103547
+X25 a25 b25 a24 b24 LOSSY1 params: volts={volts} damp=0.112547
+X26 a26 b26 a25 b25 LOSSY1 params: volts={volts} damp=0.121922
+X27 a27 b27 a26 b26 LOSSY1 params: volts={volts} damp=0.131672
+X28 a28 b28 a27 b27 LOSSY1 params: volts={volts} damp=0.141797
+X29 a29 b29 a28 b28 LOSSY1 params: volts={volts} damp=0.152297
+X30 a30 b30 a29 b29 LOSSY1 params: volts={volts} damp=0.163172
+X31 a31 b31 a30 b30 LOSSY1 params: volts={volts} damp=0.174422
+X32 a32 b32 a31 b31 LOSSY1 params: volts={volts} damp=0.186047
+X33 a33 b33 a32 b32 LOSSY1 params: volts={volts} damp=0.198047
+X34 a34 b34 a33 b33 LOSSY1 params: volts={volts} damp=0.210422
+X35 a35 b35 a34 b34 LOSSY1 params: volts={volts} damp=0.223172
+X36 a36 b36 a35 b35 LOSSY1 params: volts={volts} damp=0.236297
+X37 a37 b37 a36 b36 LOSSY1 params: volts={volts} damp=0.249797
+X38 a38 b38 a37 b37 LOSSY1 params: volts={volts} damp=0.263672
+X39 a39 b39 a38 b38 LOSSY1 params: volts={volts} damp=0.277922
+X40 a40 b40 a39 b39 LOSSY1 params: volts={volts} damp=0.292547
+R1 a40 0 {Zown}
+R2 b40 0 {Zown}
+.ends DUMMYL
+
+* ------------------------------------------------------------------------------------------------ sources and meters for a particle's line
+* TICK = the time light needs for one width, in SPICE seconds. A burst is given in ticks.
+.param TICK={1.25*SLOW/(TwoPi*ftest)}
+.param Rwave={sqrt(ftest*ftest-f0*f0)/(ftest+f0)}     ; how far line B's volts stay below line A's at the test beat: 1/3 at 5/4 of the rest beat
+
+.param PHhalf={asin(TwoPi*dx/2*sqrt(ftest*ftest-f0*f0)/Cl)}   ; phase the wave gains over half a stretch, radians
+.param Vpace={2*Rwave/(1+Rwave*Rwave)}                ; pace at the test beat over light's: 0.6 at 5/4 of the rest beat
+
+* LAUNCH  puts one count on the line, as a burst that runs to the right only.  late = middle of the burst, long = its length (ticks)
+*         An electron leads on line A. Cross the two wires behind it (a and b swapped) and the same burst is a positron:
+*         swap two leads and a motor runs backwards, swap these two and the charge changes sign.
+.subckt LAUNCH a0 b0 a1 b1 params: late=30 long=8
+.param mid={late*TICK}
+.param wide={long*TICK}
+.param early={mid-dx/2/(Vpace*Cl)*SLOW}
+.param om={TwoPi*ftest/SLOW}
+.param Va={sqrt(UNIT*SLOW*Zown/(Rwave*cos(PHhalf)*1.7724538509*wide))}
+.param Ia={Va*Rwave/Zown}
+.param Vb={Va*Rwave}
+.param Ib={Va/Zown}
+.param ph={PHhalf}
+B1 a1 a0 V={Va}*exp(-0.5*((time-{mid})/{wide})**2)*cos({om}*(time-{mid}))
+B2 0 a1 I={Ia}*exp(-0.5*((time-{early})/{wide})**2)*cos({om}*(time-{mid})+{ph})
+B3 b1 b0 V={Vb}*exp(-0.5*((time-{early})/{wide})**2)*sin({om}*(time-{mid})+{ph})
+B4 0 b1 I={Ib}*exp(-0.5*((time-{mid})/{wide})**2)*sin({om}*(time-{mid}))
+.ends LAUNCH
+
+* TONE    the same for a .ac run at the test beat ftest: a steady wave of 1 V that runs to the right only
+.subckt TONE a0 b0 a1 b1
+.param deg={PHhalf*57.29577951308232}
+V1 a1 a0 0 AC 1 0
+I2 0 a1 0 AC {Rwave/Zown} {deg}
+V3 b1 b0 0 AC {Rwave} {deg-90}
+I4 0 b1 0 AC {1/Zown} -90
+.ends TONE
+
+* METER   in-line wattmeter. V(E) = energy that has gone through from left to right, in units of UNIT
+.subckt METER a1 b1 a2 b2 E
+VA a1 a2 0
+VB b1 b2 0
+BP 0 E I=(V(a2)*I(VA)+V(b2)*I(VB))/({UNIT}*{SLOW})
+CE E 0 1
+RE E 0 1e15
+.ends METER
+
+* ------------------------------------------------------------------------------------------------ a particle's line in a magnet's field
+* FIELD1  LINE1 with a magnet's field across it. The field is a taper: from place to place the volts of line A step up and those of line B
+*         step down, by the turns ratio exp(phi), phi = charge x tesla x place^2 / (2 hbar). place in meters, tesla in tesla. Lossless.
+.subckt FIELD1 a1 b1 a2 b2 params: place=0 tesla=0
+.param tie={TwoPi*f0*dx/Cl}
+.param Lx={dx*Zown/Cl*SLOW}
+.param Cx={dx/(Zown*Cl)*SLOW}
+.param kp={charge*Qe*tesla*TwoPi/(2*Pl)}
+.param r1={exp(kp*((place+dx/2)*(place+dx/2)-place*place))}
+.param r2={exp(kp*((place+dx/2)*(place+dx/2)-(place+dx)*(place+dx)))}
+.param s1={exp(kp*((place-dx/2)*(place-dx/2)-place*place))}
+.param s2={exp(kp*((place+dx/2)*(place+dx/2)-place*place))}
+CA a1 0 {Cx}
+E1 n1 0 b1 0 {s1}
+LB n1 n2 {Lx} Rser=1u Rpar=1e15
+VB n2 n3 0
+E2 n3 n4 b2 0 {s2}
+E3 0 n4 a1 0 {tie}
+F1 b1 0 VB {s1}
+F2 0 b2 VB {s2}
+F3 a1 0 VB {tie}
+CB b2 0 {Cx}
+E4 m1 0 a1 0 {r1}
+LA m1 m2 {Lx} Rser=1u Rpar=1e15
+VA m2 m3 0
+E5 m3 m4 a2 0 {r2}
+E6 0 m4 b2 0 {tie}
+F4 a1 0 VA {r1}
+F5 0 a2 VA {r2}
+F6 b2 0 VA {tie}
+.ends FIELD1
+.subckt FIELD5 a1 b1 a2 b2 params: place=0 tesla=0
+X1 a1 b1 p1 q1 FIELD1 params: place={place} tesla={tesla}
+X2 p1 q1 p2 q2 FIELD1 params: place={place+dx} tesla={tesla}
+X3 p2 q2 p3 q3 FIELD1 params: place={place+2*dx} tesla={tesla}
+X4 p3 q3 p4 q4 FIELD1 params: place={place+3*dx} tesla={tesla}
+X5 p4 q4 a2 b2 FIELD1 params: place={place+4*dx} tesla={tesla}
+.ends FIELD5
+.subckt FIELD20 a1 b1 a2 b2 params: from=0 tesla=0
+X1 a1 b1 p1 q1 FIELD5 params: place={from*dx} tesla={tesla}
+X2 p1 q1 p2 q2 FIELD5 params: place={(from+5)*dx} tesla={tesla}
+X3 p2 q2 p3 q3 FIELD5 params: place={(from+10)*dx} tesla={tesla}
+X4 p3 q3 a2 b2 FIELD5 params: place={(from+15)*dx} tesla={tesla}
+.ends FIELD20

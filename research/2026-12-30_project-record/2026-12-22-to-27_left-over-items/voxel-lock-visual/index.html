@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The voxel lock so far</title>
+<meta name="claude:search" content="An interactive explainer with ten small physics sketches of a vacuum model built from touching spheres called voxels: clusters that lock, spheres that turn like gears, winding patterns that unwind, a wave slowing in a strained zone, a pattern handed from sphere to sphere, a lock held in one cell of a lattice, narrow patterns that stick while wide ones glide, a pulse reflected upside down, a voltage and current scale, and energy circling between a charge and a pole. Each claim carries a tag: ruled, checked, hypothesis, failed or open. A dark blueprint-style page with canvas animations, buttons and sliders.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* One visual world, kept in both themes: a cyanotype plate. Deep blue ground, chalk linework,
+     brass for spin arrows, coral for strain, aqua for waves. Status tags use their own colours and shapes.
+     Layout: one column on a phone; from 940px each figure sits beside its notes. */
+  --ground:#0b2032;
+  --panel:#0f2a40;
+  --rule:#27485f;
+  --chalk:#edf3f6;
+  --dim:#a6bdcc;
+  --brass:#ecc05f;
+  --coral:#ff8562;
+  --aqua:#88e2d3;
+  --ok:#9be0b2;
+  --guess:#c2bdff;
+  --bad:#ffa3b0;
+  --bad-bg:#4b1c2b;
+  --display:"Old Standard TT","Iowan Old Style",Georgia,serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--chalk);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0}
+p{margin:0}
+a{color:var(--aqua)}
+
+/* ---------- header */
+.top{padding:34px 0 26px;border-bottom:1px solid var(--rule)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+h1{font-size:clamp(38px,9vw,64px);line-height:1.02;margin-top:10px;font-style:italic}
+.lead{max-width:62ch;margin-top:16px;font-size:17px;color:var(--chalk)}
+.fine{max-width:62ch;margin-top:10px;font-size:14px;color:var(--dim)}
+.legend{display:grid;grid-template-columns:1fr;gap:8px;margin:22px 0 0;padding:0;list-style:none;max-width:70ch}
+.news{margin-top:24px;max-width:70ch;background:var(--panel);border:1px solid var(--brass);border-radius:6px;padding:14px 16px 16px}
+.news h2{font-family:var(--body);font-weight:600;font-size:15px}
+.news ul{margin:8px 0 0;padding-left:18px;display:grid;gap:6px;font-size:14.5px}
+.marks{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:5px;font-size:13px;color:var(--dim)}
+.marks b{display:inline-block;min-width:1.4em;font-family:var(--mono);font-weight:500}
+.part{padding:30px 0 0}
+.part h2{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);font-weight:400}
+.legend li{display:grid;grid-template-columns:104px 1fr;gap:12px;align-items:baseline;font-size:14px;color:var(--dim)}
+
+/* ---------- status tags: colour plus a mark, so they read without colour */
+.tag{display:inline-flex;align-items:center;gap:6px;justify-self:start;font-family:var(--mono);font-size:11.5px;font-weight:500;
+  letter-spacing:.04em;text-transform:uppercase;padding:3px 8px 3px 7px;border-radius:3px;border:1px solid transparent;white-space:nowrap;line-height:1.35}
+.tag::before{font-size:11px}
+.tag.ruled{background:var(--chalk);color:var(--ground)}
+.tag.ruled::before{content:"\25A0"}
+.tag.checked{border-color:var(--ok);color:var(--ok)}
+.tag.checked::before{content:"\2713"}
+.tag.guess{border:1px dashed var(--guess);color:var(--guess)}
+.tag.guess::before{content:"\25C7"}
+.tag.failed{background:var(--bad-bg);color:var(--bad);border-color:var(--bad)}
+.tag.failed::before{content:"\2715"}
+.tag.open{border-color:var(--dim);color:var(--dim)}
+.tag.open::before{content:"?"}
+
+/* ---------- figures */
+.fig{padding:38px 0 34px;border-bottom:1px solid var(--rule)}
+.fig-head .eyebrow{color:var(--brass)}
+.fig h2{font-size:clamp(27px,6.2vw,38px);line-height:1.1;margin-top:6px}
+.fig-intro{max-width:62ch;margin-top:12px;color:var(--chalk)}
+.fig-body{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:20px}
+.stage{min-width:0}
+.plate{position:relative;background:var(--panel);border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+canvas{display:block;width:100%;touch-action:pan-y;cursor:grab}
+canvas.flat{cursor:default}
+.plate.sq canvas{aspect-ratio:1/1;max-height:560px}
+.plate.wide canvas{aspect-ratio:3/2}
+.plate.band canvas{aspect-ratio:2/1}
+.plate.strip{margin-top:14px}
+.plate.strip canvas{height:72px}
+.hint{position:absolute;right:10px;top:8px;font-family:var(--mono);font-size:11px;color:var(--dim);pointer-events:none}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:13px;color:var(--dim)}
+.key span{display:inline-flex;align-items:center;gap:7px}
+.sw{width:18px;height:0;border-top:3px solid var(--chalk);display:inline-block}
+.sw.brass{border-color:var(--brass)}.sw.coral{border-color:var(--coral)}.sw.aqua{border-color:var(--aqua)}
+.sw.dot{width:10px;height:10px;border:0;border-radius:50%;background:var(--coral)}
+.sw.ring{width:11px;height:11px;border:2px dashed var(--chalk);border-radius:50%}
+.sw.pin{width:8px;height:8px;border:0;background:var(--chalk)}
+
+.controls{display:grid;gap:12px;margin-top:14px}
+.row{display:grid;gap:6px}
+.row>label,.row>.lab{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+button{font:inherit;color:var(--chalk);background:transparent;border:1px solid var(--rule);border-radius:4px;padding:9px 13px;min-height:42px;font-size:14.5px;cursor:pointer}
+button:hover{border-color:var(--dim)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--aqua);outline-offset:2px}
+button[aria-pressed="true"]{background:var(--chalk);color:var(--ground);border-color:var(--chalk);font-weight:600}
+button.go{border-color:var(--brass);color:var(--brass);font-weight:600}
+button.go:hover{background:rgba(236,192,95,.12)}
+button:disabled{opacity:.45;cursor:default}
+input[type=range]{width:100%;accent-color:var(--brass);height:32px;margin:0}
+.read{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:1px;background:var(--panel);border:1px solid var(--rule);border-radius:6px;overflow:hidden;margin-top:14px}
+.read div{background:var(--panel);padding:10px 12px;box-shadow:0 0 0 1px var(--rule)}
+.read dt{font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.read dd{margin:3px 0 0;font-family:var(--mono);font-size:19px;font-variant-numeric:tabular-nums;color:var(--chalk)}
+.read dd small{font-size:12px;color:var(--dim)}
+.read dd sup,.row sup{font-size:.62em;line-height:0}
+.status{margin-top:10px;font-size:14.5px;color:var(--brass);min-height:1.55em}
+
+.claims{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.claims li{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding-top:14px;border-top:1px solid var(--rule)}
+.claims li:first-child{border-top:0;padding-top:0}
+.claims p{font-size:15px;max-width:62ch;color:var(--chalk)}
+.claims q,.board q{font-family:var(--display);font-style:italic;font-size:1.08em;quotes:"\201C" "\201D"}
+.claims .src{color:var(--dim);font-size:13.5px}
+
+/* ---------- board */
+.board{padding:38px 0 30px}
+.board h2{font-size:clamp(27px,6.2vw,38px);line-height:1.1}
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:20px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:16px 16px 18px;min-width:0}
+.card h3{font-family:var(--body);font-weight:600;font-size:15px;margin:10px 0 8px}
+.card ul{margin:0;padding-left:18px;display:grid;gap:7px;font-size:14.5px;color:var(--chalk)}
+.card p{font-size:14.5px}
+.card.goal{border-color:var(--brass)}
+.card.slot{border-style:dashed}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+footer{padding:8px 0 44px;color:var(--dim);font-size:13px}
+footer p{max-width:70ch}
+footer p+p{margin-top:8px}
+
+@media (min-width:940px){
+  .fig-body{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px;align-items:start}
+  .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .legend{grid-template-columns:1fr 1fr;column-gap:36px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">AVE-Core &middot; spherical voxels &middot; as of 22 December 2026, second version</p>
+  <h1>The voxel lock, so far</h1>
+  <p class="lead">Ten moving figures of the picture as it stands: the vacuum as touching spheres, and the electron as a pattern on their surfaces. Every claim wears a tag, so you can tell what you ruled from what is still a guess and from what the checks knocked down.</p>
+  <p class="fine">These are standalone sketches computed in your browser. Nothing here runs or edits the AVE-Core engine.</p>
+  <ul class="legend" aria-label="What the tags mean">
+    <li><span class="tag ruled">Ruled</span><span>Grant's own words, or his choice on a card.</span></li>
+    <li><span class="tag checked">Checked</span><span>My arithmetic, a paper result or a toy run. Nobody else has reviewed it.</span></li>
+    <li><span class="tag guess">Hypothesis</span><span>A working guess. Not ruled and not tested.</span></li>
+    <li><span class="tag failed">Failed</span><span>Tried, on paper or in a toy run, and it did not hold.</span></li>
+    <li><span class="tag open">Open</span><span>Waiting on a ruling or a test.</span></li>
+  </ul>
+  <div class="news" id="new">
+    <h2>New since the first version</h2>
+    <ul>
+      <li><b>23 December: the picture has moved on.</b> <a href="https://claude.ai/artifact/FXH9Y4FxZAbkNdZ1GRbMaM">The model today</a> draws the medium with light riding the voxels' surfaces, one voxel with a core, and the two answers now standing for the electron: a spinning ring and a pair of linked waves. Read that page first. The figures below are the road to it.</li>
+      <li>The gears of Fig. 2 did not pass as a medium for light, for charge or for a lock. You chose to change the medium.</li>
+      <li><a href="#contact-medium">Fig. 6</a>: the changed medium, with one number on each contact. It gives two light waves, whole charge and a lock that stands.</li>
+      <li><a href="#narrow-wide">Fig. 7</a>: why that lock is not yet the electron. It is one grain wide.</li>
+      <li><a href="#moving-charge">Fig. 8</a>: a charge that moves, and the mirror you described.</li>
+      <li><a href="#tki-scale">Fig. 9</a>: what the TKI says about scale, and where it is valid here.</li>
+      <li><a href="#spin">Fig. 10</a>: spin one-half. Half a unit of turning is found in two places. Neither is the electron's spin yet.</li>
+      <li>On its own page: <a href="https://claude.ai/artifact/QUvjT5Zv67RaupTfzrHuyS">A cage around a trapped voxel</a>, a 3D view of your trapped-voxel idea.</li>
+      <li>On its own page: <a href="https://claude.ai/artifact/Pwc4E3wJ88DbwyfiXNmhRw">The tetrahedron in the net</a>, the frame of four, its paired wave and the (2,3) sign, with the stack of ten beside it.</li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+<div class="part"><h2>21 December: spheres, gears and arrows</h2></div>
+
+<!-- =============================================================== Fig 1 -->
+<section class="fig" id="touching-spheres">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 1</p>
+    <h2>Voxels are spheres that touch</h2>
+    <p class="fig-intro">Each voxel is a sphere. It meets its neighbours at small spots and leaves real gaps between them. Two ways to arrange them are shown: four spheres that all touch each other, and a loop of ten from the srs net.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate sq"><canvas id="c1" aria-label="Touching spheres, turning slowly"></canvas><span class="hint">drag sideways to turn</span></div>
+      <div class="key"><span><i class="sw dot" style="background:var(--chalk)"></i>contact spot</span><span id="k1ghost" hidden><i class="sw" style="opacity:.4"></i>faint spheres: the third neighbour of each loop sphere</span></div>
+      <div class="controls">
+        <div class="row"><span class="lab">Arrangement</span>
+          <div class="seg" id="f1mode"><button data-v="four" aria-pressed="true">Four spheres</button><button data-v="ring10" aria-pressed="false">Loop of ten (srs)</button></div></div>
+        <div class="row"><label for="f1apart">Pull apart to see the contact spots</label><input type="range" id="f1apart" min="0" max="1" step="0.01" value="0"></div>
+      </div>
+      <dl class="read">
+        <div><dt>Spheres</dt><dd id="r1n">4</dd></div>
+        <div><dt>Contact spots</dt><dd id="r1c">6</dd></div>
+        <div><dt>Free ways to spin</dt><dd><span id="r1f">0</span> <small>twist free</small></dd></div>
+        <div><dt>Same, twist gripped</dt><dd id="r1g">0</dd></div>
+      </dl>
+      <p class="status" id="s1"></p>
+    </div>
+    <ul class="claims">
+      <li><span class="tag checked">Checked</span><p>Four spheres that all touch each other are the smallest group that locks. No sphere can turn without slipping on a neighbour, whether twisting at a contact is free or gripped. A pair has 4 free ways to spin, a triangle has 3, and four have none.</p></li>
+      <li><span class="tag checked">Checked</span><p>On the srs net each sphere touches three others and the shortest closed loop is ten spheres. It contains no four-sphere group. With twist free the net keeps gear-train motions. With twist gripped it locks.</p></li>
+      <li><span class="tag checked">Checked</span><p>The ten-sphere loops of the srs net close into cells: one cell for every sphere, three loops round each cell, 14 spheres on its walls. The cell centres sit in the gaps and form the mirror-image net. Fig. 6 uses them.</p></li>
+      <li><span class="tag ruled">Ruled</span><p>&#8467;<sub>node</sub> is the electron's own length, not the grain of the vacuum. Whether a finer voxel exists, and how big it is, you left open.</p></li>
+      <li><span class="tag open">Open</span><p>Which packing the vacuum uses. Touching spheres on the srs net fill 18.5% of space, 0.94% away from 8&pi;&alpha; (18.3%), with no mechanism claimed. Every packing that contains four-sphere groups fills 74% or more.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- =============================================================== Fig 2 -->
+<section class="fig" id="two-layers">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 2</p>
+    <h2>Two layers, coupled like gears</h2>
+    <p class="fig-intro">Each voxel carries two things. Layer 1 is its spin axis, drawn as a headed arrow. Layer 2 is strain on its surface, passed to neighbours through the contact spots. Where two spheres touch they roll on each other, so turning one forces the next to turn. One sphere is being pushed. Watch what the others do.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate sq"><canvas id="c2" aria-label="Spheres in rolling contact, one being pushed"></canvas><span class="hint">drag sideways to turn</span></div>
+      <div class="key"><span><i class="sw brass"></i>spin axis (layer 1)</span><span><i class="sw dot"></i>load at a contact (layer 2)</span><span><i class="sw ring"></i>the pushed sphere</span></div>
+      <div class="controls">
+        <div class="row"><span class="lab">Cluster</span>
+          <div class="seg" id="f2cluster"><button data-v="pair" aria-pressed="true">Pair</button><button data-v="triangle" aria-pressed="false">Triangle</button><button data-v="four" aria-pressed="false">Four</button><button data-v="ring10" aria-pressed="false">Loop of ten</button></div></div>
+        <div class="row"><span class="lab">Push about</span>
+          <div class="seg" id="f2axis"><button data-v="up" aria-pressed="true">Upright axis</button><button data-v="side" aria-pressed="false">Level axis</button><button data-v="tilt" aria-pressed="false">Tilted axis</button></div></div>
+        <div class="row"><span class="lab">Twisting at a contact is</span>
+          <div class="seg" id="f2twist"><button data-v="free" aria-pressed="true">Free</button><button data-v="grip" aria-pressed="false">Gripped</button></div></div>
+        <div class="row"><div class="seg"><button id="f2play" class="go">Pause</button></div></div>
+      </div>
+      <dl class="read">
+        <div><dt>Free ways to spin</dt><dd><span id="r2f">4</span> <small id="r2of">of 6</small></dd></div>
+        <div><dt>Spheres turning</dt><dd><span id="r2t">2</span> <small id="r2tn">of 2</small></dd></div>
+      </dl>
+      <p class="status" id="s2"></p>
+    </div>
+    <ul class="claims">
+      <li><span class="tag guess">Hypothesis</span><p>Two layers, coupled at the contacts. Asked whether the surface is a real surface carrying a field or the phase space of the voxel's own spin, you leaned to the second: <q>I think the latter, but what do you think?</q> Then: <q>Both feels right, different analysis needed for each? But coupled?</q></p></li>
+      <li><span class="tag checked">Checked</span><p>The rule used here is rolling without slipping. The count of free motions is worked out live from that rule and matches the paper counts: pair 4, triangle 3, four 0, loop of ten 10. Gripped: 3, 1, 0, 1.</p></li>
+      <li><span class="tag checked">Checked</span><p>The corpus already carries two layers at every node: a shift and a turn, joined by one stiffness. For spheres that stiffness is the contact's grip against sliding.</p></li>
+      <li><span class="tag open">Open</span><p>Twist free or gripped. A pressed contact grips twist weakly, so this may come down to one number: how hard the spheres are pressed together.</p></li>
+      <li><span class="tag failed">Failed</span><p>As the medium for light, gears did not pass. With sphere centres free to move, every contact rule gives three long waves, one of them a push-pull wave. Light has two. Turning alone on the srs net gives exactly two, but the medium is then one-handed, and any grip on twist or roll gives light a rest mass.</p></li>
+      <li><span class="tag failed">Failed</span><p>No charge and no lock from gears. A whole turn of one sphere sends no field outward. A fast-turning sphere does not leak, but its axis tips over every time. Rolling contact is exactly linear, so nothing bends in a strong field.</p></li>
+      <li><span class="tag ruled">Ruled</span><p>You chose the way on by card: <q>Pattern at each contact.</q> Fig. 6 is that medium.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p>The glow is my picture of layer 2. The part of a push that cannot turn anything is carried by the contacts. It shows contact load, not a derived strain field.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- =============================================================== Fig 3 -->
+<section class="fig" id="pattern">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 3</p>
+    <h2>The lock is a pattern on the surfaces</h2>
+    <p class="fig-intro">You ruled that the electron is not four cells. It is a pattern, and it lives only on voxel surfaces. Two candidates are open. The hedgehog has arrows pointing outward from a centre in every direction. The (2,3) has two angles that wind 2 and 3 times around a loop. Pick one, then let it go and see whether it holds.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate sq"><canvas id="c3" aria-label="A pattern of arrows on spheres"></canvas><span class="hint">drag sideways to turn</span></div>
+      <div class="key" id="k3"></div>
+      <div class="controls">
+        <div class="row"><span class="lab">Pattern</span>
+          <div class="seg" id="f3mode"><button data-v="four" aria-pressed="true">Four spheres</button><button data-v="block" aria-pressed="false">Hedgehog in a block</button><button data-v="ring" aria-pressed="false">(2,3) on a ring</button></div></div>
+        <div class="row" id="f3holdrow"><span class="lab" id="f3holdlab">Held by hand</span>
+          <div class="seg" id="f3hold"><button data-v="off" aria-pressed="true">Nothing held</button><button data-v="on" aria-pressed="false" id="f3holdon">Hold the outer shell</button></div></div>
+        <div class="row" id="f3nrow" hidden><label for="f3n">Spheres in the ring: <span id="f3nv">14</span></label><input type="range" id="f3n" min="8" max="20" step="1" value="14"></div>
+        <div class="row"><div class="seg"><button id="f3go" class="go">Let it go</button><button id="f3reset">Start again</button></div></div>
+      </div>
+      <dl class="read">
+        <div><dt id="r3wl">Hedgehogs present</dt><dd id="r3w">1</dd></div>
+        <div><dt>Stored energy</dt><dd><span id="r3e">8.00</span> <small>toy units</small></dd></div>
+      </dl>
+      <p class="status" id="s3"></p>
+    </div>
+    <ul class="claims">
+      <li><span class="tag ruled">Ruled</span><p>The electron is a pattern on voxel surfaces: <q>Pattern, which can only exists on surfaces of voxels.</q> The four-sphere group stays the smallest lock, but it is not the electron.</p></li>
+      <li><span class="tag open">Open</span><p>Which pattern carries charge, the hedgehog or the (2,3). Your words: <q>Idk, keep both open and look for ways to derive?</q></p></li>
+      <li><span class="tag failed">Failed</span><p>Standing still and left alone, every pattern unwound. The (2,3) was lost in 390 of 390 runs. Four outward arrows sit at the top of the energy hill. A hedgehog in a block leaves as soon as the outer shell is let go.</p></li>
+      <li><span class="tag checked">Checked</span><p>What does keep them, by hand: an outer shell held fixed keeps the hedgehog, and a tilt held fixed keeps the (2,3) on rings of 13 or more. A (2,3) needs at least 7 spheres around the loop to exist at all.</p></li>
+      <li><span class="tag failed">Failed</span><p>Letting contacts weaken or break under strain did not rescue it. No version gave a restoring pull. The (2,3) survived in 384 of 1,125 runs, and only on contacts that had gone dead.</p></li>
+      <li><span class="tag checked">Checked</span><p>Set turning, a pattern can hold while it is alone. In the toy with inertia, a turning (2,3) on a lone ring holds if both angles turn the same way fast enough, from 13 spheres up. Four arrows spinning as tops hold above a threshold spin.</p></li>
+      <li><span class="tag failed">Failed</span><p>Joined to a surrounding medium, the turning patterns leak away. A spinning core in a close-packed block stopped wrapping within 1 to 31 time units. The leak shuts off only when the turning is faster than any wave the medium carries. Started from rest, both patterns are lost as before.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p>Limits of this figure. It only relaxes, so nothing here has inertia. Its rule is that touching neighbours want to agree, which is not the gear rule of Fig. 2. With a gear-type rule, four arrows that cancel would be the lowest state of a four-sphere group. That is worked on paper and not run.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- =============================================================== Fig 4 -->
+<section class="fig" id="light">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 4</p>
+    <h2>Light as a small wave that slows under strain</h2>
+    <p class="fig-intro">A small disturbance does not unwind anything. It passes as a slight wobble of the arrows, handed from voxel to voxel while each voxel stays where it is. Here a flat wave comes in from the left and crosses a strained zone, marked by the dashed circle.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate wide"><canvas id="c4" class="flat" aria-label="A wave crossing a strained zone, seen from above"></canvas></div>
+      <div class="key"><span><i class="sw"></i>each mark is one voxel's arrow, seen from above</span><span><i class="sw aqua"></i>wave crest</span><span><i class="sw ring"></i>strained zone</span></div>
+      <div class="controls">
+        <div class="row"><span class="lab">In the strained zone, waves</span>
+          <div class="seg" id="f4sign"><button data-v="slow" aria-pressed="true">Slow down (ruled)</button><button data-v="fast" aria-pressed="false">Speed up (older corpus line)</button></div></div>
+        <div class="row"><label for="f4amt">How much (picked by hand)</label><input type="range" id="f4amt" min="0" max="1" step="0.01" value="0.45"></div>
+        <div class="row"><div class="seg"><button id="f4play" class="go">Pause</button></div></div>
+      </div>
+      <dl class="read">
+        <div><dt>Speed at the centre</dt><dd><span id="r4c">69</span>% <small>of normal</small></dd></div>
+        <div><dt>Wavefronts bend</dt><dd id="r4b" style="font-size:16px">toward the zone</dd></div>
+      </dl>
+      <p class="status" id="s4"></p>
+    </div>
+    <ul class="claims">
+      <li><span class="tag ruled">Ruled</span><p>Waves slow under strain. Asked whether all waves slow, you answered: <q>Yes, but uniformly?</q> This reverses the corpus position of 18 May 2026 that speed rises in the saturated core. The affected lines are listed, not edited.</p></li>
+      <li><span class="tag open">Open</span><p>Your <q>uniformly?</q> What measurement says: near a mass everything slows by the same amount. In very strong fields the two polarisations of light slow by different amounts, in ratio 7 to 4. A contact law would have to give both. A spring that softens gives 3 to 1.</p></li>
+      <li><span class="tag checked">Checked</span><p>On the changed medium, with the sphere angles spread (Fig. 8), a strong field does slow light, the sign you ruled. The bend only starts at the full scale of one grain, about 29 orders above where the measured vacuum starts to bend.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p>What light is made of has moved on. In this figure it is a wobble of spin axes. In the changed medium of Fig. 6 it is a ripple of the numbers on the contacts. Neither is ruled. The corpus puts light in sideways motion of the nodes (ruling of 3 July 2026).</p></li>
+      <li><span class="tag failed">Failed</span><p>No sphere-contact rule gives light's two polarisations. Spin alone under rolling contact carried no long waves in the toy with inertia. With sphere centres free to move, every rule gave three, one of them along the direction of travel. The changed medium of Fig. 6 does give two.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p>Slowing bends wavefronts toward the strained zone, which is what a pattern needs to trap itself. Speeding up bends them away. The size and reach of the effect here are picked by hand. No contact law has produced them yet.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- =============================================================== Fig 5 -->
+<section class="fig" id="hand-off">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 5</p>
+    <h2>The pattern moves, the voxels stay</h2>
+    <p class="fig-intro">Nothing travels except the arrangement. Here the outer shell of a block is held as a hedgehog around one point, and that point is pushed across the block. No sphere leaves its place. The bright spheres are the ones holding the pattern at that moment.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate sq"><canvas id="c5" aria-label="A hedgehog pattern handed from one group of spheres to the next"></canvas><span class="hint">drag sideways to turn</span></div>
+      <div class="key"><span><i class="sw brass"></i>arrows inside the block</span><span><i class="sw" style="opacity:.5"></i>shell arrows, held by hand</span><span><i class="sw dot"></i>the point being pushed</span></div>
+      <div class="controls">
+        <div class="row"><label for="f5s">Push the point across the block</label><input type="range" id="f5s" min="-1.3" max="1.3" step="0.01" value="-1.3"></div>
+        <div class="row"><div class="seg"><button id="f5play" class="go">Pause</button></div></div>
+      </div>
+      <dl class="read">
+        <div><dt>Hedgehogs in the block</dt><dd id="r5w">1</dd></div>
+        <div><dt>Held between</dt><dd><span id="r5k">4</span> <small>spheres</small></dd></div>
+        <div><dt>Hand-offs so far</dt><dd id="r5h">0</dd></div>
+      </dl>
+      <p class="status" id="s5"></p>
+    </div>
+    <ul class="claims">
+      <li><span class="tag guess">Hypothesis</span><p><q>The voxel stays, it's just the boundary conditions that are transferring the strain.</q> <span class="src">Spoken on a call. The wording is from speech-to-text.</span></p></li>
+      <li><span class="tag checked">Checked</span><p>In the toy push, on a block of 2,112 spheres, the count stayed exactly 1 and always sat in one gap. It alternated between four-sphere and six-sphere gaps, preferred the six-sphere gap by 0.31 toy units, and moved in jerks. This figure repeats that run on 140 spheres.</p></li>
+      <li><span class="tag failed">Failed</span><p>The pattern is only here because the shell is held by hand. Nothing in the toys yet makes a pattern hold itself, moving or still.</p></li>
+      <li><span class="tag failed">Failed</span><p>The inertia test did not pass. Pushed in the toy with inertia, a held hedgehog showed 0.48 to 0.65 of the inertia its energy calls for, falling as the block grew. A control case with a known answer came out at 1.0008. The hops also cause drag.</p></li>
+    </ul>
+  </div>
+</section>
+
+<div class="part"><h2>22 December: one number on each contact</h2></div>
+
+<!-- =============================================================== Fig 6 -->
+<section class="fig" id="contact-medium">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 6 &middot; new</p>
+    <h2>The changed medium: one number on each contact</h2>
+    <p class="fig-intro">The gears did not carry light or charge, so you chose a different medium: one number on every contact between spheres, with no sphere having a zero mark of its own. The ten-sphere loops close into cells centred in the gaps. A whole turn held in one cell is the lock. Each arrow shows how much of that turn passes through one loop.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate sq"><canvas id="c6" aria-label="The lock: a whole turn held in one cell of the srs net, with its field through the surrounding loops"></canvas><span class="hint">drag sideways to turn</span></div>
+      <div class="key"><span><i class="sw brass"></i>share of the turn through each loop</span><span><i class="sw dot"></i>where the whole turn sits</span><span><i class="sw dot" style="background:var(--aqua)"></i>a contact, where one number lives (cell view)</span></div>
+      <div class="controls">
+        <div class="row"><span class="lab">Show</span>
+          <div class="seg" id="f6mode"><button data-v="field" aria-pressed="true">The lock and its field</button><button data-v="cell" aria-pressed="false">One cell</button></div></div>
+        <div class="row"><label for="f6push">Push the lock toward the next cell</label><input type="range" id="f6push" min="0" max="1" step="0.005" value="0"></div>
+      </div>
+      <dl class="read">
+        <div><dt>Through the loop between the two cells</dt><dd><span id="r6a">0.33</span> <small>of a turn</small></dd></div>
+        <div><dt>Extra energy while pushed</dt><dd><span id="r6b">0.0</span>% <small>of its own</small></dd></div>
+        <div><dt>The whole turn sits in the</dt><dd id="r6c" style="font-size:16px">first cell</dd></div>
+      </dl>
+      <p class="status" id="s6"></p>
+    </div>
+    <ul class="claims">
+      <li><span class="tag ruled">Ruled</span><p>You chose this medium and each step on it by card: <q>Pattern at each contact</q>, then <q>The lock and its mass</q>, then <q>Whole turns and h, brought forward</q>.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p>It rests on three assumptions of mine that are yours to rule on. No sphere has a zero mark for its pattern. The number on a contact is an angle. The standard quantum rule applies to that angle, with &#295; put in, not derived.</p></li>
+      <li><span class="tag checked">Checked</span><p>Light passes. Exactly two waves, both sideways, one speed in every direction and no handedness, at all 5,096 wavelengths and directions sampled. Gamma-ray burst timing then allows a grain no larger than about 5&nbsp;&times;&nbsp;10<sup>&minus;28</sup> m.</p></li>
+      <li><span class="tag checked">Checked</span><p>Charge comes out whole. The count in each cell is a whole number, it is kept, and two counts pull on each other by Coulomb's law. With the quantum rule the count on each sphere is whole too, and the two are tied: one unit of each, multiplied, is one full turn times &#295;, which is h. Your words: <q>I e one full turn of the gear.</q></p></li>
+      <li><span class="tag checked">Checked</span><p>The lock stands. One unit is the state of least energy and it is stable, with one energy. A third of a turn passes through each of its three loops and a sixth through the next six. This figure works that field out live on 75 cells.</p></li>
+      <li><span class="tag failed">Failed</span><p>The count in the cells cannot be the electron's charge: with the quantum rule, light would no longer be free. The count on the spheres is admitted, at the measured strength of 1/137, but by itself it cannot move. Fig. 8 takes that up.</p></li>
+      <li><span class="tag failed">Failed</span><p>Not yet a particle. The lock is stuck: a step to the next cell costs 10.65% of its own energy. It is far too heavy: about 5&nbsp;&times;&nbsp;10<sup>12</sup> electron masses at the largest grain light allows. It has no spin, and no heavier state that could be the muon.</p></li>
+      <li><span class="tag checked">Checked</span><p>This medium is a known one: the textbook model of electricity and magnetism on a lattice. It supplies light and whole charge. It does not supply the electron.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- =============================================================== Fig 7 -->
+<section class="fig" id="narrow-wide">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 7 &middot; new</p>
+    <h2>Narrow patterns stick, wide ones glide</h2>
+    <p class="fig-intro">Every lock found so far is one grain wide. The electron is not: its own length is at least 7.7&nbsp;&times;&nbsp;10<sup>14</sup> grains. This stand-in shows why the width matters. One whole turn is shared along a line of grains. Keep it narrow and push, and it sticks at each grain. Widen it and the same push carries it along.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate band"><canvas id="c7" class="flat" aria-label="A whole turn shared along a line of grains"></canvas></div>
+      <div class="key"><span><i class="sw brass"></i>grains that carry part of the turn, and the share of the turn done</span><span><i class="sw" style="opacity:.55"></i>grains at rest</span><span>The line is a loop: a pattern that leaves on the right comes back on the left.</span></div>
+      <div class="controls">
+        <div class="row"><label for="f7w">Width of the pattern: <span id="f7wv">0.5</span> grains</label><input type="range" id="f7w" min="0.4" max="4" step="0.1" value="0.5"></div>
+        <div class="row"><div class="seg"><button id="f7push" class="go">Push it</button><button id="f7reset">Start again</button></div></div>
+      </div>
+      <dl class="read">
+        <div><dt>Cost of one step, as a share of its energy</dt><dd><span id="r7b">18.1</span>%</dd></div>
+        <div><dt>Moved since the push began</dt><dd><span id="r7m">0.0</span> <small>grains</small></dd></div>
+      </dl>
+      <p class="status" id="s7"></p>
+
+      <div class="plate strip"><canvas id="c7b" class="flat" aria-label="Lengths from the grain to the electron on a scale of powers of ten"></canvas></div>
+      <ul class="marks">
+        <li><b>1</b>largest grain that light allows, 5&nbsp;&times;&nbsp;10<sup>&minus;28</sup> m</li>
+        <li><b>2</b>charge still looks like a point in scattering, 10<sup>&minus;18</sup> m</li>
+        <li><b>3</b>grain at which the Fig. 6 lock would weigh one electron, 2.4&nbsp;&times;&nbsp;10<sup>&minus;15</sup> m</li>
+        <li><b>4</b>the electron's own length, 3.9&nbsp;&times;&nbsp;10<sup>&minus;13</sup> m</li>
+      </ul>
+      <div class="controls">
+        <div class="row"><label for="f7d">Try a grain size: <span id="f7dv"></span></label><input type="range" id="f7d" min="-28.3" max="-12" step="0.05" value="-27.3"></div>
+      </div>
+      <dl class="read">
+        <div><dt>The Fig. 6 lock would weigh</dt><dd><span id="r7mass"></span> <small>electrons</small></dd></div>
+        <div><dt>Electron's length in grains</dt><dd id="r7wide"></dd></div>
+        <div><dt>Passes the light-timing test</dt><dd id="r7light">yes</dd></div>
+      </dl>
+    </div>
+    <ul class="claims">
+      <li><span class="tag checked">Checked</span><p>Every lock on the branch is one grain wide, with an energy on the grain's own scale. The electron's rest energy is 1.3&nbsp;&times;&nbsp;10<sup>&minus;15</sup> of that, and its own length is at least 7.7&nbsp;&times;&nbsp;10<sup>14</sup> grains.</p></li>
+      <li><span class="tag checked">Checked</span><p>The four blockers are one mismatch. The lock is stuck in its cell, it carries the full field energy of a point charge, it has no inside (so no spin and no heavier state), and the medium slows light only at fields 29 powers of ten too strong. All four follow from the lock being one grain wide.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p>The electron is a wide pattern. When this was put to you, you said: <q>That was my intuition as well, let&rsquo;s keep pushing forward.</q> That is your view, not a ruling on what sets the width.</p></li>
+      <li><span class="tag open">Open</span><p>What sets a second length. The medium has one length, the grain. A wide pattern needs a second one about 10<sup>15</sup> times larger and nothing supplies it yet. The charge must also stay point-like in scattering while the energy spreads.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p>This figure is a standard stand-in, a line of pendulums joined by springs, not the srs medium. The width is set by hand. In it a wide pattern also shortens as it speeds up and has inertia equal to its energy over c&sup2;, which is what the electron needs.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p>Spin may have to come before mass. In standard theory, spin one-half is what keeps the field of a point charge from dominating its mass. A suggestion of mine, not decided.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- =============================================================== Fig 8 -->
+<section class="fig" id="moving-charge">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 8 &middot; new</p>
+    <h2>A charge that moves, and the mirror</h2>
+    <p class="fig-intro">To let the count on a sphere move, each sphere was given one angle of its own that can hand its count to a neighbour. Two states follow. With the sphere angles in step the medium is a superconductor: a small wave cannot enter and is thrown back upside down. With the angles spread, light stays free and the charge can hop. Send a pulse at the wall and see.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate band"><canvas id="c8" class="flat" aria-label="A pulse meeting a region where the sphere angles are in step"></canvas></div>
+      <div class="key"><span><i class="sw aqua"></i>a small wave</span><span><i class="sw brass"></i>the edge of the region being tested</span></div>
+      <div class="controls">
+        <div class="row"><span class="lab">Sphere angles on the right are</span>
+          <div class="seg" id="f8state"><button data-v="step" aria-pressed="true">In step</button><button data-v="spread" aria-pressed="false">Spread</button></div></div>
+        <div class="row"><label for="f8m">How strongly spheres and contacts are tied (picked by hand)</label><input type="range" id="f8m" min="0.01" max="0.5" step="0.01" value="0.3"></div>
+        <div class="row"><div class="seg"><button id="f8send" class="go">Send a pulse</button><button id="f8play">Pause</button></div></div>
+      </div>
+      <dl class="read">
+        <div><dt>Wave thrown back</dt><dd><span id="r8a">&hellip;</span> <small>&times; the pulse</small></dd></div>
+        <div><dt>Wave let through</dt><dd><span id="r8b">&hellip;</span> <small>&times; the pulse</small></dd></div>
+      </dl>
+      <p class="status" id="s8"></p>
+    </div>
+    <ul class="claims">
+      <li><span class="tag guess">Hypothesis</span><p>One angle on each sphere is a new assumption of mine, with two new constants that are not derived. You chose the step by card: <q>One angle on each sphere.</q></p></li>
+      <li><span class="tag checked">Checked</span><p>The charge moves. The count on a sphere is whole, the total is kept, and when a unit hops to a neighbour its line of field follows it.</p></li>
+      <li><span class="tag checked">Checked</span><p>In step, the medium reflects with &minus;1. That is what you said aloud: <q>a short circuit causing a -1 coefficient of reflection.</q> It is also the first place a second length appears, but only where light is not free.</p></li>
+      <li><span class="tag checked">Checked</span><p>Spread, light stays free and a strong field slows it. That state exists only by the quantum rule, so this figure can only draw it as a free medium.</p></li>
+      <li><span class="tag failed">Failed</span><p>Not yet the electron's charge. The moving unit is still too heavy. Its inertia does not know its rest energy. Its energies stop below twice its rest energy, where the LEP ring took electrons to 204,500 times theirs. Its top speed is unrelated to light's.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- =============================================================== Fig 9 -->
+<section class="fig" id="tki-scale">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 9 &middot; new</p>
+    <h2>What the TKI says about scale</h2>
+    <p class="fig-intro">You asked what the TKI from the AVE axioms tells us about scale, and whether it is valid here. The TKI translates the mechanics into circuit terms: slip becomes charge, force becomes voltage, speed becomes current. Change the size of the pattern below. Voltage and current rise together by the same factor and their ratio never moves. The translation has no length of its own.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate band"><canvas id="c9" class="flat" aria-label="Voltage, current and their ratio for a pattern of a chosen size, on scales of powers of ten"></canvas></div>
+      <div class="key"><span><i class="sw dot" style="background:var(--brass)"></i>voltage and current of the chosen pattern</span><span><i class="sw dot" style="background:var(--aqua)"></i>their ratio</span><span>Each tick is a factor of ten.</span></div>
+      <div class="controls">
+        <div class="row"><label for="f9l">Size of the pattern: <span id="f9lv"></span></label><input type="range" id="f9l" min="-27.301" max="-12.413" step="0.001" value="-12.413"></div>
+        <div class="row"><span class="lab">Jump to</span><div class="seg" id="f9jump"><button data-v="electron">The electron's length</button><button data-v="grain">One grain</button></div></div>
+      </div>
+      <dl class="read">
+        <div><dt>Voltage</dt><dd id="r9v"></dd></div>
+        <div><dt>Current</dt><dd id="r9i"></dd></div>
+        <div><dt>Voltage &divide; current</dt><dd>4,108 &Omega;</dd></div>
+      </dl>
+      <p class="status" id="s9"></p>
+    </div>
+    <ul class="claims">
+      <li><span class="tag ruled">Ruled</span><p>The corpus records the TKI as Axiom 2, with charge as slip, and as ratified by you on 21 July 2026 as a translation that is exact for long waves. It is recorded there as a translation, not a derivation.</p></li>
+      <li><span class="tag checked">Checked</span><p>It has no length of its own. A pattern of any size that carries one charge translates to the same line: 4,108 &Omega;. So the TKI cannot supply the second length that Fig. 7 is missing.</p></li>
+      <li><span class="tag checked">Checked</span><p>The electron and a grain-sized lock sit on that one line, far apart in level. The electron is at 511 kV and 124 A. A lock one grain wide, at 5&nbsp;&times;&nbsp;10<sup>&minus;28</sup> m, is at 4&nbsp;&times;&nbsp;10<sup>20</sup> V and 10<sup>17</sup> A. The electron's level is 1.3&nbsp;&times;&nbsp;10<sup>&minus;15</sup> of the grain's.</p></li>
+      <li><span class="tag checked">Checked</span><p>One pure number comes out: 4,108 &Omega; over the 377 &Omega; of free space is 10.9, which is 1 over 4&pi;&alpha;. That is the same renaming of &alpha; the whole-turns step already gave. It is not a derivation of &alpha;.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p>It is valid on the changed medium one way only. Read the whole number on a contact as the slip, with the angle as its partner. Then all six rows of the translation hold exactly, the charge is the count on the spheres, and the angle reverses when time is reversed, which was an open debt. Read the other way, it gives the reading that lost free light. This is my reading and yours to rule on.</p></li>
+      <li><span class="tag open">Open</span><p>The locks so far are one grain wide. That is outside the long-wave range in which the TKI was ratified.</p></li>
+      <li><span class="tag open">Open</span><p>What law gives a factor of 10<sup>15</sup>. An exponential would need an exponent of at least 34. The largest exponent the medium has produced so far is 7. Proposed as the next scale work, after spin. Not started.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- =============================================================== Fig 10 -->
+<section class="fig" id="spin">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 10 &middot; new</p>
+    <h2>Half a unit of turning, found in two places</h2>
+    <p class="fig-intro">You brought spin forward. Two places in the changed medium were tested on paper and each carries half a unit of turning. Neither is the electron's spin yet. The picture shows the first place: a charge near a pole, where the pole is the lock of Fig. 6. Their crossed fields hold a flow of energy that circles the line between them. The turning stored in that flow is half of &#295; at any distance.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate sq"><canvas id="c10" aria-label="A charge and a pole with energy flowing in circles round the line between them"></canvas><span class="hint">drag sideways to turn</span></div>
+      <div class="key"><span><i class="sw brass"></i>energy flowing round the line between them</span><span><i class="sw dot" style="background:var(--brass)"></i>a charge: one count on a sphere</span><span><i class="sw dot"></i>a pole: the lock of Fig. 6</span></div>
+      <div class="controls">
+        <div class="row"><label for="f10s">Move them apart</label><input type="range" id="f10s" min="1.4" max="3" step="0.05" value="2"></div>
+      </div>
+      <dl class="read">
+        <div><dt>Distance between them</dt><dd><span id="r10d">2.0</span> <small>grains</small></dd></div>
+        <div><dt>Turning stored in the flow, at every distance</dt><dd>&frac12; &#295;</dd></div>
+      </dl>
+      <p class="status">Farther apart the fields are weaker and the region they fill is larger. The two cancel exactly, so the stored turning does not change.</p>
+    </div>
+    <ul class="claims">
+      <li><span class="tag ruled">Ruled</span><p>You chose this step by card: <q>Spin one-half, brought forward.</q> Paper only, with the tests frozen before any sums were done. No new assumption was added.</p></li>
+      <li><span class="tag checked">Checked</span><p>Place 1, a charge near a pole. Their joint field stores half of &#295;, a textbook result from 1904 that needs no property of the medium. On the lattice it shows up as it should: the charge's lowest level is twofold next to a pole and single without one, on blocks of 99, 302 and 757 cells. Such a pair also obeys exclusion, so no two can share a state.</p></li>
+      <li><span class="tag failed">Failed</span><p>That pair is not the electron. It carries a magnetic pole 68.5 times the electron's charge, and a pair with no net pole has no half unit. It is far too heavy: the grain would have to be 1.15&nbsp;&times;&nbsp;10<sup>&minus;11</sup> m or larger, against a limit of 5&nbsp;&times;&nbsp;10<sup>&minus;28</sup> m. And the charge does not bind to the pole.</p></li>
+      <li><span class="tag checked">Checked</span><p>Place 2, the moving charge of Fig. 8. At one wavelength, half a wavelength per cube side of the net, its waves come in two parts with one speed in every direction. Turn the net half a turn about one axis and then about another. Doing it in the other order flips the sign of the wave. That sign is the mark of spin one-half. Nothing is turning in space: the sign comes from one step of the net.</p></li>
+      <li><span class="tag checked">Checked</span><p>Those two-part waves have a magnetic moment that fits g = 2 for a half unit, to 1.6%. It would fit g = 1 for a whole unit equally well. The moment cannot tell the two apart.</p></li>
+      <li><span class="tag failed">Failed</span><p>Those waves are not the electron either. The charge's lowest state is single, and the two-part waves lie above it. Each level has one handedness, where the electron has both. Their speed equals light's only if a constant is tuned, and then the fastest wave goes at twice the speed of light. And the count does not obey exclusion, which electrons obey to better than 4.2&nbsp;&times;&nbsp;10<sup>&minus;29</sup> in experiment.</p></li>
+      <li><span class="tag open">Open</span><p>Four things have to be true together for the electron's spin. The charge obeys exclusion. Its lowest states are two-part, with both hands at one level. Their speed is light's. There is no net pole. No mechanism is named yet.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p>A published model on the same kind of medium, by Levin and Wen in 2005, gets exclusion from one sign in the loop term, and electrons together with light from half a turn of phase per doubled square. I have read it in summary only. It has not been tried on the srs net. It would be a changed assumption with its own frozen note, and even there the speeds match only by tuning.</p></li>
+      <li><span class="tag open">Open</span><p>A third place is not tested: a spin on each sphere from the start. That is Axiom 1 of the corpus and your lean on the surface as a spin phase space.</p></li>
+      <li><span class="tag open">Open</span><p>Your next choice is on a card in the branch thread: the sign that gives exclusion, what law gives the big ratio, a spin on each sphere, or pause.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- =============================================================== board -->
+<section class="board" id="where-it-stands">
+  <p class="eyebrow">Summary</p>
+  <h2>Where each piece stands</h2>
+  <div class="cols">
+    <div class="card goal">
+      <span class="tag ruled">Ruled</span>
+      <h3>The test for the whole program</h3>
+      <p><q>If we can prove the muon mass ratio from a model where we treat vacuum voxels as spheres and we do it on this branch, we will treat that as a success criteria for this program.</q></p>
+      <ul style="margin-top:10px">
+        <li>Target: <span class="num">206.768</span>. Spoken on a call, wording from speech-to-text.</li>
+        <li>Pass within 0.23%, fail beyond 1%, tau from the same model. You accepted these with <q>let's evaluate each time we use the limits</q>.</li>
+        <li>Not attempted yet. No lock so far has a heavier state that could be the muon, and none has the electron's spin.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag ruled">Ruled</span>
+      <h3>Your rulings and choices</h3>
+      <ul>
+        <li>The electron is a pattern that exists only on voxel surfaces.</li>
+        <li>Waves slow under strain.</li>
+        <li>&#8467;<sub>node</sub> is the electron's own length. The grain of the vacuum is left open.</li>
+        <li>Ten derivations, in order: <q>Nope proceed as ordered.</q></li>
+        <li>By card since then: Pattern at each contact. The lock and its mass. Whole turns and h, brought forward. One angle on each sphere. Spin one-half, brought forward.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag checked">Checked</span>
+      <h3>What holds</h3>
+      <ul>
+        <li>Four touching spheres are the smallest lock for rolling spheres.</li>
+        <li>The srs net's loops of ten close into cells, one per sphere.</li>
+        <li>One number per contact gives exactly two light waves, one speed, no handedness.</li>
+        <li>With the number an angle, charge is whole and follows Coulomb's law.</li>
+        <li>With the quantum rule put in, the two counts are tied by h.</li>
+        <li>One whole turn in a cell is a stable lock with one energy.</li>
+        <li>Sphere angles in step make a mirror that reflects with &minus;1.</li>
+        <li>The TKI has no length of its own: every size sits at 4,108 &Omega;.</li>
+        <li>Half a unit of turning exists in two places: a charge near a pole, and the moving charge's two-part waves.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag failed">Failed</span>
+      <h3>What was knocked down</h3>
+      <ul>
+        <li>Arrow patterns standing still with nothing held: all unwound.</li>
+        <li>Gears as the medium: three waves or a one-handed vacuum, no Coulomb field, no lock, no slowing of light in a strong field.</li>
+        <li>The lock of Fig. 6 as a particle: stuck in its cell, 5&nbsp;&times;&nbsp;10<sup>12</sup> times too heavy, no spin, no muon.</li>
+        <li>The count in the cells as the electron's charge.</li>
+        <li>The moving charge of Fig. 8 as the electron: too heavy, inertia unrelated to rest energy, energies that stop.</li>
+        <li>Either half unit of Fig. 10 as the electron's spin: one carries a pole, the other does not obey exclusion.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag open">Open</span>
+      <h3>Waiting on you or on a test</h3>
+      <ul>
+        <li>What sets a second length, about 10<sup>15</sup> grains.</li>
+        <li>My assumptions on the changed medium: no zero mark on a sphere, the number is an angle, the quantum rule, one angle on each sphere.</li>
+        <li>What the number on a contact is. It has to be an angle that reverses when time is reversed.</li>
+        <li>Whether the whole number on a contact is the slip of the TKI.</li>
+        <li>Your next step after spin, on a card: the sign that gives exclusion, the law for the big ratio, a spin on each sphere, or pause.</li>
+        <li>The size of a grain. Light allows at most 5&nbsp;&times;&nbsp;10<sup>&minus;28</sup> m on this medium.</li>
+        <li>Why only whole turns come off. So far that is put in through &#295;, not explained.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag checked">Checked</span> <span class="tag failed">Failed</span>
+      <h3>The toy with inertia, 21 December</h3>
+      <ul>
+        <li>Holds alone: a (2,3) that turns fast enough on a lone ring, and four arrows spinning as tops.</li>
+        <li>Leaks: both, once joined to a surrounding medium.</li>
+        <li>Inertia test: not passed for a held hedgehog (0.48 to 0.65 of what its energy calls for).</li>
+        <li>The small cut-off knot is not a neutrino in this toy. It never travels and light knocks undo it.</li>
+      </ul>
+      <p style="margin-top:10px"><a href="https://claude.ai/artifact/Ho16hJLN7QgTmavURM7rLx">Full toy report</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>Sources: the project notes of 21 and 22 December 2026, the toy scripts in the project's sphere-lock-toy folder and the paper results on the branch analysis/voxel-pitch-kill-tests. Figs. 3 and 5 rerun the two still-standing toys at small size in your browser. Fig. 6 recomputes the lock's field and matches the branch run: a third and a sixth of a turn. Figs. 7 and 8 are stand-ins and say so. Fig. 9 is arithmetic on the TKI table. Fig. 10 draws a textbook result.</p>
+  <p>Toy units in Figs. 3 and 5: every contact stores 1 minus the cosine of the angle between the two arrows it joins. That toy rule is not the rolling rule of Fig. 2.</p>
+</footer>
+
+</div>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+plain at most 6 ends, eta -1 states 1641285 18 s
+  J 0.050 at rest -7.71545, right corner -7.76056 196 s
+    round 0 E -7.71545 pull 0.000148 turns [5. 5. 5. 5.] gears [0.947 0.053] cap 0.120
+    round 5 E -7.71774 pull 0.004548 turns [31. 33. 25. 43.] gears [0.804 0.196] cap 0.150
+    round 10 E -7.74950 pull 0.017621 turns [71. 66. 50. 85.] gears [0.081 0.919] cap 0.150
+    round 15 E -7.76957 pull 0.011361 turns [ 98.  85.  71. 102.] gears [0.033 0.967] cap 0.150
+    round 20 E -7.77758 pull 0.000841 turns [96. 96. 90. 98.] gears [0.026 0.974] cap 0.043
+    round 25 E -7.77760 pull 0.000195 turns [96. 96. 93. 98.] gears [0.026 0.974] cap 0.011
+    round 30 E -7.77761 pull 0.000101 turns [96. 96. 93. 97.] gears [0.026 0.974] cap 0.005
+    round 35 E -7.77761 pull 0.000103 turns [96. 96. 94. 97.] gears [0.026 0.974] cap 0.005
+    round 40 E -7.77761 pull 0.000053 turns [96. 96. 94. 96.] gears [0.026 0.974] cap 0.003
+    round 45 E -7.77761 pull 0.000048 turns [96. 96. 95. 96.] gears [0.026 0.974] cap 0.003
+  J 0.050 ends at -7.77761, turns [96 96 95 96], largest overlap 0.268, gears [0.026 0.974], 46 rounds | 3430 s
+  J 0.080 at rest -7.71441, right corner -7.73258 3493 s
+    round 0 E -7.71440 pull 0.000084 turns [5. 5. 5. 5.] gears [0.977 0.023] cap 0.120
+    round 5 E -7.71441 pull 0.000006 turns [1. 1. 1. 1.] gears [0.977 0.023] cap 0.015
+    round 10 E -7.71441 pull 0.000002 turns [0. 0. 0. 0.] gears [0.977 0.023] cap 0.004
+  J 0.080 ends at -7.71441, turns [0 0 0 0], largest overlap 1.000, gears [0.977 0.023], 11 rounds | 3749 s
+  J 0.100 at rest -7.71404, right corner -7.71706 3791 s
+    round 0 E -7.71403 pull 0.000091 turns [5. 5. 5. 5.] gears [0.985 0.015] cap 0.120
+    round 5 E -7.71404 pull 0.000002 turns [0. 0. 0. 0.] gears [0.985 0.015] cap 0.008
+  J 0.100 ends at -7.71404, turns [0 0 0 0], largest overlap 1.000, gears [0.985 0.015], 6 rounds | 3967 s

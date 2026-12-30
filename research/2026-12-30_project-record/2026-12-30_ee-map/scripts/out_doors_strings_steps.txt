@@ -1,0 +1,19 @@
+--- which door is open sets Q
+  color door open                        Q 1.33 (f(0)(500)) to 240 (phi(1020))
+  color door nearly shut (three steps)   Q 1.26e+04 (psi(2S)) to 1.75e+05 (Upsilon(1S))
+  light door                             Q 2.41e+04 (D*(2010)+) to 1.73e+07 (pi0)
+  weak door only                         Q 7.04e+11 (Lambda(c)+) to 1.25e+27 (n)
+--- spinning string: weight squared against turning
+   rho(770)0 step per unit of turning 1.092 GeV^2, pull 0.88 GeV/fm, worst miss 0.041 GeV^2
+   K*(892)0 step per unit of turning 1.129 GeV^2, pull 0.91 GeV/fm, worst miss 0.063 GeV^2
+   ? Delta(2420)++
+   Delta(1232)++ step per unit of turning 1.104 GeV^2, pull 0.89 GeV/fm, worst miss 0.000 GeV^2
+   Lambda step per unit of turning 1.050 GeV^2, pull 0.85 GeV/fm, worst miss 0.031 GeV^2
+--- series steps: each strange quark adds the same weight
+   [1232.0, 1382.83, 1531.8, 1672.45] [150.83 148.97 140.65]
+--- size times weight (in units hbar c)
+   proton 4.00
+   pion 0.47
+   kaon 1.40
+--- lifetimes in steps of 137? (Mac Gregor) Rayleigh test on slow decays
+  n=27 resultant 0.606 chance 0.00

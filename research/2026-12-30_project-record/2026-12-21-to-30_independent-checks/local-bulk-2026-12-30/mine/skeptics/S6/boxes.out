@@ -1,0 +1,70 @@
+judged 64 agree, kappa: map-B1 (51, 0.68) map-B2 (50, 0.67) B1-B2 (56, 0.81)
+toss-ups 33 33
+FROM: both readers off the map, same answer: [((1, 'smooth'), 'fundamental', 'emergent'), ((1, 'rows'), 'fundamental', 'emergent'), ((1, 'links'), 'fundamental', 'emergent'), ((1, 'strings'), 'fundamental', 'emergent'), ((5, 'readings'), 'fundamental', 'half'), ((5, 'strings'), 'fundamental', 'half'), ((6, 'smooth'), 'fundamental', 'half'), ((7, 'smooth'), 'half', 'emergent'), ((7, 'readings'), 'half', 'fundamental')]
+FROM: both off, answers differ: [((5, 'rows'), 'emergent', 'fundamental', 'half')]
+FROM: one off: [((1, 'ours'), 'fundamental', 'fundamental', 'half'), ((5, 'smooth'), 'half', 'fundamental', 'half'), ((5, 'ours'), 'half', 'fundamental', 'half'), ((6, 'ours'), 'fundamental', 'fundamental', 'half'), ((7, 'rows'), 'half', 'half', 'emergent'), ((7, 'links'), 'fundamental', 'fundamental', 'emergent'), ((12, 'smooth'), 'half', 'fundamental', 'half')]
+WHERE: both off, same answer: [((1, 'flashes'), 'part', 'bulk'), ((3, 'flashes'), 'bulk', 'whole'), ((4, 'links'), 'bulk', 'edge'), ((4, 'strings'), 'everywhere', 'part'), ((5, 'rows'), 'bulk', 'part'), ((6, 'flashes'), 'bulk', 'whole'), ((9, 'readings'), 'part', 'bulk'), ((12, 'ours'), 'part', 'bulk')]
+judged boxes whose fact line has a verdict word: 48 of 64
+
+as it stands | of the 39 put in: [25, 9, 5, 0, 0]
+  smooth    [9, 3, 1, 0, 0] -> [9, 3, 1, 0, 0] 
+  ours      [6, 4, 2, 0, 1] -> [6, 4, 2, 0, 1] 
+  rows      [4, 3, 3, 3, 0] -> [4, 3, 3, 3, 0] 
+  flashes   [0, 2, 1, 10, 0] -> [0, 2, 1, 10, 0] 
+  readings  [5, 2, 0, 6, 0] -> [5, 2, 0, 6, 0] 
+  links     [5, 0, 3, 4, 1] -> [5, 0, 3, 4, 1] 
+  strings   [4, 4, 3, 2, 0] -> [4, 4, 3, 2, 0] 
+
+all moves, line 7 by the rule as fixed | of the 39 put in: [18, 11, 10, 0, 0]
+  smooth    [9, 3, 1, 0, 0] -> [7, 3, 3, 0, 0] *
+  ours      [6, 4, 2, 0, 1] -> [5, 5, 2, 0, 1] *
+  rows      [4, 3, 3, 3, 0] -> [4, 3, 3, 3, 0] 
+  flashes   [0, 2, 1, 10, 0] -> [0, 2, 1, 10, 0] 
+  readings  [5, 2, 0, 6, 0] -> [5, 2, 0, 6, 0] 
+  links     [5, 0, 3, 4, 1] -> [2, 1, 5, 4, 1] *
+  strings   [4, 4, 3, 2, 0] -> [2, 5, 3, 3, 0] *
+
+all moves, line 7 as settled later | of the 39 put in: [18, 13, 8, 0, 0]
+  smooth    [9, 3, 1, 0, 0] -> [7, 4, 2, 0, 0] *
+  ours      [6, 4, 2, 0, 1] -> [5, 5, 2, 0, 1] *
+  rows      [4, 3, 3, 3, 0] -> [4, 3, 3, 3, 0] 
+  flashes   [0, 2, 1, 10, 0] -> [0, 2, 1, 10, 0] 
+  readings  [5, 2, 0, 6, 0] -> [5, 2, 0, 6, 0] 
+  links     [5, 0, 3, 4, 1] -> [2, 2, 4, 4, 1] *
+  strings   [4, 4, 3, 2, 0] -> [2, 5, 3, 3, 0] *
+
+fixed, but line 1 stays told | of the 39 put in: [21, 11, 7, 0, 0]
+  smooth    [9, 3, 1, 0, 0] -> [8, 3, 2, 0, 0] *
+  ours      [6, 4, 2, 0, 1] -> [5, 5, 2, 0, 1] *
+  rows      [4, 3, 3, 3, 0] -> [4, 3, 3, 3, 0] 
+  flashes   [0, 2, 1, 10, 0] -> [0, 2, 1, 10, 0] 
+  readings  [5, 2, 0, 6, 0] -> [5, 2, 0, 6, 0] 
+  links     [5, 0, 3, 4, 1] -> [3, 1, 4, 4, 1] *
+  strings   [4, 4, 3, 2, 0] -> [3, 5, 2, 3, 0] *
+
+settled, line 1 stays told | of the 39 put in: [21, 13, 5, 0, 0]
+  smooth    [9, 3, 1, 0, 0] -> [8, 4, 1, 0, 0] *
+  ours      [6, 4, 2, 0, 1] -> [5, 5, 2, 0, 1] *
+  rows      [4, 3, 3, 3, 0] -> [4, 3, 3, 3, 0] 
+  flashes   [0, 2, 1, 10, 0] -> [0, 2, 1, 10, 0] 
+  readings  [5, 2, 0, 6, 0] -> [5, 2, 0, 6, 0] 
+  links     [5, 0, 3, 4, 1] -> [3, 2, 3, 4, 1] *
+  strings   [4, 4, 3, 2, 0] -> [3, 5, 2, 3, 0] *
+
+fixed + toss-ups rows 1 grows, rows 5 half | of the 39 put in: [18, 12, 9, 0, 0]
+  smooth    [9, 3, 1, 0, 0] -> [7, 3, 3, 0, 0] *
+  ours      [6, 4, 2, 0, 1] -> [5, 5, 2, 0, 1] *
+  rows      [4, 3, 3, 3, 0] -> [3, 4, 3, 3, 0] *
+  flashes   [0, 2, 1, 10, 0] -> [0, 2, 1, 10, 0] 
+  readings  [5, 2, 0, 6, 0] -> [5, 2, 0, 6, 0] 
+  links     [5, 0, 3, 4, 1] -> [2, 1, 5, 4, 1] *
+  strings   [4, 4, 3, 2, 0] -> [2, 5, 3, 3, 0] *
+
+draft X10 as worded (line 1 on 4 kinds; 6 smooth; 7 smooth grows; 5 strings, readings; 7 readings told; 8 strings open) | of the 39 put in: [20, 10, 9, 0, 0]
+  smooth    [9, 3, 1, 0, 0] -> [7, 3, 3, 0, 0] *
+  ours      [6, 4, 2, 0, 1] -> [6, 4, 2, 0, 1] 
+  rows      [4, 3, 3, 3, 0] -> [3, 3, 4, 3, 0] *
+  flashes   [0, 2, 1, 10, 0] -> [0, 2, 1, 10, 0] 
+  readings  [5, 2, 0, 6, 0] -> [5, 2, 0, 6, 0] 
+  links     [5, 0, 3, 4, 1] -> [4, 0, 4, 4, 1] *
+  strings   [4, 4, 3, 2, 0] -> [2, 5, 3, 3, 0] *

@@ -1,0 +1,12 @@
+test quarter 0 eta 1 all states -2.528404 free -2.528404
+test quarter 0 eta -1 all states -2.787050 free -2.787050
+test quarter 1 eta 1 all states -2.787050 free -2.787050
+test quarter 1 eta -1 all states -2.528404 free -2.528404
+120-cell x 3.0 eta 1 kept signs all plus: -1.32139 a corner, gap 0.5409 | all minus -1.20488
+120-cell x 3.0 eta -1 kept signs all plus: -1.20266 a corner, gap 0.0757 | all minus -1.20266
+   with the quarter counted against it, signs by lot: [-1.2048  -1.20488 -1.20486] all plus -1.20463
+   with the quarter counted against it, signs by lot: [-1.2559  -1.25564 -1.25556] all plus -1.25714
+120-cell x 6.0 eta 1 kept signs all plus: -0.66117 a corner, gap 3.0753 | all minus -0.65038
+120-cell x 6.0 eta -1 kept signs all plus: -0.64659 a corner, gap 3.0517 | all minus -0.64659
+   with the quarter counted against it, signs by lot: [-0.64662 -0.64662 -0.64662] all plus -0.64662
+   with the quarter counted against it, signs by lot: [-0.65562 -0.65563 -0.65563] all plus -0.65564

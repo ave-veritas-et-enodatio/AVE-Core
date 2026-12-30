@@ -1,0 +1,7 @@
+lossless ladder, 400 stages of L = 377, C = 0.00265 (sqrt(L/C) = 376.73 ohm)
+  looks like 376.73 ohm from time 60 to 760 (one stage = 1), current steady to 3.1e-07 of itself
+  energy sent in by time 760: 1.983441e+00 J, stored in the ladder: 1.983441e+00 J, gap 4.1e-09 of it
+  after the echo (time 860 on): current -1.000 of what it was
+  flip all currents at time 600, lossless                              : sent in 1.5588e+00 J, still out there at the end 1.85e-28 of it, given back 1.0000 of it
+  flip all currents at time 600, 0.2 percent of 377 ohm in each stage  : sent in 1.2054e+00 J, still out there at the end 2.38e-01 of it, given back 0.3611 of it
+real	0m2.465s

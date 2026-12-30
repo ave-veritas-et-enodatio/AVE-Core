@@ -1,0 +1,23 @@
+beat 903 J, R 28411 m, 2R/c 0.1895 ms
+ring-down measure mu ~ 0.64 (note uses about .63: one swing ten times the way left)
+hot skin e^-2pi mu = 0.019; w needed for .35%: 1.429
+loose voxels, drift 0.500: back 0.1111
+loose voxels, drift 0.700: back 0.0311
+loose voxels, drift 0.886: back 0.0037
+loose voxels, drift 0.889: back 0.0035
+ohms 335 to 424, least drift 0.888
+room one voxel out: 4.07 eV for 9.62 suns, 9.1e-06 eV for 4.3e6 suns
+rate one voxel out 6.2e-34; light needs 3.1e+29 s to cross at that pace; slip at our pace 8.57e+36 rad/s
+front one voxel behind the edge: 14.5 ms
+voxel in Planck lengths: 3.54 and 5.01
+heat one voxel out 0.159 beat, swaps over 4 beats 1.2e-11
+pull on an electron 2.34e+15 N, dead line pulls back 2.1e+15 times
+one beat a voxel against shape: 2.1e+78 times
+friction of 4 beats a voxel at full drain: 1.4e+55 times c^5/2G
+loosening may cost 2.6e-31 beat
+volume cost under 8.5e-55 beat a voxel; seed 2.9e+21 R
+M87 1.9e-72
+stretch a beat at the edge 6.2e-34; walls let go at 2.1e-18 m
+one room 3.73e+52 W, infall at most 1.81e+52 W, short 2.06, 32 rooms 66
+inside lasts 15.47 us a sun
+dead line at 13.3 and 18.8 times

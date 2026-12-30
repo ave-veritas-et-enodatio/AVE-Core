@@ -1,0 +1,8 @@
+fault                                                      T9 light: pace, spread      held voltage   light's lag, worst of three directions
+nothing                                                    1.000000, 6.1e-08         +0.00e+00      -0.00 percent
+one capacitor doubled                                      0.996922, 7.3e-03         +5.03e-04      +3.34 percent
+capacitor as area, not area over gap                       0.939341, 4.1e-08         +3.81e-03      -9.04 percent
+a link wired to the wrong part                             0.999742, 6.6e-04         +2.12e-04      -0.00 percent
+links 2 to 1 in place of 3 to 1, right strength per meter  1.000000, 4.5e-10         +1.19e-02      -23.81 percent
+all links alike, right strength per meter                  1.000000, 1.2e-07         +4.16e-02      +60.00 percent
+one coil of 192 doubled                                    0.998647, 5.1e-03         +0.00e+00      +0.94 percent

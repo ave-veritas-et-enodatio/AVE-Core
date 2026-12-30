@@ -1,0 +1,4 @@
+five corners, at most 4 ends a kind, cos T/N 0.25 favor 0.10 level -5.48419; all right -6.00344: share of wrong at most 0.2105
+five corners, at most 4 ends a kind, cos T/N 0.25 favor 0.20 level -5.62264; all right -6.00344: share of wrong at most 0.2437
+five corners, at most 4 ends a kind, cos T/N 0.50 favor 0.10 level -5.32784; all right -6.00344: share of wrong at most 1.1478
+five corners, at most 4 ends a kind, cos T/N 0.50 favor 0.20 level -5.54183; all right -6.00344: share of wrong at most 0.7879

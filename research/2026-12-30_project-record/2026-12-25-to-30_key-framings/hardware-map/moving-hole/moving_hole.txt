@@ -1,0 +1,5 @@
+largest lean 1.50, inside radius 0.30, 2000000 dice: volume below beat 0 0.0131, levels per beat 0.0995, largest k on a row 2.15
+  pace 0.05 c: inertia of one lost wave = -0.517 +- 0.233 times hbar/(c s)
+  pace 0.10 c: inertia of one lost wave = -0.582 +- 0.068 times hbar/(c s)
+  pace 0.15 c: inertia of one lost wave = -0.760 +- 0.056 times hbar/(c s)
+  6 s

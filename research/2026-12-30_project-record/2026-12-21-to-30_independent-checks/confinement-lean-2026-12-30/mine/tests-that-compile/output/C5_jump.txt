@@ -1,0 +1,29 @@
+failed to synthesize instance of type class
+  CommGroup (DihedralGroup 4)
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+failed to synthesize instance of type class
+  CommGroup (Equiv.Perm (Fin 3))
+
+Hint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.
+@count_no_box_passes : ∀ {G : Type u_1} [inst : CommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G]
+  [inst_3 : TopologicalSpace G] [DiscreteTopology G] [inst_5 : MeasurableSpace G] [BorelSpace G]
+  (μG : MeasureTheory.Measure G) [MeasureTheory.IsProbabilityMeasure μG] [μG.IsMulLeftInvariant] {κ : ℝ},
+  0 ≤ κ →
+    12 * ↑(Fintype.card G) * Real.exp (-κ) ≤ 1 →
+      ∀ {N : ℕ} [NeZero N],
+        2 ≤ N →
+          ∀ {z : G},
+            z ^ N = 1 →
+              (∀ (k : ZMod N), k ≠ 0 → zp N z k ≠ 1) → ∀ {L : ℕ}, Even L → 0 < L → 1 / 50 ≤ boxDefect μG (bend κ) L
+@count_lone_share : ∀ {G : Type u_1} [inst : CommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G]
+  [inst_3 : TopologicalSpace G] [DiscreteTopology G] [inst_5 : MeasurableSpace G] [BorelSpace G]
+  (μG : MeasureTheory.Measure G) [MeasureTheory.IsProbabilityMeasure μG] [μG.IsMulLeftInvariant] {κ : ℝ},
+  0 ≤ κ →
+    12 * ↑(Fintype.card G) * Real.exp (-κ) ≤ 1 →
+      ∀ {N : ℕ} [inst_9 : NeZero N],
+        2 ≤ N →
+          ∀ {z : G},
+            (∀ (k : ZMod N), k ≠ 0 → zp N z k ≠ 1) →
+              ∀ {l w : ℕ}, 0 < l → 16 * l ≤ w → 3 / 8 ≤ loneShare μG (bend κ) N z l l w w
+'C5_doubled_fails' depends on axioms: [propext, Classical.choice, Quot.sound]

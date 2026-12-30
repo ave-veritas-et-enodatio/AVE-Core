@@ -1,0 +1,141 @@
+line	reading	kind	mark	why
+1	old_light_lost	shaped	wait 9	these parts don't grow. That's gravity's job, and it isn't there. A single new part finds no place to go in; the one growth step the order knows splits every part into eight at once
+1	old_light_lost	ico	wait 9	these parts don't grow. That's gravity's job, and it isn't there. New parts by local growth leave line faults (arXiv 1604.02479)
+1	old_light_curve	shaped	wait 9	these parts don't grow. That's gravity's job, and it isn't there. A single new part finds no place to go in; the one growth step the order knows splits every part into eight at once
+1	old_light_curve	ico	wait 9	these parts don't grow. That's gravity's job, and it isn't there. New parts by local growth leave line faults (arXiv 1604.02479)
+1	old_light_turned	shaped	wait 9	these parts don't grow. That's gravity's job, and it isn't there. A single new part finds no place to go in; the one growth step the order knows splits every part into eight at once
+1	old_light_turned	ico	wait 9	these parts don't grow. That's gravity's job, and it isn't there. New parts by local growth leave line faults (arXiv 1604.02479)
+1	lone_electron	shaped	wait 7	parts that stay hand nothing out. But an electron there is a first sum that nobody has checked (scripts/after_electron.py)
+1	lone_electron	ico	wait 7	parts that stay hand nothing out. But an electron there is a first sum that nobody has checked (scripts/after_electron.py)
+2	ohms	shaped	in	a setting
+2	ohms	ico	in	a setting
+2	two_waves	shaped	in	a capacitor on each wall and a coil on each edge, both told. Worked out here for long waves, checked by another Claude (independent-audit/one-tile-order-2026-12-30)
+2	two_waves	ico	in	a capacitor on each wall and a coil on each edge, both told. Worked out here for long waves, checked by another Claude (independent-audit/one-tile-order-2026-12-30)
+2	one_pace_colors	shaped	in	long waves only. At 1e-31 m light of 1e12 eV falls behind by some 1e-26, and 1.0e-17 is allowed
+2	one_pace_colors	ico	in	a capacitor on each wall and a coil on each edge, both told. Worked out here for long waves, checked by another Claude (independent-audit/one-tile-order-2026-12-30)
+2	light_weight	shaped	in	a full turn of the phase is no turn
+2	light_weight	ico	in	a full turn of the phase is no turn
+2	light_not_turned	shaped	in	every filling has one hand, but a contact and its mirror contact are told to be equally strong, and a link feels only its own wall. Else the difference has to be trimmed to some 16 digits
+2	light_not_turned	ico	in	the order looks the same in a mirror
+2	ohms_near_mass	shaped	wait 9	gravity isn't there
+2	ohms_near_mass	ico	wait 9	gravity isn't there
+3	turn_light_clock	shaped	in	long waves run alike all ways, because the shape turns the parts. What's left falls fourfold with each doubling
+3	turn_light_clock	ico	in	long waves run alike all ways by symmetry, and with one even stuff filling all the room a slide doesn't spoil it. With all links alike a slide takes a trim of 18 digits here, and of 32 by the X-ray angles of far blazars
+3	turn_electrons	shaped	wait 7	an electron there is a first sum that nobody has checked (scripts/after_electron.py). With a stack of stages one is left, and its top speed evens out in bulk. One setting would make it light's, 19 digits
+3	turn_electrons	ico	wait 7	an electron there is a first sum that nobody has checked (scripts/after_electron.py). With a stack of stages one is left, and its top speed evens out in bulk. One setting would make it light's, 19 digits
+3	electrons_ahead	shaped	wait 7	an electron there is a first sum that nobody has checked (scripts/after_electron.py). With a stack of stages one is left, and its top speed evens out in bulk. One setting would make it light's, 19 digits
+3	electrons_ahead	ico	wait 7	an electron there is a first sum that nobody has checked (scripts/after_electron.py). With a stack of stages one is left, and its top speed evens out in bulk. One setting would make it light's, 19 digits
+3	light_ahead	shaped	wait 7	an electron there is a first sum that nobody has checked (scripts/after_electron.py). With a stack of stages one is left, and its top speed evens out in bulk. One setting would make it light's, 19 digits
+3	light_ahead	ico	wait 7	an electron there is a first sum that nobody has checked (scripts/after_electron.py). With a stack of stages one is left, and its top speed evens out in bulk. One setting would make it light's, 19 digits
+3	fast_ions	shaped	wait 7	an electron there is a first sum that nobody has checked (scripts/after_electron.py). With a stack of stages one is left, and its top speed evens out in bulk. One setting would make it light's, 19 digits
+3	fast_ions	ico	wait 7	an electron there is a first sum that nobody has checked (scripts/after_electron.py). With a stack of stages one is left, and its top speed evens out in bulk. One setting would make it light's, 19 digits
+3	fast_muons	shaped	wait 7	an electron there is a first sum that nobody has checked (scripts/after_electron.py). With a stack of stages one is left, and its top speed evens out in bulk. One setting would make it light's, 19 digits
+3	fast_muons	ico	wait 7	an electron there is a first sum that nobody has checked (scripts/after_electron.py). With a stack of stages one is left, and its top speed evens out in bulk. One setting would make it light's, 19 digits
+3	gravity_rest_2	shaped	wait 9	gravity isn't there
+3	gravity_rest_2	ico	wait 9	gravity isn't there
+4	atoms_neutral	shaped	wait 12	no proton there, because nobody has run color on links that feel the order
+4	atoms_neutral	ico	wait 12	no proton there, because nobody has run color on links that feel the order
+4	neutron_neutral	shaped	wait 12	no proton there, because nobody has run color on links that feel the order
+4	neutron_neutral	ico	wait 12	no proton there, because nobody has run color on links that feel the order
+4	loose_thirds	shaped	wait 12	no proton there, because nobody has run color on links that feel the order
+4	loose_thirds	ico	wait 12	no proton there, because nobody has run color on links that feel the order
+4	electron_life	shaped	wait 7	charge is kept, and nothing lighter carries any. But an electron there is a first sum that nobody has checked (scripts/after_electron.py)
+4	electron_life	ico	wait 7	charge is kept, and nothing lighter carries any. But an electron there is a first sum that nobody has checked (scripts/after_electron.py)
+4	proton_life	shaped	wait 12	no proton there, because nobody has run color on links that feel the order
+4	proton_life	ico	wait 12	no proton there, because nobody has run color on links that feel the order
+5	two_turns	shaped	in	half a unit of turning is put on the net. The parts lie on cubes, so the loops for the sign rule are those of rows
+5	two_turns	ico	in	half a unit of turning is put on the net. The sign rule needs loops of links, and they are there
+5	never_alike	shaped	wait 7	the sign rule is put on the net. But an electron there is a first sum that nobody has checked (scripts/after_electron.py)
+5	never_alike	ico	wait 7	the sign rule is put on the net. But an electron there is a first sum that nobody has checked (scripts/after_electron.py)
+6	sun_depth	shaped	wait 9	gravity isn't there
+6	sun_depth	ico	wait 9	gravity isn't there
+6	dark_level	shaped	wait 9	gravity isn't there
+6	dark_level	ico	wait 9	gravity isn't there
+6	no_drift	shaped	in	parts that stay keep their settings
+6	no_drift	ico	in	parts that stay keep their settings
+7	electron_weight	shaped	open	a first sum here (scripts/after_electron.py), checked by nobody: a stack of stages keeps an electron light. With links that feel the shape each further stage leaves 0.52 to 0.54 of the weight, against 0.50 on cubes. With one even stuff filling all the room it is as on cubes, on any set of points
+7	electron_weight	ico	open	a first sum here (scripts/after_electron.py), checked by nobody: a stack of stages keeps an electron light. With links that feel the shape each further stage leaves 0.52 to 0.54 of the weight, against 0.50 on cubes. With one even stuff filling all the room it is as on cubes, on any set of points
+7	flash_for_weight	shaped	open	a first sum here (scripts/after_electron.py), checked by nobody: a stack of stages keeps an electron light. With links that feel the shape each further stage leaves 0.52 to 0.54 of the weight, against 0.50 on cubes. With one even stuff filling all the room it is as on cubes, on any set of points
+7	flash_for_weight	ico	open	a first sum here (scripts/after_electron.py), checked by nobody: a stack of stages keeps an electron light. With links that feel the shape each further stage leaves 0.52 to 0.54 of the weight, against 0.50 on cubes. With one even stuff filling all the room it is as on cubes, on any set of points
+7	positron_weight	shaped	open	a first sum here (scripts/after_electron.py), checked by nobody: a stack of stages keeps an electron light. With links that feel the shape each further stage leaves 0.52 to 0.54 of the weight, against 0.50 on cubes. With one even stuff filling all the room it is as on cubes, on any set of points
+7	positron_weight	ico	open	a first sum here (scripts/after_electron.py), checked by nobody: a stack of stages keeps an electron light. With links that feel the shape each further stage leaves 0.52 to 0.54 of the weight, against 0.50 on cubes. With one even stuff filling all the room it is as on cubes, on any set of points
+7	pair_flashes	shaped	open	a first sum here (scripts/after_electron.py), checked by nobody: a stack of stages keeps an electron light. With links that feel the shape each further stage leaves 0.52 to 0.54 of the weight, against 0.50 on cubes. With one even stuff filling all the room it is as on cubes, on any set of points
+7	pair_flashes	ico	open	a first sum here (scripts/after_electron.py), checked by nobody: a stack of stages keeps an electron light. With links that feel the shape each further stage leaves 0.52 to 0.54 of the weight, against 0.50 on cubes. With one even stuff filling all the room it is as on cubes, on any set of points
+8	hydrogen_line	shaped	open	hangs on lines 7 and 12
+8	hydrogen_line	ico	open	hangs on lines 7 and 12
+8	magnet	shaped	open	hangs on lines 7 and 12
+8	magnet	ico	open	hangs on lines 7 and 12
+9	fall_alike	shaped	open	nobody has looked for gravity's waves there
+9	fall_alike	ico	open	nobody has looked for gravity's waves there
+9	clocks_up	shaped	open	nobody has looked for gravity's waves there
+9	clocks_up	ico	open	nobody has looked for gravity's waves there
+9	light_late	shaped	open	nobody has looked for gravity's waves there
+9	light_late	ico	open	nobody has looked for gravity's waves there
+9	dragged_gyro	shaped	open	missed if the links carry alike both ways. An order can't flow without breaking, so links that lean are the one way left
+9	dragged_gyro	ico	open	missed if the links carry alike both ways. An order can't flow without breaking, so links that lean are the one way left
+9	pulsar_loss	shaped	open	nobody has looked for gravity's waves there
+9	pulsar_loss	ico	open	nobody has looked for gravity's waves there
+9	gravity_pace	shaped	open	nobody has looked for gravity's waves there
+9	gravity_pace	ico	open	nobody has looked for gravity's waves there
+9	gravity_two_waves	shaped	open	nobody has looked for gravity's waves there
+9	gravity_two_waves	ico	open	nobody has looked for gravity's waves there
+10	bell_electrons	shaped	in	the whole has one state, told
+10	bell_electrons	ico	in	the whole has one state, told
+10	bell_chips	shaped	in	the whole has one state, told
+10	bell_chips	ico	in	the whole has one state, told
+10	bell_atoms	shaped	in	the whole has one state, told
+10	bell_atoms	ico	in	the whole has one state, told
+10	bell_light	shaped	in	the whole has one state, told
+10	bell_light	ico	in	the whole has one state, told
+11	muon_life	shaped	open	nobody has shown it. Losing the repeats cures no twin: worked here for the plain hop, eight light halves on cubes and some 475 in icosahedral order
+11	muon_life	ico	open	nobody has shown it. Losing the repeats cures no twin: worked here for the plain hop, eight light halves on cubes and some 475 in icosahedral order
+11	one_sided	shaped	open	nobody has shown it. Losing the repeats cures no twin: worked here for the plain hop, eight light halves on cubes and some 475 in icosahedral order
+11	one_sided	ico	open	nobody has shown it. Losing the repeats cures no twin: worked here for the plain hop, eight light halves on cubes and some 475 in icosahedral order
+11	no_second_w	shaped	open	nobody has shown it. Losing the repeats cures no twin: worked here for the plain hop, eight light halves on cubes and some 475 in icosahedral order
+11	no_second_w	ico	open	nobody has shown it. Losing the repeats cures no twin: worked here for the plain hop, eight light halves on cubes and some 475 in icosahedral order
+11	no_twin	shaped	open	nobody has shown it. Losing the repeats cures no twin: worked here for the plain hop, eight light halves on cubes and some 475 in icosahedral order
+11	no_twin	ico	open	nobody has shown it. Losing the repeats cures no twin: worked here for the plain hop, eight light halves on cubes and some 475 in icosahedral order
+11	w_weight	shaped	open	nobody has shown it. Losing the repeats cures no twin: worked here for the plain hop, eight light halves on cubes and some 475 in icosahedral order
+11	w_weight	ico	open	nobody has shown it. Losing the repeats cures no twin: worked here for the plain hop, eight light halves on cubes and some 475 in icosahedral order
+11	z_weight	shaped	open	nobody has shown it. Losing the repeats cures no twin: worked here for the plain hop, eight light halves on cubes and some 475 in icosahedral order
+11	z_weight	ico	open	nobody has shown it. Losing the repeats cures no twin: worked here for the plain hop, eight light halves on cubes and some 475 in icosahedral order
+11	ripple_weight	shaped	open	nobody has shown it. Losing the repeats cures no twin: worked here for the plain hop, eight light halves on cubes and some 475 in icosahedral order
+11	ripple_weight	ico	open	nobody has shown it. Losing the repeats cures no twin: worked here for the plain hop, eight light halves on cubes and some 475 in icosahedral order
+11	ripple_rate	shaped	open	nobody has shown it. Losing the repeats cures no twin: worked here for the plain hop, eight light halves on cubes and some 475 in icosahedral order
+11	ripple_rate	ico	open	nobody has shown it. Losing the repeats cures no twin: worked here for the plain hop, eight light halves on cubes and some 475 in icosahedral order
+12	proton_weight	shaped	open	nobody has run color on links that feel the order. Two searches found no one
+12	proton_weight	ico	open	nobody has run color on such an order. On random points it has been run with the same rule for the walls, and there a plain half got a large weight of its own (hep-lat/0602021). A stack was not tried
+12	proton_reach	shaped	open	nobody has run color on links that feel the order. Two searches found no one
+12	proton_reach	ico	open	nobody has run color on such an order. On random points it has been run with the same rule for the walls, and there a plain half got a large weight of its own (hep-lat/0602021). A stack was not tried
+12	bursts_low	shaped	open	nobody has run color on links that feel the order. Two searches found no one
+12	bursts_low	ico	open	nobody has run color on such an order. On random points it has been run with the same rule for the walls, and there a plain half got a large weight of its own (hep-lat/0602021). A stack was not tried
+12	bursts_high	shaped	open	nobody has run color on links that feel the order. Two searches found no one
+12	bursts_high	ico	open	nobody has run color on such an order. On random points it has been run with the same rule for the walls, and there a plain half got a large weight of its own (hep-lat/0602021). A stack was not tried
+12	pion_flashes	shaped	open	nobody has run color on links that feel the order. Two searches found no one
+12	pion_flashes	ico	open	nobody has run color on such an order. On random points it has been run with the same rule for the walls, and there a plain half got a large weight of its own (hep-lat/0602021). A stack was not tried
+12	color_waves_push	shaped	open	nobody has run color on links that feel the order. Two searches found no one
+12	color_waves_push	ico	open	nobody has run color on such an order. On random points it has been run with the same rule for the walls, and there a plain half got a large weight of its own (hep-lat/0602021). A stack was not tried
+12	neutron_lopsided	shaped	open	nobody has run color on links that feel the order. Two searches found no one
+12	neutron_lopsided	ico	open	nobody has run color on such an order. On random points it has been run with the same rule for the walls, and there a plain half got a large weight of its own (hep-lat/0602021). A stack was not tried
+13	muon_electron	shaped	wait 7	copies can be told, each with a share of its own in the stack. But an electron there is a first sum that nobody has checked (scripts/after_electron.py)
+13	muon_electron	ico	wait 7	copies can be told, each with a share of its own in the stack. But an electron there is a first sum that nobody has checked (scripts/after_electron.py)
+13	tau_electron	shaped	wait 7	copies can be told, each with a share of its own in the stack. But an electron there is a first sum that nobody has checked (scripts/after_electron.py)
+13	tau_electron	ico	wait 7	copies can be told, each with a share of its own in the stack. But an electron there is a first sum that nobody has checked (scripts/after_electron.py)
+13	light_neutrinos	shaped	wait 11	neutrinos with left halves only fall under line 11
+13	light_neutrinos	ico	wait 11	neutrinos with left halves only fall under line 11
+13	muon_no_flash	shaped	wait 7	nothing in the order turns one copy into another. But an electron there is a first sum that nobody has checked (scripts/after_electron.py)
+13	muon_no_flash	ico	wait 7	nothing in the order turns one copy into another. But an electron there is a first sum that nobody has checked (scripts/after_electron.py)
+13	swap_short	shaped	wait 11	neutrinos with left halves only fall under line 11
+13	swap_short	ico	wait 11	neutrinos with left halves only fall under line 11
+13	swap_long	shaped	wait 11	neutrinos with left halves only fall under line 11
+13	swap_long	ico	wait 11	neutrinos with left halves only fall under line 11
+14	directions_far	shaped	wait 9	three directions go in with the shape, but no gravity runs there
+14	directions_far	ico	wait 9	three directions go in with the shape, but no gravity runs there
+14	directions_near	shaped	wait 9	three directions go in with the shape, but no gravity runs there
+14	directions_near	ico	wait 9	three directions go in with the shape, but no gravity runs there
+14	push_by_square	shaped	in	laid out in three directions, and the push falls with the square over long distances (the sweep's light bench; for unlike links by the evenness of the bulk)
+14	push_by_square	ico	in	laid out in three directions, and the push falls with the square over long distances (the sweep's light bench; for unlike links by the evenness of the bulk)
+15	galaxies_pull	shaped	open	starts open on every kind
+15	galaxies_pull	ico	open	starts open on every kind
+16	matter_left	shaped	open	starts open on every kind
+16	matter_left	ico	open	starts open on every kind

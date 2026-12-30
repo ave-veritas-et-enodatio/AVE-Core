@@ -1,0 +1,5 @@
+# C1: partly upheld
+Computed with the saved Hamiltonian (sp_b.py copy), script c1.py, output c1.txt.
+- 0.0209179 in sp_b_extra.json is the least slope of the 5th level over 400 sampled directions around the CENTRE (and H). It occurs at the direction closest to a body diagonal, 0.01802 rad off; 1.155 x 0.01802 = 0.0208. Along the diagonal the slope is exactly 0. So it is set by the direction sampling, not a speed across a line. Auditor right.
+- The auditor's "across a line it is 1.11" is one point (t=0.2, k=t(1,1,1)2pi/a). The speed across is the same in all transverse directions but varies along the line: 1.155 near the centre, 1.111 at 0.2, 0.927 at 0.3, 0.527 at 0.4, 0.054 at 0.49, 0 at P (t=0.5), symmetric to H. The auditor's correction should therefore not be quoted as a single number, and slow crossing (including 0.021, about 0.004 from P) does exist near P.
+- Lines confirmed: all 400 zeros from random starts lie on threefold lines. The note's conclusion (lines, not points; no pass) is unaffected.

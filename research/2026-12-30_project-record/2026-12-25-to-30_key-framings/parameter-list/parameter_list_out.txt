@@ -1,0 +1,53 @@
+1. A REAL MATERIAL
+    {'stiffness': 21, 'permittivity': 6, 'permeability': 6, 'strain_electric': 18, 'strain_magnetic': 18, 'electric_magnetic': 9} sum 78 = a symmetric 12 by 12 table: 78
+    couplings: 45
+    loss: one for each: 78  heat: 19 {'heat_capacity': 1, 'expansion': 6, 'pyroelectric': 3, 'pyromagnetic': 3, 'conduction': 6}  density: 1
+    with loss, heat and density: 176;  no loss: 98;  no loss and no heat: 79
+    every direction alike: 5;  and alike in a mirror: 4;  plus a density: 5
+
+2. UNITS (powers of meter, second, kilogram, coulomb)
+    entries 9, units they can set 4, pure numbers left 5
+    without the bias: entries 8, units 4, pure numbers 4
+    without dark energy's level: entries 8, units 4, pure numbers 4
+    the four base values fix all four units: True
+    light's speed, 377 ohm and gravity's strength alone: rank 3 of 3, so no pure number at all
+
+    per unit: 1/137 = 1/137.036 (68.5 to 1: 68.5180), weight 4.185e-23, bias 1.426e-17, dark energy 1.133e-123, voxel 6187
+    bias 174.10 GeV, electron 510.999 keV = 2.94 in a million of it
+
+3. CHANGE ONE ENTRY ALONE, AND LOOK AT READINGS THAT ARE PURE NUMBERS
+    light's speed              doubled: readings that move: none
+    Planck's constant          doubled: readings that move: none
+    the electron's charge      doubled: readings that move: none
+    gravity's strength         doubled: readings that move: none
+    alpha                      up 1 percent: readings that move: 2 of 7: hydrogen's 13.6 eV over the electron's weight; push of charge over pull of gravity, two electrons
+    weight                     up 1 percent: readings that move: 4 of 7: push of charge over pull of gravity, two electrons; a muon's decay, in beats of an electron; how fast empty space grows, in beats of an electron; an electron's top energy over its weight, voxels standing still
+    bias                       up 1 percent: readings that move: 1 of 7: a muon's decay, in beats of an electron
+    dark                       up 1 percent: readings that move: 1 of 7: how fast empty space grows, in beats of an electron
+    size                       up 1 percent: readings that move: 1 of 7: an electron's top energy over its weight, voxels standing still
+
+4. CALCULATED
+    impedance            2 x 1/137 x h/e^2 = 376.730 ohm
+    per meter            8.8542 pF and 1.2566 uH
+    an electron's wave   hbar/(m c) = 3.862e-13 m
+    pairs in a field     m^2 c^3/(hbar e) = 1.323e+18 V/m; as a magnet 4.414e+09 T
+    hydrogen             (1/137)^2 m c^2/2 = 13.606 eV
+    the magnet           2 x (1 + 0.001159652) from light and electrons alone
+    shaken               2/3 x 1/137 x hbar a^2/c^2 = 5.71e-14 W at 1e20 m/s^2
+    light across 3.8e+08 T: slower by 7.7e-07 to 1.3e-06 (8/45 and 14/45)
+    light across 9 percent of the pair level: slower by 8.4e-07 to 1.5e-06
+    a new voxel for each every 4.84 billion years at today's growth, 5.84 from dark energy alone
+    at a voxel           hbar c/size = 3.162e+05 J; light's top 2 x that = 3.95e+24 eV
+    one charge           6,200 J = 2.69 x 1/137 x hbar c/size
+    back at each voxel   size/wave = 2.59e-19
+    10 percent more room 9,500 to 190,000 J = 0.030 to 0.60 x hbar c/size
+    count at 2.3 PeV     rest over energy 2.22e-10
+    top energy           sqrt(19.2 x wave/size) x weight = 4.40e+15 eV at the size we quote
+    per unit bases       1.956e+09 J = 1.221e+19 GeV, and 1.616e-35 m
+
+5. THE LIST, AND ITS TOTALS
+    sets a unit     4   
+    characterize   27   5 space and one electron; 22 all other known particles
+    calculated     12   
+    owed            9   7 left open by our rules; 2 a sum nobody has done
+    known physics alone: 26 (the list less a voxel's size); Baez counts 26

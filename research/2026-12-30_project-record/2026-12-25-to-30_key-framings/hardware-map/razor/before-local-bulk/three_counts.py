@@ -1,0 +1,23 @@
+# The razor table after its independent check. Usage: python3 -I after_check.py
+# own and owed by line for the three counts, off = rules of the 17 that come out; numbers on top are the same for all three (given to the readers)
+import math
+# since step 14 (metamaterials, checked 2026-12-29 20:01 UTC) rows run line 7 by a stack of stages: one more number (how many stages), and for the two readers, who had no rule on that line, one more rule
+top=dict(smooth=0,links_on=0,strings=1,readings=2,rows=4,flashes=3,ours=4)
+# (own, owed, off)
+first ={'smooth':(0,0,0),'links_on':(2,1,1),'strings':(1,2,2),'readings':(3,5,0),'rows':(4,4,0),'flashes':(1,9,2),'ours':(8,2,0)}
+mended={**first,'rows':(4,3,0),'flashes':(1,8,2),'ours':(8,1,0)}   # Z4: a line that one of the 17 covers isn't charged twice
+R1={'smooth':(0,0,0),'links_on':(1,0,1),'strings':(0,2,3),'readings':(1,3,0),'rows':(2,3,0),'flashes':(0,6,2),'ours':(3,2,0)}
+R2={'smooth':(0,0,0),'links_on':(1,0,1),'strings':(0,2,2),'readings':(1,6,0),'rows':(3,3,0),'flashes':(0,9,2),'ours':(4,3,0)}
+def c(t,k):
+    o,w,f=t[k]; return 43+(3 if t is first and k=='rows' else top[k])+o+w-f   # the first count stays as it was
+rng=lambda v:'%d'%min(v) if min(v)==max(v) else '%d to %d'%(min(v),max(v))
+print('%-9s %-9s %-10s %-10s %-9s %-12s %-16s %s'%('kind','numbers','rules in','owed','in all','without owed','owed/gap to 43','(first count, mended, R1, R2)'))
+for k in top:
+    T=[mended,R1,R2]
+    rules=[17-t[k][2]+t[k][0] for t in T]; owed=[t[k][1] for t in T]; allc=[c(t,k) for t in T]; wo=[a-b for a,b in zip(allc,owed)]
+    share=['%.0f%%'%(100*o/(a-43)) if a>43 else '-' for o,a in zip(owed,allc)]
+    assert all(26+top[k]+r+o==a for r,o,a in zip(rules,owed,allc))
+    print('%-9s %-9d %-10s %-10s %-9s %-12s %-16s %s'%(k,26+top[k],rng(rules),rng(owed),rng(allc),rng(wo),' '.join(share),(c(first,k),c(mended,k),c(R1,k),c(R2,k))))
+print('a kind nobody ever looked at:',43+12)
+print('one shape: 10^500 = %.0f bits, 10^272000 = %.0f bits; the 26 numbers as measured %.0f to %.0f bits'%(500*math.log2(10),272000*math.log2(10),79*math.log2(10),235*math.log2(10)))
+print('strings with the shape found:',[c(t,'strings')-26 for t in (mended,R1,R2)])

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A cage around a trapped voxel</title>
+<meta name="claude:search" content="An interactive 3D sketch of touching spheres: seven ways to put a cage of spheres round one sphere, with a switch between them, contact spots, a pull-apart slider and a shake test that shows whether the inner sphere is held. A dark blueprint-style page with one canvas figure, readouts, a comparison table and tagged claims.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* One visual world, kept in both themes: a cyanotype plate. Deep blue ground, chalk linework,
+     brass for spin arrows, coral for strain, aqua for waves. Status tags use their own colours and shapes.
+     Layout: one column on a phone; from 940px each figure sits beside its notes. */
+  --ground:#0b2032;
+  --panel:#0f2a40;
+  --rule:#27485f;
+  --chalk:#edf3f6;
+  --dim:#a6bdcc;
+  --brass:#ecc05f;
+  --coral:#ff8562;
+  --aqua:#88e2d3;
+  --ok:#9be0b2;
+  --guess:#c2bdff;
+  --bad:#ffa3b0;
+  --bad-bg:#4b1c2b;
+  --display:"Old Standard TT","Iowan Old Style",Georgia,serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--chalk);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0}
+p{margin:0}
+a{color:var(--aqua)}
+
+/* ---------- header */
+.top{padding:34px 0 26px;border-bottom:1px solid var(--rule)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+h1{font-size:clamp(38px,9vw,64px);line-height:1.02;margin-top:10px;font-style:italic}
+.lead{max-width:62ch;margin-top:16px;font-size:17px;color:var(--chalk)}
+.fine{max-width:62ch;margin-top:10px;font-size:14px;color:var(--dim)}
+.legend{display:grid;grid-template-columns:1fr;gap:8px;margin:22px 0 0;padding:0;list-style:none;max-width:70ch}
+.news{margin-top:24px;max-width:70ch;background:var(--panel);border:1px solid var(--brass);border-radius:6px;padding:14px 16px 16px}
+.news h2{font-family:var(--body);font-weight:600;font-size:15px}
+.news ul{margin:8px 0 0;padding-left:18px;display:grid;gap:6px;font-size:14.5px}
+.marks{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:5px;font-size:13px;color:var(--dim)}
+.marks b{display:inline-block;min-width:1.4em;font-family:var(--mono);font-weight:500}
+.part{padding:30px 0 0}
+.part h2{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);font-weight:400}
+.legend li{display:grid;grid-template-columns:104px 1fr;gap:12px;align-items:baseline;font-size:14px;color:var(--dim)}
+
+/* ---------- status tags: colour plus a mark, so they read without colour */
+.tag{display:inline-flex;align-items:center;gap:6px;justify-self:start;font-family:var(--mono);font-size:11.5px;font-weight:500;
+  letter-spacing:.04em;text-transform:uppercase;padding:3px 8px 3px 7px;border-radius:3px;border:1px solid transparent;white-space:nowrap;line-height:1.35}
+.tag::before{font-size:11px}
+.tag.ruled{background:var(--chalk);color:var(--ground)}
+.tag.ruled::before{content:"\25A0"}
+.tag.checked{border-color:var(--ok);color:var(--ok)}
+.tag.checked::before{content:"\2713"}
+.tag.guess{border:1px dashed var(--guess);color:var(--guess)}
+.tag.guess::before{content:"\25C7"}
+.tag.failed{background:var(--bad-bg);color:var(--bad);border-color:var(--bad)}
+.tag.failed::before{content:"\2715"}
+.tag.open{border-color:var(--dim);color:var(--dim)}
+.tag.open::before{content:"?"}
+
+/* ---------- figures */
+.fig{padding:38px 0 34px;border-bottom:1px solid var(--rule)}
+.fig-head .eyebrow{color:var(--brass)}
+.fig h2{font-size:clamp(27px,6.2vw,38px);line-height:1.1;margin-top:6px}
+.fig-intro{max-width:62ch;margin-top:12px;color:var(--chalk)}
+.fig-body{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:20px}
+.stage{min-width:0}
+.plate{position:relative;background:var(--panel);border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+canvas{display:block;width:100%;touch-action:pan-y;cursor:grab}
+canvas.flat{cursor:default}
+.plate.sq canvas{aspect-ratio:1/1;max-height:560px}
+.plate.wide canvas{aspect-ratio:3/2}
+.plate.band canvas{aspect-ratio:2/1}
+.plate.strip{margin-top:14px}
+.plate.strip canvas{height:72px}
+.hint{position:absolute;right:10px;top:8px;font-family:var(--mono);font-size:11px;color:var(--dim);pointer-events:none}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:13px;color:var(--dim)}
+.key span{display:inline-flex;align-items:center;gap:7px}
+.sw{width:18px;height:0;border-top:3px solid var(--chalk);display:inline-block}
+.sw.brass{border-color:var(--brass)}.sw.coral{border-color:var(--coral)}.sw.aqua{border-color:var(--aqua)}
+.sw.dot{width:10px;height:10px;border:0;border-radius:50%;background:var(--coral)}
+.sw.ring{width:11px;height:11px;border:2px dashed var(--chalk);border-radius:50%}
+.sw.pin{width:8px;height:8px;border:0;background:var(--chalk)}
+
+.controls{display:grid;gap:12px;margin-top:14px}
+.row{display:grid;gap:6px}
+.row>label,.row>.lab{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+button{font:inherit;color:var(--chalk);background:transparent;border:1px solid var(--rule);border-radius:4px;padding:9px 13px;min-height:42px;font-size:14.5px;cursor:pointer}
+button:hover{border-color:var(--dim)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--aqua);outline-offset:2px}
+button[aria-pressed="true"]{background:var(--chalk);color:var(--ground);border-color:var(--chalk);font-weight:600}
+button.go{border-color:var(--brass);color:var(--brass);font-weight:600}
+button.go:hover{background:rgba(236,192,95,.12)}
+button:disabled{opacity:.45;cursor:default}
+input[type=range]{width:100%;accent-color:var(--brass);height:32px;margin:0}
+.read{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:1px;background:var(--panel);border:1px solid var(--rule);border-radius:6px;overflow:hidden;margin-top:14px}
+.read div{background:var(--panel);padding:10px 12px;box-shadow:0 0 0 1px var(--rule)}
+.read dt{font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.read dd{margin:3px 0 0;font-family:var(--mono);font-size:19px;font-variant-numeric:tabular-nums;color:var(--chalk)}
+.read dd small{font-size:12px;color:var(--dim)}
+.read dd sup,.row sup{font-size:.62em;line-height:0}
+.status{margin-top:10px;font-size:14.5px;color:var(--brass);min-height:1.55em}
+
+.claims{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.claims li{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding-top:14px;border-top:1px solid var(--rule)}
+.claims li:first-child{border-top:0;padding-top:0}
+.claims p{font-size:15px;max-width:62ch;color:var(--chalk)}
+.claims q,.board q{font-family:var(--display);font-style:italic;font-size:1.08em;quotes:"\201C" "\201D"}
+.claims .src{color:var(--dim);font-size:13.5px}
+
+/* ---------- board */
+.board{padding:38px 0 30px}
+.board h2{font-size:clamp(27px,6.2vw,38px);line-height:1.1}
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:20px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:16px 16px 18px;min-width:0}
+.card h3{font-family:var(--body);font-weight:600;font-size:15px;margin:10px 0 8px}
+.card ul{margin:0;padding-left:18px;display:grid;gap:7px;font-size:14.5px;color:var(--chalk)}
+.card p{font-size:14.5px}
+.card.goal{border-color:var(--brass)}
+.card.slot{border-style:dashed}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+footer{padding:8px 0 44px;color:var(--dim);font-size:13px}
+footer p{max-width:70ch}
+footer p+p{margin-top:8px}
+
+@media (min-width:940px){
+  .fig-body{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px;align-items:start}
+  .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .legend{grid-template-columns:1fr 1fr;column-gap:36px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+.tbl{overflow-x:auto;margin-top:18px;border:1px solid var(--rule);border-radius:6px;background:var(--panel)}
+.tbl table{border-collapse:collapse;font-size:12.5px;min-width:100%}
+.tbl th,.tbl td{padding:7px 7px;border-bottom:1px solid var(--rule);text-align:left;white-space:nowrap}
+.tbl th{white-space:normal;vertical-align:bottom;line-height:1.3}
+.tbl th{font-family:var(--mono);font-size:10px;letter-spacing:.03em;text-transform:uppercase;color:var(--dim);font-weight:400}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td.num{font-family:var(--mono)}
+.tbl tr.on td{color:var(--brass)}
+.said{margin:18px 0 0;padding:12px 14px;border-left:2px solid var(--brass);background:var(--panel)}
+.said q{font-family:var(--display);font-style:italic;font-size:18px}
+.said p{margin:0}.said p+p{margin-top:6px;color:var(--dim);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">AVE-Core &middot; spherical voxels &middot; 22 December 2026</p>
+  <h1>A cage around a trapped voxel</h1>
+  <p class="lead">Seven ways to put voxels round one voxel, drawn as real touching spheres. Turn each one, pull it apart to see the contact spots, and shake the inner voxel to see whether the cage holds it.</p>
+  <p class="fine">A standalone geometry sketch computed in your browser. Nothing here runs or edits the AVE-Core engine.</p>
+  <div class="said">
+    <p>You asked: <q>A ring? What if it had an interior trapped voxel</q>. Of the cage idea you said: <q>This feels right.</q></p>
+    <p>That is your lean, not a ruling. The geometry below is checked. What the cage means for the electron is not.</p>
+  </div>
+  <ul class="legend" aria-label="What the tags mean">
+    <li><span class="tag checked">Checked</span><span>Worked out here from the sphere positions. My arithmetic. Nobody else has reviewed it.</span></li>
+    <li><span class="tag guess">Hypothesis</span><span>A working guess. Not ruled and not tested.</span></li>
+    <li><span class="tag open">Open</span><span>Waiting on a ruling or a test.</span></li>
+  </ul>
+</header>
+
+<main>
+<section class="fig" id="cage">
+  <div class="fig-head">
+    <p class="eyebrow">The figure</p>
+    <h2>Which cages hold a voxel</h2>
+    <p class="fig-intro">Every sphere is one voxel of diameter d. The gold one is the inner voxel. Blue ones are the cage. Spheres in front are drawn see-through so the inner voxel stays in view. The shake test keeps the cage still and lets the inner voxel move wherever it has room.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate sq"><canvas id="c1" aria-label="A cage of touching spheres round one inner sphere"></canvas><span class="hint">drag sideways to turn</span></div>
+      <div class="key"><span><i class="sw dot" style="background:var(--brass)"></i>the inner voxel</span><span><i class="sw dot" style="background:#5d93b8"></i>a cage voxel</span><span><i class="sw dot"></i>a contact on the inner voxel</span><span><i class="sw dot" style="background:var(--chalk)"></i>a contact between cage voxels</span></div>
+      <div class="controls">
+        <div class="row"><span class="lab">Cage</span>
+          <div class="seg" id="pick">
+            <button data-v="twelve" aria-pressed="true">Twelve</button>
+            <button data-v="nineClosed" aria-pressed="false">Nine, all round</button>
+            <button data-v="nineOpen" aria-pressed="false">Nine, one side open</button>
+            <button data-v="ring6" aria-pressed="false">Ring of six</button>
+            <button data-v="ring10" aria-pressed="false">Ring of ten</button>
+            <button data-v="srsCell" aria-pressed="false">Gap in the srs net</button>
+            <button data-v="tet10" aria-pressed="false">Stack of ten</button>
+          </div></div>
+        <div class="row"><label for="apart">Pull apart to see the contact spots</label><input type="range" id="apart" min="0" max="1" step="0.01" value="0"></div>
+        <div class="row"><div class="seg"><button id="shake" class="go">Shake the inner voxel</button><button id="back">Put it back</button></div></div>
+      </div>
+      <dl class="read">
+        <div><dt>Voxels in the cage</dt><dd id="rn"></dd></div>
+        <div><dt>Contacts on the inner voxel</dt><dd id="ri"></dd></div>
+        <div><dt>Contacts between cage voxels</dt><dd id="rc"></dd></div>
+        <div><dt>Room round the inner voxel</dt><dd id="rr" style="font-size:16px"></dd></div>
+        <div><dt>Held by the cage</dt><dd id="rh" style="font-size:16px"></dd></div>
+        <div><dt>Free ways to spin as gears</dt><dd><span id="rg"></span> <small id="rg2"></small></dd></div>
+      </dl>
+      <p class="status" id="st"></p>
+      <div class="tbl"><table>
+        <thead><tr><th>Cage</th><th>Touch inner</th><th>Cage contacts</th><th>Holds it</th><th>Locks as gears</th></tr></thead>
+        <tbody id="tb"></tbody>
+      </table></div>
+    </div>
+    <ul class="claims">
+      <li><span class="tag checked">Checked</span><p>Two cages hold the voxel. With twelve round it, the most that can touch one sphere, it has twelve contacts and no room to move. With nine placed all round, three above, three round the middle and three below, it has nine contacts and no room either.</p></li>
+      <li><span class="tag checked">Checked</span><p>Nine round one is not one shape. Put the nine as a ring of six with three on top and the voxel still touches all nine, but one side is open and it leaves that way. Which nine matters.</p></li>
+      <li><span class="tag checked">Checked</span><p>A flat ring of ten does not hold a voxel. The ring's radius is 1.618 d and its hole is 2.24 voxels across. A voxel inside touches nothing, with 0.62 d to spare, and leaves through either face.</p></li>
+      <li><span class="tag checked">Checked</span><p>A voxel can touch every member of a flat ring only if the ring has six. Then it is held in the plane of the ring and by nothing above or below.</p></li>
+      <li><span class="tag checked">Checked</span><p>The srs net of the branch's medium does not trap a voxel either. Every gap takes a whole voxel with 0.22 d to spare. It touches nothing, and it can pass through each loop of ten into the next gap. A sphere up to 1.45 d across would still pass.</p></li>
+      <li><span class="tag checked">Checked</span><p>The tetrahedral stack of ten has no room inside. The hole at its centre is 0.41 of a voxel across.</p></li>
+      <li><span class="tag checked">Checked</span><p>By the rolling rule of the first visual, both cages of nine, the cage of twelve and the stack of ten lock as gears: no voxel in them can turn without slipping. The ring of six with its centre, and the srs cell, lock only if twist is gripped. The flat ring of ten does not lock either way.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p>Seat and cage. The inner voxel would be the point-like seat of the charge, and the cage would carry the wide energy, the current and the moment. A charge inside a cage is still seen in full from outside, which is Gauss's law. This reading came up in the project chat today. It is not tested and is being checked on paper in the branch thread.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p>More contacts may be what lets a ring lock. Today's small-cluster result found that a lone ring of ten needs its coupling raised six to twelve times over its surroundings before it locks. A shared centre adds contacts: nine or twelve on the inner voxel, and up to five on each cage voxel against three in the srs net. Not tested.</p></li>
+      <li><span class="tag open">Open</span><p>Which packing. The two cages that hold are pieces of close packing. The srs net that the branch's medium uses has three contacts per voxel and contains no such cage. How a cage would sit in the net, or whether the vacuum packs another way, is open.</p></li>
+      <li><span class="tag open">Open</span><p>Size. These cages are three voxels across. The electron's own length is at least 7.7&nbsp;&times;&nbsp;10<sup>14</sup> grains. A cage one layer thick gives the seat a housing. It is not yet the wide part.</p></li>
+      <li><span class="tag open">Open</span><p>The shake test holds the cage still by hand. Whether a cage holds itself together, and what the contacts carry, are separate questions.</p></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>Sphere positions are exact touching-sphere coordinates. Contacts, room and gear counts are worked out from them. Whether the inner voxel can get out was checked with a flood fill of the free space, cage held fixed, out to 3.6 d. The main visual is <a href="https://claude.ai/artifact/M3xHjqHmK1oeKFUovXqH3Y">The voxel lock so far</a>. The stack of ten has its own page with the tetrahedron's turns: <a href="https://claude.ai/artifact/Pwc4E3wJ88DbwyfiXNmhRw">The tetrahedron in the net</a>.</p>
+</footer>
+</div>
+<script src="core.js"></script>
+<script src="cages.js"></script>
+<script src="cage-app.js"></script>
+</body>
+</html>

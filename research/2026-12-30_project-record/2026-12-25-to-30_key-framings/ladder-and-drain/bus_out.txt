@@ -1,0 +1,4 @@
+0.35 percent of the power = 5.9 percent of the wave = 24.6 dB return loss
+edge between 335 and 424 ohms
+glow of a ten-sun hole 6.17e-09 K
+open end: comes back upright (+1); shorted: upside down (-1); 377 ohms: nothing

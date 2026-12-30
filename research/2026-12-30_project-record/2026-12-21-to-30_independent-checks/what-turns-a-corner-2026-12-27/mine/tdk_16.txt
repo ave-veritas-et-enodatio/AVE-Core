@@ -1,0 +1,7 @@
+kelvin 96 corners, all signs plus -1.32231
+one dial, best found -1.32231
+   sweep 1 level -1.26573 changes 109
+   sweep 2 level -1.26828 changes 8
+   sweep 3 level -1.26915 changes 6
+   sweep 4 level -1.26915 changes 0
+two dials -1.26915 ports with r=-1: 0.33

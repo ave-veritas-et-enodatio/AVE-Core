@@ -1,0 +1,6 @@
+1.1 levels per part and unit beat, one sign: plane 0.1501, space 0.0109
+1.2 levels per part and unit beat, one sign: plane 0.1567, space 0.0197
+1.3 levels per part and unit beat, one sign: plane 0.1596, space 0.0284
+1.4 levels per part and unit beat, one sign: plane 0.1624, space 0.0373
+1.5 levels per part and unit beat, one sign: plane 0.1659, space 0.0462
+3.0 levels per part and unit beat, one sign: plane 0.1444, space 0.2074

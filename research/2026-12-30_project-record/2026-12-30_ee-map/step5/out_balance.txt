@@ -1,0 +1,19 @@
+ONE FAMILY (every sum has to be 0, the count even)
+  leptons                                      two W with one light   -1/2   three lights    3/4   with gravity   0   left pairs 1 (odd)
+  leptons with a far half for the neutrino     two W with one light   -1/2   three lights    3/4   with gravity   0   left pairs 1 (odd)
+  quarks                                       two W with one light    1/2   three lights   -3/4   with gravity   0   left pairs 3 (odd)
+  both                                         two W with one light      0   three lights      0   with gravity   0   left pairs 4 (even)
+THREE FAMILIES: leptons 3 left pairs, with quarks 12
+
+THE OPPOSITE: what else balances a lepton family? N copies of a pair with charges q and q-1, their far halves without the W
+  N = 1: charges     1 and     0, sums 0 0 0, left pairs 2 balanced
+  N = 2: charges   3/4 and  -1/4, sums 0 0 0, left pairs 3 not balanced (odd count)
+  N = 3: charges   2/3 and  -1/3, sums 0 0 0, left pairs 4 balanced
+  N = 4: charges   5/8 and  -3/8, sums 0 0 0, left pairs 5 not balanced (odd count)
+  N = 5: charges   3/5 and  -2/5, sums 0 0 0, left pairs 6 balanced
+  N = 6: charges  7/12 and -5/12, sums 0 0 0, left pairs 7 not balanced (odd count)
+  N = 7: charges   4/7 and  -3/7, sums 0 0 0, left pairs 8 balanced
+  N = 1 is the mirror family: the same charges with the other half on the W. Any odd N does it, so the balance asks for charges in Nths and not for a three.
+
+UP TO WHERE? weight over grip of the filter 123.1 GeV, W's pull squared 0.4261: formula 191 TeV for A = 3/2 (baryon count); leptons alone have A = 3/4, so about 382 TeV
+quarks show up from 0.135 GeV on, so nature closes the gap a million times earlier

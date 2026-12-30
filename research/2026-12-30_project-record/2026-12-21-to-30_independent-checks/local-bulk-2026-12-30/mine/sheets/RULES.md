@@ -1,0 +1,6 @@
+# Rules for the readers of papers
+Load WebSearch and WebFetch with ToolSearch (query "select:WebSearch,WebFetch"). Read the papers themselves (arxiv.org/abs/..., arxiv.org/pdf/..., ar5iv, journal pages). Never send a name, an email or anything about this project to any site: search for the physics only.
+For each claim: does the source say this, word for word where it's in quotation marks, and does the number stand there? Verdicts: SAYS SO, SAYS SOMETHING ELSE (say what), NOT FOUND (say what you opened), COULDN'T OPEN. Quote the source's own sentence and where it stands. Watch for conditions the claim drops (weak field against strong field, assumed general relativity, which confidence, theory against measurement, one direction only).
+Don't open `/mnt/project-files`, other `/home/user/audit*` folders, memory tools, or anything of this project except your sheet. Don't work out gravity's strength, 1/137, particle weights, dark energy, or the size of a part.
+Write `answer.md` (at most 900 words) in your working folder and return the short form.
+At most 28 page fetches each (they're shared by all readers). Prefer arxiv.org/abs first, then arxiv.org/pdf or ar5iv for the passage. If a fetch is refused for a rate limit, go on with what you have and say so.

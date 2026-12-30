@@ -1,0 +1,1 @@
+for b in "$@"; do mkdir -p /home/user/audit63/sk/S6/tmp; cd /home/user/audit63/sk/S6/$b && TMPDIR=/home/user/audit63/sk/S6/tmp OMP_NUM_THREADS=1 HARDWARE_MAP=/home/user/audit62/src python3 build.py --force --out /home/user/audit63/sk/S6/out_$b > ../$b.log 2>&1; done

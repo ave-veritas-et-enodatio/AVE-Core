@@ -1,0 +1,141 @@
+# What the checks printed, 2026-12-25
+
+## check_gears.py: waves, rings and one seam, worked with matrices
+flat foam along x | rates/k: [  0.       0.5    122.4735]   -> one still pattern, ONE slow wave at c = d/2, one fast
+flat foam along y | rates/k: [  0.       0.5    122.4735]   -> one still pattern, ONE slow wave at c = d/2, one fast
+flat foam at 20 deg | rates/k: [  0.       0.5    122.4735]   -> one still pattern, ONE slow wave at c = d/2, one fast
+top rate of the flat net 2.4495 (sqrt 6 = 2.4495)
+walls a voxel 7  triangles of neighbours 12 (12 expected: 7 walls, 12 seams, 6 corners, 1-7+12-6 = 0)
+solid foam (1, 0, 0) | still: 1  slow waves: 2 [1. 1.] | rotors IN the voxels: slow waves 1, speed [2.8284]
+solid foam (1, 1, 0) | still: 1  slow waves: 2 [1. 1.] | rotors IN the voxels: slow waves 1, speed [2.8284]
+solid foam (1, 1, 1) | still: 1  slow waves: 2 [1. 1.] | rotors IN the voxels: slow waves 1, speed [2.8284]
+solid foam (1, 2, 3) | still: 1  slow waves: 2 [1. 1.] | rotors IN the voxels: slow waves 1, speed [2.8284]
+with a favourite angle on every wall, W = 0.3: slowest rate 0.54772 = sqrt W 0.54772 -> nothing slower gets in
+ring of 3 least energy 1.5000 W  each wall gets [240. 240. 240.]   share of the worst strain per wall 0.2500  found: [np.float64(1.5)]
+ring of 4 least energy 0.0000 W  each wall gets [180. 180. 180. 180.]   share of the worst strain per wall 0.0000  found: [np.float64(0.0)]
+ring of 5 least energy 0.9549 W  each wall gets [216. 216. 216. 216. 216.]   share of the worst strain per wall 0.0955  found: [np.float64(0.955)]
+ring of 6 least energy 0.0000 W  each wall gets [180. 180. 180. 180. 180. 180.]   share of the worst strain per wall 0.0000  found: [np.float64(0.0)]
+ring of 3, two needles opposite, third anywhere: energy 2.0 to 2.0 -> to swap one hand for the other costs 0.5 W
+meshed gears, stiffness of the ring: three [1. 1. 4.] (none free: cannot turn)  four [-0.  2.  2.  4.] (one free: turns)
+one seam, slow hand: put in to 180 deg 2.00000 T, given back to 360 deg -2.00000 T, strongest at 90.0 deg
+
+## check_motion.js: the page's engine | the second program
+12 columns, wobble at time 12   put 2.2708 | 2.2708   back 0.0000 | 0.0000   out 0.0000 | 0.0000   turning 1.1318 | 1.1318   strain 1.1390 | 1.1390   slips 0 | 0    gap -7e-6 | 0e+0
+12 columns, wobble at time 30   put 2.2708 | 2.2708   back 0.0000 | 0.0000   out 1.4829 | 1.4829   turning 0.3758 | 0.3758   strain 0.4121 | 0.4121   slips 0 | 0    gap -1e-5 | 0e+0
+12 columns, fast   at time 3    put 12.6422 | 12.6427   back 9.8995 | 9.9000   out 0.0000 | 0.0000   turning 1.1659 | 1.1659   strain 1.5769 | 1.5768   slips 2 | 2    gap -2e-4 | 2e-5
+12 columns, fast   at time 23   put 12.6422 | 12.6427   back 9.8995 | 9.9000   out 0.4365 | 0.4365   turning 1.5176 | 1.5173   strain 0.7887 | 0.7890   slips 2 | 2    gap -2e-4 | 3e-5
+12 columns, slow   at time 30   put 0.2779 | 0.2779   back 0.2747 | 0.2747   out 0.0007 | 0.0007   turning 0.0003 | 0.0003   strain 0.0023 | 0.0023   slips 0 | 0    gap -1e-8 | 0e+0
+12 columns, pair   at time 40   put 0.9584 | 0.9584   back 0.0000 | 0.0000   out 0.0091 | 0.0092   turning 0.9484 | 0.9484   strain 0.0008 | 0.0008   slips 0 | 0   charge 2.0000 | 2.0000   gap 3e-8 | 0e+0
+ 6 columns, wobble at time 7.5  put 3.3694 | 3.3695   back 0.0000 | 0.0000   out 0.0001 | 0.0001   turning 1.6759 | 1.6759   strain 1.6934 | 1.6934   slips 0 | 0    gap -2e-5 | 0e+0
+ 6 columns, fast   at time 3    put 12.6422 | 12.6427   back 9.8995 | 9.9000   out 0.0000 | 0.0000   turning 1.1659 | 1.1659   strain 1.5769 | 1.5768   slips 2 | 2    gap -2e-4 | 2e-5
+ 6 columns, pair   at time 40   put 0.8727 | 0.8727   back 0.0000 | 0.0000   out 0.1319 | 0.1319   turning 0.7408 | 0.7408   strain 0.0000 | 0.0000   slips 0 | 0   charge 2.0000 | 2.0000   gap 1e-7 | 0e+0
+page | second program. Largest difference in any energy: 0.00055
+
+## check_page.js: the page itself in headless Chrome
+BUTTONS
+  ok    opens with a wobble under way
+  ok    and it runs by itself
+  ok    slip button runs the turn
+  ok    slip ledger: {"Put in by hand":"12.64","Given back to the hand":"9.90","Soaked up at the ends":"0.00","In turning rotors":"1.70","In strained seams":"1.04","Gap":"−0.00018"}
+  ok    one slip at each end of the wall
+  ok    text says so
+  ok    slow turn runs
+  ok    slow turn: no slip, energy back: {"Put in by hand":"0.28","Given back to the hand":"0.27","Soaked up at the ends":"0.00","In turning rotors":"0.00","In strained seams":"0.00","Gap":"under 0.00001"}
+  ok    charges go down
+  ok    charge ledger: {"Put in by hand":"0.96","Given back to the hand":"0.00","Soaked up at the ends":"0.01","In turning rotors":"0.95","In strained seams":"0.00","Gap":"under 0.00001"}
+  ok    wobble over the charges
+  ok    charges are untouched by it: {"Put in by hand":"3.23","Given back to the hand":"0.00","Soaked up at the ends":"2.28","In turning rotors":"0.95","In strained seams":"0.00","Gap":"under 0.00001"}
+  ok    pause holds it
+  ok    clear empties the ledger
+  errors: none
+all right in 40 s
+ENDS
+  ok    Open ends keep all of the energy: {"Put in by hand":"2.27","Given back to the hand":"0.00","Soaked up at the ends":"0.00","In turning rotors":"1.01","In strained seams":"1.26","Gap":"under 0.00001"}
+  ok    Shorted ends keep all of the energy: {"Put in by hand":"2.27","Given back to the hand":"0.00","Soaked up at the ends":"0.00","In turning rotors":"1.25","In strained seams":"1.02","Gap":"under 0.00001"}
+  ok    matched ends soak it all up: {"Put in by hand":"2.27","Given back to the hand":"0.00","Soaked up at the ends":"2.27","In turning rotors":"0.00","In strained seams":"0.00","Gap":"under 0.00001"}
+all right in 45 s
+MOUSE
+  ok    a whole turn by mouse in half a second slips one pole: {"slips":2,"angle":339,"hands":0,"say":"You are turning the ringed rotor. Go slowly and its neighbors keep up. Whip it round in half a second or less and its seams slip. Let go while it spins, and it runs on and can slip again and again. Slips so far: 1."}
+  ok    the same turn in 4 seconds slips nothing: {"slips":0,"angle":356,"hands":0,"say":"You are turning the ringed rotor. Go slowly and its neighbors keep up. Whip it round in half a second or less and its seams slip. Let go while it spins, and it runs on and can slip again and again."}
+  ok    the hand is gone after letting go
+  ok    a click picks another rotor
+  ok    and that one can slip too
+  ok    arrow keys turn it: 121 degrees after six presses of 20
+  ok    and let go by themselves
+  errors: none
+all right in 14 s
+TOUCH
+  ok    a finger turns the ringed rotor and slips a pole: slips 2
+  ok    and the page stays put
+  ok    a finger elsewhere on the net scrolls the page: 200 to 329
+  ok    a tap picks another rotor
+  errors: none
+all right in 8 s
+SEAM
+  ok    opens at 60 degrees with 0.50 T stored
+  ok    pull-out at 90
+  ok    2 T in and stored at 180: {"Put in by hand":"2.00","Given back to the hand":"0.00","Thrown off in a slip":"0.00","Stored in the seam":"2.00"}
+  ok    2 T back at 360: {"Put in by hand":"2.00","Given back to the hand":"2.00","Thrown off in a slip":"0.00","Stored in the seam":"0.00"}
+  ok    text at 360
+  ok    one held: the other turns back by as much: 100,0,-100
+  ok    at no cost
+  ok    both free: each turns back by half: 100,-50,-50
+  ok    let go at 200: it snaps ahead to a whole turn: 200,160,0 {"Put in by hand":"2.00","Given back to the hand":"0.06","Thrown off in a slip":"1.94","Stored in the seam":"0.00"}
+  errors: none
+all right in 8 s
+RINGS
+  ok    three open settled: 2 in, 1.5 stored, 0.5 off: {"Put in":"2.00","Given back":"0.00","Carried off":"0.50","Still stored":"1.50"}
+  ok    four: nothing: {"Put in":"0.00","Given back":"0.00","Carried off":"0.00","Still stored":"0.00"}
+  ok    angles between neighbors: 120 120 120 | 180 180 180 180
+  ok    cut: all of it comes out: {"Put in":"2.00","Given back":"0.50","Carried off":"1.50","Still stored":"0.00"}
+  ok    closed again: 2 more in, 1.5 stored: {"Put in":"4.00","Given back":"0.50","Carried off":"2.00","Still stored":"1.50"}
+  ok    meshed gears rest without strain
+  ok    turning one gear strains three and not four: largest store 4.06 against 0.00 W
+         afterwards {"Put in":"4.32","Given back":"3.68","Carried off":"0.63","Still stored":"0.00"} {"Put in":"0.00","Given back":"0.00","Carried off":"0.00","Still stored":"0.00"}
+  ok    dragged once round, the three follow and stay 120 apart: 120 120 120
+  errors: none
+all right in 29 s
+WIDTHS
+  ok    320 wide light: overflow 0 small targets 0 tiny text 0 errors 0 columns 6 paused true
+  ok    360 wide dark: overflow 0 small targets 0 tiny text 0 errors 0 columns 6 paused true
+  ok    400 wide default: overflow 0 small targets 0 tiny text 0 errors 0 columns 6 paused true
+  ok    600 wide system-dark: overflow 0 small targets 0 tiny text 0 errors 0 columns 8 paused true
+  ok    840 wide default: overflow 0 small targets 0 tiny text 0 errors 0 columns 10 paused true
+  ok    1024 wide dark: overflow 0 small targets 0 tiny text 0 errors 0 columns 12 paused true
+  ok    1240 wide dark: overflow 0 small targets 0 tiny text 0 errors 0 columns 12 paused true
+  ok    1700 wide default: overflow 0 small targets 0 tiny text 0 errors 0 columns 12 paused true
+  ok    720 wide dark: overflow 0 small targets 0 tiny text 0 errors 0 columns 10 paused true
+all right in 7 s
+
+RERUN 2026-12-25 20:43Z, after the four buttons moved above the net (index.html only)
+widths, buttons, touch: all right (seen on screen, not stored)
+ENDS
+  ok    Open ends keep all of the energy: {"Put in by hand":"2.27","Given back to the hand":"0.00","Soaked up at the ends":"0.00","In turning rotors":"1.00","In strained seams":"1.28","Gap":"under 0.00001"}
+  ok    Shorted ends keep all of the energy: {"Put in by hand":"2.27","Given back to the hand":"0.00","Soaked up at the ends":"0.00","In turning rotors":"1.25","In strained seams":"1.02","Gap":"under 0.00001"}
+  ok    matched ends soak it all up: {"Put in by hand":"2.27","Given back to the hand":"0.00","Soaked up at the ends":"2.27","In turning rotors":"0.00","In strained seams":"0.00","Gap":"under 0.00001"}
+all right in 42 s
+SEAM
+  ok    opens at 60 degrees with 0.50 T stored
+  ok    pull-out at 90
+  ok    2 T in and stored at 180: {"Put in by hand":"2.00","Given back to the hand":"0.00","Thrown off in a slip":"0.00","Stored in the seam":"2.00"}
+  ok    2 T back at 360: {"Put in by hand":"2.00","Given back to the hand":"2.00","Thrown off in a slip":"0.00","Stored in the seam":"0.00"}
+  ok    text at 360
+  ok    one held: the other turns back by as much: 100,0,-100
+  ok    at no cost
+  ok    both free: each turns back by half: 100,-50,-50
+  ok    let go at 200: it snaps ahead to a whole turn: 200,160,0 {"Put in by hand":"2.00","Given back to the hand":"0.06","Thrown off in a slip":"1.94","Stored in the seam":"0.00"}
+  errors: none
+all right in 3 s
+RINGS
+  ok    three open settled: 2 in, 1.5 stored, 0.5 off: {"Put in":"2.00","Given back":"0.00","Carried off":"0.50","Still stored":"1.50"}
+  ok    four: nothing: {"Put in":"0.00","Given back":"0.00","Carried off":"0.00","Still stored":"0.00"}
+  ok    angles between neighbors: 120 120 120 | 180 180 180 180
+  ok    cut: all of it comes out: {"Put in":"2.00","Given back":"0.50","Carried off":"1.50","Still stored":"0.00"}
+  ok    closed again: 2 more in, 1.5 stored: {"Put in":"4.00","Given back":"0.50","Carried off":"2.00","Still stored":"1.50"}
+  ok    meshed gears rest without strain
+  ok    turning one gear strains three and not four: largest store 4.07 against 0.00 W
+         afterwards {"Put in":"4.32","Given back":"3.69","Carried off":"0.63","Still stored":"0.00"} {"Put in":"0.00","Given back":"0.00","Carried off":"0.00","Still stored":"0.00"}
+  ok    dragged once round, the three follow and stay 120 apart: 120 120 120
+  errors: none
+all right in 24 s
+mouse, run by itself: all right

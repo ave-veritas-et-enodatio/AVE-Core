@@ -1,0 +1,46 @@
+1. FROM OUTSIDE
+  beat 2.268732e+23 Hz, 1836.1527 times the electron's; one turn of its line 0.2103 fm; same 4,108 ohm because it has one whole charge
+  a line of its own would pass pairs at 1.8765 GV
+  a real one gives way far earlier: light of 144.7 MeV knocks a pion off (151.4 for a charged one), 7.7 % of that
+2. ITS MAGNET
+  one line gives 1, measured 2.7928: that sinks one line
+  ok     proton over neutron from the wiring alone: -1.5 (wanted -1.5)
+  measured -1.4599, 2.7 % off
+  the size of the magnet asks for quarks that act as if they weighed 336 MeV; their own weights are 2.2 and 4.7
+  proton  from color's law on a grid 2.739 +- 0.066 (arXiv 2309.07491), measured 2.793: -0.8 uncertainties
+  neutron from color's law on a grid -1.893 +- 0.070 (arXiv 2309.07491), measured -1.913: 0.3 uncertainties
+3. THE STAR
+  ok     wire of a star over half the rim of the triangle, equal corners: 1.1547005 (wanted 1.1547005)
+  the string: 0.9 GeV per fm = 1.44e+05 N, the weight of 15 tonnes, however far apart the ends
+  star fits the grid's three-quark energies within 1 % (arXiv hep-lat/0312031), with the same pull as between two
+  no neutral wire: the three phases always sum to nothing, so nothing of color shows outside. Cut one phase and a new pair closes the ends
+4. WHERE THE WEIGHT SITS
+  quarks' own weights through the bias 9 %, their running 33 %, color's field 37 %, color's loss of scale 23 %: sum 102 +- 9 % (arXiv 1808.08677)
+  a quark running at 300 MeV: power factor 0.99994. Each part is nearly matched, but the three run round and add to nothing: from outside all of it is reactive
+5. ONE SETTING, GROWN THROUGH A LOGARITHM
+  color's strength at the beat of a voxel of 1e-31 m is 1/43. One percent more strength there and the proton is a quarter smaller (color_strength.py; an earlier line here said 1/47 and 34 %, from memory)
+  so its weight is told by one number and doesn't save one: it trades the weight for the strength
+6. SIZE
+  0.84075(64) fm, 3.998 turns of its line. Close to 4, known, no reason: not used
+7. CHARGE: proton and electron equal within 1e-21
+  ok     two of 2/3 and one of -1/3: 1 (wanted 1)
+  WHY THIRDS. When the weak force's field twists, every left-hand line pumps out charge in proportion to its own. Charge is kept only if one family's pumped currents sum to nothing:
+  N (up + down) + (neutrino + electron) = 0, and up - down = one whole unit, the W's. Told: the neutrino has none, the electron -1, N phases (hep-ph/0105258 has the full proof, all four conditions)
+   1 phases: up 1, down 0, the lightest star 1, its neutral twin 0
+   3 phases: up 2/3, down -1/3, the lightest star 1, its neutral twin 0
+   5 phases: up 3/5, down -2/5, the lightest star 1, its neutral twin 0
+   7 phases: up 4/7, down -3/7, the lightest star 1, its neutral twin 0
+   9 phases: up 5/9, down -4/9, the lightest star 1, its neutral twin 0
+  ok     three phases give 2/3 and -1/3: 0 (wanted 0)
+  ok     a star of any odd number of phases carries exactly one whole charge: 1 (wanted 1)
+  loophole: give the neutrino a charge x and the electron has x - 1, the proton 1 - x, the neutron -x. Hydrogen stays neutral either way, so the neutron is the judge: (-0.2 +- 0.8) x 10^-21 (PDG 2026)
+  ok      proton plus electron, whatever x is: 0 (wanted 0)
+  ok      neutron over the neutrino's charge: -1 (wanted -1)
+7b. A PUSH: the same magnets hold protons and lead; their paces differ by the power triangle. Protons timed that way carry 3,990 +- 15 GeV at 4 TeV and 6,551 +- 45 GeV at 6.5 TeV; the magnets say 4,000 and 6,500 +- 0.1 %: 0.6 and 1.1 uncertainties (Todesco and Wenninger 2017)
+8. TWO ALIKE AND LINKED
+  hydrogen gas: three of the nine-to-one kinds at room heat, ortho to para 3 to 1 (textbook) ; linked protons 2.83 +- 0.25 (Sakai 2006), 3.3 uncertainties over 2
+9. LIFE over 2.4e34 years into positron and pion: Q above 1.1e+66
+  a leak through one stiff stage would need its corner above some 6e+15 GeV (rough, strength 1/25), a voxel of 1e-31 m beats at 1.97e+15 GeV
+10. ENERGY: 1.50328e-10 J at rest = 1.50328e-10
+
+7 of 7 checks pass

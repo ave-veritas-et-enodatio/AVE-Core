@@ -1,0 +1,3 @@
+none eta -1 at most 4 ends: best -7.43417 next classes [-7.3334 -7.2995] | at most 6 ends: -7.73750 signs (1, 1, 1, 1, 1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1) 60 s
+0 eta -1 at most 4 ends: best -7.45782 next classes [-7.3929 -7.3606] | at most 6 ends: -7.84338 signs (1, 1, 1, 1, 1, -1, -1, -1, 1, -1, -1, -1, 1, -1, -1, -1) 179 s
+04 eta -1 at most 4 ends: best -7.56597 next classes [-7.5497 -7.5335] | at most 6 ends: -8.07663 signs (1, 1, 1, 1, 1, 1, -1, 1, 1, 1, -1, 1, 1, 1, -1, -1) 595 s

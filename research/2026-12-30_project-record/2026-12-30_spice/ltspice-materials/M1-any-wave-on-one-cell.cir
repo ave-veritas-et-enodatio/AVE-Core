@@ -1,0 +1,23 @@
+* M1-any-wave-on-one-cell.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* M1-any-wave-on-one-cell.asc
+I1 a 0 AC 1
+X1 a open12 open13 CELL
+I2 b 0 AC 1
+X2 open21 b open23 CELL
+I3 c 0 AC 1
+X3 open31 open32 c CELL
+.include medium.lib
+.include material-rows.txt
+.param cells=20                ; how many voxels long the wave is
+.param nx=1 ny=0 nz=0          ; which way it runs
+.param px=0 py=1 pz=0          ; which way side1 swings. Square to the line above
+.param fw={Cl/(cells*width)/SLOW}   ; hertz on this sheet that a smooth line would give
+.ac lin 1601 {0.3*fw} {1.9*fw}
+.options meascplxfmt=cartesian
+.meas ac beat1 WHEN Im(1/V(a))=0 FALL=1
+.meas ac pace1 PARAM beat1/fw
+.meas ac beat2 WHEN Im(1/V(b))=0 FALL=1
+.meas ac pace2 PARAM beat2/fw
+.meas ac beat3 WHEN Im(1/V(c))=0 FALL=1
+.meas ac pushed PARAM beat3/fw
+.end

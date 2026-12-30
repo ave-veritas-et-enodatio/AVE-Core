@@ -1,0 +1,7 @@
+stages a slab, dB a stage, bias link | light weight, its pull | the joint's pair: weight, its pull | sum of the heavy pulls | the double flash
+    8, -5.0, 0.05 | 1.316e-03, -0.9286 | 0.0355 (0.71 of the bias link), +0.9270 | +0.9286 | 0.655 of its rate
+    8, -5.0, 0.01 | 4.224e-03, -0.4476 | 0.0111 (1.11 of the bias link), +0.4475 | +0.4476 | 0.825 of its rate
+   12, -5.0, 0.01 | 6.759e-05, -0.9806 | 0.0069 (0.69 of the bias link), +0.9806 | +0.9806 | 0.638 of its rate
+    8, -8.0, 0.01 | 3.592e-05, -0.9915 | 0.0084 (0.84 of the bias link), +0.9915 | +0.9915 | 0.634 of its rate
+   read: 1.10 +- 0.06, so this board is 7.8 uncertainties off. And the joint's pair, charged and gripped by the W, would weigh at most a few times 174 GeV
+   the light one's pull is -1: its weight would FALL when the bias rises. Rates give only the size of a pull, so that alone wouldn't strike it; the flash does

@@ -1,0 +1,14 @@
+1. Park(th) i           [0.07983821 0.38685664 0.86466252]
+   Park(0) of turned i  [0.07983821 0.38685664 0.86466252]  scalar part 1.5245615379922785e-17
+   common part before, after 0.8646625175224695 0.8646625175224694
+   the turn itself after one full turn -1.0 after two 1.0
+2. scalar part of the three currents written as i,j,k: 0.0  common part: 0.8646625175224695
+   scalar part once multiplied by the common axis: -0.8646625175224694 = minus the common part
+3. v=0.6: forward E+p 2.0000, backward E-p 0.5000, product 1.000000; amplitude ratio n=1.4142, n^2=2.0000; (F-B)/(F+B)=0.6000; F/B 6.02 dB; reflection 0.5000
+3. v=0.9: forward E+p 4.3589, backward E-p 0.2294, product 1.000000; amplitude ratio n=2.0878, n^2=4.3589; (F-B)/(F+B)=0.9000; F/B 12.79 dB; reflection 0.2294
+3. v=0.999: forward E+p 44.7102, backward E-p 0.0224, product 1.000000; amplitude ratio n=6.6866, n^2=44.7102; (F-B)/(F+B)=0.9990; F/B 33.01 dB; reflection 0.0224
+   2.3 PeV electron: front to back 199.086756478674 dB
+   two boosts in a row: turns ratios multiply: 0.8461538461538461 against (v1+v2)/(1+v1v2) 0.8461538461538461
+4. boost along its spin: right half x 1.4142135623730951  left half x 0.7071067811865475  product 1.0
+   knobs of a unit biquaternion: 3 turns + 3 boosts. det of a turn 1.0  of a boost 1.0
+5. electron speed on the sponge at swing 1,3,10 beats: 0.98 0.88 0.68; light: 1 1 1. So both sizes up together slows the electron only

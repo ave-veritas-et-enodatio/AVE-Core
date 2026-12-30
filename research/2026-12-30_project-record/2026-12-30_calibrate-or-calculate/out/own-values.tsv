@@ -1,0 +1,724 @@
+kind	own value	value	unit	class	its meter on this kind	digits to trim	limit	reading that could tell it	source
+Smooth space	space's capacitor for each meter, at the shortest lengths we have looked at	8.25124e-12	F/m	matched	runs				
+Smooth space	space's coil for each meter, at the same lengths	1.34846e-06	H/m	matched	runs				
+Smooth space	the weak loop's strength against light's	0.234544		matched	runs				
+Smooth space	color's loop strength	0.107641		matched	runs				
+Smooth space	how steep the trough is	0.125998		matched	runs				
+Smooth space	how wide the trough is	3.94487e-08	J	matched	runs				
+Smooth space	the tie behind the electron's weight	2.79754e-06		matched	runs				
+Smooth space	the tie behind the muon's weight	0.000589757		matched	runs				
+Smooth space	the tie behind the tau's weight	0.0100191		matched	runs				
+Smooth space	the tie behind the up quark's weight	6.81333e-06		matched	runs				
+Smooth space	the tie behind the down quark's weight	1.48253e-05		matched	runs				
+Smooth space	the tie behind the strange quark's weight	0.000293036		matched	runs				
+Smooth space	the tie behind the charm quark's weight	0.00345071		matched	runs				
+Smooth space	the tie behind the bottom quark's weight	0.015639		matched	runs				
+Smooth space	the tie behind the top quark's weight	0.933753		matched	runs				
+Smooth space	the tie behind the lightest neutrino's weight	5.74371e-15		matched	runs				
+Smooth space	the tie behind the second neutrino's weight	5.04008e-14		matched	runs				
+Smooth space	the tie behind the third neutrino's weight	2.88446e-13		matched	runs				
+Smooth space	quark mixing, first with second	0.227118	rad	matched	runs				
+Smooth space	quark mixing, second with third	0.0419023	rad	matched	runs				
+Smooth space	quark mixing, first with third	0.00376301	rad	matched	runs				
+Smooth space	quark mixing, the twist	1.154	rad	matched	runs				
+Smooth space	neutrino mixing, first with second	0.587252	rad	matched	runs				
+Smooth space	neutrino mixing, second with third	0.818422	rad	matched	runs				
+Smooth space	neutrino mixing, first with third	0.147847	rad	matched	runs				
+Smooth space	neutrino mixing, the twist	3.80133	rad	matched	runs				
+Smooth space	gravity's zero for empty space	5.25e-10	J/m3	matched	runs				
+Smooth space	color's angle	0	rad	left off	runs		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Smooth space	how strongly gravity minds sharp bends	not known		likely (by hand)			needed if gravity is to hold at every size, by the best-worked candidate. Below some 40 millionths of a meter nobody has looked	gravity at short distance	pages-for-each-kind/result.md; arXiv 2606.21522, 2002.11761
+Smooth space	how stiff space is against bending	c⁴/8πG, 4.82 × 10⁴² N		fixed (by hand)			the same number as G in another dress	gravity's strength	textbook
+Links laid on a space that's there	space's capacitor for each meter, at the shortest lengths we have looked at	8.25124e-12	F/m	matched	runs				
+Links laid on a space that's there	space's coil for each meter, at the same lengths	1.34846e-06	H/m	matched	runs				
+Links laid on a space that's there	links through each square meter	1.38069e+69	1/m2	matched	runs				
+Links laid on a space that's there	the weak loop's strength against light's	0.234544		matched	runs				
+Links laid on a space that's there	color's loop strength	0.107641		matched	runs				
+Links laid on a space that's there	how steep the trough is	0.125998		matched	runs				
+Links laid on a space that's there	how wide the trough is	3.94487e-08	J	matched	runs				
+Links laid on a space that's there	the tie behind the electron's weight	2.79754e-06		matched	runs				
+Links laid on a space that's there	the tie behind the muon's weight	0.000589757		matched	runs				
+Links laid on a space that's there	the tie behind the tau's weight	0.0100191		matched	runs				
+Links laid on a space that's there	the tie behind the up quark's weight	6.81333e-06		matched	runs				
+Links laid on a space that's there	the tie behind the down quark's weight	1.48253e-05		matched	runs				
+Links laid on a space that's there	the tie behind the strange quark's weight	0.000293036		matched	runs				
+Links laid on a space that's there	the tie behind the charm quark's weight	0.00345071		matched	runs				
+Links laid on a space that's there	the tie behind the bottom quark's weight	0.015639		matched	runs				
+Links laid on a space that's there	the tie behind the top quark's weight	0.933753		matched	runs				
+Links laid on a space that's there	the tie behind the lightest neutrino's weight	5.74371e-15		matched	runs				
+Links laid on a space that's there	the tie behind the second neutrino's weight	5.04008e-14		matched	runs				
+Links laid on a space that's there	the tie behind the third neutrino's weight	2.88446e-13		matched	runs				
+Links laid on a space that's there	quark mixing, first with second	0.227118	rad	matched	runs				
+Links laid on a space that's there	quark mixing, second with third	0.0419023	rad	matched	runs				
+Links laid on a space that's there	quark mixing, first with third	0.00376301	rad	matched	runs				
+Links laid on a space that's there	quark mixing, the twist	1.154	rad	matched	runs				
+Links laid on a space that's there	neutrino mixing, first with second	0.587252	rad	matched	runs				
+Links laid on a space that's there	neutrino mixing, second with third	0.818422	rad	matched	runs				
+Links laid on a space that's there	neutrino mixing, first with third	0.147847	rad	matched	runs				
+Links laid on a space that's there	neutrino mixing, the twist	3.80133	rad	matched	runs				
+Links laid on a space that's there	gravity's zero for empty space	5.25e-10	J/m3	matched	runs				
+Links laid on a space that's there	color's angle	0	rad	left off	runs		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Links laid on a space that's there	how strongly gravity minds sharp bends	not known		likely (by hand)			needed if gravity is to hold at every size, by the best-worked candidate. Below some 40 millionths of a meter nobody has looked	gravity at short distance	pages-for-each-kind/result.md; arXiv 2606.21522, 2002.11761
+Neat rows with depth	distance from one row to the next	1e-31	m	new	runs		at most 2.0e-31 m for any hop that lags at most twice as far as the textbook's. On wider rows the Crab's electrons would outrun their own hard light and shed it. Under 1.6e-32 m with the plainest hop, because its glow would be too soft, and 0.1 to 0.9 Planck lengths if the hardest cosmic ray was iron. The Crab's electron isn't read, it's worked out from its light of 1.12 ± 0.09e15 eV	the hardest cosmic ray, once its kind is known, or a fast electron that misses light's pace by a hair	test 11, worked out for rows by engine/nets.py
+Neat rows with depth	capacitor of one link	7.08034e-43	F	matched once distance from one row to the next is set	runs				
+Neat rows with depth	coil round one square	1.57146e-37	H	matched once distance from one row to the next is set	runs				
+Neat rows with depth	the weak loop's strength against light's, at one part	0.409276		matched once distance from one row to the next is set	open				
+Neat rows with depth	color's loop strength at one part	0.0231465		matched once distance from one row to the next is set	runs				
+Neat rows with depth	how steep the trough is at one part	-0.0126661		matched once distance from one row to the next is set	open				
+Neat rows with depth	what's left when the two large amounts behind the bias cancel	1.55694e-26		matched once distance from one row to the next is set	open				
+Neat rows with depth	what making a pair costs, over a step	1		new	runs		more than 0.32, or copies at the corners come out light, and none is seen. 1 is the usual choice on a computer's grid	light's own pace for short waves, once the distance between rows is known	engine/stack.py; arXiv hep-lat/9209002
+Neat rows with depth	what a wave keeps at each stage, for the electron's weight	0.497374		matched once distance from one row to the next is set	runs				
+Neat rows with depth	what a wave keeps at each stage, for the muon's weight	0.543563		matched once distance from one row to the next is set	runs				
+Neat rows with depth	what a wave keeps at each stage, for the tau's weight	0.569794		matched once distance from one row to the next is set	runs				
+Neat rows with depth	what a wave keeps at each stage, for the up quark's weight	0.498157		matched once distance from one row to the next is set	runs				
+Neat rows with depth	what a wave keeps at each stage, for the down quark's weight	0.504868		matched once distance from one row to the next is set	runs				
+Neat rows with depth	what a wave keeps at each stage, for the strange quark's weight	0.530492		matched once distance from one row to the next is set	runs				
+Neat rows with depth	what a wave keeps at each stage, for the charm quark's weight	0.552413		matched once distance from one row to the next is set	runs				
+Neat rows with depth	what a wave keeps at each stage, for the bottom quark's weight	0.565747		matched once distance from one row to the next is set	runs				
+Neat rows with depth	what a wave keeps at each stage, for the top quark's weight	0.607185		matched once distance from one row to the next is set	open				
+Neat rows with depth	what a wave keeps at each stage, for the lightest neutrino's weight	0.357977		matched once distance from one row to the next is set	open				
+Neat rows with depth	what a wave keeps at each stage, for the second neutrino's weight	0.371019		matched once distance from one row to the next is set	open				
+Neat rows with depth	what a wave keeps at each stage, for the third neutrino's weight	0.381842		matched once distance from one row to the next is set	open				
+Neat rows with depth	quark mixing, first with second, at one part	0.227149	rad	matched	open				
+Neat rows with depth	quark mixing, second with third, at one part	0.0466836	rad	matched once distance from one row to the next is set	open				
+Neat rows with depth	quark mixing, first with third, at one part	0.00419213	rad	matched once distance from one row to the next is set	open				
+Neat rows with depth	quark mixing, the twist, at one part	1.15396	rad	matched	open				
+Neat rows with depth	neutrino mixing, first with second, at one part	0.587262	rad	matched	open				
+Neat rows with depth	neutrino mixing, second with third, at one part	0.818437	rad	matched	open				
+Neat rows with depth	neutrino mixing, first with third, at one part	0.147849	rad	matched	open				
+Neat rows with depth	neutrino mixing, the twist, at one part	3.80132	rad	matched	open				
+Neat rows with depth	gravity's zero for empty space	5.25e-10	J/m3	matched	open				
+Neat rows with depth	color's angle	0	rad	left off	runs		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Neat rows with depth	what leans the links, so that the Earth can turn a gyroscope	not known		sum (by hand)			open, with three bills	Gravity Probe B, 37.2 ± 7.2 of 39.2 due	leaning-rows/result.md
+Neat rows with depth	what turns the trough's steepness up again at one part	not known		later (by hand)			needed if the weak force closes with a Higgs on each part. At 1e-31 m the steepness is below nought, -0.0127, by some two errors, and a trough that bends down has no floor	next to nothing: what it does fades with size	the audit, 4; arXiv 1308.5075, 1501.02812
+Neat rows with depth	light's own noise for each cube	632,000 J at the size we quote by the law from a grid of four like directions, 755,000 J if their clock simply runs		fixed (by hand)			2.000 or 2.388 × ħc over the spacing, from the bench	nothing reads it, as long as gravity ignores it	engine/nets.py
+Our voxels	a voxel's width	1e-31	m	new	runs		at most 3.5e-29 m by light alone. What fast electrons allow on voxels that move is open. An uneven foam that stands still would have to be under 3.7e-31 m, and under 1.4 to 2.4e-32 m if an electron takes the simplest step along the seams, but such a foam is out at the size we quote	a fast electron that misses light's pace by a hair, on voxels that move	test 11, framing 12
+Our voxels	capacitor of one wall	7.08034e-43	F	matched once a voxel's width is set	runs				
+Our voxels	coil round one seam	1.57146e-37	H	matched once a voxel's width is set	runs				
+Our voxels	the weak loop's strength against light's, at one part	0.409276		matched once a voxel's width is set	runs				
+Our voxels	color's loop strength at one part	0.0231465		matched once a voxel's width is set	runs				
+Our voxels	how steep the trough is at one part	-0.0126661		matched once a voxel's width is set	runs				
+Our voxels	what's left when the two large amounts behind the bias cancel	1.55694e-26		matched once a voxel's width is set	runs				
+Our voxels	what making a pair at a corner costs, over a step	6.32606		new	runs		an electron's step is at most 0.75 of it	light's own pace for short waves, once a voxel's size is known	datasheet, parameter list
+Our voxels	what's left when two large amounts cancel, for the electron's weight	3.74214e-20		matched once a voxel's width and what making a pair at a corner costs, over a step are set	runs				
+Our voxels	what's left when two large amounts cancel, for the muon's weight	7.8889e-18		matched once a voxel's width and what making a pair at a corner costs, over a step are set	runs				
+Our voxels	what's left when two large amounts cancel, for the tau's weight	1.34024e-16		matched once a voxel's width and what making a pair at a corner costs, over a step are set	runs				
+Our voxels	what's left when two large amounts cancel, for the up quark's weight	4.11443e-20		matched once a voxel's width and what making a pair at a corner costs, over a step are set	open				
+Our voxels	what's left when two large amounts cancel, for the down quark's weight	9.22413e-20		matched once a voxel's width and what making a pair at a corner costs, over a step are set	open				
+Our voxels	what's left when two large amounts cancel, for the strange quark's weight	1.82288e-18		matched once a voxel's width and what making a pair at a corner costs, over a step are set	open				
+Our voxels	what's left when two large amounts cancel, for the charm quark's weight	2.08382e-17		matched once a voxel's width and what making a pair at a corner costs, over a step are set	runs				
+Our voxels	what's left when two large amounts cancel, for the bottom quark's weight	8.73569e-17		matched once a voxel's width and what making a pair at a corner costs, over a step are set	runs				
+Our voxels	what's left when two large amounts cancel, for the top quark's weight	6.04943e-15		matched once a voxel's width and what making a pair at a corner costs, over a step are set	open				
+Our voxels	what's left when two large amounts cancel, for the lightest neutrino's weight	8.40348e-29		matched once a voxel's width and what making a pair at a corner costs, over a step are set	open				
+Our voxels	what's left when two large amounts cancel, for the second neutrino's weight	7.374e-28		matched once a voxel's width and what making a pair at a corner costs, over a step are set	open				
+Our voxels	what's left when two large amounts cancel, for the third neutrino's weight	4.22016e-27		matched once a voxel's width and what making a pair at a corner costs, over a step are set	open				
+Our voxels	quark mixing, first with second, at one part	0.227149	rad	matched	open				
+Our voxels	quark mixing, second with third, at one part	0.0466836	rad	matched once a voxel's width is set	open				
+Our voxels	quark mixing, first with third, at one part	0.00419213	rad	matched once a voxel's width is set	open				
+Our voxels	quark mixing, the twist, at one part	1.15396	rad	matched	open				
+Our voxels	neutrino mixing, first with second, at one part	0.587262	rad	matched	open				
+Our voxels	neutrino mixing, second with third, at one part	0.818437	rad	matched	open				
+Our voxels	neutrino mixing, first with third, at one part	0.147849	rad	matched	open				
+Our voxels	neutrino mixing, the twist, at one part	3.80132	rad	matched	open				
+Our voxels	gravity's zero for empty space	5.25e-10	J/m3	matched	runs				
+Our voxels	color's angle	0	rad	left off	open		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Our voxels	an electron's top speed over light's, as set by its step	1		nought	runs	19	1 part in 10^19	an electron's top speed over light's	datasheet, an electron at its ports
+Our voxels	the pace of gravity's waves over light's	1		nought	runs	15	3 parts in 10^15	the pace of gravity's waves over light's	framing 5, test 12
+Our voxels	whether everything in a voxel slows alike near a mass	1		nought	runs	12	3 parts in 10^15 of a fall, so some 10^-12 of the slowing	how fast two different metals fall, one over the other	gravity-as-a-sag; arXiv 2209.15487
+Our voxels	how stiff a voxel's walls are	9,500 to 190,000 J for 10 percent more room		new (by hand)			0.03 to 0.6 of 316,000 J	a second reading that only one wall law can meet	test 1, not checked
+Our voxels	what a wave keeps at each of the stages that hold the halves apart	not known		new (by hand)			depends on how many stages there are. If the stages also made the weights, it would be matched to them, as on neat rows, and this kind would have one new number less	heavier copies of a wave, if they were light enough to see	the audit, 4; test 9
+Our voxels	what a footprint costs a corner	more than nothing, and next to nothing		new (by hand)			it may cost up to 49,000 to 245,000 J, perhaps more: an electron's flicker bears that much, by a rough sum	nothing we know of reads it	framing 81
+Our voxels	what a full turn costs a corner	more than nothing		new (by hand)			at most 210,000 to 315,000 J, or an electron hangs on a string	nothing we know of reads it	framing 78, checked
+Our voxels	how cleanly a moving voxel hands light on	not known		nought (by hand)			clean to 1 part in 23 million, at the size we quote	the hardest cosmic ray	test 10, not checked
+Our voxels	what the W and the Higgs add to the charge limit	not known		sum (by hand)			on spots under 1e-18 m they could halve it	everything it needs is on the list	parameter list
+Our voxels	an electron's pace on voxels that move	not known		sum (by hand)			open	the Crab's fastest electrons	tests 11 and 15
+Our voxels	light's own noise for each voxel	3.7 million J at the size we quote		fixed (by hand)			11.8 to 15 × ħc over the width, from the bench	nothing reads it, as long as gravity ignores it	engine/nets.py
+Only readings	space's capacitor for each meter, at the shortest lengths we have looked at	8.25124e-12	F/m	matched	open				
+Only readings	space's coil for each meter, at the same lengths	1.34846e-06	H/m	matched	open				
+Only readings	the weak loop's strength against light's	0.234544		matched	open				
+Only readings	color's loop strength	0.107641		matched	open				
+Only readings	how steep the trough is	0.125998		matched	open				
+Only readings	how wide the trough is	3.94487e-08	J	matched	open				
+Only readings	the tie behind the electron's weight	2.79754e-06		matched	open				
+Only readings	the tie behind the muon's weight	0.000589757		matched	open				
+Only readings	the tie behind the tau's weight	0.0100191		matched	open				
+Only readings	the tie behind the up quark's weight	6.81333e-06		matched	open				
+Only readings	the tie behind the down quark's weight	1.48253e-05		matched	open				
+Only readings	the tie behind the strange quark's weight	0.000293036		matched	open				
+Only readings	the tie behind the charm quark's weight	0.00345071		matched	open				
+Only readings	the tie behind the bottom quark's weight	0.015639		matched	open				
+Only readings	the tie behind the top quark's weight	0.933753		matched	open				
+Only readings	the tie behind the lightest neutrino's weight	5.74371e-15		matched	open				
+Only readings	the tie behind the second neutrino's weight	5.04008e-14		matched	open				
+Only readings	the tie behind the third neutrino's weight	2.88446e-13		matched	open				
+Only readings	quark mixing, first with second	0.227118	rad	matched	open				
+Only readings	quark mixing, second with third	0.0419023	rad	matched	open				
+Only readings	quark mixing, first with third	0.00376301	rad	matched	open				
+Only readings	quark mixing, the twist	1.154	rad	matched	open				
+Only readings	neutrino mixing, first with second	0.587252	rad	matched	open				
+Only readings	neutrino mixing, second with third	0.818422	rad	matched	open				
+Only readings	neutrino mixing, first with third	0.147847	rad	matched	open				
+Only readings	neutrino mixing, the twist	3.80133	rad	matched	open				
+Only readings	gravity's zero for empty space	5.25e-10	J/m3	matched	open				
+Only readings	color's angle	0	rad	left off	open		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Only readings	smallest step of area	4√3 π times a setting times Planck's length squared		new (by hand)			the setting is free. Black holes ask for 0.24 in one count, and that count is disputed	nothing today. Some versions let light's pace hang on its color	arXiv 2206.00458
+Only readings	how strongly matter feels the grain of space	near 1/4, or near 1/150		new (by hand)			picked by hand to fit: near 1/4 for a start at 100 GeV (1711.05183), near 1/150 for a hotter, earlier start at 159.5 GeV (our sum)	dark energy's level	arXiv 1711.05183; our sum
+Flashes	distance between flashes	1.616e-35	m	new	runs		about Planck's length, if the level is to come out about right	dark energy's level, but only as a size and not as a number	arXiv 0710.1675
+Flashes	how the dice fell	0.0813929		lot	open		somewhere near one	dark energy's level	arXiv 0710.1675, 2307.13743
+Flashes	gravity's zero for empty space	0	J/m3	matched once distance between flashes and how the dice fell are set	open		nought, by hand	dark energy's level	arXiv 0710.1675
+Flashes	how far back a wave or a particle listens	not known		new (by hand)			for an electron more than 1.7e-12 m if flashes push each one by itself and lie 1e-31 m apart, else more than 3.5e-17 m	loose electrons deep underground, or a wave that loses its beat	electron-on-flashes/result.md; arXiv gr-qc/0703099
+Flashes	how hard a flash jolts what crosses it	follows from their distance and from how far back things listen, in the simplest model		fixed (by hand)			at most 4.0e-9 eV a second, 6.4e-28 W	one electron in a trap	electron-on-flashes/result.md; arXiv gr-qc/0311055, 2208.06519
+Links with nothing under them	space's capacitor for each meter, at the shortest lengths we have looked at	8.25124e-12	F/m	matched	runs				
+Links with nothing under them	space's coil for each meter, at the same lengths	1.34846e-06	H/m	matched	runs				
+Links with nothing under them	the weak loop's strength against light's	0.234544		matched	open				
+Links with nothing under them	color's loop strength	0.107641		matched	open				
+Links with nothing under them	how steep the trough is	0.125998		matched	open				
+Links with nothing under them	how wide the trough is	3.94487e-08	J	matched	open				
+Links with nothing under them	the tie behind the electron's weight	2.79754e-06		matched	open				
+Links with nothing under them	the tie behind the muon's weight	0.000589757		matched	open				
+Links with nothing under them	the tie behind the tau's weight	0.0100191		matched	open				
+Links with nothing under them	the tie behind the up quark's weight	6.81333e-06		matched	open				
+Links with nothing under them	the tie behind the down quark's weight	1.48253e-05		matched	open				
+Links with nothing under them	the tie behind the strange quark's weight	0.000293036		matched	open				
+Links with nothing under them	the tie behind the charm quark's weight	0.00345071		matched	open				
+Links with nothing under them	the tie behind the bottom quark's weight	0.015639		matched	open				
+Links with nothing under them	the tie behind the top quark's weight	0.933753		matched	open				
+Links with nothing under them	the tie behind the lightest neutrino's weight	5.74371e-15		matched	open				
+Links with nothing under them	the tie behind the second neutrino's weight	5.04008e-14		matched	open				
+Links with nothing under them	the tie behind the third neutrino's weight	2.88446e-13		matched	open				
+Links with nothing under them	quark mixing, first with second	0.227118	rad	matched	open				
+Links with nothing under them	quark mixing, second with third	0.0419023	rad	matched	open				
+Links with nothing under them	quark mixing, first with third	0.00376301	rad	matched	open				
+Links with nothing under them	quark mixing, the twist	1.154	rad	matched	open				
+Links with nothing under them	neutrino mixing, first with second	0.587252	rad	matched	open				
+Links with nothing under them	neutrino mixing, second with third	0.818422	rad	matched	open				
+Links with nothing under them	neutrino mixing, first with third	0.147847	rad	matched	open				
+Links with nothing under them	neutrino mixing, the twist	3.80133	rad	matched	open				
+Links with nothing under them	gravity's zero for empty space	5.25e-10	J/m3	matched	fails				
+Links with nothing under them	color's angle	0	rad	left off	open		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Links with nothing under them	how strongly the parts at the edge pull on each other	not known		new (by hand)			none	nothing in a universe like ours	arXiv 1810.05337
+Links with nothing under them	how far apart the edge is, over the size of a link	follows from how many kinds of parts there are		fixed (by hand)			that count is a pick	nothing in a universe like ours	the audit, 4 (from memory, fairly sure)
+Strings on a rolled-up shape	how long a string is	between 1.6e-35 m and some 2e-19 m		sum (by hand)			the drawing leaves no setting free, so it follows once a shape is picked. Longer is out: no such note up to some 1e13 eV	a heavy note of the string, or gravity's strength once the shape is picked	the audit, 4; textbook
+An uneven foam that stands still	a voxel's width	1e-31	m	new	runs		at most 3.5e-29 m by light alone. What fast electrons allow on voxels that move is open. An uneven foam that stands still would have to be under 3.7e-31 m, and under 1.4 to 2.4e-32 m if an electron takes the simplest step along the seams, but such a foam is out at the size we quote	a fast electron that misses light's pace by a hair, on voxels that move	test 11, framing 12
+An uneven foam that stands still	capacitor of one wall	7.08034e-43	F	matched once a voxel's width is set	runs				
+An uneven foam that stands still	coil round one seam	1.57146e-37	H	matched once a voxel's width is set	runs				
+An uneven foam that stands still	the weak loop's strength against light's, at one part	0.409276		matched once a voxel's width is set	runs				
+An uneven foam that stands still	color's loop strength at one part	0.0231465		matched once a voxel's width is set	runs				
+An uneven foam that stands still	how steep the trough is at one part	-0.0126661		matched once a voxel's width is set	runs				
+An uneven foam that stands still	what's left when the two large amounts behind the bias cancel	1.55694e-26		matched once a voxel's width is set	runs				
+An uneven foam that stands still	what making a pair at a corner costs, over a step	6.32606		new	runs		an electron's step is at most 0.75 of it	light's own pace for short waves, once a voxel's size is known	datasheet, parameter list
+An uneven foam that stands still	what's left when two large amounts cancel, for the electron's weight	3.74214e-20		matched once a voxel's width and what making a pair at a corner costs, over a step are set	runs				
+An uneven foam that stands still	what's left when two large amounts cancel, for the muon's weight	7.8889e-18		matched once a voxel's width and what making a pair at a corner costs, over a step are set	runs				
+An uneven foam that stands still	what's left when two large amounts cancel, for the tau's weight	1.34024e-16		matched once a voxel's width and what making a pair at a corner costs, over a step are set	runs				
+An uneven foam that stands still	what's left when two large amounts cancel, for the up quark's weight	4.11443e-20		matched once a voxel's width and what making a pair at a corner costs, over a step are set	open				
+An uneven foam that stands still	what's left when two large amounts cancel, for the down quark's weight	9.22413e-20		matched once a voxel's width and what making a pair at a corner costs, over a step are set	open				
+An uneven foam that stands still	what's left when two large amounts cancel, for the strange quark's weight	1.82288e-18		matched once a voxel's width and what making a pair at a corner costs, over a step are set	open				
+An uneven foam that stands still	what's left when two large amounts cancel, for the charm quark's weight	2.08382e-17		matched once a voxel's width and what making a pair at a corner costs, over a step are set	runs				
+An uneven foam that stands still	what's left when two large amounts cancel, for the bottom quark's weight	8.73569e-17		matched once a voxel's width and what making a pair at a corner costs, over a step are set	runs				
+An uneven foam that stands still	what's left when two large amounts cancel, for the top quark's weight	6.04943e-15		matched once a voxel's width and what making a pair at a corner costs, over a step are set	open				
+An uneven foam that stands still	what's left when two large amounts cancel, for the lightest neutrino's weight	8.40348e-29		matched once a voxel's width and what making a pair at a corner costs, over a step are set	open				
+An uneven foam that stands still	what's left when two large amounts cancel, for the second neutrino's weight	7.374e-28		matched once a voxel's width and what making a pair at a corner costs, over a step are set	open				
+An uneven foam that stands still	what's left when two large amounts cancel, for the third neutrino's weight	4.22016e-27		matched once a voxel's width and what making a pair at a corner costs, over a step are set	open				
+An uneven foam that stands still	quark mixing, first with second, at one part	0.227149	rad	matched	open				
+An uneven foam that stands still	quark mixing, second with third, at one part	0.0466836	rad	matched once a voxel's width is set	open				
+An uneven foam that stands still	quark mixing, first with third, at one part	0.00419213	rad	matched once a voxel's width is set	open				
+An uneven foam that stands still	quark mixing, the twist, at one part	1.15396	rad	matched	open				
+An uneven foam that stands still	neutrino mixing, first with second, at one part	0.587262	rad	matched	open				
+An uneven foam that stands still	neutrino mixing, second with third, at one part	0.818437	rad	matched	open				
+An uneven foam that stands still	neutrino mixing, first with third, at one part	0.147849	rad	matched	open				
+An uneven foam that stands still	neutrino mixing, the twist, at one part	3.80132	rad	matched	open				
+An uneven foam that stands still	gravity's zero for empty space	5.25e-10	J/m3	matched	runs				
+An uneven foam that stands still	color's angle	0	rad	left off	open		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+An uneven foam that stands still	an electron's top speed over light's, as set by its step	1		nought	runs	19	1 part in 10^19	an electron's top speed over light's	datasheet, an electron at its ports
+An uneven foam that stands still	the pace of gravity's waves over light's	1		nought	runs	15	3 parts in 10^15	the pace of gravity's waves over light's	framing 5, test 12
+An uneven foam that stands still	whether everything in a voxel slows alike near a mass	1		nought	runs	12	3 parts in 10^15 of a fall, so some 10^-12 of the slowing	how fast two different metals fall, one over the other	gravity-as-a-sag; arXiv 2209.15487
+An uneven foam that stands still	how stiff a voxel's walls are	9,500 to 190,000 J for 10 percent more room		new (by hand)			0.03 to 0.6 of 316,000 J	a second reading that only one wall law can meet	test 1, not checked
+An uneven foam that stands still	what a wave keeps at each of the stages that hold the halves apart	not known		new (by hand)			depends on how many stages there are. If the stages also made the weights, it would be matched to them, as on neat rows, and this kind would have one new number less	heavier copies of a wave, if they were light enough to see	the audit, 4; test 9
+An uneven foam that stands still	what a footprint costs a corner	more than nothing, and next to nothing		new (by hand)			it may cost up to 49,000 to 245,000 J, perhaps more: an electron's flicker bears that much, by a rough sum	nothing we know of reads it	framing 81
+An uneven foam that stands still	what a full turn costs a corner	more than nothing		new (by hand)			at most 210,000 to 315,000 J, or an electron hangs on a string	nothing we know of reads it	framing 78, checked
+An uneven foam that stands still	how cleanly a moving voxel hands light on	not known		nought (by hand)			clean to 1 part in 23 million, at the size we quote	the hardest cosmic ray	test 10, not checked
+A fixed number of parts that stretch	distance from one row to the next	1e-31	m	new	runs		at most 3.4e-31 m for any hop that lags at most twice as far as the textbook's. On wider rows the Crab's electrons would outrun their own hard light and shed it. Under 2.7e-32 m with the plainest hop, because its glow would be too soft, and 0.1 to 0.9 Planck lengths if the hardest cosmic ray was iron. The Crab's electron isn't read, it's worked out from its light of 1.12 ± 0.09e15 eV	the hardest cosmic ray, once its kind is known, or a fast electron that misses light's pace by a hair	test 11, worked out for rows by engine/nets.py
+A fixed number of parts that stretch	capacitor of one link	7.08034e-43	F	matched once distance from one row to the next is set	runs				
+A fixed number of parts that stretch	coil round one square	1.57146e-37	H	matched once distance from one row to the next is set	runs				
+A fixed number of parts that stretch	the weak loop's strength against light's, at one part	0.409276		matched once distance from one row to the next is set	open				
+A fixed number of parts that stretch	color's loop strength at one part	0.0231465		matched once distance from one row to the next is set	runs				
+A fixed number of parts that stretch	how steep the trough is at one part	-0.0126661		matched once distance from one row to the next is set	open				
+A fixed number of parts that stretch	what's left when the two large amounts behind the bias cancel	1.55694e-26		matched once distance from one row to the next is set	open				
+A fixed number of parts that stretch	what making a pair costs, over a step	1		new	runs		more than 0.32, or copies at the corners come out light, and none is seen. 1 is the usual choice on a computer's grid	light's own pace for short waves, once the distance between rows is known	engine/stack.py; arXiv hep-lat/9209002
+A fixed number of parts that stretch	what a wave keeps at each stage, for the electron's weight	0.497374		matched once distance from one row to the next is set	runs				
+A fixed number of parts that stretch	what a wave keeps at each stage, for the muon's weight	0.543563		matched once distance from one row to the next is set	runs				
+A fixed number of parts that stretch	what a wave keeps at each stage, for the tau's weight	0.569794		matched once distance from one row to the next is set	runs				
+A fixed number of parts that stretch	what a wave keeps at each stage, for the up quark's weight	0.498157		matched once distance from one row to the next is set	runs				
+A fixed number of parts that stretch	what a wave keeps at each stage, for the down quark's weight	0.504868		matched once distance from one row to the next is set	runs				
+A fixed number of parts that stretch	what a wave keeps at each stage, for the strange quark's weight	0.530492		matched once distance from one row to the next is set	runs				
+A fixed number of parts that stretch	what a wave keeps at each stage, for the charm quark's weight	0.552413		matched once distance from one row to the next is set	runs				
+A fixed number of parts that stretch	what a wave keeps at each stage, for the bottom quark's weight	0.565747		matched once distance from one row to the next is set	runs				
+A fixed number of parts that stretch	what a wave keeps at each stage, for the top quark's weight	0.607185		matched once distance from one row to the next is set	open				
+A fixed number of parts that stretch	what a wave keeps at each stage, for the lightest neutrino's weight	0.357977		matched once distance from one row to the next is set	open				
+A fixed number of parts that stretch	what a wave keeps at each stage, for the second neutrino's weight	0.371019		matched once distance from one row to the next is set	open				
+A fixed number of parts that stretch	what a wave keeps at each stage, for the third neutrino's weight	0.381842		matched once distance from one row to the next is set	open				
+A fixed number of parts that stretch	quark mixing, first with second, at one part	0.227149	rad	matched	open				
+A fixed number of parts that stretch	quark mixing, second with third, at one part	0.0466836	rad	matched once distance from one row to the next is set	open				
+A fixed number of parts that stretch	quark mixing, first with third, at one part	0.00419213	rad	matched once distance from one row to the next is set	open				
+A fixed number of parts that stretch	quark mixing, the twist, at one part	1.15396	rad	matched	open				
+A fixed number of parts that stretch	neutrino mixing, first with second, at one part	0.587262	rad	matched	open				
+A fixed number of parts that stretch	neutrino mixing, second with third, at one part	0.818437	rad	matched	open				
+A fixed number of parts that stretch	neutrino mixing, first with third, at one part	0.147849	rad	matched	open				
+A fixed number of parts that stretch	neutrino mixing, the twist, at one part	3.80132	rad	matched	open				
+A fixed number of parts that stretch	gravity's zero for empty space	5.25e-10	J/m3	matched	open				
+A fixed number of parts that stretch	color's angle	0	rad	left off	runs		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+A fixed number of parts that stretch	an electron's top speed over light's, as set by its hop	1		nought	runs	19	1 part in 10^19	an electron's top speed over light's	framings 65 and 71; test 11
+A fixed number of parts that stretch	the schedule on which all settings turn in step	nobody turns it		nought (by hand)			at least six settings, in step to 1 part in 10^8 of the growth	1/137 held still to 1e-8 of the growth	arXiv 2301.03433
+Leaning rows	distance from one row to the next	1e-31	m	new	runs		at most 3.4e-31 m for any hop that lags at most twice as far as the textbook's. On wider rows the Crab's electrons would outrun their own hard light and shed it. Under 2.7e-32 m with the plainest hop, because its glow would be too soft, and 0.1 to 0.9 Planck lengths if the hardest cosmic ray was iron. The Crab's electron isn't read, it's worked out from its light of 1.12 ± 0.09e15 eV	the hardest cosmic ray, once its kind is known, or a fast electron that misses light's pace by a hair	test 11, worked out for rows by engine/nets.py
+Leaning rows	capacitor of one link	7.08034e-43	F	matched once distance from one row to the next is set	runs				
+Leaning rows	coil round one square	1.57146e-37	H	matched once distance from one row to the next is set	runs				
+Leaning rows	the weak loop's strength against light's, at one part	0.409276		matched once distance from one row to the next is set	open				
+Leaning rows	color's loop strength at one part	0.0231465		matched once distance from one row to the next is set	runs				
+Leaning rows	how steep the trough is at one part	-0.0126661		matched once distance from one row to the next is set	open				
+Leaning rows	what's left when the two large amounts behind the bias cancel	1.55694e-26		matched once distance from one row to the next is set	open				
+Leaning rows	what making a pair costs, over a step	1		new	runs		more than 0.32, or copies at the corners come out light, and none is seen. 1 is the usual choice on a computer's grid	light's own pace for short waves, once the distance between rows is known	engine/stack.py; arXiv hep-lat/9209002
+Leaning rows	what a wave keeps at each stage, for the electron's weight	0.497374		matched once distance from one row to the next is set	runs				
+Leaning rows	what a wave keeps at each stage, for the muon's weight	0.543563		matched once distance from one row to the next is set	runs				
+Leaning rows	what a wave keeps at each stage, for the tau's weight	0.569794		matched once distance from one row to the next is set	runs				
+Leaning rows	what a wave keeps at each stage, for the up quark's weight	0.498157		matched once distance from one row to the next is set	runs				
+Leaning rows	what a wave keeps at each stage, for the down quark's weight	0.504868		matched once distance from one row to the next is set	runs				
+Leaning rows	what a wave keeps at each stage, for the strange quark's weight	0.530492		matched once distance from one row to the next is set	runs				
+Leaning rows	what a wave keeps at each stage, for the charm quark's weight	0.552413		matched once distance from one row to the next is set	runs				
+Leaning rows	what a wave keeps at each stage, for the bottom quark's weight	0.565747		matched once distance from one row to the next is set	runs				
+Leaning rows	what a wave keeps at each stage, for the top quark's weight	0.607185		matched once distance from one row to the next is set	open				
+Leaning rows	what a wave keeps at each stage, for the lightest neutrino's weight	0.357977		matched once distance from one row to the next is set	open				
+Leaning rows	what a wave keeps at each stage, for the second neutrino's weight	0.371019		matched once distance from one row to the next is set	open				
+Leaning rows	what a wave keeps at each stage, for the third neutrino's weight	0.381842		matched once distance from one row to the next is set	open				
+Leaning rows	quark mixing, first with second, at one part	0.227149	rad	matched	open				
+Leaning rows	quark mixing, second with third, at one part	0.0466836	rad	matched once distance from one row to the next is set	open				
+Leaning rows	quark mixing, first with third, at one part	0.00419213	rad	matched once distance from one row to the next is set	open				
+Leaning rows	quark mixing, the twist, at one part	1.15396	rad	matched	open				
+Leaning rows	neutrino mixing, first with second, at one part	0.587262	rad	matched	open				
+Leaning rows	neutrino mixing, second with third, at one part	0.818437	rad	matched	open				
+Leaning rows	neutrino mixing, first with third, at one part	0.147849	rad	matched	open				
+Leaning rows	neutrino mixing, the twist, at one part	3.80132	rad	matched	open				
+Leaning rows	gravity's zero for empty space	5.25e-10	J/m3	matched	open				
+Leaning rows	color's angle	0	rad	left off	runs		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Leaning rows	an electron's top speed over light's, as set by its hop	1		nought	runs	19	1 part in 10^19	an electron's top speed over light's	framings 65 and 71; test 11
+Leaning rows	how much links lean in empty space	0		nought	runs	14	a few parts in 10^14	light's pace there and back, one way over another	arXiv 1412.6954
+Leaning rows	what holds the lean near a mass	not known		sum (by hand)			open	Gravity Probe B, 37.2 ± 7.2 of 39.2 due	arXiv 1105.3456
+Pumped rows	distance from one row to the next	1e-31	m	new	runs		at most 3.4e-31 m for any hop that lags at most twice as far as the textbook's. On wider rows the Crab's electrons would outrun their own hard light and shed it. Under 2.7e-32 m with the plainest hop, because its glow would be too soft, and 0.1 to 0.9 Planck lengths if the hardest cosmic ray was iron. The Crab's electron isn't read, it's worked out from its light of 1.12 ± 0.09e15 eV	the hardest cosmic ray, once its kind is known, or a fast electron that misses light's pace by a hair	test 11, worked out for rows by engine/nets.py
+Pumped rows	capacitor of one link	7.08034e-43	F	matched once distance from one row to the next is set	runs				
+Pumped rows	coil round one square	1.57146e-37	H	matched once distance from one row to the next is set	runs				
+Pumped rows	the weak loop's strength against light's, at one part	0.409276		matched once distance from one row to the next is set	open				
+Pumped rows	color's loop strength at one part	0.0231465		matched once distance from one row to the next is set	runs				
+Pumped rows	how steep the trough is at one part	-0.0126661		matched once distance from one row to the next is set	open				
+Pumped rows	what's left when the two large amounts behind the bias cancel	1.55694e-26		matched once distance from one row to the next is set	open				
+Pumped rows	what making a pair costs, over a step	1		new	runs		more than 0.32, or copies at the corners come out light, and none is seen. 1 is the usual choice on a computer's grid	light's own pace for short waves, once the distance between rows is known	engine/stack.py; arXiv hep-lat/9209002
+Pumped rows	what a wave keeps at each stage, for the electron's weight	0.497374		matched once distance from one row to the next is set	runs				
+Pumped rows	what a wave keeps at each stage, for the muon's weight	0.543563		matched once distance from one row to the next is set	runs				
+Pumped rows	what a wave keeps at each stage, for the tau's weight	0.569794		matched once distance from one row to the next is set	runs				
+Pumped rows	what a wave keeps at each stage, for the up quark's weight	0.498157		matched once distance from one row to the next is set	runs				
+Pumped rows	what a wave keeps at each stage, for the down quark's weight	0.504868		matched once distance from one row to the next is set	runs				
+Pumped rows	what a wave keeps at each stage, for the strange quark's weight	0.530492		matched once distance from one row to the next is set	runs				
+Pumped rows	what a wave keeps at each stage, for the charm quark's weight	0.552413		matched once distance from one row to the next is set	runs				
+Pumped rows	what a wave keeps at each stage, for the bottom quark's weight	0.565747		matched once distance from one row to the next is set	runs				
+Pumped rows	what a wave keeps at each stage, for the top quark's weight	0.607185		matched once distance from one row to the next is set	open				
+Pumped rows	what a wave keeps at each stage, for the lightest neutrino's weight	0.357977		matched once distance from one row to the next is set	open				
+Pumped rows	what a wave keeps at each stage, for the second neutrino's weight	0.371019		matched once distance from one row to the next is set	open				
+Pumped rows	what a wave keeps at each stage, for the third neutrino's weight	0.381842		matched once distance from one row to the next is set	open				
+Pumped rows	quark mixing, first with second, at one part	0.227149	rad	matched	open				
+Pumped rows	quark mixing, second with third, at one part	0.0466836	rad	matched once distance from one row to the next is set	open				
+Pumped rows	quark mixing, first with third, at one part	0.00419213	rad	matched once distance from one row to the next is set	open				
+Pumped rows	quark mixing, the twist, at one part	1.15396	rad	matched	open				
+Pumped rows	neutrino mixing, first with second, at one part	0.587262	rad	matched	open				
+Pumped rows	neutrino mixing, second with third, at one part	0.818437	rad	matched	open				
+Pumped rows	neutrino mixing, first with third, at one part	0.147849	rad	matched	open				
+Pumped rows	neutrino mixing, the twist, at one part	3.80132	rad	matched	open				
+Pumped rows	gravity's zero for empty space	5.25e-10	J/m3	matched	open				
+Pumped rows	color's angle	0	rad	left off	runs		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Pumped rows	an electron's top speed over light's, as set by its hop	1		nought	runs	19	1 part in 10^19	an electron's top speed over light's	framings 65 and 71; test 11
+Pumped rows	swing of the ohms at twice visible light's beat	nought		nought (by hand)			under 8.5e-26, and 1.6e-49 at 1 GeV	the dark night sky	arXiv 2611.13764
+Pumped rows	skew of light's there-and-back pace from a slow pattern	not known		nought (by hand)			over 100 times what readings leave, if the pattern makes a lean	cavities near the Earth	arXiv 1412.6954
+Powered rows	distance from one row to the next	1e-31	m	new	runs		at most 3.4e-31 m for any hop that lags at most twice as far as the textbook's. On wider rows the Crab's electrons would outrun their own hard light and shed it. Under 2.7e-32 m with the plainest hop, because its glow would be too soft, and 0.1 to 0.9 Planck lengths if the hardest cosmic ray was iron. The Crab's electron isn't read, it's worked out from its light of 1.12 ± 0.09e15 eV	the hardest cosmic ray, once its kind is known, or a fast electron that misses light's pace by a hair	test 11, worked out for rows by engine/nets.py
+Powered rows	capacitor of one link	7.08034e-43	F	matched once distance from one row to the next is set	runs				
+Powered rows	coil round one square	1.57146e-37	H	matched once distance from one row to the next is set	runs				
+Powered rows	the weak loop's strength against light's, at one part	0.409276		matched once distance from one row to the next is set	open				
+Powered rows	color's loop strength at one part	0.0231465		matched once distance from one row to the next is set	runs				
+Powered rows	how steep the trough is at one part	-0.0126661		matched once distance from one row to the next is set	open				
+Powered rows	what's left when the two large amounts behind the bias cancel	1.55694e-26		matched once distance from one row to the next is set	open				
+Powered rows	what making a pair costs, over a step	1		new	runs		more than 0.32, or copies at the corners come out light, and none is seen. 1 is the usual choice on a computer's grid	light's own pace for short waves, once the distance between rows is known	engine/stack.py; arXiv hep-lat/9209002
+Powered rows	what a wave keeps at each stage, for the electron's weight	0.497374		matched once distance from one row to the next is set	runs				
+Powered rows	what a wave keeps at each stage, for the muon's weight	0.543563		matched once distance from one row to the next is set	runs				
+Powered rows	what a wave keeps at each stage, for the tau's weight	0.569794		matched once distance from one row to the next is set	runs				
+Powered rows	what a wave keeps at each stage, for the up quark's weight	0.498157		matched once distance from one row to the next is set	runs				
+Powered rows	what a wave keeps at each stage, for the down quark's weight	0.504868		matched once distance from one row to the next is set	runs				
+Powered rows	what a wave keeps at each stage, for the strange quark's weight	0.530492		matched once distance from one row to the next is set	runs				
+Powered rows	what a wave keeps at each stage, for the charm quark's weight	0.552413		matched once distance from one row to the next is set	runs				
+Powered rows	what a wave keeps at each stage, for the bottom quark's weight	0.565747		matched once distance from one row to the next is set	runs				
+Powered rows	what a wave keeps at each stage, for the top quark's weight	0.607185		matched once distance from one row to the next is set	open				
+Powered rows	what a wave keeps at each stage, for the lightest neutrino's weight	0.357977		matched once distance from one row to the next is set	open				
+Powered rows	what a wave keeps at each stage, for the second neutrino's weight	0.371019		matched once distance from one row to the next is set	open				
+Powered rows	what a wave keeps at each stage, for the third neutrino's weight	0.381842		matched once distance from one row to the next is set	open				
+Powered rows	quark mixing, first with second, at one part	0.227149	rad	matched	open				
+Powered rows	quark mixing, second with third, at one part	0.0466836	rad	matched once distance from one row to the next is set	open				
+Powered rows	quark mixing, first with third, at one part	0.00419213	rad	matched once distance from one row to the next is set	open				
+Powered rows	quark mixing, the twist, at one part	1.15396	rad	matched	open				
+Powered rows	neutrino mixing, first with second, at one part	0.587262	rad	matched	open				
+Powered rows	neutrino mixing, second with third, at one part	0.818437	rad	matched	open				
+Powered rows	neutrino mixing, first with third, at one part	0.147849	rad	matched	open				
+Powered rows	neutrino mixing, the twist, at one part	3.80132	rad	matched	open				
+Powered rows	gravity's zero for empty space	5.25e-10	J/m3	matched	open				
+Powered rows	color's angle	0	rad	left off	runs		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Powered rows	an electron's top speed over light's, as set by its hop	1		nought	runs	19	1 part in 10^19	an electron's top speed over light's	framings 65 and 71; test 11
+Powered rows	hidden gain across the visible sky	nought		nought (by hand)			under 8e-18 of an e-fold	the dark night sky	arXiv 1805.10876
+Negative or resonant rows	distance from one row to the next	1e-31	m	new	runs		at most 3.4e-31 m for any hop that lags at most twice as far as the textbook's. On wider rows the Crab's electrons would outrun their own hard light and shed it. Under 2.7e-32 m with the plainest hop, because its glow would be too soft, and 0.1 to 0.9 Planck lengths if the hardest cosmic ray was iron. The Crab's electron isn't read, it's worked out from its light of 1.12 ± 0.09e15 eV	the hardest cosmic ray, once its kind is known, or a fast electron that misses light's pace by a hair	test 11, worked out for rows by engine/nets.py
+Negative or resonant rows	capacitor of one link	7.08034e-43	F	matched once distance from one row to the next is set	runs				
+Negative or resonant rows	coil round one square	1.57146e-37	H	matched once distance from one row to the next is set	runs				
+Negative or resonant rows	the weak loop's strength against light's, at one part	0.409276		matched once distance from one row to the next is set	open				
+Negative or resonant rows	color's loop strength at one part	0.0231465		matched once distance from one row to the next is set	runs				
+Negative or resonant rows	how steep the trough is at one part	-0.0126661		matched once distance from one row to the next is set	open				
+Negative or resonant rows	what's left when the two large amounts behind the bias cancel	1.55694e-26		matched once distance from one row to the next is set	open				
+Negative or resonant rows	what making a pair costs, over a step	1		new	runs		more than 0.32, or copies at the corners come out light, and none is seen. 1 is the usual choice on a computer's grid	light's own pace for short waves, once the distance between rows is known	engine/stack.py; arXiv hep-lat/9209002
+Negative or resonant rows	what a wave keeps at each stage, for the electron's weight	0.497374		matched once distance from one row to the next is set	runs				
+Negative or resonant rows	what a wave keeps at each stage, for the muon's weight	0.543563		matched once distance from one row to the next is set	runs				
+Negative or resonant rows	what a wave keeps at each stage, for the tau's weight	0.569794		matched once distance from one row to the next is set	runs				
+Negative or resonant rows	what a wave keeps at each stage, for the up quark's weight	0.498157		matched once distance from one row to the next is set	runs				
+Negative or resonant rows	what a wave keeps at each stage, for the down quark's weight	0.504868		matched once distance from one row to the next is set	runs				
+Negative or resonant rows	what a wave keeps at each stage, for the strange quark's weight	0.530492		matched once distance from one row to the next is set	runs				
+Negative or resonant rows	what a wave keeps at each stage, for the charm quark's weight	0.552413		matched once distance from one row to the next is set	runs				
+Negative or resonant rows	what a wave keeps at each stage, for the bottom quark's weight	0.565747		matched once distance from one row to the next is set	runs				
+Negative or resonant rows	what a wave keeps at each stage, for the top quark's weight	0.607185		matched once distance from one row to the next is set	open				
+Negative or resonant rows	what a wave keeps at each stage, for the lightest neutrino's weight	0.357977		matched once distance from one row to the next is set	open				
+Negative or resonant rows	what a wave keeps at each stage, for the second neutrino's weight	0.371019		matched once distance from one row to the next is set	open				
+Negative or resonant rows	what a wave keeps at each stage, for the third neutrino's weight	0.381842		matched once distance from one row to the next is set	open				
+Negative or resonant rows	quark mixing, first with second, at one part	0.227149	rad	matched	open				
+Negative or resonant rows	quark mixing, second with third, at one part	0.0466836	rad	matched once distance from one row to the next is set	open				
+Negative or resonant rows	quark mixing, first with third, at one part	0.00419213	rad	matched once distance from one row to the next is set	open				
+Negative or resonant rows	quark mixing, the twist, at one part	1.15396	rad	matched	open				
+Negative or resonant rows	neutrino mixing, first with second, at one part	0.587262	rad	matched	open				
+Negative or resonant rows	neutrino mixing, second with third, at one part	0.818437	rad	matched	open				
+Negative or resonant rows	neutrino mixing, first with third, at one part	0.147849	rad	matched	open				
+Negative or resonant rows	neutrino mixing, the twist, at one part	3.80132	rad	matched	open				
+Negative or resonant rows	gravity's zero for empty space	5.25e-10	J/m3	matched	open				
+Negative or resonant rows	color's angle	0	rad	left off	runs		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Negative or resonant rows	an electron's top speed over light's, as set by its hop	1		nought	runs	19	1 part in 10^19	an electron's top speed over light's	framings 65 and 71; test 11
+Negative or resonant rows	width of a stopband in light's line	0		nought	runs	18	1e-18 eV	light's weight	PDG 2026
+Nonlinear rows	distance from one row to the next	1e-31	m	new	runs		at most 3.4e-31 m for any hop that lags at most twice as far as the textbook's. On wider rows the Crab's electrons would outrun their own hard light and shed it. Under 2.7e-32 m with the plainest hop, because its glow would be too soft, and 0.1 to 0.9 Planck lengths if the hardest cosmic ray was iron. The Crab's electron isn't read, it's worked out from its light of 1.12 ± 0.09e15 eV	the hardest cosmic ray, once its kind is known, or a fast electron that misses light's pace by a hair	test 11, worked out for rows by engine/nets.py
+Nonlinear rows	capacitor of one link	7.08034e-43	F	matched once distance from one row to the next is set	runs				
+Nonlinear rows	coil round one square	1.57146e-37	H	matched once distance from one row to the next is set	runs				
+Nonlinear rows	the weak loop's strength against light's, at one part	0.409276		matched once distance from one row to the next is set	open				
+Nonlinear rows	color's loop strength at one part	0.0231465		matched once distance from one row to the next is set	runs				
+Nonlinear rows	how steep the trough is at one part	-0.0126661		matched once distance from one row to the next is set	open				
+Nonlinear rows	what's left when the two large amounts behind the bias cancel	1.55694e-26		matched once distance from one row to the next is set	open				
+Nonlinear rows	what making a pair costs, over a step	1		new	runs		more than 0.32, or copies at the corners come out light, and none is seen. 1 is the usual choice on a computer's grid	light's own pace for short waves, once the distance between rows is known	engine/stack.py; arXiv hep-lat/9209002
+Nonlinear rows	what a wave keeps at each stage, for the electron's weight	0.497374		matched once distance from one row to the next is set	runs				
+Nonlinear rows	what a wave keeps at each stage, for the muon's weight	0.543563		matched once distance from one row to the next is set	runs				
+Nonlinear rows	what a wave keeps at each stage, for the tau's weight	0.569794		matched once distance from one row to the next is set	runs				
+Nonlinear rows	what a wave keeps at each stage, for the up quark's weight	0.498157		matched once distance from one row to the next is set	runs				
+Nonlinear rows	what a wave keeps at each stage, for the down quark's weight	0.504868		matched once distance from one row to the next is set	runs				
+Nonlinear rows	what a wave keeps at each stage, for the strange quark's weight	0.530492		matched once distance from one row to the next is set	runs				
+Nonlinear rows	what a wave keeps at each stage, for the charm quark's weight	0.552413		matched once distance from one row to the next is set	runs				
+Nonlinear rows	what a wave keeps at each stage, for the bottom quark's weight	0.565747		matched once distance from one row to the next is set	runs				
+Nonlinear rows	what a wave keeps at each stage, for the top quark's weight	0.607185		matched once distance from one row to the next is set	open				
+Nonlinear rows	what a wave keeps at each stage, for the lightest neutrino's weight	0.357977		matched once distance from one row to the next is set	open				
+Nonlinear rows	what a wave keeps at each stage, for the second neutrino's weight	0.371019		matched once distance from one row to the next is set	open				
+Nonlinear rows	what a wave keeps at each stage, for the third neutrino's weight	0.381842		matched once distance from one row to the next is set	open				
+Nonlinear rows	quark mixing, first with second, at one part	0.227149	rad	matched	open				
+Nonlinear rows	quark mixing, second with third, at one part	0.0466836	rad	matched once distance from one row to the next is set	open				
+Nonlinear rows	quark mixing, first with third, at one part	0.00419213	rad	matched once distance from one row to the next is set	open				
+Nonlinear rows	quark mixing, the twist, at one part	1.15396	rad	matched	open				
+Nonlinear rows	neutrino mixing, first with second, at one part	0.587262	rad	matched	open				
+Nonlinear rows	neutrino mixing, second with third, at one part	0.818437	rad	matched	open				
+Nonlinear rows	neutrino mixing, first with third, at one part	0.147849	rad	matched	open				
+Nonlinear rows	neutrino mixing, the twist, at one part	3.80132	rad	matched	open				
+Nonlinear rows	gravity's zero for empty space	5.25e-10	J/m3	matched	open				
+Nonlinear rows	color's angle	0	rad	left off	runs		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Nonlinear rows	an electron's top speed over light's, as set by its hop	1		nought	runs	19	1 part in 10^19	an electron's top speed over light's	framings 65 and 71; test 11
+Nonlinear rows	how much light bends light, beyond what pairs do	nought		nought (by hand)			under 4.3e-22	light in a 2.5 tesla magnet	arXiv 2005.12913
+Hyperbolic rows	distance from one row to the next	1e-31	m	new	runs		at most 3.4e-31 m for any hop that lags at most twice as far as the textbook's. On wider rows the Crab's electrons would outrun their own hard light and shed it. Under 2.7e-32 m with the plainest hop, because its glow would be too soft, and 0.1 to 0.9 Planck lengths if the hardest cosmic ray was iron. The Crab's electron isn't read, it's worked out from its light of 1.12 ± 0.09e15 eV	the hardest cosmic ray, once its kind is known, or a fast electron that misses light's pace by a hair	test 11, worked out for rows by engine/nets.py
+Hyperbolic rows	capacitor of one link	7.08034e-43	F	matched once distance from one row to the next is set	runs				
+Hyperbolic rows	coil round one square	1.57146e-37	H	matched once distance from one row to the next is set	runs				
+Hyperbolic rows	the weak loop's strength against light's, at one part	0.409276		matched once distance from one row to the next is set	open				
+Hyperbolic rows	color's loop strength at one part	0.0231465		matched once distance from one row to the next is set	runs				
+Hyperbolic rows	how steep the trough is at one part	-0.0126661		matched once distance from one row to the next is set	open				
+Hyperbolic rows	what's left when the two large amounts behind the bias cancel	1.55694e-26		matched once distance from one row to the next is set	open				
+Hyperbolic rows	what making a pair costs, over a step	1		new	runs		more than 0.32, or copies at the corners come out light, and none is seen. 1 is the usual choice on a computer's grid	light's own pace for short waves, once the distance between rows is known	engine/stack.py; arXiv hep-lat/9209002
+Hyperbolic rows	what a wave keeps at each stage, for the electron's weight	0.497374		matched once distance from one row to the next is set	runs				
+Hyperbolic rows	what a wave keeps at each stage, for the muon's weight	0.543563		matched once distance from one row to the next is set	runs				
+Hyperbolic rows	what a wave keeps at each stage, for the tau's weight	0.569794		matched once distance from one row to the next is set	runs				
+Hyperbolic rows	what a wave keeps at each stage, for the up quark's weight	0.498157		matched once distance from one row to the next is set	runs				
+Hyperbolic rows	what a wave keeps at each stage, for the down quark's weight	0.504868		matched once distance from one row to the next is set	runs				
+Hyperbolic rows	what a wave keeps at each stage, for the strange quark's weight	0.530492		matched once distance from one row to the next is set	runs				
+Hyperbolic rows	what a wave keeps at each stage, for the charm quark's weight	0.552413		matched once distance from one row to the next is set	runs				
+Hyperbolic rows	what a wave keeps at each stage, for the bottom quark's weight	0.565747		matched once distance from one row to the next is set	runs				
+Hyperbolic rows	what a wave keeps at each stage, for the top quark's weight	0.607185		matched once distance from one row to the next is set	open				
+Hyperbolic rows	what a wave keeps at each stage, for the lightest neutrino's weight	0.357977		matched once distance from one row to the next is set	open				
+Hyperbolic rows	what a wave keeps at each stage, for the second neutrino's weight	0.371019		matched once distance from one row to the next is set	open				
+Hyperbolic rows	what a wave keeps at each stage, for the third neutrino's weight	0.381842		matched once distance from one row to the next is set	open				
+Hyperbolic rows	quark mixing, first with second, at one part	0.227149	rad	matched	open				
+Hyperbolic rows	quark mixing, second with third, at one part	0.0466836	rad	matched once distance from one row to the next is set	open				
+Hyperbolic rows	quark mixing, first with third, at one part	0.00419213	rad	matched once distance from one row to the next is set	open				
+Hyperbolic rows	quark mixing, the twist, at one part	1.15396	rad	matched	open				
+Hyperbolic rows	neutrino mixing, first with second, at one part	0.587262	rad	matched	open				
+Hyperbolic rows	neutrino mixing, second with third, at one part	0.818437	rad	matched	open				
+Hyperbolic rows	neutrino mixing, first with third, at one part	0.147849	rad	matched	open				
+Hyperbolic rows	neutrino mixing, the twist, at one part	3.80132	rad	matched	open				
+Hyperbolic rows	gravity's zero for empty space	5.25e-10	J/m3	matched	open				
+Hyperbolic rows	color's angle	0	rad	left off	runs		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Hyperbolic rows	an electron's top speed over light's, as set by its hop	1		nought	runs	19	1 part in 10^19	an electron's top speed over light's	framings 65 and 71; test 11
+Hyperbolic rows	how unlike light's pace is in two directions	0		nought	runs	18	9.2 ± 10.7 parts in 10^19	light's pace there and back, one way over another	arXiv 1412.6954
+Handed rows	distance from one row to the next	1e-31	m	new	runs		at most 3.4e-31 m for any hop that lags at most twice as far as the textbook's. On wider rows the Crab's electrons would outrun their own hard light and shed it. Under 2.7e-32 m with the plainest hop, because its glow would be too soft, and 0.1 to 0.9 Planck lengths if the hardest cosmic ray was iron. The Crab's electron isn't read, it's worked out from its light of 1.12 ± 0.09e15 eV	the hardest cosmic ray, once its kind is known, or a fast electron that misses light's pace by a hair	test 11, worked out for rows by engine/nets.py
+Handed rows	capacitor of one link	7.08034e-43	F	matched once distance from one row to the next is set	runs				
+Handed rows	coil round one square	1.57146e-37	H	matched once distance from one row to the next is set	runs				
+Handed rows	the weak loop's strength against light's, at one part	0.409276		matched once distance from one row to the next is set	open				
+Handed rows	color's loop strength at one part	0.0231465		matched once distance from one row to the next is set	runs				
+Handed rows	how steep the trough is at one part	-0.0126661		matched once distance from one row to the next is set	open				
+Handed rows	what's left when the two large amounts behind the bias cancel	1.55694e-26		matched once distance from one row to the next is set	open				
+Handed rows	what making a pair costs, over a step	1		new	runs		more than 0.32, or copies at the corners come out light, and none is seen. 1 is the usual choice on a computer's grid	light's own pace for short waves, once the distance between rows is known	engine/stack.py; arXiv hep-lat/9209002
+Handed rows	what a wave keeps at each stage, for the electron's weight	0.497374		matched once distance from one row to the next is set	runs				
+Handed rows	what a wave keeps at each stage, for the muon's weight	0.543563		matched once distance from one row to the next is set	runs				
+Handed rows	what a wave keeps at each stage, for the tau's weight	0.569794		matched once distance from one row to the next is set	runs				
+Handed rows	what a wave keeps at each stage, for the up quark's weight	0.498157		matched once distance from one row to the next is set	runs				
+Handed rows	what a wave keeps at each stage, for the down quark's weight	0.504868		matched once distance from one row to the next is set	runs				
+Handed rows	what a wave keeps at each stage, for the strange quark's weight	0.530492		matched once distance from one row to the next is set	runs				
+Handed rows	what a wave keeps at each stage, for the charm quark's weight	0.552413		matched once distance from one row to the next is set	runs				
+Handed rows	what a wave keeps at each stage, for the bottom quark's weight	0.565747		matched once distance from one row to the next is set	runs				
+Handed rows	what a wave keeps at each stage, for the top quark's weight	0.607185		matched once distance from one row to the next is set	open				
+Handed rows	what a wave keeps at each stage, for the lightest neutrino's weight	0.357977		matched once distance from one row to the next is set	open				
+Handed rows	what a wave keeps at each stage, for the second neutrino's weight	0.371019		matched once distance from one row to the next is set	open				
+Handed rows	what a wave keeps at each stage, for the third neutrino's weight	0.381842		matched once distance from one row to the next is set	open				
+Handed rows	quark mixing, first with second, at one part	0.227149	rad	matched	open				
+Handed rows	quark mixing, second with third, at one part	0.0466836	rad	matched once distance from one row to the next is set	open				
+Handed rows	quark mixing, first with third, at one part	0.00419213	rad	matched once distance from one row to the next is set	open				
+Handed rows	quark mixing, the twist, at one part	1.15396	rad	matched	open				
+Handed rows	neutrino mixing, first with second, at one part	0.587262	rad	matched	open				
+Handed rows	neutrino mixing, second with third, at one part	0.818437	rad	matched	open				
+Handed rows	neutrino mixing, first with third, at one part	0.147849	rad	matched	open				
+Handed rows	neutrino mixing, the twist, at one part	3.80132	rad	matched	open				
+Handed rows	gravity's zero for empty space	5.25e-10	J/m3	matched	open				
+Handed rows	color's angle	0	rad	left off	runs		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Handed rows	an electron's top speed over light's, as set by its hop	1		nought	runs	19	1 part in 10^19	an electron's top speed over light's	framings 65 and 71; test 11
+Handed rows	share of a full hand in each part	0		nought	runs	18	under some 1e-18 at the size we quote	light's two hands, one pace over the other	arXiv 1301.5367
+Handed rows	a slow twist of light over the sky	0.277 ± 0.057 degrees		nought (by hand)			what isn't understood in the data comes first	the oldest light's polarization	arXiv 2608.06480
+Rows with long links	distance from one row to the next	1e-31	m	new	runs		at most 3.4e-31 m for any hop that lags at most twice as far as the textbook's. On wider rows the Crab's electrons would outrun their own hard light and shed it. Under 2.7e-32 m with the plainest hop, because its glow would be too soft, and 0.1 to 0.9 Planck lengths if the hardest cosmic ray was iron. The Crab's electron isn't read, it's worked out from its light of 1.12 ± 0.09e15 eV	the hardest cosmic ray, once its kind is known, or a fast electron that misses light's pace by a hair	test 11, worked out for rows by engine/nets.py
+Rows with long links	capacitor of one link	7.08034e-43	F	matched once distance from one row to the next is set	runs				
+Rows with long links	coil round one square	1.57146e-37	H	matched once distance from one row to the next is set	runs				
+Rows with long links	the weak loop's strength against light's, at one part	0.409276		matched once distance from one row to the next is set	open				
+Rows with long links	color's loop strength at one part	0.0231465		matched once distance from one row to the next is set	runs				
+Rows with long links	how steep the trough is at one part	-0.0126661		matched once distance from one row to the next is set	open				
+Rows with long links	what's left when the two large amounts behind the bias cancel	1.55694e-26		matched once distance from one row to the next is set	open				
+Rows with long links	what making a pair costs, over a step	1		new	runs		more than 0.32, or copies at the corners come out light, and none is seen. 1 is the usual choice on a computer's grid	light's own pace for short waves, once the distance between rows is known	engine/stack.py; arXiv hep-lat/9209002
+Rows with long links	what a wave keeps at each stage, for the electron's weight	0.497374		matched once distance from one row to the next is set	runs				
+Rows with long links	what a wave keeps at each stage, for the muon's weight	0.543563		matched once distance from one row to the next is set	runs				
+Rows with long links	what a wave keeps at each stage, for the tau's weight	0.569794		matched once distance from one row to the next is set	runs				
+Rows with long links	what a wave keeps at each stage, for the up quark's weight	0.498157		matched once distance from one row to the next is set	runs				
+Rows with long links	what a wave keeps at each stage, for the down quark's weight	0.504868		matched once distance from one row to the next is set	runs				
+Rows with long links	what a wave keeps at each stage, for the strange quark's weight	0.530492		matched once distance from one row to the next is set	runs				
+Rows with long links	what a wave keeps at each stage, for the charm quark's weight	0.552413		matched once distance from one row to the next is set	runs				
+Rows with long links	what a wave keeps at each stage, for the bottom quark's weight	0.565747		matched once distance from one row to the next is set	runs				
+Rows with long links	what a wave keeps at each stage, for the top quark's weight	0.607185		matched once distance from one row to the next is set	open				
+Rows with long links	what a wave keeps at each stage, for the lightest neutrino's weight	0.357977		matched once distance from one row to the next is set	open				
+Rows with long links	what a wave keeps at each stage, for the second neutrino's weight	0.371019		matched once distance from one row to the next is set	open				
+Rows with long links	what a wave keeps at each stage, for the third neutrino's weight	0.381842		matched once distance from one row to the next is set	open				
+Rows with long links	quark mixing, first with second, at one part	0.227149	rad	matched	open				
+Rows with long links	quark mixing, second with third, at one part	0.0466836	rad	matched once distance from one row to the next is set	open				
+Rows with long links	quark mixing, first with third, at one part	0.00419213	rad	matched once distance from one row to the next is set	open				
+Rows with long links	quark mixing, the twist, at one part	1.15396	rad	matched	open				
+Rows with long links	neutrino mixing, first with second, at one part	0.587262	rad	matched	open				
+Rows with long links	neutrino mixing, second with third, at one part	0.818437	rad	matched	open				
+Rows with long links	neutrino mixing, first with third, at one part	0.147849	rad	matched	open				
+Rows with long links	neutrino mixing, the twist, at one part	3.80132	rad	matched	open				
+Rows with long links	gravity's zero for empty space	5.25e-10	J/m3	matched	open				
+Rows with long links	color's angle	0	rad	left off	runs		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Rows with long links	an electron's top speed over light's, as set by its hop	1		nought	runs	19	1 part in 10^19	an electron's top speed over light's	framings 65 and 71; test 11
+Rows with long links	how far a long link reaches	not known		nought (by hand)			under 9.3e-28 m, or 15 to 17 digits set for each charged kind	electrons that keep light's pace	arXiv hep-lat/9510026
+Graded rows	distance from one row to the next	1e-31	m	new	runs		at most 3.4e-31 m for any hop that lags at most twice as far as the textbook's. On wider rows the Crab's electrons would outrun their own hard light and shed it. Under 2.7e-32 m with the plainest hop, because its glow would be too soft, and 0.1 to 0.9 Planck lengths if the hardest cosmic ray was iron. The Crab's electron isn't read, it's worked out from its light of 1.12 ± 0.09e15 eV	the hardest cosmic ray, once its kind is known, or a fast electron that misses light's pace by a hair	test 11, worked out for rows by engine/nets.py
+Graded rows	capacitor of one link	7.08034e-43	F	matched once distance from one row to the next is set	runs				
+Graded rows	coil round one square	1.57146e-37	H	matched once distance from one row to the next is set	runs				
+Graded rows	the weak loop's strength against light's, at one part	0.409276		matched once distance from one row to the next is set	open				
+Graded rows	color's loop strength at one part	0.0231465		matched once distance from one row to the next is set	runs				
+Graded rows	how steep the trough is at one part	-0.0126661		matched once distance from one row to the next is set	open				
+Graded rows	what's left when the two large amounts behind the bias cancel	1.55694e-26		matched once distance from one row to the next is set	open				
+Graded rows	what making a pair costs, over a step	1		new	runs		more than 0.32, or copies at the corners come out light, and none is seen. 1 is the usual choice on a computer's grid	light's own pace for short waves, once the distance between rows is known	engine/stack.py; arXiv hep-lat/9209002
+Graded rows	what a wave keeps at each stage, for the electron's weight	0.497374		matched once distance from one row to the next is set	runs				
+Graded rows	what a wave keeps at each stage, for the muon's weight	0.543563		matched once distance from one row to the next is set	runs				
+Graded rows	what a wave keeps at each stage, for the tau's weight	0.569794		matched once distance from one row to the next is set	runs				
+Graded rows	what a wave keeps at each stage, for the up quark's weight	0.498157		matched once distance from one row to the next is set	runs				
+Graded rows	what a wave keeps at each stage, for the down quark's weight	0.504868		matched once distance from one row to the next is set	runs				
+Graded rows	what a wave keeps at each stage, for the strange quark's weight	0.530492		matched once distance from one row to the next is set	runs				
+Graded rows	what a wave keeps at each stage, for the charm quark's weight	0.552413		matched once distance from one row to the next is set	runs				
+Graded rows	what a wave keeps at each stage, for the bottom quark's weight	0.565747		matched once distance from one row to the next is set	runs				
+Graded rows	what a wave keeps at each stage, for the top quark's weight	0.607185		matched once distance from one row to the next is set	open				
+Graded rows	what a wave keeps at each stage, for the lightest neutrino's weight	0.357977		matched once distance from one row to the next is set	open				
+Graded rows	what a wave keeps at each stage, for the second neutrino's weight	0.371019		matched once distance from one row to the next is set	open				
+Graded rows	what a wave keeps at each stage, for the third neutrino's weight	0.381842		matched once distance from one row to the next is set	open				
+Graded rows	quark mixing, first with second, at one part	0.227149	rad	matched	open				
+Graded rows	quark mixing, second with third, at one part	0.0466836	rad	matched once distance from one row to the next is set	open				
+Graded rows	quark mixing, first with third, at one part	0.00419213	rad	matched once distance from one row to the next is set	open				
+Graded rows	quark mixing, the twist, at one part	1.15396	rad	matched	open				
+Graded rows	neutrino mixing, first with second, at one part	0.587262	rad	matched	open				
+Graded rows	neutrino mixing, second with third, at one part	0.818437	rad	matched	open				
+Graded rows	neutrino mixing, first with third, at one part	0.147849	rad	matched	open				
+Graded rows	neutrino mixing, the twist, at one part	3.80132	rad	matched	open				
+Graded rows	gravity's zero for empty space	5.25e-10	J/m3	matched	open				
+Graded rows	color's angle	0	rad	left off	runs		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Graded rows	an electron's top speed over light's, as set by its hop	1		nought	runs	19	1 part in 10^19	an electron's top speed over light's	framings 65 and 71; test 11
+Graded rows	how much light's line slows near a mass	2GM/rc², matched by G		fixed (by hand)			to 1 part in 10^4 or so	light bending round the Sun	arXiv cond-mat/0607418
+Squeeze-free or squeeze-locked rows	distance from one row to the next	1e-31	m	new	runs		at most 3.4e-31 m for any hop that lags at most twice as far as the textbook's. On wider rows the Crab's electrons would outrun their own hard light and shed it. Under 2.7e-32 m with the plainest hop, because its glow would be too soft, and 0.1 to 0.9 Planck lengths if the hardest cosmic ray was iron. The Crab's electron isn't read, it's worked out from its light of 1.12 ± 0.09e15 eV	the hardest cosmic ray, once its kind is known, or a fast electron that misses light's pace by a hair	test 11, worked out for rows by engine/nets.py
+Squeeze-free or squeeze-locked rows	capacitor of one link	7.08034e-43	F	matched once distance from one row to the next is set	runs				
+Squeeze-free or squeeze-locked rows	coil round one square	1.57146e-37	H	matched once distance from one row to the next is set	runs				
+Squeeze-free or squeeze-locked rows	the weak loop's strength against light's, at one part	0.409276		matched once distance from one row to the next is set	open				
+Squeeze-free or squeeze-locked rows	color's loop strength at one part	0.0231465		matched once distance from one row to the next is set	runs				
+Squeeze-free or squeeze-locked rows	how steep the trough is at one part	-0.0126661		matched once distance from one row to the next is set	open				
+Squeeze-free or squeeze-locked rows	what's left when the two large amounts behind the bias cancel	1.55694e-26		matched once distance from one row to the next is set	open				
+Squeeze-free or squeeze-locked rows	what making a pair costs, over a step	1		new	runs		more than 0.32, or copies at the corners come out light, and none is seen. 1 is the usual choice on a computer's grid	light's own pace for short waves, once the distance between rows is known	engine/stack.py; arXiv hep-lat/9209002
+Squeeze-free or squeeze-locked rows	what a wave keeps at each stage, for the electron's weight	0.497374		matched once distance from one row to the next is set	runs				
+Squeeze-free or squeeze-locked rows	what a wave keeps at each stage, for the muon's weight	0.543563		matched once distance from one row to the next is set	runs				
+Squeeze-free or squeeze-locked rows	what a wave keeps at each stage, for the tau's weight	0.569794		matched once distance from one row to the next is set	runs				
+Squeeze-free or squeeze-locked rows	what a wave keeps at each stage, for the up quark's weight	0.498157		matched once distance from one row to the next is set	runs				
+Squeeze-free or squeeze-locked rows	what a wave keeps at each stage, for the down quark's weight	0.504868		matched once distance from one row to the next is set	runs				
+Squeeze-free or squeeze-locked rows	what a wave keeps at each stage, for the strange quark's weight	0.530492		matched once distance from one row to the next is set	runs				
+Squeeze-free or squeeze-locked rows	what a wave keeps at each stage, for the charm quark's weight	0.552413		matched once distance from one row to the next is set	runs				
+Squeeze-free or squeeze-locked rows	what a wave keeps at each stage, for the bottom quark's weight	0.565747		matched once distance from one row to the next is set	runs				
+Squeeze-free or squeeze-locked rows	what a wave keeps at each stage, for the top quark's weight	0.607185		matched once distance from one row to the next is set	open				
+Squeeze-free or squeeze-locked rows	what a wave keeps at each stage, for the lightest neutrino's weight	0.357977		matched once distance from one row to the next is set	open				
+Squeeze-free or squeeze-locked rows	what a wave keeps at each stage, for the second neutrino's weight	0.371019		matched once distance from one row to the next is set	open				
+Squeeze-free or squeeze-locked rows	what a wave keeps at each stage, for the third neutrino's weight	0.381842		matched once distance from one row to the next is set	open				
+Squeeze-free or squeeze-locked rows	quark mixing, first with second, at one part	0.227149	rad	matched	open				
+Squeeze-free or squeeze-locked rows	quark mixing, second with third, at one part	0.0466836	rad	matched once distance from one row to the next is set	open				
+Squeeze-free or squeeze-locked rows	quark mixing, first with third, at one part	0.00419213	rad	matched once distance from one row to the next is set	open				
+Squeeze-free or squeeze-locked rows	quark mixing, the twist, at one part	1.15396	rad	matched	open				
+Squeeze-free or squeeze-locked rows	neutrino mixing, first with second, at one part	0.587262	rad	matched	open				
+Squeeze-free or squeeze-locked rows	neutrino mixing, second with third, at one part	0.818437	rad	matched	open				
+Squeeze-free or squeeze-locked rows	neutrino mixing, first with third, at one part	0.147849	rad	matched	open				
+Squeeze-free or squeeze-locked rows	neutrino mixing, the twist, at one part	3.80132	rad	matched	open				
+Squeeze-free or squeeze-locked rows	gravity's zero for empty space	5.25e-10	J/m3	matched	open				
+Squeeze-free or squeeze-locked rows	color's angle	0	rad	left off	runs		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Squeeze-free or squeeze-locked rows	an electron's top speed over light's, as set by its hop	1		nought	runs	19	1 part in 10^19	an electron's top speed over light's	framings 65 and 71; test 11
+Squeeze-free or squeeze-locked rows	gravity's breathing wave, next to the others	nought		nought (by hand)			under 0.15, one event	ripples of gravity from two merging stars	arXiv 2610.08588
+Squeeze-free or squeeze-locked rows	level of empty space at the start, if volume times beats is locked	matched		fixed (by hand)			the same number in another dress	dark energy's level	arXiv 2207.08499
+Surface-only rows, with depth	distance from one row to the next	1e-31	m	new	runs		at most 3.4e-31 m for any hop that lags at most twice as far as the textbook's. On wider rows the Crab's electrons would outrun their own hard light and shed it. Under 2.7e-32 m with the plainest hop, because its glow would be too soft, and 0.1 to 0.9 Planck lengths if the hardest cosmic ray was iron. The Crab's electron isn't read, it's worked out from its light of 1.12 ± 0.09e15 eV	the hardest cosmic ray, once its kind is known, or a fast electron that misses light's pace by a hair	test 11, worked out for rows by engine/nets.py
+Surface-only rows, with depth	capacitor of one link	7.08034e-43	F	matched once distance from one row to the next is set	runs				
+Surface-only rows, with depth	coil round one square	1.57146e-37	H	matched once distance from one row to the next is set	runs				
+Surface-only rows, with depth	the weak loop's strength against light's, at one part	0.409276		matched once distance from one row to the next is set	open				
+Surface-only rows, with depth	color's loop strength at one part	0.0231465		matched once distance from one row to the next is set	runs				
+Surface-only rows, with depth	how steep the trough is at one part	-0.0126661		matched once distance from one row to the next is set	open				
+Surface-only rows, with depth	what's left when the two large amounts behind the bias cancel	1.55694e-26		matched once distance from one row to the next is set	open				
+Surface-only rows, with depth	what making a pair costs, over a step	1		new	runs		more than 0.32, or copies at the corners come out light, and none is seen. 1 is the usual choice on a computer's grid	light's own pace for short waves, once the distance between rows is known	engine/stack.py; arXiv hep-lat/9209002
+Surface-only rows, with depth	what a wave keeps at each stage, for the electron's weight	0.497374		matched once distance from one row to the next is set	runs				
+Surface-only rows, with depth	what a wave keeps at each stage, for the muon's weight	0.543563		matched once distance from one row to the next is set	runs				
+Surface-only rows, with depth	what a wave keeps at each stage, for the tau's weight	0.569794		matched once distance from one row to the next is set	runs				
+Surface-only rows, with depth	what a wave keeps at each stage, for the up quark's weight	0.498157		matched once distance from one row to the next is set	runs				
+Surface-only rows, with depth	what a wave keeps at each stage, for the down quark's weight	0.504868		matched once distance from one row to the next is set	runs				
+Surface-only rows, with depth	what a wave keeps at each stage, for the strange quark's weight	0.530492		matched once distance from one row to the next is set	runs				
+Surface-only rows, with depth	what a wave keeps at each stage, for the charm quark's weight	0.552413		matched once distance from one row to the next is set	runs				
+Surface-only rows, with depth	what a wave keeps at each stage, for the bottom quark's weight	0.565747		matched once distance from one row to the next is set	runs				
+Surface-only rows, with depth	what a wave keeps at each stage, for the top quark's weight	0.607185		matched once distance from one row to the next is set	open				
+Surface-only rows, with depth	what a wave keeps at each stage, for the lightest neutrino's weight	0.357977		matched once distance from one row to the next is set	open				
+Surface-only rows, with depth	what a wave keeps at each stage, for the second neutrino's weight	0.371019		matched once distance from one row to the next is set	open				
+Surface-only rows, with depth	what a wave keeps at each stage, for the third neutrino's weight	0.381842		matched once distance from one row to the next is set	open				
+Surface-only rows, with depth	quark mixing, first with second, at one part	0.227149	rad	matched	open				
+Surface-only rows, with depth	quark mixing, second with third, at one part	0.0466836	rad	matched once distance from one row to the next is set	open				
+Surface-only rows, with depth	quark mixing, first with third, at one part	0.00419213	rad	matched once distance from one row to the next is set	open				
+Surface-only rows, with depth	quark mixing, the twist, at one part	1.15396	rad	matched	open				
+Surface-only rows, with depth	neutrino mixing, first with second, at one part	0.587262	rad	matched	open				
+Surface-only rows, with depth	neutrino mixing, second with third, at one part	0.818437	rad	matched	open				
+Surface-only rows, with depth	neutrino mixing, first with third, at one part	0.147849	rad	matched	open				
+Surface-only rows, with depth	neutrino mixing, the twist, at one part	3.80132	rad	matched	open				
+Surface-only rows, with depth	gravity's zero for empty space	5.25e-10	J/m3	matched	open				
+Surface-only rows, with depth	color's angle	0	rad	left off	runs		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Surface-only rows, with depth	an electron's top speed over light's, as set by its hop	1		nought	runs	19	1 part in 10^19	an electron's top speed over light's	framings 65 and 71; test 11
+Surface-only rows, with depth	how deep the stack is	61 stages, 6.1e-30 m		fixed (by hand)			under 5e-20 m: 1/R over 4.16 TeV	heavier copies of light	PDG 2026
+Rows with four ports	distance from one row to the next	1e-31	m	new	runs		at most 3.4e-31 m for any hop that lags at most twice as far as the textbook's. On wider rows the Crab's electrons would outrun their own hard light and shed it. Under 2.7e-32 m with the plainest hop, because its glow would be too soft, and 0.1 to 0.9 Planck lengths if the hardest cosmic ray was iron. The Crab's electron isn't read, it's worked out from its light of 1.12 ± 0.09e15 eV	the hardest cosmic ray, once its kind is known, or a fast electron that misses light's pace by a hair	test 11, worked out for rows by engine/nets.py
+Rows with four ports	capacitor of one link	7.08034e-43	F	matched once distance from one row to the next is set	runs				
+Rows with four ports	coil round one square	1.57146e-37	H	matched once distance from one row to the next is set	runs				
+Rows with four ports	the weak loop's strength against light's, at one part	0.409276		matched once distance from one row to the next is set	open				
+Rows with four ports	color's loop strength at one part	0.0231465		matched once distance from one row to the next is set	runs				
+Rows with four ports	how steep the trough is at one part	-0.0126661		matched once distance from one row to the next is set	open				
+Rows with four ports	what's left when the two large amounts behind the bias cancel	1.55694e-26		matched once distance from one row to the next is set	open				
+Rows with four ports	what making a pair costs, over a step	1		new	runs		more than 0.32, or copies at the corners come out light, and none is seen. 1 is the usual choice on a computer's grid	light's own pace for short waves, once the distance between rows is known	engine/stack.py; arXiv hep-lat/9209002
+Rows with four ports	what a wave keeps at each stage, for the electron's weight	0.497374		matched once distance from one row to the next is set	runs				
+Rows with four ports	what a wave keeps at each stage, for the muon's weight	0.543563		matched once distance from one row to the next is set	runs				
+Rows with four ports	what a wave keeps at each stage, for the tau's weight	0.569794		matched once distance from one row to the next is set	runs				
+Rows with four ports	what a wave keeps at each stage, for the up quark's weight	0.498157		matched once distance from one row to the next is set	runs				
+Rows with four ports	what a wave keeps at each stage, for the down quark's weight	0.504868		matched once distance from one row to the next is set	runs				
+Rows with four ports	what a wave keeps at each stage, for the strange quark's weight	0.530492		matched once distance from one row to the next is set	runs				
+Rows with four ports	what a wave keeps at each stage, for the charm quark's weight	0.552413		matched once distance from one row to the next is set	runs				
+Rows with four ports	what a wave keeps at each stage, for the bottom quark's weight	0.565747		matched once distance from one row to the next is set	runs				
+Rows with four ports	what a wave keeps at each stage, for the top quark's weight	0.607185		matched once distance from one row to the next is set	open				
+Rows with four ports	what a wave keeps at each stage, for the lightest neutrino's weight	0.357977		matched once distance from one row to the next is set	open				
+Rows with four ports	what a wave keeps at each stage, for the second neutrino's weight	0.371019		matched once distance from one row to the next is set	open				
+Rows with four ports	what a wave keeps at each stage, for the third neutrino's weight	0.381842		matched once distance from one row to the next is set	open				
+Rows with four ports	quark mixing, first with second, at one part	0.227149	rad	matched	open				
+Rows with four ports	quark mixing, second with third, at one part	0.0466836	rad	matched once distance from one row to the next is set	open				
+Rows with four ports	quark mixing, first with third, at one part	0.00419213	rad	matched once distance from one row to the next is set	open				
+Rows with four ports	quark mixing, the twist, at one part	1.15396	rad	matched	open				
+Rows with four ports	neutrino mixing, first with second, at one part	0.587262	rad	matched	open				
+Rows with four ports	neutrino mixing, second with third, at one part	0.818437	rad	matched	open				
+Rows with four ports	neutrino mixing, first with third, at one part	0.147849	rad	matched	open				
+Rows with four ports	neutrino mixing, the twist, at one part	3.80132	rad	matched	open				
+Rows with four ports	gravity's zero for empty space	5.25e-10	J/m3	matched	open				
+Rows with four ports	color's angle	0	rad	left off	runs		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Rows with four ports	an electron's top speed over light's, as set by its hop	1		nought	runs	19	1 part in 10^19	an electron's top speed over light's	framings 65 and 71; test 11
+Rows with four ports	ratio of an electron's hops along four ports	even		nought (by hand)			20 digits, or parts under 3e-33 m	an electron's even pace	arXiv 2508.19329, 1809.10742
+Rule-bound rows	distance from one row to the next	1e-31	m	new	runs		at most 3.4e-31 m for any hop that lags at most twice as far as the textbook's. On wider rows the Crab's electrons would outrun their own hard light and shed it. Under 2.7e-32 m with the plainest hop, because its glow would be too soft, and 0.1 to 0.9 Planck lengths if the hardest cosmic ray was iron. The Crab's electron isn't read, it's worked out from its light of 1.12 ± 0.09e15 eV	the hardest cosmic ray, once its kind is known, or a fast electron that misses light's pace by a hair	test 11, worked out for rows by engine/nets.py
+Rule-bound rows	capacitor of one link	7.08034e-43	F	matched once distance from one row to the next is set	runs				
+Rule-bound rows	coil round one square	1.57146e-37	H	matched once distance from one row to the next is set	runs				
+Rule-bound rows	the weak loop's strength against light's, at one part	0.409276		matched once distance from one row to the next is set	open				
+Rule-bound rows	color's loop strength at one part	0.0231465		matched once distance from one row to the next is set	runs				
+Rule-bound rows	how steep the trough is at one part	-0.0126661		matched once distance from one row to the next is set	open				
+Rule-bound rows	what's left when the two large amounts behind the bias cancel	1.55694e-26		matched once distance from one row to the next is set	open				
+Rule-bound rows	what making a pair costs, over a step	1		new	runs		more than 0.32, or copies at the corners come out light, and none is seen. 1 is the usual choice on a computer's grid	light's own pace for short waves, once the distance between rows is known	engine/stack.py; arXiv hep-lat/9209002
+Rule-bound rows	what a wave keeps at each stage, for the electron's weight	0.497374		matched once distance from one row to the next is set	runs				
+Rule-bound rows	what a wave keeps at each stage, for the muon's weight	0.543563		matched once distance from one row to the next is set	runs				
+Rule-bound rows	what a wave keeps at each stage, for the tau's weight	0.569794		matched once distance from one row to the next is set	runs				
+Rule-bound rows	what a wave keeps at each stage, for the up quark's weight	0.498157		matched once distance from one row to the next is set	runs				
+Rule-bound rows	what a wave keeps at each stage, for the down quark's weight	0.504868		matched once distance from one row to the next is set	runs				
+Rule-bound rows	what a wave keeps at each stage, for the strange quark's weight	0.530492		matched once distance from one row to the next is set	runs				
+Rule-bound rows	what a wave keeps at each stage, for the charm quark's weight	0.552413		matched once distance from one row to the next is set	runs				
+Rule-bound rows	what a wave keeps at each stage, for the bottom quark's weight	0.565747		matched once distance from one row to the next is set	runs				
+Rule-bound rows	what a wave keeps at each stage, for the top quark's weight	0.607185		matched once distance from one row to the next is set	open				
+Rule-bound rows	what a wave keeps at each stage, for the lightest neutrino's weight	0.357977		matched once distance from one row to the next is set	open				
+Rule-bound rows	what a wave keeps at each stage, for the second neutrino's weight	0.371019		matched once distance from one row to the next is set	open				
+Rule-bound rows	what a wave keeps at each stage, for the third neutrino's weight	0.381842		matched once distance from one row to the next is set	open				
+Rule-bound rows	quark mixing, first with second, at one part	0.227149	rad	matched	open				
+Rule-bound rows	quark mixing, second with third, at one part	0.0466836	rad	matched once distance from one row to the next is set	open				
+Rule-bound rows	quark mixing, first with third, at one part	0.00419213	rad	matched once distance from one row to the next is set	open				
+Rule-bound rows	quark mixing, the twist, at one part	1.15396	rad	matched	open				
+Rule-bound rows	neutrino mixing, first with second, at one part	0.587262	rad	matched	open				
+Rule-bound rows	neutrino mixing, second with third, at one part	0.818437	rad	matched	open				
+Rule-bound rows	neutrino mixing, first with third, at one part	0.147849	rad	matched	open				
+Rule-bound rows	neutrino mixing, the twist, at one part	3.80132	rad	matched	open				
+Rule-bound rows	gravity's zero for empty space	5.25e-10	J/m3	matched	open				
+Rule-bound rows	color's angle	0	rad	left off	runs		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Rule-bound rows	an electron's top speed over light's, as set by its hop	1		nought	runs	19	1 part in 10^19	an electron's top speed over light's	framings 65 and 71; test 11
+Rule-bound rows	loose magnetic ends	none		nought (by hand)			under 2.0e-19 for each cm², second and steradian	searches for magnetic poles	arXiv 2109.13719
+Rows that never repeat	distance from one row to the next	1e-31	m	new	runs		at most 3.4e-31 m for any hop that lags at most twice as far as the textbook's. On wider rows the Crab's electrons would outrun their own hard light and shed it. Under 2.7e-32 m with the plainest hop, because its glow would be too soft, and 0.1 to 0.9 Planck lengths if the hardest cosmic ray was iron. The Crab's electron isn't read, it's worked out from its light of 1.12 ± 0.09e15 eV	the hardest cosmic ray, once its kind is known, or a fast electron that misses light's pace by a hair	test 11, worked out for rows by engine/nets.py
+Rows that never repeat	capacitor of one link	7.08034e-43	F	matched once distance from one row to the next is set	runs				
+Rows that never repeat	coil round one square	1.57146e-37	H	matched once distance from one row to the next is set	runs				
+Rows that never repeat	the weak loop's strength against light's, at one part	0.409276		matched once distance from one row to the next is set	open				
+Rows that never repeat	color's loop strength at one part	0.0231465		matched once distance from one row to the next is set	runs				
+Rows that never repeat	how steep the trough is at one part	-0.0126661		matched once distance from one row to the next is set	open				
+Rows that never repeat	what's left when the two large amounts behind the bias cancel	1.55694e-26		matched once distance from one row to the next is set	open				
+Rows that never repeat	what making a pair costs, over a step	1		new	runs		more than 0.32, or copies at the corners come out light, and none is seen. 1 is the usual choice on a computer's grid	light's own pace for short waves, once the distance between rows is known	engine/stack.py; arXiv hep-lat/9209002
+Rows that never repeat	what a wave keeps at each stage, for the electron's weight	0.497374		matched once distance from one row to the next is set	runs				
+Rows that never repeat	what a wave keeps at each stage, for the muon's weight	0.543563		matched once distance from one row to the next is set	runs				
+Rows that never repeat	what a wave keeps at each stage, for the tau's weight	0.569794		matched once distance from one row to the next is set	runs				
+Rows that never repeat	what a wave keeps at each stage, for the up quark's weight	0.498157		matched once distance from one row to the next is set	runs				
+Rows that never repeat	what a wave keeps at each stage, for the down quark's weight	0.504868		matched once distance from one row to the next is set	runs				
+Rows that never repeat	what a wave keeps at each stage, for the strange quark's weight	0.530492		matched once distance from one row to the next is set	runs				
+Rows that never repeat	what a wave keeps at each stage, for the charm quark's weight	0.552413		matched once distance from one row to the next is set	runs				
+Rows that never repeat	what a wave keeps at each stage, for the bottom quark's weight	0.565747		matched once distance from one row to the next is set	runs				
+Rows that never repeat	what a wave keeps at each stage, for the top quark's weight	0.607185		matched once distance from one row to the next is set	open				
+Rows that never repeat	what a wave keeps at each stage, for the lightest neutrino's weight	0.357977		matched once distance from one row to the next is set	open				
+Rows that never repeat	what a wave keeps at each stage, for the second neutrino's weight	0.371019		matched once distance from one row to the next is set	open				
+Rows that never repeat	what a wave keeps at each stage, for the third neutrino's weight	0.381842		matched once distance from one row to the next is set	open				
+Rows that never repeat	quark mixing, first with second, at one part	0.227149	rad	matched	open				
+Rows that never repeat	quark mixing, second with third, at one part	0.0466836	rad	matched once distance from one row to the next is set	open				
+Rows that never repeat	quark mixing, first with third, at one part	0.00419213	rad	matched once distance from one row to the next is set	open				
+Rows that never repeat	quark mixing, the twist, at one part	1.15396	rad	matched	open				
+Rows that never repeat	neutrino mixing, first with second, at one part	0.587262	rad	matched	open				
+Rows that never repeat	neutrino mixing, second with third, at one part	0.818437	rad	matched	open				
+Rows that never repeat	neutrino mixing, first with third, at one part	0.147849	rad	matched	open				
+Rows that never repeat	neutrino mixing, the twist, at one part	3.80132	rad	matched	open				
+Rows that never repeat	gravity's zero for empty space	5.25e-10	J/m3	matched	open				
+Rows that never repeat	color's angle	0	rad	left off	runs		under 1 in 10^10	a neutron with a plus side and a minus side. None has been seen	datasheet, parameter list
+Rows that never repeat	an electron's top speed over light's, as set by its hop	1		nought	runs	19	1 part in 10^19	an electron's top speed over light's	framings 65 and 71; test 11
+Rows that never repeat	how far the order has slid against itself, evenly	0		nought	runs	18	at most some 2 parts in 10^18	light's pace there and back, one way over another	arXiv 1412.6954; one-tile-order/scripts/sliding.py
+Rows that never repeat	shares that come with the order	0.382, 0.528, 0.618 and 0.764, for a ladder in golden order		fixed (by hand)			the order fixes which share of the waves lies below each gap, the links fix how wide the gap is	where such a ladder in a lab stops waves	one-tile-order/scripts/stays.py

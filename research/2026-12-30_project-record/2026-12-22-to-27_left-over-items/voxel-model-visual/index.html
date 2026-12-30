@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The model today</title>
+<meta name="claude:search" content="An interactive sketch in five figures on a dark blueprint-style page: a net of touching spheres with a wave of warm and cool colour passing over their surfaces, a cut-away of one sphere with a core and beads moving between core and surface, a spinning ring banded in warm and cool colours with two loops drawn round it, a strip with a gold wave bouncing between two walls while a green wave passes through, and a ruler of lengths with four markers. Buttons, sliders, readouts, tagged claims and a status board.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* One visual world, kept in both themes: a cyanotype plate. Deep blue ground, chalk linework,
+     brass for spin arrows, coral for strain, aqua for waves. Status tags use their own colours and shapes.
+     Layout: one column on a phone; from 940px each figure sits beside its notes. */
+  --ground:#0b2032;
+  --panel:#0f2a40;
+  --rule:#27485f;
+  --chalk:#edf3f6;
+  --dim:#a6bdcc;
+  --brass:#ecc05f;
+  --coral:#ff8562;
+  --aqua:#88e2d3;
+  --ok:#9be0b2;
+  --guess:#c2bdff;
+  --bad:#ffa3b0;
+  --bad-bg:#4b1c2b;
+  --display:"Old Standard TT","Iowan Old Style",Georgia,serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--chalk);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0}
+p{margin:0}
+a{color:var(--aqua)}
+
+/* ---------- header */
+.top{padding:34px 0 26px;border-bottom:1px solid var(--rule)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+h1{font-size:clamp(38px,9vw,64px);line-height:1.02;margin-top:10px;font-style:italic}
+.lead{max-width:62ch;margin-top:16px;font-size:17px;color:var(--chalk)}
+.fine{max-width:62ch;margin-top:10px;font-size:14px;color:var(--dim)}
+.legend{display:grid;grid-template-columns:1fr;gap:8px;margin:22px 0 0;padding:0;list-style:none;max-width:70ch}
+.news{margin-top:24px;max-width:70ch;background:var(--panel);border:1px solid var(--brass);border-radius:6px;padding:14px 16px 16px}
+.news h2{font-family:var(--body);font-weight:600;font-size:15px}
+.news ul{margin:8px 0 0;padding-left:18px;display:grid;gap:6px;font-size:14.5px}
+.marks{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:5px;font-size:13px;color:var(--dim)}
+.marks b{display:inline-block;min-width:1.4em;font-family:var(--mono);font-weight:500}
+.part{padding:30px 0 0}
+.part h2{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);font-weight:400}
+.legend li{display:grid;grid-template-columns:104px 1fr;gap:12px;align-items:baseline;font-size:14px;color:var(--dim)}
+
+/* ---------- status tags: colour plus a mark, so they read without colour */
+.tag{display:inline-flex;align-items:center;gap:6px;justify-self:start;font-family:var(--mono);font-size:11.5px;font-weight:500;
+  letter-spacing:.04em;text-transform:uppercase;padding:3px 8px 3px 7px;border-radius:3px;border:1px solid transparent;white-space:nowrap;line-height:1.35}
+.tag::before{font-size:11px}
+.tag.ruled{background:var(--chalk);color:var(--ground)}
+.tag.ruled::before{content:"\25A0"}
+.tag.checked{border-color:var(--ok);color:var(--ok)}
+.tag.checked::before{content:"\2713"}
+.tag.guess{border:1px dashed var(--guess);color:var(--guess)}
+.tag.guess::before{content:"\25C7"}
+.tag.failed{background:var(--bad-bg);color:var(--bad);border-color:var(--bad)}
+.tag.failed::before{content:"\2715"}
+.tag.open{border-color:var(--dim);color:var(--dim)}
+.tag.open::before{content:"?"}
+
+/* ---------- figures */
+.fig{padding:38px 0 34px;border-bottom:1px solid var(--rule)}
+.fig-head .eyebrow{color:var(--brass)}
+.fig h2{font-size:clamp(27px,6.2vw,38px);line-height:1.1;margin-top:6px}
+.fig-intro{max-width:62ch;margin-top:12px;color:var(--chalk)}
+.fig-body{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:20px}
+.stage{min-width:0}
+.plate{position:relative;background:var(--panel);border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+canvas{display:block;width:100%;touch-action:pan-y;cursor:grab}
+canvas.flat{cursor:default}
+.plate.sq canvas{aspect-ratio:1/1;max-height:560px}
+.plate.wide canvas{aspect-ratio:3/2}
+.plate.band canvas{aspect-ratio:2/1}
+.plate.strip{margin-top:14px}
+.plate.strip canvas{height:72px}
+.hint{position:absolute;right:10px;top:8px;font-family:var(--mono);font-size:11px;color:var(--dim);pointer-events:none}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:13px;color:var(--dim)}
+.key span{display:inline-flex;align-items:center;gap:7px}
+.sw{width:18px;height:0;border-top:3px solid var(--chalk);display:inline-block}
+.sw.brass{border-color:var(--brass)}.sw.coral{border-color:var(--coral)}.sw.aqua{border-color:var(--aqua)}
+.sw.dot{width:10px;height:10px;border:0;border-radius:50%;background:var(--coral)}
+.sw.ring{width:11px;height:11px;border:2px dashed var(--chalk);border-radius:50%}
+.sw.pin{width:8px;height:8px;border:0;background:var(--chalk)}
+
+.controls{display:grid;gap:12px;margin-top:14px}
+.row{display:grid;gap:6px}
+.row>label,.row>.lab{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+button{font:inherit;color:var(--chalk);background:transparent;border:1px solid var(--rule);border-radius:4px;padding:9px 13px;min-height:42px;font-size:14.5px;cursor:pointer}
+button:hover{border-color:var(--dim)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--aqua);outline-offset:2px}
+button[aria-pressed="true"]{background:var(--chalk);color:var(--ground);border-color:var(--chalk);font-weight:600}
+button.go{border-color:var(--brass);color:var(--brass);font-weight:600}
+button.go:hover{background:rgba(236,192,95,.12)}
+button:disabled{opacity:.45;cursor:default}
+input[type=range]{width:100%;accent-color:var(--brass);height:32px;margin:0}
+.read{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:1px;background:var(--panel);border:1px solid var(--rule);border-radius:6px;overflow:hidden;margin-top:14px}
+.read div{background:var(--panel);padding:10px 12px;box-shadow:0 0 0 1px var(--rule)}
+.read dt{font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.read dd{margin:3px 0 0;font-family:var(--mono);font-size:19px;font-variant-numeric:tabular-nums;color:var(--chalk)}
+.read dd small{font-size:12px;color:var(--dim)}
+.read dd sup,.row sup{font-size:.62em;line-height:0}
+.status{margin-top:10px;font-size:14.5px;color:var(--brass);min-height:1.55em}
+
+.claims{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.claims li{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding-top:14px;border-top:1px solid var(--rule)}
+.claims li:first-child{border-top:0;padding-top:0}
+.claims p{font-size:15px;max-width:62ch;color:var(--chalk)}
+.claims q,.board q{font-family:var(--display);font-style:italic;font-size:1.08em;quotes:"\201C" "\201D"}
+.claims .src{color:var(--dim);font-size:13.5px}
+
+/* ---------- board */
+.board{padding:38px 0 30px}
+.board h2{font-size:clamp(27px,6.2vw,38px);line-height:1.1}
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:20px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:16px 16px 18px;min-width:0}
+.card h3{font-family:var(--body);font-weight:600;font-size:15px;margin:10px 0 8px}
+.card ul{margin:0;padding-left:18px;display:grid;gap:7px;font-size:14.5px;color:var(--chalk)}
+.card p{font-size:14.5px}
+.card.goal{border-color:var(--brass)}
+.card.slot{border-style:dashed}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+footer{padding:8px 0 44px;color:var(--dim);font-size:13px}
+footer p{max-width:70ch}
+footer p+p{margin-top:8px}
+
+@media (min-width:940px){
+  .fig-body{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px;align-items:start}
+  .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .legend{grid-template-columns:1fr 1fr;column-gap:36px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+.tbl{overflow-x:auto;margin-top:18px;border:1px solid var(--rule);border-radius:6px;background:var(--panel)}
+.tbl table{border-collapse:collapse;font-size:12.5px;min-width:100%}
+.tbl th,.tbl td{padding:7px 7px;border-bottom:1px solid var(--rule);text-align:left;white-space:nowrap}
+.tbl th{white-space:normal;vertical-align:bottom;line-height:1.3}
+.tbl th{font-family:var(--mono);font-size:10px;letter-spacing:.03em;text-transform:uppercase;color:var(--dim);font-weight:400}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td.num{font-family:var(--mono)}
+.tbl tr.on td{color:var(--brass)}
+.said{margin:18px 0 0;padding:12px 14px;border-left:2px solid var(--brass);background:var(--panel)}
+.said q{font-family:var(--display);font-style:italic;font-size:18px}
+.said p{margin:0}.said p+p{margin-top:6px;color:var(--dim);font-size:14px}
+.tbl.two td,.tbl.two th{white-space:normal;vertical-align:top}
+.tbl.two td:first-child{color:var(--dim)}
+.tbl.two tr.on td:first-child{color:var(--brass)}
+.claims sup{font-size:.7em;line-height:0}
+.tbl caption{caption-side:top;text-align:left;padding:9px 8px 6px;font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+.read div.full{grid-column:1/-1}
+.read.two{grid-template-columns:1fr 1fr}
+.read dd.words{font-size:15px;line-height:1.35}
+.sw.k0{background:#ecc05f}.sw.k1{background:#ff8562}.sw.k2{background:#88e2d3}.sw.k3{background:#c2bdff}
+.sw.up{background:#f0a63c}.sw.down{background:#2f8fd6}
+.sw.hand{border-color:var(--chalk)}.sw.twin{border-top:2px dashed var(--dim)}
+.note{max-width:62ch;margin-top:10px;font-size:13.5px;color:var(--dim)}
+.two-things{margin-top:22px;max-width:70ch;background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:14px 16px 16px}
+.two-things h2{font-family:var(--body);font-weight:600;font-size:15px}
+.two-things p{margin-top:8px;font-size:14.5px}
+
+.plate.mid canvas{aspect-ratio:16/10}
+.gloss{margin-top:22px;max-width:70ch;background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:14px 16px 16px}
+.gloss h2{font-family:var(--body);font-weight:600;font-size:15px}
+.gloss dl{margin:8px 0 0;display:grid;gap:8px;font-size:14.5px}
+.gloss dt{font-weight:600;display:inline}
+.gloss dd{display:inline;margin:0}
+.sw.gold{border-color:#f0a63c}.sw.cool{border-color:#2f8fd6}.sw.violet{border-top:2px dashed var(--guess)}
+.sw.dot.white{background:var(--chalk)}.sw.dot.gold{background:#ecc05f}
+.read dd .tag{font-size:10.5px;vertical-align:2px;margin-right:6px}
+.card .tag{margin-bottom:2px}
+.card li q{font-family:var(--display);font-style:italic;font-size:1.06em;quotes:"\201C" "\201D"}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">AVE-Core &middot; spherical voxels &middot; 23 December 2026</p>
+  <h1>The model today</h1>
+  <p class="lead">One material with two parts. The voxels are spheres that touch, and they are the part never observed directly. What is observed is a pattern on their surfaces. Light is that pattern's wave. Matter is a pattern too. For the electron two answers now stand side by side: a spinning ring braced by what it keeps, and a pair of linked waves with nothing held open. This page draws the medium, one voxel and both answers as each stood on 23 December.</p>
+  <p class="fine">A standalone sketch drawn in your browser. Nothing here runs or edits the AVE-Core engine. Figs. 4 and 6 are calculated as you watch. The other figures are drawings made to match the claims beside them.</p>
+  <div class="said">
+    <p>You asked: <q>Can we visualize what our latest model of a voxel/electron/medium is?</q></p>
+    <p>Your words the same day on what the material is: <q>I think the material has both of these things, and what we're talking about is the observed properties and the unobserved properties.</q> Spoken and machine-transcribed.</p>
+  </div>
+  <div class="news">
+    <h2>What changed on 23 December</h2>
+    <ul>
+      <li>Light rides the voxels' surfaces, not the gaps between them. Your ruling. <a href="#medium">Fig. 1</a></li>
+      <li>A voxel may have a core that trades energy with its surface. Worked on paper: the trade can carry the missing level but does not set it. <a href="#voxel">Fig. 2</a></li>
+      <li>The electron is proposed as a spinning superconducting ring. Worked on paper the same day: a ring of magnetic flux is ruled out, a ring of electric flux comes out near the electron's own length, and one pierced voxel can only be the seat. <a href="#ring">Figs. 3 to 5</a></li>
+      <li>The newest step gives a second answer for the electron: two waves of opposite hand with a link, and nothing held open. The present net lacks the partner. <a href="#partners">Fig. 6</a></li>
+      <li>Planck's constant and the electron's weight are both put in, by your rulings. Neither is derived. <a href="#board">Where it stands</a></li>
+    </ul>
+  </div>
+  <div class="gloss">
+    <h2>Words used below</h2>
+    <dl>
+      <div><dt>The grain</dt> <dd>is the spacing of the voxels. It is not known. It is at most about 5&times;10<sup>&minus;28</sup> m if light is on the net.</dd></div>
+      <div><dt>The electron's own length</dt> <dd>is 3.86&times;10<sup>&minus;13</sup> m, at least 7.7&times;10<sup>14</sup> grains. By your ruling it belongs to the electron and is not the grain.</dd></div>
+      <div><dt>Seat and surround</dt> <dd>say where. The seat is the small place that carries the whole numbers. The surround is the wide pattern round it, where the weight and the width are.</dd></div>
+      <div><dt>Circulation</dt> <dd>is a kept whole number, the same on every loop round the seat however wide. <b>Moment</b> is circulation times the area it runs round, so the moment is where the width shows.</dd></div>
+      <div><dt>Put in</dt> <dd>means measured and entered. It does not mean derived.</dd></div>
+    </dl>
+  </div>
+  <ul class="legend" aria-label="What the tags mean">
+    <li><span class="tag ruled">Ruled</span><span>Your ruling, in your own words.</span></li>
+    <li><span class="tag checked">Checked</span><span>Worked on paper on the branch, most of it against lines fixed beforehand. One hand did the work and nobody else has audited it.</span></li>
+    <li><span class="tag guess">Hypothesis</span><span>An idea or a reading, yours or mine. Not ruled and not tested.</span></li>
+    <li><span class="tag failed">Failed</span><span>Tested, and it did not hold.</span></li>
+    <li><span class="tag open">Open</span><span>Waiting on a ruling or a test.</span></li>
+  </ul>
+</header>
+
+<main>
+<section class="fig" id="medium">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 1 &middot; the medium</p>
+    <h2>Voxels that touch, and light on their surfaces</h2>
+    <p class="fig-intro">The voxels are the material. In the working net each one touches three others. Light does not travel in the gaps between them. It rides their surfaces and is handed from one to the next through the points where they touch. A surface is so small that it swings as one piece. For that to be light, what a contact carries has to be the step between the two surfaces it joins.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate sq"><canvas id="c1" aria-label="A piece of a net of touching spheres. A wave passes across it, tinting each sphere's surface warm or cool in turn, and the points where spheres touch glow by the difference between neighbours"></canvas><span class="hint">drag sideways to look round</span></div>
+      <div class="key"><span><i class="sw dot up"></i>surface swung one way</span><span><i class="sw dot down"></i>the other way</span><span><i class="sw dot white"></i>a contact</span></div>
+      <div class="controls">
+        <div class="row"><span class="lab">Show</span>
+          <div class="seg" id="show">
+            <button data-v="mat" aria-pressed="false">The spheres alone</button>
+            <button data-v="surf" aria-pressed="true">Light on the surfaces</button>
+            <button data-v="con" aria-pressed="false">What the contacts carry</button>
+          </div></div>
+        <div class="row"><label for="lam">Length of the wave: <span id="lamv"></span></label>
+          <input type="range" id="lam" min="6" max="30" step="1" value="9"></div>
+      </div>
+      <dl class="read two">
+        <div><dt>Contacts on each voxel, working net</dt><dd>3</dd></div>
+        <div><dt>Waves the pattern carries</dt><dd>2 <small>at one speed</small></dd></div>
+        <div class="full"><dt>Largest step across a contact, as a share of the swing</dt><dd id="r1c"></dd></div>
+        <div class="full"><dt>At true scale</dt><dd class="words">Green light is at least 10<sup>21</sup> voxels long. Neighbouring surfaces then differ by about 6 parts in 10<sup>21</sup> of the swing, or less.</dd></div>
+      </dl>
+      <p class="status" id="st1"></p>
+      <p class="note">This is a small piece cut from the net, so voxels at its edge show fewer than three contacts. The wave is drawn far shorter than any real light so that it fits.</p>
+    </div>
+    <ul class="claims">
+      <li><span class="tag ruled">Ruled</span><p><q>I meant that photons on such ride the surface of the voxels, or add constructive interference losslessly to the surface waves of the voxels, so it rights the boundaries, not some interstitial space.</q></p><p class="src">Typed, 23 December. &ldquo;Rights&rdquo; is read as &ldquo;rides&rdquo;. This replaces the spoken framing of the same morning, in which light travelled in the gaps.</p></li>
+      <li><span class="tag checked">Checked</span><p>A pattern on the contacts carries exactly two waves at one speed. Each contact acts on light as a delay and an impedance and nothing else.</p></li>
+      <li><span class="tag checked">Checked</span><p>One surface alone cannot carry light. The slowest pattern on a single sphere's surface rings at 2&radic;2 times the wave speed over the sphere's diameter. At light's speed and the largest grain allowed that is about 10<sup>12</sup> GeV, far above any light observed. So each surface acts as one piece, and light is handed on through the contacts.</p><p class="src">My arithmetic from the lowest tone of a sphere's surface. It was not one of the fixed tests.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p><q>&hellip;the voxels themselves are the actual building blocks&hellip;</q></p><p class="src">Your framing, spoken on 23 December and machine-transcribed. A framing, not a ruling.</p></li>
+      <li><span class="tag open">Open</span><p>The net drawn here is a working choice and is not defended. <q>So we don't have a chosen lattice, we have a derived lattice from observed material properties.</q></p><p class="src">Also open: whether the spheres move, whether they are hard, and what joins them. The law by which a sphere's state sets the delay and the impedance on its contacts is defined and has not been found. Whether each surface's own wave is free to be reset is yours to rule.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="fig" id="voxel">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 2 &middot; one voxel</p>
+    <h2>A surface and a core that trade</h2>
+    <p class="fig-intro">You asked whether energy passing between a voxel's boundary and its core is the missing level, and whether that passing has a preferred curl. This is the voxel as that step defined it: a surface, a core, and links to its neighbours that pull on it. Choose what it is doing.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate sq"><canvas id="c2" class="flat" aria-label="A cut-away of one voxel: a bright outer surface, a gold core, three links to neighbouring voxels pulling outward, and beads between surface and core that move only while the voxel's size changes"></canvas></div>
+      <div class="key"><span><i class="sw"></i>the surface</span><span><i class="sw dot gold"></i>the core</span><span><i class="sw aqua"></i>pull of a link</span><span><i class="sw brass"></i>energy crossing</span></div>
+      <div class="controls">
+        <div class="row"><span class="lab">The voxel is</span>
+          <div class="seg" id="vox">
+            <button data-v="rest" aria-pressed="true">At rest</button>
+            <button data-v="size" aria-pressed="false">Changing size</button>
+            <button data-v="own" aria-pressed="false">Holding its own size</button>
+            <button data-v="hand" aria-pressed="false">Trading with a curl</button>
+          </div></div>
+        <div class="row"><span class="lab">Sense of the curl</span>
+          <div class="seg" id="hand">
+            <button data-v="1" aria-pressed="true">One hand</button>
+            <button data-v="-1" aria-pressed="false">The other hand</button>
+          </div></div>
+      </div>
+      <dl class="read two" id="flow-read">
+        <div><dt>Flow just now</dt><dd class="words" id="r2a"></dd></div>
+        <div><dt>Energy in the core</dt><dd class="words" id="r2b"></dd></div>
+        <div><dt>Loss allowed in a cycle</dt><dd>1 <small>part in 10<sup>57</sup></small></dd></div>
+        <div><dt>The level of the pull</dt><dd class="words">put in</dd></div>
+      </dl>
+      <dl class="read two" id="own-read" hidden>
+        <div><dt>A mass's closing left at 6 grains</dt><dd id="r2e"></dd></div>
+        <div><dt>Left at 12 grains</dt><dd class="words" id="r2f"></dd></div>
+        <div><dt>Gravity is measured unhidden out to</dt><dd>1.83&times;10<sup>13</sup> <small>km</small></dd></div>
+        <div><dt>Stiffness a voxel's own size may have</dt><dd class="words">under 4&times;10<sup>&minus;88</sup> of a contact's</dd></div>
+      </dl>
+      <p class="status" id="st2"></p>
+      <p class="note">A drawing, not a calculation. The curl is drawn as a swirl between surface and core. On the branch it was read as a squeeze tied to a twist at each contact, and that reading is mine.</p>
+    </div>
+    <ul class="claims">
+      <li><span class="tag guess">Hypothesis</span><p><q>And is the transconduction of energy from the boundary to the core, but the missing level/force?</q></p><p class="src">Yours, typed 23 December. &ldquo;Transconduction&rdquo; is read as transduction.</p></li>
+      <li><span class="tag checked">Checked</span><p>The trade describes the level and does not set it. A pull that is the same at any spacing is exactly a trade of energy between boundary and core at a fixed rate for each unit of length. That rate is the level. It is still put in, and it is the same input as the strength of gravity.</p></li>
+      <li><span class="tag checked">Checked</span><p>The trade has to be sealed and without loss. It must return what it takes to about one part in 10<sup>57</sup> in each cycle.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p>At rest nothing flows. The fixed rate is energy for each unit of spacing, not for each unit of time, so it is a pull, like a weight hanging on a line. Energy crosses only while a voxel's size changes and crosses back when the size changes back. The circuit then closes inside each voxel.</p><p class="src">My reading of the step, in answer to your question <q>What completes the circuit?</q> A steady one-way flow from voxels into waves would be a different model, and nothing worked so far supports one.</p></li>
+      <li><span class="tag failed">Failed</span><p>A core that gives the voxel a size of its own. It would hide a mass's pull within a few grains: 0.24 per cent of the closing is left at 6 grains and 6 parts in a million at 12. Gravity is measured unhidden out to 1.83&times;10<sup>13</sup> km.</p><p class="src">This presses on your view that a voxel has a <q>ground state size</q>. The two fit in one order: the neighbours set how much energy a voxel holds, with no preferred amount, and the size follows from that. Whether a voxel has a size of its own is yours to rule.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p><q>That the transconduction has a preferred curl?</q></p><p class="src">Yours, typed 23 December.</p></li>
+      <li><span class="tag checked">Checked</span><p>While the spheres slide freely, every shift carries a turn of one sense in every direction, and no frequency shows it. Once they grip, the turn fades as the square of grain over wavelength. A fade of that kind is not a range, so this is not yet the short reach of the weak force.</p><p class="src">With the curl read as a squeeze tied to a twist at each contact. That reading is mine.</p></li>
+      <li><span class="tag open">Open</span><p><q>Is the chirality just the direction the first voxel chose as energy started moving through it to the surface?</q></p><p class="src">Your question. It fits one finding: both hands give exactly the same frequencies, so the law prefers neither and a hand could only have been chosen. What is missing is a rule by which each new voxel copies the hand of those it forms against.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="fig" id="ring">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 3 &middot; the electron</p>
+    <h2>A spinning ring that keeps two whole numbers</h2>
+    <p class="fig-intro">Your proposal: the pattern is a closed loop that carries its own wave without loss, as a superconducting ring does, and it spins. Going once round the long way the wave's phase turns twice. Going once round the short way it turns three times. Those are two kept whole numbers, and keeping them is the brace. Warm and cool bands show the phase.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate sq"><canvas id="c3" aria-label="A ring seen from above and to one side, banded in warm and cool colours that turn as it spins. A gold loop marks the long way round, a green loop the short way round, and a dashed line with an arrow marks the axis it turns about"></canvas><span class="hint">drag sideways to look round</span></div>
+      <div class="key"><span><i class="sw brass"></i>the long way round</span><span><i class="sw aqua"></i>the short way round</span><span><i class="sw dot up"></i><i class="sw dot down"></i>phase of the wave</span></div>
+      <div class="controls">
+        <div class="row"><span class="lab">The ring is</span>
+          <div class="seg" id="form">
+            <button data-v="one" aria-pressed="true">One pierced voxel</button>
+            <button data-v="many" aria-pressed="false">A ring of many voxels</button>
+          </div></div>
+        <div class="row"><span class="lab">Turns of phase: the long way, the short way</span>
+          <div class="seg" id="wind">
+            <button data-v="11" aria-pressed="false">1, 1</button>
+            <button data-v="12" aria-pressed="false">1, 2</button>
+            <button data-v="22" aria-pressed="false">2, 2</button>
+            <button data-v="23" aria-pressed="true">2, 3</button>
+          </div></div>
+      </div>
+      <dl class="read two">
+        <div><dt>Turns, the long way</dt><dd id="r3a"></dd></div>
+        <div><dt>Turns, the short way</dt><dd id="r3b"></dd></div>
+        <div><dt>Weight against the 2,&nbsp;3</dt><dd id="r3c"></dd></div>
+        <div><dt>Kept turning</dt><dd>&#295;/2 <small>put in</small></dd></div>
+        <div class="full"><dt>This winding</dt><dd class="words" id="r3cs"></dd></div>
+        <div class="full"><dt>This form</dt><dd class="words" id="r3e"></dd></div>
+      </dl>
+      <p class="status" id="st3"></p>
+      <p class="note">A drawing of the definition. The weights come from the branch's fixed formula, in which the kept action goes as the product of the two numbers, and the range covers the three laws of pull and the fixed wall it tried.</p>
+    </div>
+    <ul class="claims">
+      <li><span class="tag guess">Hypothesis</span><p><q>If it is an O and a knot, that's a superconducting ring. Or in real space, it could act like that. But it's also spinning itself because it's not just static, it's dynamic. And that the phase space, the 2-3 toroidal to colloidal winding is causing a topological bracing.</q></p><p class="src">Yours, spoken 23 December and machine-transcribed. &ldquo;An O and a knot&rdquo; is read as a plain loop that is not knotted, and &ldquo;colloidal&rdquo; as poloidal, the short way round. Defined on the branch that afternoon and worked the same day.</p></li>
+      <li><span class="tag checked">Checked</span><p>It is the right kind of thing. The step before found that nothing in the medium as it stands holds a wide pattern open, and that only a kept whole number could. The ring is that. It needs Planck's constant, which is put in.</p></li>
+      <li><span class="tag checked">Checked</span><p>Only piercing lets a single voxel carry two winding numbers. Twisting it, hollowing it or turning it inside out changes nothing. A sphere's surface has no loop that cannot shrink to a point. A pierced one has exactly two.</p></li>
+      <li><span class="tag checked">Checked</span><p>The ring holds itself open and nothing holds it shut. Kept flux resists shrinking, and nothing in it resists growing. A pull has to be supplied from outside the proposal, and the electron's weight then fixes the level of that pull. So the weight is still put in. The winding sets the ring's shape and not its size.</p></li>
+      <li><span class="tag open">Open</span><p>The 2, 3 is not earned yet. Six lower windings would be lighter under every law of pull tried. It is the electron only if something forbids those six.</p></li>
+      <li><span class="tag failed">Failed</span><p>The muon as another winding of this ring. No winding with numbers up to ten weighs more than 16.7 times the 2, 3. The muon needs 206.768.</p></li>
+      <li><span class="tag checked">Checked</span><p>The charge is not in the winding. A closed winding has no net charge. Reversing the kept flux reverses the magnetic moment and the sense of turning. It does not reverse the charge, which has to be a separate, sharp count.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="fig" id="mirror">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 4 &middot; the electron</p>
+    <h2>Minus one looking out, an average looking in</h2>
+    <p class="fig-intro">You said the minus one is only for the ring's own wave looking out, and that something looking in meets a time average. That holds on one condition, and this strip shows the condition at work. The gold wave is the ring's own. It cannot run in the bulk, so each wall turns it back upside down. The green wave is light from outside. It can run everywhere, so it passes.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate mid"><canvas id="c4" class="flat" aria-label="A strip with two walls. A gold pulse bounces between the walls and flips over at each bounce. A green pulse arrives from the left and passes through both walls. A dashed violet hump marks the time average of the gold wave"></canvas></div>
+      <div class="key"><span><i class="sw gold"></i>the ring's own wave</span><span><i class="sw aqua"></i>light from outside</span><span><i class="sw violet"></i>time average of its own wave</span></div>
+      <div class="controls">
+        <div class="row"><span class="lab">The wall turns back</span>
+          <div class="seg" id="wall">
+            <button data-v="own" aria-pressed="true">Only the ring's own wave</button>
+            <button data-v="both" aria-pressed="false">Outside light too</button>
+          </div></div>
+        <div class="row"><div class="seg"><button id="send" class="go">Send light in again</button></div></div>
+      </div>
+      <dl class="read two">
+        <div><dt>Own wave turned back</dt><dd id="r4a"></dd></div>
+        <div><dt>Own wave is now</dt><dd class="words" id="r4b">as sent</dd></div>
+        <div><dt>Outside light</dt><dd class="words" id="r4c"></dd></div>
+        <div><dt>Own wave found outside the walls</dt><dd class="words" id="r4d"></dd></div>
+      </dl>
+      <p class="status" id="st4"></p>
+      <p class="note">Calculated in your browser on a line of 360 cells. The ring's own wave is given a rest rate outside the walls and none inside. Light has none anywhere. It is a toy of the condition and not a model of the electron. Here light passes untouched, where a real electron's average charge would scatter a little of it.</p>
+    </div>
+    <ul class="claims">
+      <li><span class="tag guess">Hypothesis</span><p><q>The -1 would only be for the wave looking out right? Not for something looking in? Something looking in could see a time averaged &ldquo;reflection&rdquo; variance/envelope</q></p><p class="src">Yours, typed 23 December.</p></li>
+      <li><span class="tag checked">Checked</span><p>It stands, on one condition. For one and the same wave, a wall without loss turns back equally from both sides. So the wave that is turned back inside has to be of a kind that cannot run outside, as light is kept inside a glass fibre. A wave with a rest rate is of that kind, and the wall it meets is exactly one electron length thick.</p></li>
+      <li><span class="tag failed">Failed</span><p>A mirror for outside light at the electron's own length. It would scatter short waves 7,042 times more strongly than electrons are measured to. Visible light could not tell, because below 13.1 keV such a mirror scatters under a hundredth of the measured amount. Hard X-rays and gamma rays rule it out.</p></li>
+      <li><span class="tag open">Open</span><p>What looks in must scatter light as a point charge does: the plain value for slow light, and the measured fall as the light's rate nears the pattern's own, 7.76&times;10<sup>20</sup> a second. That is a requirement on the pattern. It has not been shown.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p><q>Just like a toroid has a saturated core that ends up acting like a short short circuit. Condition is what creates the -1 coefficient of reflection if the rest of the bulk acts as a 376.73 ohm impedance in every direction.</q></p><p class="src">Yours, spoken 23 December and machine-transcribed: where the minus one would come from. Not derived on the net.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="fig" id="which">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 5 &middot; the electron</p>
+    <h2>Which ring? How wide, how heavy, how magnetic</h2>
+    <p class="fig-intro">What the ring keeps decides everything. Each choice below sits on one ruler of lengths, running from the grain up to a few nanometres. For the three rings of many voxels the electron's weight is put in and the width is what comes out. For one pierced voxel the width is the grain and the weight is what comes out.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate mid"><canvas id="c5" class="flat" aria-label="A ruler of lengths from ten to the minus twenty-eight metres to ten to the minus eight. Marked on it are the grain, the published limit on a sharp seat, the electron's own length, and four candidate rings"></canvas></div>
+      <div class="controls">
+        <div class="row"><span class="lab">The ring is</span>
+          <div class="seg" id="kind">
+            <button data-v="seat" aria-pressed="false">One pierced voxel</button>
+            <button data-v="el" aria-pressed="true">Keeps electric flux</button>
+            <button data-v="m2" aria-pressed="false">Keeps magnetic flux, h/2e</button>
+            <button data-v="m1" aria-pressed="false">Keeps magnetic flux, h/e</button>
+          </div></div>
+      </div>
+      <dl class="read two">
+        <div><dt>Radius</dt><dd id="r5a"></dd></div>
+        <div><dt>In electron lengths</dt><dd class="words" id="r5b"></dd></div>
+        <div><dt id="r5al">Weight</dt><dd class="words" id="r5c"></dd></div>
+        <div><dt>Magnetic moment <small>(measured 1.00116)</small></dt><dd class="words" id="r5d"></dd></div>
+        <div class="full"><dt><span class="tag open" id="r5tag">Still standing</span></dt><dd class="words" id="st5"></dd></div>
+      </dl>
+      <p class="note">Moments are in Bohr magnetons. The sizes rest on an estimate of how two fluxes link, which could be off by a factor of a few. The ratio between the magnetic and the electric size does not rest on it.</p>
+    </div>
+    <ul class="claims">
+      <li><span class="tag checked">Checked</span><p>The unit decides. A ring keeping the magnetic unit and a ring keeping the electric unit differ in size by exactly one over four times the fine-structure constant squared, 4,694.7.</p></li>
+      <li><span class="tag failed">Failed</span><p>A ring of whole units of magnetic flux as the electron. It is nanometres wide, the size of a small molecule, and at least 9.6 times too magnetic.</p></li>
+      <li><span class="tag failed">Failed</span><p>One pierced voxel as the whole electron. It would weigh 1.9&times;10<sup>15</sup> electrons or more. What is left standing is the pierced voxel as the seat, carrying the whole numbers, with the weight and the width in the pattern round it.</p></li>
+      <li><span class="tag open">Open</span><p>The ring of electric flux. Its 2.47 electron lengths is reach and not a test. It needs carriers in step on the ring alone, because everywhere else light is free. It needs a pull. It needs a wall that only its own wave meets. Nothing on the branch points to these yet.</p><p class="src">All three rings are far wider than the published limit on the electron's size, 2.8&times;10<sup>&minus;19</sup> m. That limit is on a sharp seat. A wide ring is allowed only if what scatters is a point within it.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p><q>Would the voxel get &ldquo;inverted&rdquo; when an avalanche energy threshold was achieved?</q></p><p class="src">Your question, typed 23 December, on how such a ring is made.</p></li>
+      <li><span class="tag checked">Checked</span><p>Making a pair is a gap being crossed, not a voxel giving way. The field at which the vacuum is predicted to break down drives a voxel of the largest grain allowed to 1.7&times;10<sup>&minus;30</sup> of its own full scale, and a pair costs 2.6&times;10<sup>&minus;15</sup> of one grain's energy. The nearest thing in electrical engineering is a semiconductor: pairs are made across its gap and no cell of the crystal is broken. Piercing a voxel would be the other kind of breakdown, a puncture.</p><p class="src">A comparison. The medium has not been shown to have that gap.</p></li>
+    </ul>
+  </div>
+</section>
+<section class="fig" id="partners">
+  <div class="fig-head">
+    <p class="eyebrow">Fig. 6 &middot; the electron</p>
+    <h2>The other answer: two partners with a link, and nothing held open</h2>
+    <p class="fig-intro">The step after the ring asked how a wave gets a rest rate at all. One way fits the electron: two matched waves of opposite hand with a small link between them. Here line one carries its wave only to the right and line two only to the left. The wave starts on line one. With no link it runs off at light's speed. With a link each line is turned into the other, and the pair stays. The link's rate is the rest rate, and more link means more inertia.</p>
+  </div>
+  <div class="fig-body">
+    <div class="stage">
+      <div class="plate mid"><canvas id="c6" class="flat" aria-label="Two lines, one above the other. A warm wave on the upper line and a cool wave on the lower line trade back and forth through dashed rungs that link the lines, and the pair stays in place. With the link removed the warm wave runs off to the right"></canvas></div>
+      <div class="key"><span><i class="sw gold"></i>line one</span><span><i class="sw cool"></i>line two</span><span><i class="sw violet"></i>the link</span></div>
+      <div class="controls">
+        <div class="row"><span class="lab">The link between the two lines</span>
+          <div class="seg" id="link">
+            <button data-v="none" aria-pressed="false">No link</button>
+            <button data-v="small" aria-pressed="false">A small link</button>
+            <button data-v="large" aria-pressed="true">A larger link</button>
+          </div></div>
+        <div class="row"><div class="seg"><button id="again" class="go">Start again</button></div></div>
+      </div>
+      <dl class="read two">
+        <div><dt>On line one</dt><dd id="r6a"></dd></div>
+        <div><dt>On line two</dt><dd id="r6b"></dd></div>
+        <div><dt>Speed of the pair so far</dt><dd class="words" id="r6c"></dd></div>
+        <div><dt>Its width</dt><dd class="words" id="r6d"></dd></div>
+      </dl>
+      <p class="status" id="st6"></p>
+      <p class="note">Calculated in your browser on two lines of 560 cells. In one dimension a hand is a direction of travel. It is a toy of two linked partners and not a model of the electron, and nothing in it comes from the net.</p>
+    </div>
+    <ul class="claims">
+      <li><span class="tag guess">Hypothesis</span><p><q>Anything common mode vs differential mode we could apply here? Do a quick review of EE fundamental tools and math</q> and <q>Torque constant? FoC motor drivers, ect</q></p><p class="src">Yours, typed 23 December, after you chose this step on a card: <q>The pattern&rsquo;s own wave and its rest rate</q>.</p></li>
+      <li><span class="tag checked">Checked</span><p>A wave gets a rest rate four ways. Only one fits the electron: two partners of opposite hand with a link. It keeps the charge a sharp count, has two parts with both hands, leaves light free, and ties the inertia to the rest rate by construction. It is how the standard theory has the electron.</p><p class="src">The four ways are textbook forms. Sorting them against the electron is reasoning, not one of the fixed tests.</p></li>
+      <li><span class="tag checked">Checked</span><p>Common and differential. The sum and the difference of the two partners sit at plus and minus the link's rate. The gap between them is the energy to make a pair, 1.022 MeV.</p></li>
+      <li><span class="tag checked">Checked</span><p>Field-oriented control. In the frame turning at the rest rate only a slow envelope is left, with an inertia tied to the rate. That is the textbook step to Schr&ouml;dinger's equation, and it is your time-averaged view from outside. One turn takes 8.09&times;10<sup>&minus;21</sup> seconds.</p></li>
+      <li><span class="tag checked">Checked</span><p>Torque constant. The machine constant of this hardware is Planck's constant over the charge, 6.582&times;10<sup>&minus;16</sup> volt-seconds: volts for each radian a second, and newton-metres for each ampere. At the electron's rest rate it gives 510,999 volts. Planck's constant is put in, so this is a restatement and not a derivation.</p></li>
+      <li><span class="tag failed">Failed</span><p>On the present net the partner is missing. Its two-part waves have one hand at each level. What the medium does have is the other way to a rest rate, a spring to ground, and only for light, where it is ruled out.</p><p class="src">Whether any net the branch allows carries both hands at one level has not been worked.</p></li>
+      <li><span class="tag checked">Checked</span><p>The rate is put in whichever way is taken. The link would be 1.06&times;10<sup>&minus;15</sup> of the hop between neighbours. It is the electron's weight in another unit. What this way offers is that a small link stays small. That is the standard argument and has not been shown on the medium.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p>What stays of your ring in this picture: the circulation, as the turning of the phase at the rest rate; the minus one, as each partner turned into the other at every point; and the envelope for whatever looks in. What goes is the wall at a place and the held size. The braced ring of Figs. 3 to 5 and this picture are two different answers.</p><p class="src">My reading.</p></li>
+      <li><span class="tag guess">Hypothesis</span><p>On your preferred curl: a medium with one hand only cannot give its charged wave a rest rate this way. Both hands have to be there. So a preferred hand can live in what tells the two partners apart, and cannot be the absence of one.</p><p class="src">My reading.</p></li>
+      <li><span class="tag open">Open</span><p>The muon would be a second link, 206.768 times the first, between partners of the same kind. Nothing here gives a reason for a second value.</p></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<section class="board" id="board">
+  <h2>Where it stands</h2>
+  <div class="cols">
+    <div class="card goal">
+      <span class="tag failed">Not met</span>
+      <h3>The aim</h3>
+      <p>Prove the muon's mass ratio, 206.768, from a model that treats vacuum voxels as spheres. No model on the branch gives a number for it yet. The ring closes one more road: the muon is not another winding.</p>
+    </div>
+    <div class="card">
+      <span class="tag ruled">Ruled</span>
+      <h3>Your rulings the picture rests on</h3>
+      <ul>
+        <li>Light rides the voxels' surfaces, not the gaps. 23 December.</li>
+        <li>Planck's constant is an input: <q>Ok with this, but let&rsquo;s make sure we say that</q>. 23 December.</li>
+        <li>The electron's weight is a measured level: <q>I think we can treat the electron as a calibration.</q> Spoken, 23 December.</li>
+        <li>The electron is a <q>Pattern, which can only exists on surfaces of voxels</q>. 21 December.</li>
+        <li>The electron's length is its own and is not the grain. 21 December.</li>
+        <li>Waves slow under strain. 21 December.</li>
+        <li>Standing rule: <q>we are attached to the search, not the present object/net</q>.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">Put in: entered and not derived</h3>
+      <ul>
+        <li>Light's speed and the impedance of free space, 376.73 ohms.</li>
+        <li>The fine-structure constant, as a ratio of two impedances.</li>
+        <li>Planck's constant. In the hardware it is the unit of the push that goes with a contact's angle, and one whole turn is one h. In the ring it is the unit of kept flux.</li>
+        <li>The electron's weight. Read as a rest rate it is the link of Fig. 6, 1.06&times;10<sup>&minus;15</sup> of the hop between neighbours.</li>
+        <li>The level of the pull on a contact, the same input as the strength of gravity. My reading, yours to rule.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag open">Open</span>
+      <h3>What the surviving ring still needs</h3>
+      <ul>
+        <li>The electric unit, with carriers in step on the ring alone.</li>
+        <li>A wall that only its own wave meets.</li>
+        <li>Something that forbids the six lower windings.</li>
+        <li>A pull, whose level is what the weight stands for.</li>
+        <li>A separate, sharp count for the charge.</li>
+        <li>Pairs made across a gap, with no voxel giving way.</li>
+      </ul>
+      <p style="margin-top:10px">The wall and the gap point to the same thing as the steps before and after: a wave with a rest rate. Fig. 6 is that answer, and it holds nothing open.</p>
+    </div>
+    <div class="card">
+      <span class="tag open">Open</span>
+      <h3>Asked of you</h3>
+      <ul>
+        <li>Which unit does the ring keep?</li>
+        <li>May the making of a pair be the crossing of a gap, with no voxel giving way?</li>
+        <li>What forbids the lower windings, if the 2, 3 is the electron?</li>
+        <li>May the electron be two matched waves of opposite hand with a small link, and nothing held open?</li>
+        <li>Must the medium carry both hands at one level?</li>
+        <li>Has a voxel a size of its own?</li>
+        <li>Is each surface's own wave free to be reset?</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag checked">Checked</span>
+      <h3>The medium and gravity</h3>
+      <ul>
+        <li>A regular net with one scale gives half the measured slowing of light near a mass. Worked by head, not a fixed test.</li>
+        <li>The one-over-distance law is Gauss's law on the net.</li>
+        <li>Letting the voxels' sizes vary does not supply the missing half.</li>
+      </ul>
+      <p style="margin-top:10px">The same gap shows twice. The electron needs a second length, and gravity on a regular net needs a second scale. That is a lead, not a result.</p>
+    </div>
+    <div class="card slot">
+      <h3 style="margin-top:0">How far to trust this page</h3>
+      <p>Everything tagged Checked was worked on paper by one hand against lines fixed beforehand, and several of those lines could hardly fail. Of the ring's nine lines, eight hold. One clause of the ninth missed its tolerance because Planck's constant was typed to ten figures, and nothing rests on it. The six lines of the rest-rate step all hold, and none could have failed in a way that mattered. Nobody else has audited the day's results.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Statements are taken from the single living document on branch analysis/voxel-pitch-kill-tests, WHERE-IT-STANDS of 23 December, sections 1, 3, 9C, 9E, 9F and 9G, and from the result notes on the ring and on the rest rate of the same day. Nothing on this page runs or edits the AVE-Core engine.</p>
+  <p>Earlier pages: <a href="https://claude.ai/artifact/M3xHjqHmK1oeKFUovXqH3Y">The voxel lock so far</a>, <a href="https://claude.ai/artifact/QUvjT5Zv67RaupTfzrHuyS">A cage around a trapped voxel</a> and <a href="https://claude.ai/artifact/Pwc4E3wJ88DbwyfiXNmhRw">The tetrahedron in the net</a>.</p>
+</footer>
+</div>
+<script src="core.js"></script>
+<script src="tetra.js"></script>
+<script src="model.js"></script>
+<script src="model-app.js"></script>
+</body>
+</html>

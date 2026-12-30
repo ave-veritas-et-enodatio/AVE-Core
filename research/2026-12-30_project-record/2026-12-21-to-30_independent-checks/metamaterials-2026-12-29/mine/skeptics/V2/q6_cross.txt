@@ -1,0 +1,4 @@
+b=0.5 z=0.1 growth of the wave at the pattern's own beat 2.673e-04, over z^2 W: 0.053
+b=0.5 z=0.2 growth of the wave at the pattern's own beat 1.070e-03, over z^2 W: 0.054
+b=0.7 z=0.1 growth of the wave at the pattern's own beat 4.385e-04, over z^2 W: 0.063
+b=0.7 z=0.2 growth of the wave at the pattern's own beat 1.767e-03, over z^2 W: 0.063

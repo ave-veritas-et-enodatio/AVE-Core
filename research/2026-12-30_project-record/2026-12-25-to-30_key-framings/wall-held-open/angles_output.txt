@@ -1,0 +1,5 @@
+no light: 93.5
+light and one electron: 125.2
+neutrinos with one half : light alone 94.9; with W, Z and gluons (12 lights) 110.2; with the Higgs field too (14 lights) 113.0
+neutrinos with two halves : light alone 94.8; with W, Z and gluons (12 lights) 109.1; with the Higgs field too (14 lights) 111.7
+four states stand 109.47 degrees apart, five 104.48

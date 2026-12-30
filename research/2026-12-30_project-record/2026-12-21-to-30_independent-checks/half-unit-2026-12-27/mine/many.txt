@@ -1,0 +1,14 @@
+one kind, exclusion, price 3, 6: -1.290137822430932 -0.6571680504689787
+phi    0.0 g 1.000 strength 0.4498 smallest gap of the half units 0.000   level a kind at price 3 -0.2665, at 6 -0.1344
+phi   15.0 g 0.977 strength 0.4830 smallest gap of the half units 0.023   level a kind at price 3 -0.3069, at 6 -0.1549
+phi   30.0 g 0.911 strength 0.5604 smallest gap of the half units 0.089   level a kind at price 3 -0.4117, at 6 -0.2083
+phi   45.0 g 0.805 strength 0.6592 smallest gap of the half units 0.195   level a kind at price 3 -0.5670, at 6 -0.2877
+phi   60.0 g 0.667 strength 0.7628 smallest gap of the half units 0.333   level a kind at price 3 -0.7558, at 6 -0.3844
+phi   75.0 g 0.506 strength 0.8579 smallest gap of the half units 0.494   level a kind at price 3 -0.9529, at 6 -0.4852
+phi   90.0 g 0.333 strength 0.9339 smallest gap of the half units 0.667   level a kind at price 3 -1.1270, at 6 -0.5741
+phi  105.0 g 0.161 strength 0.9830 smallest gap of the half units 0.839   level a kind at price 3 -1.2472, at 6 -0.6353
+phi  120.0 g 0.000 strength 1.0000 smallest gap of the half units 1.000   level a kind at price 3 -1.2901, at 6 -0.6572
+phi  135.0 g -0.138 strength 0.9831 smallest gap of the half units 0.586   level a kind at price 3 -1.2472, at 6 -0.6353
+phi  150.0 g -0.244 strength 0.9348 smallest gap of the half units 0.269   level a kind at price 3 -1.1290, at 6 -0.5751
+phi  165.0 g -0.311 strength 0.8660 smallest gap of the half units 0.068   level a kind at price 3 -0.9708, at 6 -0.4943
+phi  180.0 g -0.333 strength 0.8166 smallest gap of the half units 0.000   level a kind at price 3 -0.8646, at 6 -0.4400

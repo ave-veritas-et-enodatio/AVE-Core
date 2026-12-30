@@ -1,0 +1,2 @@
+# The question (asked by the thread that wrote the pages, 2026-12-30)
+Check step 1 of the map of known physics onto electrical engineering: four pages, one each for the electron, light, the neutrinos and the proton, and the page that lays them side by side. Can the pages' numbers be reworked, do the links say what's claimed, does the fail line get an honest answer, and where did an assumption or a borrowed law slip in? The standing section on baked-in assumptions, borrowed laws and quick "no"s is part of every check.

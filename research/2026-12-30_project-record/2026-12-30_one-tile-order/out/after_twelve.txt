@@ -1,0 +1,13 @@
+whole-number changes of observer that carry rest to (2,1,1,1): 48, of them undoing themselves and right-handed: 3
+orbits of partner pairs with no step longer than 2: 62
+fewest partners found: 8
+   weight -0.5000 for ((0, 1, 0, -1),)
+   weight +0.5000 for ((2, 1, 0, 1),)
+   weight -1.0000 for ((0, 0, 1, 0), (1, 1, 0, 1))
+2,000 directions at k = 0.01: beat over k misses 1 by at most 1.4e-04; the law before and after that change of observer differs by at most 4.4e-15
+weights of both signs: True
+the one direction in time that their spread shares with the cone: [1.  0.5 0.  0.5]  = the axis that B keeps
+2000 random sets of 12: no shared direction in time with weights all plus 0, with weights of both signs 1566 (78 percent)
+eight partners: 99.4 percent of all waves grow, by up to 1.59 e-folds a step. Calm for wave numbers up to about 0.35
+one step in time and three in space, with their images: 16 partners, misses the cone by 6.7e-16 [(((0, 0, 0, 1), (1, 0, 1, 1)), -0.5), (((0, 0, 1, 0), (1, 1, 0, 1)), -0.5), (((0, 1, 0, 0), (1, 1, 1, 0)), -0.5), (((1, 0, 0, 0), (2, 1, 1, 1)), 0.5)]
+that rule: 99.7 percent of all waves grow, by up to 1.60 e-folds a step. Calm for wave numbers up to about 0.30

@@ -1,0 +1,17 @@
+  owed although the mark is "in": line 1, links_on: where new links come from as space grows
+  owed although the mark is "hand": line 1, rows: how new rows come in as space grows (the line is by hand, but nobody has a rule for it)
+
+kind      runs numbers   own  owed   out  calc | count
+smooth      12      26     0     0     0     0 | 43   (rules put in or owed: 17) out: -
+links_on    12      26     2     1     1     0 | 45   (rules put in or owed: 19) out: gravity's own law
+strings      9      27     1     2     2     0 | 45   (rules put in or owed: 18) out: one pace runs everything at a place, gravity's own law
+readings     3      28     3     5     0     0 | 53   (rules put in or owed: 25) out: -
+rows         7      29     4     3     0     0 | 53   (rules put in or owed: 24) out: -
+flashes      1      29     1     8     2     0 | 53   (rules put in or owed: 24) out: one top speed for everything, nothing favors a direction in space
+ours         4      30     8     1     0     0 | 56   (rules put in or owed: 26) out: -
+
+to draw level with smooth space: {'smooth': 0, 'links_on': 2, 'strings': 2, 'readings': 10, 'rows': 10, 'flashes': 10, 'ours': 13}
+ours in full: numbers 36, rules put in 40, lines nobody has 1
+strings if somebody found the shape: 19 entries (all 26 numbers would follow)
+with blind reader 1 on the numbers: {'smooth': 45, 'strings': 46, 'readings': 55, 'rows': 55, 'flashes': 54, 'ours': 56}
+with blind reader 2 on the numbers: {'smooth': 45, 'strings': 48, 'readings': 55, 'rows': 57, 'flashes': 56, 'ours': 57}

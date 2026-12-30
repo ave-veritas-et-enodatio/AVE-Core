@@ -1,0 +1,12 @@
+Planck length 1.616e-35 m
+voxel 1e-31 m                        E = hbar c / L = 3.16e+05 J = 1.97e+24 eV ; over the hardest cosmic ray 6.2e+03 ; over an LHC proton 2.9e+11
+3 Planck lengths                     E = hbar c / L = 6.52e+08 J = 4.07e+27 eV ; over the hardest cosmic ray 1.28e+07 ; over an LHC proton 5.98e+14
+1 Planck length                      E = hbar c / L = 1.96e+09 J = 1.22e+28 eV ; over the hardest cosmic ray 3.84e+07 ; over an LHC proton 1.8e+15
+cubic rows at their limit 2e-27 m    E = hbar c / L = 15.8 J = 9.87e+19 eV ; over the hardest cosmic ray 0.31 ; over an LHC proton 1.45e+07
+rolled-up direction 30 um            E = hbar c / L = 1.05e-21 J = 0.00658 eV ; over the hardest cosmic ray 2.07e-23 ; over an LHC proton 9.67e-16
+rolled-up direction 1 um             E = hbar c / L = 3.16e-20 J = 0.197 eV ; over the hardest cosmic ray 6.2e-22 ; over an LHC proton 2.9e-14
+rank of the differences of five steady observers: 4 of 4, so only J = 0 looks alike to all
+at 0.1 c an observer counts 1.005 times as many lasting voxels in a cubic meter
+at 0.5 c an observer counts 1.155 times as many lasting voxels in a cubic meter
+at 0.9 c an observer counts 2.294 times as many lasting voxels in a cubic meter
+0.1 eV = 1.60e-20 J a particle over 4.35e+17 s = 3.7e-38 W a particle

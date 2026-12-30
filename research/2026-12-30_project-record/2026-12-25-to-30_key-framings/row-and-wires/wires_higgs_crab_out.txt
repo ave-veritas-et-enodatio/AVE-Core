@@ -1,0 +1,19 @@
+lattice sum at a voxel 0.252731; a line's end costs 3.176 x push hops, a partner's end 0.794 / push
+push 0.0250 (1 times the strands'): cheapest plain end 0.08 hops; foursome without a gyrator 63.68 (802.00 times); with one 63.52, plain line's end 0.08
+push 0.5000 (20 times the strands'): cheapest plain end 1.59 hops; foursome without a gyrator 6.35 (4.00 times); with one 3.18, plain line's end 1.59
+push 0.7071 (28 times the strands'): cheapest plain end 1.12 hops; foursome without a gyrator 6.74 (6.00 times); with one 2.25, plain line's end 2.25
+push 0.8000 (32 times the strands'): cheapest plain end 0.99 hops; foursome without a gyrator 7.07 (7.12 times); with one 1.98, plain line's end 2.54
+with a gyrator the foursome is the cheapest from a push of 0.7071 on, 28 times the strands' 1/40
+Kelvin's foam: an end of 1.70 hops is 768 J, weightless with moves of 0.26 hop, so 5.3 percent of light's speed where moves of one hop give 20
+uneven foams: an end of 1.67 hops is 754 J, weightless with moves of 0.28 hop, so 3.6 percent of light's speed where moves of one hop give 13
+0.511 MeV against 1.70 hops: 1 part in 9.4e+15
+a partner electron of 100 GeV, weight from the bias: two-light rate 0.60 of the standard one; two of them 0.30
+a partner electron of 145 GeV, weight from the bias: two-light rate 0.62 of the standard one; two of them 0.33
+a partner electron of 174 GeV, weight from the bias: two-light rate 0.62 of the standard one; two of them 0.34
+a partner electron of 1000 GeV, weight from the bias: two-light rate 0.63 of the standard one; two of them 0.35
+2.3 PeV: wave number 1.166e+22 per m, one round in 112 microgauss 4.30e+15 m
+share lost over one round exp(-1): voxels of 2.1e-34 m, 13 Planck lengths
+share lost over one round exp(-7): voxels of 4.0e-34 m, 25 Planck lengths
+beat at 3.5e-29 m: 5.638e+21 eV; twice 0.511 MeV is 1.81e-16 beats
+4.0e-32 m against 2 to 4e-34 m: 100 to 190 times
+a muon against an electron: light's speed off by 0.32 x weight x size = 6.0e-15 at 3.5e-29 m, 7.9e-18 at 4.0e-32 m

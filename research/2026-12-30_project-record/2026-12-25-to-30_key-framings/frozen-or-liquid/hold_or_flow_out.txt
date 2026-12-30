@@ -1,0 +1,48 @@
+one beat 903.3 J, 1.167e-37 s; Planck length 1.6163e-35 m
+
+Most beats that gravity allows, N = 2 pi sqrt(0.0035/(f*spring)), f = 16 pi (lP/s)^2
+  s=3.50e-29: light alone, as settled (17 to 22): 2.421e+04 to 2.754e+04; in order (13 to 19): 2.605e+04 to 3.149e+04; all known (98 to 284): 6737 to 1.147e+04; in order (117 to 218) 7690 to 1.05e+04
+  s=1.00e-31: light alone, as settled (17 to 22): 69.16 to 78.68; in order (13 to 19): 74.42 to 89.97; all known (98 to 284): 19.25 to 32.77; in order (117 to 218) 21.97 to 29.99
+  s=2.00e-32: light alone, as settled (17 to 22): 13.83 to 15.74; in order (13 to 19): 14.88 to 17.99; all known (98 to 284): 3.85 to 6.554; in order (117 to 218) 4.394 to 5.998
+  s=1.62e-35: light alone, as settled (17 to 22): 0.01118 to 0.01272; in order (13 to 19): 0.01203 to 0.01454; all known (98 to 284): 0.003111 to 0.005296; in order (117 to 218) 0.003551 to 0.004847
+  a hold of 2, 2.5, 3 beats at spring 19 is fine for voxels wider than [2.68743347e-33 3.35929183e-33 4.03115020e-33]
+
+Costs at the widest voxel:
+  0.35 beat = 316 J
+  0.36 beat = 325 J
+  0.4 beat = 361 J
+  0.43 beat = 388 J
+  noise, all known, loose tie: 79490 to 87619 J a voxel
+  noise, all known, tight tie: 33422 to 34325 J a voxel
+  noise, light alone: 19872 to 19872 J a voxel
+
+Frozen foam:
+  a hump of exponent 24: 4.5 e^24 = 1.2e+11 beats
+  spring 98 beats a voxel = 2.06e+90 Pa: no gravity wave slower than 4.4e+31 a second
+  spring 284 beats a voxel = 5.98e+90 Pa: no gravity wave slower than 7.5e+31 a second
+  glow: one swap gives 12 beats = 10840 J; share of voxels that outshines the oldest light: 1.7e-103
+  age of the vacuum 3.7e+54 beats; e^(2*63) = 5.3e+54
+  slide near the turning Earth 9.9e-14 per second: one voxel past the next in 320428 years; its turning is spent after 1.5e-28 s
+
+How far a voxel strays, scaled from all known waves (0.11 to 0.13, twelve like light) as 1/sqrt(number of kinds):
+  1 kinds like light: 0.38 to 0.45   (solid helium melts at 0.29)
+  2 kinds like light: 0.27 to 0.32   (solid helium melts at 0.29)
+  3 kinds like light: 0.22 to 0.26   (solid helium melts at 0.29)
+  12 kinds like light: 0.11 to 0.13   (solid helium melts at 0.29)
+  count at the far end, spin included: all known 12*2+4 = 28 hold, 24*4 = 96 pull; light alone 2 against 0; light and one kind of electron 2 against 4
+
+Electron with two wires
+  hop 452 J, step 4065 J, price 6.3 steps = 25608 J; Kelvin's foam 5.1 hops a step
+  rest energy 2.01e-17 steps; price right to 1 part in 3.1e+17
+  s=3.50e-29: rest energy 2.0e-17 steps; wires alike to 1.6e-17; far levels leave 5.4e-17 to 7.0e-17 in g/2
+  s=1.62e-35: rest energy 9.3e-24 steps; wires alike to 7.4e-24; far levels leave 2.5e-23 to 3.3e-23 in g/2
+  offset of a small handed foam 1.9e+20 eV, over the limit 1.2e-19 eV by 1.6e+39
+  dipole at 3.5e-29 m 1.3e-27 e cm over 4.1e-30: 317; all of the weight allowed under 1.1e-31 m
+  electron at rest on Earth (370 km/s) thrown off after 71 km: 0.19 s; Planck 1.5e11 m: 6.5 times a month
+
+Any light pair of halves, on a plain net of another kind (cube, my own table): g/2 from the lowest level in a field
+  rest energy 0.02 beat: lowest level 0.02648, g/2 = 0.9768, by hand 1/(1) - m = 0.980
+  rest energy 0.05 beat: lowest level 0.05648, g/2 = 0.9468, by hand 1/(1) - m = 0.950
+  rest energy 0.10 beat: lowest level 0.10648, g/2 = 0.8969, by hand 1/(1) - m = 0.900
+  rest energy 0.30 beat: lowest level 0.30648, g/2 = 0.6972, by hand 1/(1) - m = 0.700
+  rest energy 1.00 beat: lowest level 1.00648, g/2 = -0.0016, by hand 1/(1) - m = 0.000

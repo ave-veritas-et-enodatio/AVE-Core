@@ -1,0 +1,39 @@
+slot	unit	kind	how
+name		name	one row for each particle
+model		label	lumped or distributed. Lumped = one coil and one capacitor seen from outside, good for signals slower than f0 and places further than width_m
+loss		label	lossless (no leak ever seen) or lossy
+small_signal_ends_at		label	where the plain tank stops being right
+width_m	m	worked out	c / (2 pi f0), how wide the pattern is at rest
+voxels_across		worked out	width_m / 1e-31 m. Far above 1 = a bulk pattern, not one part's doing
+told_or_grown		label	told (fundamental, put in by hand) or grown (emergent, follows from other rows)
+settings	ids	setting	which of the 26 numbers this circuit needs, by the ids in calibrate-or-calculate/thelist.py. Plain counts need none
+weight_MeV	MeV	measured	rest weight. Blank for light
+f0_Hz	Hz	worked out	rest rate = weight c^2 / h
+charge_e	whole charges	count	port on light's line. 0 = no port
+V0_V	V	worked out	rest voltage = weight / charge
+I0_A	A	worked out	A COUNT, charge x rest rate: one charge handed on each beat (my choice of one a beat). Not the current in L: that is I_coil_A, 2 pi times more
+V0_over_I0_ohm	ohm	worked out	h/q^2. 25,812.807 for one whole charge, whatever the weight. Algebra, no evidence
+Zc_ohm	ohm	worked out	sqrt(L/C) = hbar/q^2. 4,108.236 for one whole charge
+L_H	H	worked out	Zc / (2 pi f0)
+C_F	F	worked out	1 / (2 pi f0 Zc)
+life_s	s	measured	mean life at rest, alone. A > means no decay was ever seen, the number is the lower limit
+Q		worked out	2 pi f0 x life
+R_series_ohm	ohm	worked out	Zc / Q: ONLY THE LIFE WRITTEN A SECOND TIME. On a bench let the leak come out instead: tank, then a series capacitor, then a coil to ground across R (leak_ladder in circuit_law.py)
+half_units	half units of turning	count	0, 1 or 2
+swap_sign		count	-1: two alike leave a 50/50 coupler by different ports. +1: by the same port
+magnet	own magnetons	measured	magnet over (charge x hbar / 2 weight), or proton magnetons for a neutron. 1 plus a little = no parts inside seen
+color_load		count	none, one phase, pair (a wire and its return), balanced three
+hands_on_weak_line		count	which halves the weak line grips
+weak_pair		count	the other wire of its pair on the weak line
+lock		count	the count it carries that nothing lighter carries. That is why it can not ring down
+doors		measured	what it leaks into, with shares
+size		measured	radius, or the shortest distance looked at
+in_J	J	ledger	least energy in to make it (with its opposite where the counts ask for one)
+stored_J	J	ledger	its whole weight
+out_J	J	ledger	what comes out when it goes: the same again, or nothing while it lasts
+note			
+I_coil_A	A rms	worked out	V0 / Zc = 2 pi x I0_A: what swings in the coil. L x I_coil^2 = C x V0^2 = the whole weight
+weight_part		label	which part makes the weight: a constant reactance between its two halves; a coil to ground; a line that loads itself; or none
+tie_to_bias		worked out	weight / 174.1 GeV, only where the weight hangs on the bias directly
+tie_dB	dB	worked out	20 log10 of the tie
+common_part		label	the zero sequence: what all its halves or phases share, what feeds it and whether it travels

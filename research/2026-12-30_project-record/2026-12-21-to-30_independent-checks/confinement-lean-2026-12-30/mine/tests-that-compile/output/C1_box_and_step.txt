@@ -1,0 +1,7 @@
+'Confine.bad_step_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Confine.silly_step_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Confine.color_held_with_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m4.319s
+user	0m3.605s
+sys	0m1.096s

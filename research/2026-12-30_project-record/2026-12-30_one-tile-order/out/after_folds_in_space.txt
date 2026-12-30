@@ -1,0 +1,35 @@
+1. One fold in space, 24 links: share thrown back
+   electron   straight on  over (k link)^4: 0.0156 0.0157 0.0157 0.0161   sum less 1: 3e-15
+   electron   along 1,1,0  over (k link)^4: 0.00391 0.00391 0.00393 0.00401   sum less 1: 2e-15
+   electron   along 1,1,1  over (k link)^4: 0.00174 0.00174 0.00176 0.00182   sum less 1: 2e-15
+   plain wave straight on  over (k link)^6: 0.000868 0.000868 0.000869 0.000871   sum less 1: 3e-15
+   plain wave along 1,1,0  over (k link)^6: 0.000434 0.000434 0.000434 0.000434   sum less 1: 2e-15
+   plain wave along 1,1,1  over (k link)^6: 0.000394 0.000394 0.000394 0.000394   sum less 1: 1e-15
+   So an electron's wave comes back with (k link)^2 / 7.998 straight on, and less by the square of the cosine at a slant
+2. Chance to be thrown back, over (number of folds x chance at one), first order. Folds 1,000 layers apart on the average
+     1 folds: one wave, even 1, uneven 1; a spread of waves (momenta from 1 to 3), even 1.000, uneven 1.000
+    10 folds: one wave, even 0.1, uneven 0.98; a spread of waves (momenta from 1 to 3), even 1.018, uneven 0.994
+   100 folds: one wave, even 0.012, uneven 0.13; a spread of waves (momenta from 1 to 3), even 1.021, uneven 0.998
+   400 folds: one wave, even 1.1e-05, uneven 1.5; a spread of waves (momenta from 1 to 3), even 1.021, uneven 1.000
+3. How far apart?
+   Light turns into an electron and its opposite at one fold with the chance 2.5e-04 (k link)^4, straight on (first order, the large logarithm only)
+   A nucleus of iron: quarks' shares to the 4th power add up to 0.002 for each of 56 (0.0175 at 2 GeV, run up by 0.11)
+   links of 2.1e-27 m: light of 3e15 eV from Cygnus X-3 needs folds in space 3e-02 m apart (2e+25 layers); iron of 3.2e20 eV 8e+12 m if it crossed our galaxy, 8e+14 m if it came 3 million parsecs (5e+39 and 5e+41 layers).
+      Light itself, thrown back by uneven folds 1e9 layers apart on the same way: 2e+08 times
+      Or so close that no half wave fits between two: below 7e+01 layers for iron's quarks, 1e+05 for that light. But the ray's own lag asks for more than 2e+16 to 2e+18
+   links of 2.0e-29 m: light of 3e15 eV from Cygnus X-3 needs folds in space 2e-10 m apart (1e+19 layers); iron of 3.2e20 eV 6e+04 m if it crossed our galaxy, 6e+06 m if it came 3 million parsecs (4e+33 and 4e+35 layers).
+      Light itself, thrown back by uneven folds 1e9 layers apart on the same way: 1e-02 times
+      Or so close that no half wave fits between two: below 8e+03 layers for iron's quarks, 1e+07 for that light. But the ray's own lag asks for more than 2e+12 to 2e+14
+   links of 1.0e-31 m: light of 3e15 eV from Cygnus X-3 needs folds in space 1e-19 m apart (2e+12 layers); iron of 3.2e20 eV 4e-05 m if it crossed our galaxy, 4e-03 m if it came 3 million parsecs (6e+26 and 6e+28 layers).
+      Light itself, thrown back by uneven folds 1e9 layers apart on the same way: 5e-14 times
+      Or so close that no half wave fits between two: below 2e+06 layers for iron's quarks, 3e+09 for that light. But the ray's own lag asks for more than 5e+07 to 4e+09
+   links of 1.0e-32 m: light of 3e15 eV from Cygnus X-3 needs folds in space 1e-23 m apart (2e+09 layers); iron of 3.2e20 eV 4e-09 m if it crossed our galaxy, 4e-07 m if it came 3 million parsecs (6e+23 and 6e+25 layers).
+      Light itself, thrown back by uneven folds 1e9 layers apart on the same way: 5e-19 times
+      Or so close that no half wave fits between two: below 2e+07 layers for iron's quarks, 3e+10 for that light. But the ray's own lag asks for more than 5e+05 to 4e+07
+   The two fit together for links below 7e-33 to 3e-32 m, some 5e+06 layers apart there
+   Folds in time only, by the check: 1.4 to 1.8e17 layers. That is 1e-14 m over light's pace at links of 1e-31 m, 3e-10 at 2.1e-27 m. No fold in space, so momentum is kept
+4. With light's noise, on paper
+   links of 2.1e-27 m: chance 1.7e-06 (k link)^2 a fold. Light of 3e15 eV from Cygnus X-3 needs folds in space 5e+05 m apart (3e+32 layers), or closer than 1e+05 layers, evenly
+   links of 1.0e-31 m: chance 1.7e-06 (k link)^2 a fold. Light of 3e15 eV from Cygnus X-3 needs folds in space 1e-03 m apart (2e+28 layers), or closer than 3e+09 layers, evenly
+   links of 1.0e-32 m: chance 1.7e-06 (k link)^2 a fold. Light of 3e15 eV from Cygnus X-3 needs folds in space 1e-05 m apart (2e+27 layers), or closer than 3e+10 layers, evenly
+Energy: kept at every fold. Momentum isn't: a fold in space takes up to twice a wave's own, and the net has to hold that.

@@ -1,0 +1,13 @@
+net       contacts  share of room        gaps           shortest step / width of a part (cube root of its room)
+srs       {3}      0.185120122423  0.814879877577  0.707107
+diamond   {4}      0.340087380794  0.659912619206  0.866025
+cubes     {6}      0.523598775598  0.476401224402  1.000000
+bcc       {8}      0.680174761588  0.319825238412  1.091124
+fcc       {12}     0.740480489693  0.259519510307  1.122462
+hcp       {12}     0.740480489693  0.259519510307  1.122462
+closed forms: srs pi sqrt2/24 0.185120122423, diamond pi sqrt3/16 0.340087380794, cubes pi/6 0.523598775598, bcc pi sqrt3/8 0.680174761588, fcc pi/sqrt18 0.740480489693
+srs places all lie on fcc places: worst miss 0.0e+00; fcc has 4.000000 times as many
+diamond places all lie on bcc places: worst miss 0.0e+00; bcc has 2.000000 times as many
+srs shortest ring through each pair of ports (links round, how many): [(10, 5)]  rings through one part (shortest ones): 15
+diamond shortest ring through each pair of ports (links round, how many): [(6, 2)]  rings through one part (shortest ones): 12
+cubes shortest ring through each pair of ports (links round, how many): [(4, 1), (6, 4)]  rings through one part (shortest ones): 12

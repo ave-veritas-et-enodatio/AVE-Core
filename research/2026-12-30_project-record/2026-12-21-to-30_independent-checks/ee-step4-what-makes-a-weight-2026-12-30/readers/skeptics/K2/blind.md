@@ -1,0 +1,8 @@
+# Own sums, written before the page and the readers' folders were opened
+- Own load alone (contact load, sharp end at L): 1 - 1/g = x ln(1+1/x), x = (m/L)^2. Electron: 8e-12 at 1 TeV, 9e-14 at 10 TeV, 4e-15 at 50 TeV, 1e-15 at 100 TeV. To hold the weight to 1 percent the strength must be right to 1.5e-13, 1.7e-15, 7.5e-17, 1.9e-17. So a "digits" number needs its load scale and its target.
+- With a tie m0: m = m0/(1-g). The heavy pair state (weight M) fixes 1-g = (M^2/2L^2)(ln(L^2/M^2)+1). M 5 TeV, L 50 TeV: 2.7 percent. M 5, L 1000: 1.5e-4. M 10, L 1000: 5e-4. M 10, L 50: 8 percent. For 1 percent in the weight the strength must be right to 8e-4 down to 1.4e-6: 3 to 6 digits. For a factor 2: 1.4e-2 to 7e-5.
+- With M 1 TeV and L 1000: 7e-6, 1 percent asks 7e-8. A looser limit on M asks for more digits, a tighter one for fewer. L is free: without an upper bound on L the digits have no upper end.
+- One for one on the bias if the tie hangs on it: departure 1e-13 (electron), 1e-6 (tau).
+- Pagels and Stokar, one kind, even weight function: f/m = 0.84 to 1.03 for the electron at L = 1 to 1000 TeV; weight function falling as 1/p^2 just above threshold: f/m = 0.106. So the pull m/f of the weightless partner is about 1, or 9.4.
+- Ball of 2.8e-19 m: hbar c/r = 705 GeV = 1.38 million electrons. Classical field outside 2571 MeV = 5032 electrons. Quantum field share (3a/2pi) ln = 4.9 percent. Classical runaway starts below 1.4 to 1.9 fm.
+- Counter-case for "nothing cancels it": a one-handed wave bound to a wall or knot of a line has a state at exactly zero, at any width (Jackiw and Rebbi). So the cost isn't forced; the knot's own energy is then the bill.

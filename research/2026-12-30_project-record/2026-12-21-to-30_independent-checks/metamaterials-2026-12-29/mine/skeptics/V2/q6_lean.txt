@@ -1,0 +1,15 @@
+pace there minus pace back, against (z^2-a^2) b/(1-b^2); biggest growth found
+ a=0.00 z=0.05 b=0.5  there-back +1.667044e-03  formula +1.666667e-03  growth 0.00e+00
+ a=0.05 z=0.00 b=0.5  there-back -1.672717e-03  formula -1.666667e-03  growth 0.00e+00
+ a=0.05 z=0.05 b=0.5  there-back +2.980385e-08  formula +0.000000e+00  growth 0.00e+00
+ a=0.03 z=0.06 b=0.8  there-back +6.033427e-03  formula +6.000000e-03  growth 0.00e+00
+ a=0.00 z=0.05 b=0.1  there-back +2.526822e-04  formula +2.525253e-04  growth 0.00e+00
+ a=0.00 z=0.05 b=3.0  there-back -9.394097e-04  formula -9.375000e-04  growth 3.54e-02
+ a=0.05 z=0.00 b=3.0  there-back +9.376099e-04  formula +9.375000e-04  growth 0.00e+00
+skew of the there-and-back pace, along minus sideways, two polarizations, over the lean
+ a=0.0000 z=0.0100 b=0.50 lean(there-back) 6.667e-05  skews/lean 0.500 0.500, larger one*4b 1.000
+ a=0.0100 z=0.0000 b=0.50 lean(there-back) 6.668e-05  skews/lean 0.500 0.500, larger one*4b 1.000
+ a=0.0100 z=0.0300 b=0.50 lean(there-back) 5.335e-04  skews/lean 0.250 1.000, larger one*4b 2.000
+ a=0.0100 z=0.0200 b=0.90 lean(there-back) 1.424e-03  skews/lean 0.093 0.834, larger one*4b 3.001
+ a=0.0000 z=0.0100 b=0.99 lean(there-back) 4.963e-03  skews/lean 0.254 0.254, larger one*4b 1.004
+ a=0.0100 z=0.0101 b=0.90 lean(there-back) 9.546e-06  skews/lean 0.001 55.822, larger one*4b 200.957

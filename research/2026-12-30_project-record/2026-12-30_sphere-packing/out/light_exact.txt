@@ -1,0 +1,17 @@
+six-sided over square = 2: next-order term over pace^2 (step = edge of the cube)
+  along (1, 0, 0) 0.01388888888888889 0.01388888888888889   ['1/72', '1/72']
+  along (1, 1, 0) 0.01388888888888889 0.01388888888888889   ['1/72', '1/72']
+  along (1, 1, 1) 0.01388888888888889 0.01388888888888889   ['1/72', '1/72']
+  along (1, 2, 3) 0.01388888888888889 0.01388888888888889   ['1/72', '1/72']
+  along (2, -3, 7) 0.01388888888888889 0.01388888888888889   ['1/72', '1/72']
+  along (5, 1, -4) 0.01388888888888889 0.01388888888888889   ['1/72', '1/72']
+six-sided over square = 3: next-order term over pace^2 (step = edge of the cube)
+  along (1, 0, 0) 0.01302083333333333 0.01302083333333333   ['5/384', '5/384']
+  along (1, 1, 0) 0.01822916666666667 0.01302083333333333   ['7/384', '5/384']
+  along (1, 1, 1) 0.01649305555555556 0.01649305555555556   ['19/1152', '19/1152']
+  along (1, 2, 3) 0.0172096143192895 0.0140403856807105   
+  along (2, -3, 7) 0.01580196902244458 0.0138871568880653   
+  along (5, 1, -4) 0.01786647316165314 0.01338352683834686   
+D4, 24 links (whole and half quaternions), seen without the fourth direction:
+  shadows on a six-sided-wall link: {2} each; on a square-wall link: {1} each; straight up and down: 2
+  the same 24 links seen from the other side: straight links of cubes {2} each, face diagonals {1} each

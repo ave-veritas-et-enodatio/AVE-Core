@@ -1,0 +1,11 @@
+Kelvin's cells 16 cells; cube edge A = (2/n)^(1/3) = 0.5
+  along an edge   kA=0.10  1 - pitch/(ck) over (kA)^2: 0.006510 0.006510 | 1 - (pitch/ck)^2 over (kA)^2: 0.013020 0.013020
+  along an edge   kA=0.05  1 - pitch/(ck) over (kA)^2: 0.006510 0.006510 | 1 - (pitch/ck)^2 over (kA)^2: 0.013021 0.013021
+  face diagonal   kA=0.10  1 - pitch/(ck) over (kA)^2: 0.009116 0.006511 | 1 - (pitch/ck)^2 over (kA)^2: 0.018231 0.013021
+  face diagonal   kA=0.05  1 - pitch/(ck) over (kA)^2: 0.009115 0.006511 | 1 - (pitch/ck)^2 over (kA)^2: 0.018230 0.013021
+  space diagonal  kA=0.10  1 - pitch/(ck) over (kA)^2: 0.008247 0.008247 | 1 - (pitch/ck)^2 over (kA)^2: 0.016493 0.016493
+  space diagonal  kA=0.05  1 - pitch/(ck) over (kA)^2: 0.008247 0.008247 | 1 - (pitch/ck)^2 over (kA)^2: 0.016493 0.016493
+  odd direction   kA=0.10  1 - pitch/(ck) over (kA)^2: 0.007902 0.006944 | 1 - (pitch/ck)^2 over (kA)^2: 0.015803 0.013887
+  odd direction   kA=0.05  1 - pitch/(ck) over (kA)^2: 0.007901 0.006944 | 1 - (pitch/ck)^2 over (kA)^2: 0.015802 0.013887
+5/384=0.013021 7/384=0.018229 19/1152=0.016493 1/72=0.013889
+PASS: the three exact fractions come out, to 2 parts in 10,000

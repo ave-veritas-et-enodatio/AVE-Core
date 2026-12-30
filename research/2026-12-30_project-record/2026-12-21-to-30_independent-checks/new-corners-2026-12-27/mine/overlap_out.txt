@@ -1,0 +1,8 @@
+54 corners x 3 eta -1 uniform: overlap, one seam turned 0.591, two seams at one corner 0.472, the latter for 24 kinds 1.5e-08
+54 corners x 3 eta -1 random: overlap, one seam turned 0.803, two seams at one corner 0.659, the latter for 24 kinds 4.6e-05
+54 corners x 3 eta +1 uniform: overlap, one seam turned 0.073, two seams at one corner 0.011, the latter for 24 kinds 9.1e-48
+54 corners x 3 eta +1 random: overlap, one seam turned 0.828, two seams at one corner 0.693, the latter for 24 kinds 1.5e-04
+54 corners x 6 eta -1 uniform: overlap, one seam turned 0.947, two seams at one corner 0.896, the latter for 24 kinds 7.2e-02
+54 corners x 6 eta -1 random: overlap, one seam turned 0.947, two seams at one corner 0.897, the latter for 24 kinds 7.3e-02
+54 corners x 6 eta +1 uniform: overlap, one seam turned 0.949, two seams at one corner 0.901, the latter for 24 kinds 8.2e-02
+54 corners x 6 eta +1 random: overlap, one seam turned 0.949, two seams at one corner 0.901, the latter for 24 kinds 8.2e-02

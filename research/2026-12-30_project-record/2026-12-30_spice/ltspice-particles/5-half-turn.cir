@@ -1,0 +1,11 @@
+* 5-half-turn.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* 5-half-turn.asc
+XP N001 ring PULSE1 Z={Zown} mid=0.3 wide=0.03
+T1 ring 0 N002 0 Td=1 Z0={Zown}
+XJ N002 0 N001 0 WIND n={joint}
+.include vacuum.lib
+.include particle-electron.txt
+.param joint={cos(3.141592653589793*half_units)}     ; -1: the two wires cross where the ring closes. 1: they do not
+.tran 0 4.5 0 2m uic
+.options method=trap reltol=1e-6 plotwinsize=0
+.end

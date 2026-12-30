@@ -1,0 +1,21 @@
+one beat at 3.5e-29 m: 903 J, 1.17e-37 s
+voxels' drift at the equator 2.14e-07 m/s; sliding rate 1.01e-13 /s; slid in 4.54e9 y: 14467 spacings; one spacing per 313814 y = 8.5e+49 beats
+stiffness of one beat a voxel 2.1e+88 Pa; lasting push the Earth's turn allows 4.0e-06 Pa; it may bend by 2e-94 before it slips; reached after 2e-81 s
+loss allowed for each swap: 2e-94 of a beat
+round the equator the drift adds up to 8.6 m2/s; one whole step h/m is as large at 43 eV a voxel
+at that weight the stream would hold 9e+38 times the Earth's own spin (one Earth radius of it)
+share of the drift that light and matter must be carried by: all but 1 in 5e+04
+share of the drift that light and matter must be carried by: all but 1 in 3e+05
+voxels in an electron's size cubed 1.3e+48; swaps there in one of its own beats 1.7e+14
+ten suns: edge 29.5 km; one spacing per 6.6e-05 s = 5.6e+32 beats
+
+caps on how long the pattern may hold, in beats, if bending is matched:
+   size m      3.7 PeV   slip by hops     spring g=1    spring g=50
+ 3.50e-29      1.5e+06        1.9e+11        3.1e+05        4.3e+04
+ 1.00e-30      5.3e+07        1.5e+08        8.7e+03        1.2e+03
+ 1.00e-31      5.3e+08        1.5e+06        8.7e+02        1.2e+02
+ 2.00e-32      2.7e+09        6.1e+04        1.7e+02        2.5e+01
+ 1.00e-32      5.3e+09        1.5e+04        8.7e+01        1.2e+01
+ 1.00e-33      5.3e+10        1.5e+02        8.7e+00        1.2e+00
+ 1.62e-35      3.3e+12        4.0e-02        1.4e-01        2.0e-02
+light's own noise: C 0.119 to 0.443 ->share 1.28e-12 to 4.75e-12 at 3.5e-29 m

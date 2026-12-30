@@ -1,0 +1,8 @@
+---- after
+run A,B,A forward/back/forward against B,A,B: same False ; A,B,A = - click B: True ; B,A,B = - click A: True
+one port crossed three times as run: = one click True ; three thirds never come together
+real passage, click by click: (W first click, chi first click, W in and out, chi in and out): how many of 24 {0: {(np.float64(1.0), np.float64(1.0), np.float64(2.0), np.float64(2.0)): 12, (np.float64(-1.0), np.float64(-1.0), np.float64(-2.0), np.float64(-2.0)): 12}, 20: {(np.float64(1.0), np.float64(1.0), np.float64(2.0), np.float64(2.0)): 12, (np.float64(-1.0), np.float64(-1.0), np.float64(-2.0), np.float64(-2.0)): 12}}
+four crossings: all count a minus against each other True ; product of the four = even/odd up to a factor [np.complex128(-1+0j), np.complex128(-1+0j), np.complex128(1+0j), np.complex128(1+0j)]
+direction along axis 0 : count against each of the six walls at the corner (even state): ['plus', 'minus', 'minus', 'minus', 'minus', 'plus']
+direction along axis 1 : count against each of the six walls at the corner (even state): ['minus', 'plus', 'minus', 'minus', 'plus', 'minus']
+direction along axis 2 : count against each of the six walls at the corner (even state): ['minus', 'minus', 'plus', 'plus', 'minus', 'minus']

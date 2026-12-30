@@ -1,0 +1,177 @@
+== webb.py
+C25 strengths within 100 kpc: big 0.50, small 0.42
+R26 strengths within 100 kpc: big 0.59, small 0.51
+R21 strengths within 100 kpc: big 0.57, small 0.51
+plain gravity                                            k 0.06 0.03 | small [0.21 0.31 0.67 1.87] of C25 0.07 0.08 0.11 0.21 of R26 0.06 0.06 0.08 0.10 | big [0.4 0.6 1.3 3.3] of C25 0.11 0.12 0.14 0.21 of R26 0.10 0.10 0.11 0.13
+rule, all visible matter                                 k 0.18 0.11 | small [0.73 1.12 2.45 6.74] of C25 0.24 0.27 0.42 0.77 of R26 0.21 0.23 0.28 0.38 | big [ 1.1  1.8  3.9 10.3] of C25 0.34 0.37 0.44 0.64 of R26 0.29 0.31 0.34 0.39
+rule, July's way                                         k 0.23 0.17 | small [1.08 1.62 3.47 9.21] of C25 0.35 0.40 0.60 1.06 of R26 0.31 0.33 0.39 0.52 | big [ 1.4  2.2  4.8 12.4] of C25 0.43 0.46 0.54 0.78 of R26 0.37 0.39 0.42 0.47
+rule, stars only                                         k 0.10 0.07 | small [0.47 0.67 1.3  3.07] of C25 0.15 0.16 0.22 0.35 of R26 0.13 0.14 0.15 0.17 | big [0.7 1.  2.1 4.9] of C25 0.19 0.20 0.23 0.31 of R26 0.17 0.17 0.18 0.19
+every galaxy (listed), none for the gas                  k 0.35 0.19 | small [1.22 1.82 3.74 9.32] of C25 0.39 0.44 0.65 1.07 of R26 0.35 0.37 0.43 0.52 | big [ 2.3  3.4  7.2 17.8] of C25 0.67 0.70 0.81 1.12 of R26 0.57 0.59 0.64 0.68
+every galaxy (listed) and each gas cloud                 k 0.47 0.28 | small [ 1.79  2.71  5.79 15.1 ] of C25 0.58 0.66 1.00 1.74 of R26 0.51 0.55 0.66 0.85 | big [ 3.   4.6  9.9 25.1] of C25 0.89 0.94 1.10 1.58 of R26 0.77 0.79 0.87 0.96
+every galaxy (with the faint tail), none for the gas     k 0.53 0.26 | small [ 1.66  2.5   5.29 13.69] of C25 0.53 0.61 0.91 1.57 of R26 0.47 0.50 0.60 0.77 | big [ 3.4  5.2 11.2 27.9] of C25 1.01 1.07 1.24 1.75 of R26 0.87 0.90 0.98 1.07
+every galaxy (with the faint tail) and each gas cloud    k 0.66 0.35 | small [ 2.23  3.4   7.34 19.47] of C25 0.72 0.83 1.27 2.24 of R26 0.63 0.69 0.83 1.09 | big [ 4.2  6.4 13.8 35.1] of C25 1.24 1.31 1.54 2.21 of R26 1.06 1.10 1.22 1.35
+ceiling round both centers, edges 1500 and 800           k 0.27 0.26 | small [ 1.68  2.51  5.18 12.86] of C25 0.54 0.61 0.90 1.48 of R26 0.48 0.51 0.59 0.72 | big [ 1.8  2.6  5.5 13.3] of C25 0.52 0.54 0.61 0.84 of R26 0.45 0.46 0.48 0.51
+ceiling round both centers, edges 3000 and 2000          k 0.37 0.34 | small [ 2.18  3.28  6.93 17.75] of C25 0.70 0.80 1.20 2.04 of R26 0.62 0.66 0.79 0.99 | big [ 2.3  3.6  7.5 19.1] of C25 0.70 0.73 0.84 1.20 of R26 0.60 0.62 0.66 0.73
+all visible matter, stars x8 big, x8 small               k 0.26 0.19 | small [1.3  1.84 3.56 8.46] of C25 0.42 0.45 0.61 0.97 of R26 0.37 0.37 0.40 0.47 | big [ 1.7  2.5  5.3 12.6] of C25 0.50 0.52 0.59 0.79 of R26 0.43 0.44 0.47 0.48
+all visible matter, stars x20 big, x20 small             k 0.31 0.25 | small [ 1.74  2.43  4.61 10.7 ] of C25 0.56 0.59 0.80 1.23 of R26 0.49 0.49 0.52 0.60 | big [ 2.   3.   6.1 14.9] of C25 0.60 0.62 0.68 0.93 of R26 0.51 0.52 0.54 0.57
+all visible matter, stars x30 big, x30 small             k 0.34 0.29 | small [ 2.11  2.86  5.14 11.62] of C25 0.68 0.70 0.89 1.34 of R26 0.60 0.58 0.58 0.65 | big [ 2.2  3.3  6.6 15.2] of C25 0.66 0.68 0.74 0.95 of R26 0.56 0.57 0.58 0.58
+all visible matter, stars x30 big, x20 small             k 0.34 0.24 | small [ 1.7   2.36  4.46 10.55] of C25 0.55 0.58 0.77 1.21 of R26 0.48 0.48 0.51 0.59 | big [ 2.2  3.3  6.7 15.2] of C25 0.66 0.68 0.74 0.96 of R26 0.57 0.57 0.59 0.58
+all visible matter, stars x46 big, x30 small             k 0.43 0.29 | small [ 2.1   2.84  5.03 11.09] of C25 0.68 0.70 0.87 1.28 of R26 0.60 0.57 0.57 0.62 | big [ 2.8  4.2  8.2 17.6] of C25 0.82 0.86 0.92 1.10 of R26 0.71 0.72 0.72 0.67
+all visible matter, stars x46 big, x46 small             k 0.43 0.38 | small [ 2.83  3.71  6.3  12.69] of C25 0.91 0.91 1.09 1.46 of R26 0.80 0.75 0.72 0.71 | big [ 2.8  4.1  8.2 17.5] of C25 0.82 0.85 0.91 1.10 of R26 0.71 0.72 0.72 0.67
+all visible matter, stars x55 big, x55 small             k 0.48 0.43 | small [ 3.24  4.21  7.01 13.62] of C25 1.04 1.03 1.21 1.57 of R26 0.92 0.85 0.80 0.76 | big [ 3.1  4.7  9.2 19.1] of C25 0.93 0.96 1.02 1.20 of R26 0.80 0.81 0.81 0.73
+all visible matter, stars x60 big, x60 small             k 0.51 0.46 | small [ 3.47  4.49  7.4  14.15] of C25 1.11 1.10 1.28 1.63 of R26 0.98 0.91 0.84 0.79 | big [ 3.3  5.   9.7 20. ] of C25 0.99 1.02 1.08 1.26 of R26 0.85 0.86 0.85 0.77
+all visible matter, stars x70 big, x70 small             k 0.57 0.52 | small [ 3.93  5.05  8.2  15.25] of C25 1.26 1.24 1.42 1.75 of R26 1.11 1.02 0.93 0.85 | big [ 3.7  5.6 10.8 21.9] of C25 1.11 1.14 1.20 1.38 of R26 0.95 0.96 0.95 0.84
+
+== heavy_share.py
+core 30 x46,30: within 80 and 100 kpc, small 2.10 2.84 (visible alone 0.75 0.70), big 2.78 4.16 (visible alone 0.81 0.80) | strengths 0.43 0.29 | galaxies/gas 1.59 1.38 | 250 kpc small 11.1 big 17.6
+core 30 x46,46: within 80 and 100 kpc, small 2.82 3.71 (visible alone 0.82 0.78), big 2.78 4.15 (visible alone 0.81 0.81) | strengths 0.43 0.38 | galaxies/gas 2.06 1.37 | 250 kpc small 12.7 big 17.5
+core 30 x50,50: within 80 and 100 kpc, small 3.01 3.93 (visible alone 0.83 0.80), big 2.93 4.38 (visible alone 0.83 0.82) | strengths 0.45 0.40 | galaxies/gas 2.17 1.41 | 250 kpc small 13.1 big 18.2
+core 30 x55,55: within 80 and 100 kpc, small 3.23 4.21 (visible alone 0.85 0.81), big 3.14 4.68 (visible alone 0.84 0.83) | strengths 0.48 0.43 | galaxies/gas 2.30 1.45 | 250 kpc small 13.6 big 19.1
+core 30 x60,60: within 80 and 100 kpc, small 3.46 4.49 (visible alone 0.86 0.83), big 3.34 4.97 (visible alone 0.85 0.85) | strengths 0.51 0.46 | galaxies/gas 2.43 1.48 | 250 kpc small 14.2 big 20.1
+core 60 x46,30: within 80 and 100 kpc, small 2.10 2.84 (visible alone 0.75 0.70), big 2.78 4.16 (visible alone 0.81 0.80) | strengths 0.43 0.29 | galaxies/gas 1.62 1.38 | 250 kpc small 11.1 big 17.6
+core 60 x46,46: within 80 and 100 kpc, small 2.83 3.71 (visible alone 0.82 0.78), big 2.78 4.15 (visible alone 0.81 0.81) | strengths 0.43 0.38 | galaxies/gas 2.08 1.37 | 250 kpc small 12.7 big 17.5
+core 60 x50,50: within 80 and 100 kpc, small 3.01 3.93 (visible alone 0.83 0.80), big 2.93 4.38 (visible alone 0.83 0.82) | strengths 0.45 0.40 | galaxies/gas 2.19 1.41 | 250 kpc small 13.1 big 18.2
+core 60 x55,55: within 80 and 100 kpc, small 3.24 4.21 (visible alone 0.85 0.81), big 3.13 4.67 (visible alone 0.84 0.83) | strengths 0.48 0.43 | galaxies/gas 2.33 1.45 | 250 kpc small 13.6 big 19.1
+core 60 x60,60: within 80 and 100 kpc, small 3.47 4.49 (visible alone 0.86 0.83), big 3.34 4.97 (visible alone 0.85 0.85) | strengths 0.51 0.46 | galaxies/gas 2.46 1.48 | 250 kpc small 14.2 big 20.0
+core 100 x46,30: within 80 and 100 kpc, small 2.11 2.85 (visible alone 0.75 0.70), big 2.78 4.15 (visible alone 0.81 0.80) | strengths 0.43 0.29 | galaxies/gas 1.66 1.38 | 250 kpc small 11.1 big 17.5
+core 100 x46,46: within 80 and 100 kpc, small 2.83 3.72 (visible alone 0.82 0.78), big 2.77 4.14 (visible alone 0.81 0.81) | strengths 0.42 0.38 | galaxies/gas 2.11 1.37 | 250 kpc small 12.7 big 17.4
+core 100 x50,50: within 80 and 100 kpc, small 3.01 3.94 (visible alone 0.83 0.80), big 2.93 4.37 (visible alone 0.83 0.82) | strengths 0.45 0.40 | galaxies/gas 2.23 1.41 | 250 kpc small 13.1 big 18.2
+core 100 x55,55: within 80 and 100 kpc, small 3.24 4.22 (visible alone 0.85 0.81), big 3.13 4.66 (visible alone 0.84 0.83) | strengths 0.48 0.43 | galaxies/gas 2.36 1.45 | 250 kpc small 13.6 big 19.1
+core 100 x60,60: within 80 and 100 kpc, small 3.47 4.50 (visible alone 0.86 0.83), big 3.33 4.96 (visible alone 0.85 0.85) | strengths 0.51 0.46 | galaxies/gas 2.49 1.49 | 250 kpc small 14.2 big 20.0
+
+== heavy_fit.py
+first James Webb lens: stars x60 (big), x52 (small), errors left [-0.3  0.5  0.1 -0.1]; strengths 0.51 0.42; galaxies over gas 2.29 1.48
+second one (its big-cluster numbers are for the southern galaxy, 5 % errors taken): stars x74 (big), x64 (small), errors left [-0.1  0.1  0.8 -0.9]; strengths 0.60 0.49; galaxies over gas 2.59 1.56
+
+== remnants.py
+bullet core 30 stars x1,1: strengths 0.18 0.11 | galaxies/gas 0.58 0.83 | weights in Bradac's regions [0.7 1.2] [5.2 6.3]
+       main_gal 80: 1.15 (-12.4 errors)  100: 1.79 (-8.5 errors)  150: 3.94 (-5.2 errors)  250: 10.32 (-4.6 errors)
+       sub_gal 80: 0.73 (-17.0 errors)  100: 1.10 (-11.9 errors)  150: 2.43 (-5.0 errors)  250: 6.73 (-1.5 errors)
+bullet core 30 stars x16,12: strengths 0.32 0.21 | galaxies/gas 1.07 1.10 | weights in Bradac's regions [1.4 1.4] [7.9 7.2]
+       main_gal 80: 2.06 (-7.3 errors)  100: 3.07 (-4.8 errors)  150: 6.22 (-2.6 errors)  250: 14.54 (-1.5 errors)
+       sub_gal 80: 1.45 (-11.9 errors)  100: 2.08 (-8.0 errors)  150: 4.00 (-2.7 errors)  250: 9.26 (+0.4 errors)
+bullet core 30 stars x30,20: strengths 0.34 0.24 | galaxies/gas 1.23 1.14 | weights in Bradac's regions [1.7 1.4] [8.5 7.5]
+       main_gal 80: 2.23 (-6.4 errors)  100: 3.32 (-4.1 errors)  150: 6.66 (-2.0 errors)  250: 15.26 (-1.0 errors)
+       sub_gal 80: 1.70 (-10.1 errors)  100: 2.36 (-6.9 errors)  150: 4.44 (-2.0 errors)  250: 10.55 (+1.4 errors)
+bullet core 30 stars x46,30: strengths 0.43 0.29 | galaxies/gas 1.58 1.38 | weights in Bradac's regions [2.1 1.3] [10.2  7.4]
+       main_gal 80: 2.78 (-3.3 errors)  100: 4.16 (-1.7 errors)  150: 8.24 (-0.2 errors)  250: 17.59 (+0.6 errors)
+       sub_gal 80: 2.10 (-7.2 errors)  100: 2.84 (-5.0 errors)  150: 5.00 (-1.2 errors)  250: 11.11 (+1.9 errors)
+bullet core 30 stars x46,46: strengths 0.43 0.38 | galaxies/gas 2.04 1.37 | weights in Bradac's regions [2.8 1.4] [10.2  7.4]
+       main_gal 80: 2.78 (-3.3 errors)  100: 4.15 (-1.7 errors)  150: 8.21 (-0.2 errors)  250: 17.53 (+0.6 errors)
+       sub_gal 80: 2.82 (-2.1 errors)  100: 3.70 (-1.5 errors)  150: 6.26 (+0.7 errors)  250: 12.68 (+3.1 errors)
+bullet core 30 stars x60,40: strengths 0.51 0.35 | galaxies/gas 1.96 1.48 | weights in Bradac's regions [2.5 1.3] [12.   8.1]
+       main_gal 80: 3.34 (-0.2 errors)  100: 4.97 (+0.6 errors)  150: 9.72 (+1.5 errors)  250: 20.11 (+2.4 errors)
+       sub_gal 80: 2.55 (-4.0 errors)  100: 3.38 (-2.8 errors)  150: 5.80 (+0.0 errors)  250: 11.98 (+2.5 errors)
+stars in 100 kpc, my model, 1e12: {'main_gal': 0.614, 'main_gas': 0.217, 'sub_gal': 0.58, 'sub_gas': 0.12} [('main stars', '3.58e+12', 220.0), ('sub stars', '2.43e+11', 20.0), ('sub stars', '1.44e+12', 180.0)]
+bullet core 60 stars x1,1: strengths 0.18 0.11 | galaxies/gas 0.60 0.83 | weights in Bradac's regions [0.7 1.2] [5.2 6.3]
+       main_gal 80: 1.15 (-12.4 errors)  100: 1.78 (-8.5 errors)  150: 3.92 (-5.2 errors)  250: 10.26 (-4.6 errors)
+       sub_gal 80: 0.73 (-17.0 errors)  100: 1.11 (-11.9 errors)  150: 2.45 (-5.0 errors)  250: 6.74 (-1.5 errors)
+bullet core 60 stars x16,12: strengths 0.32 0.21 | galaxies/gas 1.09 1.11 | weights in Bradac's regions [1.4 1.3] [7.9 7.2]
+       main_gal 80: 2.05 (-7.4 errors)  100: 3.07 (-4.8 errors)  150: 6.21 (-2.6 errors)  250: 14.50 (-1.6 errors)
+       sub_gal 80: 1.45 (-11.9 errors)  100: 2.08 (-8.0 errors)  150: 4.02 (-2.6 errors)  250: 9.26 (+0.4 errors)
+bullet core 60 stars x30,20: strengths 0.34 0.24 | galaxies/gas 1.25 1.14 | weights in Bradac's regions [1.7 1.4] [8.5 7.4]
+       main_gal 80: 2.23 (-6.4 errors)  100: 3.32 (-4.1 errors)  150: 6.65 (-2.1 errors)  250: 15.24 (-1.0 errors)
+       sub_gal 80: 1.70 (-10.1 errors)  100: 2.36 (-6.9 errors)  150: 4.45 (-2.0 errors)  250: 10.55 (+1.4 errors)
+bullet core 60 stars x46,30: strengths 0.43 0.29 | galaxies/gas 1.61 1.38 | weights in Bradac's regions [2.1 1.3] [10.2  7.4]
+       main_gal 80: 2.78 (-3.3 errors)  100: 4.15 (-1.7 errors)  150: 8.22 (-0.2 errors)  250: 17.56 (+0.6 errors)
+       sub_gal 80: 2.10 (-7.2 errors)  100: 2.84 (-5.0 errors)  150: 5.02 (-1.1 errors)  250: 11.09 (+1.8 errors)
+bullet core 60 stars x46,46: strengths 0.43 0.38 | galaxies/gas 2.07 1.37 | weights in Bradac's regions [2.8 1.4] [10.2  7.4]
+       main_gal 80: 2.78 (-3.3 errors)  100: 4.14 (-1.7 errors)  150: 8.20 (-0.3 errors)  250: 17.50 (+0.6 errors)
+       sub_gal 80: 2.82 (-2.1 errors)  100: 3.71 (-1.5 errors)  150: 6.29 (+0.7 errors)  250: 12.68 (+3.1 errors)
+bullet core 60 stars x60,40: strengths 0.51 0.35 | galaxies/gas 2.00 1.48 | weights in Bradac's regions [2.6 1.3] [11.9  8.1]
+       main_gal 80: 3.33 (-0.3 errors)  100: 4.96 (+0.6 errors)  150: 9.71 (+1.5 errors)  250: 20.08 (+2.4 errors)
+       sub_gal 80: 2.55 (-4.0 errors)  100: 3.38 (-2.8 errors)  150: 5.82 (+0.1 errors)  250: 11.96 (+2.5 errors)
+bullet core 100 stars x1,1: strengths 0.18 0.12 | galaxies/gas 0.63 0.83 | weights in Bradac's regions [0.7 1.2] [5.2 6.2]
+       main_gal 80: 1.13 (-12.5 errors)  100: 1.76 (-8.5 errors)  150: 3.87 (-5.3 errors)  250: 10.13 (-4.7 errors)
+       sub_gal 80: 0.74 (-16.9 errors)  100: 1.13 (-11.8 errors)  150: 2.49 (-4.9 errors)  250: 6.78 (-1.5 errors)
+bullet core 100 stars x16,12: strengths 0.31 0.21 | galaxies/gas 1.12 1.11 | weights in Bradac's regions [1.4 1.3] [7.9 7.1]
+       main_gal 80: 2.05 (-7.4 errors)  100: 3.05 (-4.8 errors)  150: 6.18 (-2.6 errors)  250: 14.42 (-1.6 errors)
+       sub_gal 80: 1.45 (-11.9 errors)  100: 2.09 (-8.0 errors)  150: 4.05 (-2.6 errors)  250: 9.28 (+0.4 errors)
+bullet core 100 stars x30,20: strengths 0.34 0.24 | galaxies/gas 1.29 1.14 | weights in Bradac's regions [1.7 1.3] [8.4 7.4]
+       main_gal 80: 2.22 (-6.4 errors)  100: 3.31 (-4.1 errors)  150: 6.63 (-2.1 errors)  250: 15.19 (-1.1 errors)
+       sub_gal 80: 1.70 (-10.1 errors)  100: 2.36 (-6.9 errors)  150: 4.47 (-2.0 errors)  250: 10.56 (+1.4 errors)
+bullet core 100 stars x46,30: strengths 0.43 0.29 | galaxies/gas 1.65 1.38 | weights in Bradac's regions [2.1 1.3] [10.2  7.4]
+       main_gal 80: 2.77 (-3.4 errors)  100: 4.14 (-1.7 errors)  150: 8.20 (-0.3 errors)  250: 17.50 (+0.6 errors)
+       sub_gal 80: 2.10 (-7.2 errors)  100: 2.85 (-5.0 errors)  150: 5.06 (-1.1 errors)  250: 11.07 (+1.8 errors)
+bullet core 100 stars x46,46: strengths 0.42 0.38 | galaxies/gas 2.10 1.37 | weights in Bradac's regions [2.8 1.3] [10.2  7.4]
+       main_gal 80: 2.77 (-3.4 errors)  100: 4.13 (-1.8 errors)  150: 8.18 (-0.3 errors)  250: 17.44 (+0.5 errors)
+       sub_gal 80: 2.82 (-2.0 errors)  100: 3.72 (-1.5 errors)  150: 6.32 (+0.8 errors)  250: 12.69 (+3.1 errors)
+bullet core 100 stars x60,40: strengths 0.51 0.35 | galaxies/gas 2.05 1.48 | weights in Bradac's regions [2.6 1.2] [11.9  8. ]
+       main_gal 80: 3.33 (-0.3 errors)  100: 4.95 (+0.6 errors)  150: 9.69 (+1.5 errors)  250: 20.03 (+2.4 errors)
+       sub_gal 80: 2.56 (-4.0 errors)  100: 3.39 (-2.8 errors)  150: 5.86 (+0.1 errors)  250: 11.96 (+2.5 errors)
+
+== gas_shares.py
+gas within 250 kpc, 1e13 suns {'main_gal': 3.07, 'main_gas': 3.7, 'sub_gal': 1.75, 'sub_gas': 2.64}
+lens, galaxies over gas in 250 kpc circles: small 0.99, big 1.10
+round the southern bright galaxy: gas 2.19, galaxies over gas 0.94
+all small 0.76, big 0.88
+all_4 small 0.79, big 0.89
+stars small 0.82, big 0.96
+every galaxy listed none for the gas small 0.80, big 1.09
+every galaxy listed and each gas cloud small 0.79, big 1.00
+every galaxy with the faint tail none for the gas small 0.79, big 1.11
+every galaxy with the faint tail and each gas cloud small 0.79, big 1.04
+stars 46 30 small 0.94, big 1.12
+stars 46 46 small 1.00, big 1.14
+stars 55 55 small 1.02, big 1.18
+
+== strain_cross_check.py
+W 8.7e+13: flat speed 1125 km/s, weight inside 250 kpc (ball) 5.70e+13, inside 800 2.18e+14; Newton's price 2.96e+55 (250), 1.86e+56 (800)
+    2.7e12 gas core 60 + 1.45e12 stars spread 180: 4.02e+12 suns, 1.46e+55 J
+    plus 1.7e13 of gas, core 120, beta .65 to 1200: 1.43e+13 suns, 2.92e+55 J
+    falling in from 2000 instead of 800 kpc adds 3.3e+55 J; the strain out there costs another 4.4e+56 J
+    falling in from 4000 instead of 800 kpc adds 5.8e+55 J; the strain out there costs another 1.2e+57 J
+W 2.3e+14: flat speed 1830 km/s, weight inside 250 kpc (ball) 1.51e+14, inside 800 5.75e+14; Newton's price 2.07e+56 (250), 1.30e+57 (800)
+    2.7e12 gas core 60 + 1.45e12 stars spread 180: 4.02e+12 suns, 3.85e+55 J
+    plus 1.7e13 of gas, core 120, beta .65 to 1200: 1.43e+13 suns, 7.72e+55 J
+    falling in from 2000 instead of 800 kpc adds 8.7e+55 J; the strain out there costs another 3.1e+57 J
+    falling in from 4000 instead of 800 kpc adds 1.5e+56 J; the strain out there costs another 8.3e+57 J
+AVE's own over Newton's, as written: 87.96459430051421  with 4 pi taken out: 7.0  if the source carries no 4 pi: 0.5570423008216338
+
+== stars_more.py
+newton                         k 0.06 0.03 weights [0.2 0.4 1.7 2.1] errors from Bradac [-20.5  -8.4 -16.2 -14.6] ratios small 0.48 big 0.82, big with 125x156 kpc 0.81
+all                            k 0.18 0.11 weights [0.7 1.2 5.2 6.3] errors from Bradac [-17.8  -4.4 -12.3  -7.6] ratios small 0.60 big 0.83, big with 125x156 kpc 0.81
+all_4                          k 0.23 0.17 weights [1.1 1.6 6.4 7.4] errors from Bradac [-16.1  -2.3 -11.   -5.7] ratios small 0.66 big 0.87, big with 125x156 kpc 0.86
+stars                          k 0.10 0.07 weights [0.5 0.5 2.6 2.7] errors from Bradac [-19.1  -7.9 -15.2 -13.6] ratios small 0.90 big 1.00, big with 125x156 kpc 1.02
+all, stars x8                  k 0.26 0.19 weights [1.3 1.3 6.8 6.7] errors from Bradac [-15.   -3.9 -10.6  -6.8] ratios small 0.99 big 1.01, big with 125x156 kpc 1.03
+all, stars x30                 k 0.34 0.29 weights [2.1 1.4 8.4 7.4] errors from Bradac [-11.   -3.5  -8.7  -5.7] ratios small 1.50 big 1.14, big with 125x156 kpc 1.21
+all, stars x35                 k 0.36 0.32 weights [2.3 1.4 8.9 7.3] errors from Bradac [-9.9 -3.6 -8.2 -5.8] ratios small 1.68 big 1.22, big with 125x156 kpc 1.30
+all, stars x40                 k 0.39 0.35 weights [2.6 1.4 9.5 7.3] errors from Bradac [-8.7 -3.7 -7.6 -5.9] ratios small 1.88 big 1.30, big with 125x156 kpc 1.40
+all, stars x45                 k 0.42 0.38 weights [ 2.8  1.4 10.1  7.4] errors from Bradac [-7.6 -3.7 -6.9 -5.7] ratios small 2.04 big 1.36, big with 125x156 kpc 1.47
+all, stars x50                 k 0.45 0.40 weights [ 3.   1.4 10.7  7.6] errors from Bradac [-6.5 -3.6 -6.2 -5.4] ratios small 2.18 big 1.41, big with 125x156 kpc 1.53
+all, stars x60                 k 0.51 0.46 weights [ 3.5  1.4 11.9  8. ] errors from Bradac [-4.2 -3.4 -4.9 -4.6] ratios small 2.44 big 1.48, big with 125x156 kpc 1.62
+all, stars x80                 k 0.63 0.58 weights [ 4.4  1.5 14.4  9.1] errors from Bradac [ 0.4 -2.9 -2.1 -2.8] ratios small 2.88 big 1.59, big with 125x156 kpc 1.75
+all, stars x100                k 0.75 0.69 weights [ 5.3  1.6 17.  10.2] errors from Bradac [ 5.  -2.3  0.8 -1. ] ratios small 3.23 big 1.67, big with 125x156 kpc 1.84
+all, stars x150                k 1.06 0.98 weights [ 7.6  2.  23.5 13.1] errors from Bradac [16.5 -0.6  8.   3.8] ratios small 3.85 big 1.80, big with 125x156 kpc 1.99
+
+== webb_pull.py
+small  round with a core, 1/r2 outside    core      2 kpc, errors left [-0.2 -0.7  0.4  1.5], pull in a0 at 40, 80, 150 kpc: 7.19 3.74 2.03
+small  NFW                                core     54 kpc, errors left [ 0.3 -0.6 -0.   0.4], pull in a0 at 40, 80, 150 kpc: 6.73 4.07 2.21
+small  Hernquist                          core    135 kpc, errors left [ 0.3 -0.5  0.   0.3], pull in a0 at 40, 80, 150 kpc: 6.04 4.00 2.27
+small  Plummer                            core    104 kpc, errors left [ 0.  -0.1  0.2 -0.1], pull in a0 at 40, 80, 150 kpc: 2.96 3.62 2.51
+big    round with a core, 1/r2 outside    core     50 kpc, errors left [-0.   0.   0.1 -0. ], pull in a0 at 40, 80, 150 kpc: 2.27 2.66 2.25
+big    NFW                                core    313 kpc, errors left [ 0.  -0.1  0.  -0. ], pull in a0 at 40, 80, 150 kpc: 3.19 2.76 2.20
+big    Hernquist                          core    574 kpc, errors left [ 0.  -0.1  0.1 -0. ], pull in a0 at 40, 80, 150 kpc: 3.11 2.74 2.24
+big    Plummer                            core    200 kpc, errors left [-0.4  0.3  0.6 -0.3], pull in a0 at 40, 80, 150 kpc: 1.31 2.22 2.66
+
+second Webb lens, small cluster, 60 to 150 kpc   round with a core, 1/r2 outside  core     58 kpc, left [ 0.2 -0.2 -0.1  0.1], pull at 40, 80, 150 kpc in a0: 2.15 2.72 2.46
+second Webb lens, small cluster, 60 to 150 kpc   NFW                              core    478 kpc, left [ 0.4 -0.3 -0.3  0.2], pull at 40, 80, 150 kpc in a0: 2.95 2.67 2.27
+second Webb lens, small cluster, 60 to 150 kpc   Hernquist                        core    821 kpc, left [ 0.4 -0.3 -0.3  0.2], pull at 40, 80, 150 kpc in a0: 2.94 2.68 2.31
+second Webb lens, small cluster, 60 to 150 kpc   Plummer                          core    173 kpc, left [-0.2 -0.   0.3 -0.1], pull at 40, 80, 150 kpc in a0: 1.76 2.84 3.07
+second Webb lens, small cluster, 60 to 100 kpc   round with a core, 1/r2 outside  core     62 kpc, left [ 0.1 -0.1  0.1], pull at 40, 80, 150 kpc in a0: 2.02 2.65 2.47
+second Webb lens, small cluster, 60 to 100 kpc   NFW                              core    769 kpc, left [ 0.1 -0.2  0.1], pull at 40, 80, 150 kpc in a0: 2.53 2.37 2.13
+second Webb lens, small cluster, 60 to 100 kpc   Hernquist                        core   1283 kpc, left [ 0.1 -0.2  0.1], pull at 40, 80, 150 kpc in a0: 2.53 2.38 2.15
+second Webb lens, small cluster, 60 to 100 kpc   Plummer                          core    159 kpc, left [ 0.  -0.1  0. ], pull at 40, 80, 150 kpc in a0: 1.93 3.02 3.07
+first Webb lens, small cluster, 80 to 250 kpc    round with a core, 1/r2 outside  core      2 kpc, left [-0.2 -0.7  0.4  1.5], pull at 40, 80, 150 kpc in a0: 7.19 3.74 2.03
+first Webb lens, small cluster, 80 to 250 kpc    NFW                              core     54 kpc, left [ 0.3 -0.6 -0.   0.4], pull at 40, 80, 150 kpc in a0: 6.73 4.07 2.21
+first Webb lens, small cluster, 80 to 250 kpc    Hernquist                        core    135 kpc, left [ 0.3 -0.5  0.   0.3], pull at 40, 80, 150 kpc in a0: 6.04 4.00 2.27
+first Webb lens, small cluster, 80 to 250 kpc    Plummer                          core    104 kpc, left [ 0.  -0.1  0.2 -0.1], pull at 40, 80, 150 kpc in a0: 2.96 3.62 2.51
+second Webb lens in units of the strength within 100 kpc: small 0.51, big 0.59; first: small 0.42, big 0.49
+
+== webb2_curves.py
+80 kpc: S this work (red) 0.60, S C25 (purple) 3.14, S R21 (blue) 3.53, M this work (orange) 3.94, M C25 (cyan) 3.39, M R21 (green) 3.82
+100 kpc: S this work (red) 0.79, S C25 (purple) 4.08, S R21 (blue) 4.96, M this work (orange) 5.78, M C25 (cyan) 4.75, M R21 (green) 5.57
+150 kpc: S this work (red) 1.14, S C25 (purple) 8.63, S R21 (blue) 8.83, M this work (orange) 11.38, M C25 (cyan) 8.43, M R21 (green) 10.84
+200 kpc: S this work (red) 12.69, S C25 (purple) 7.25, S R21 (blue) 13.04, M this work (orange) 18.27, M C25 (cyan) 12.23, M R21 (green) 17.01
+250 kpc: S this work (red) 17.85, S C25 (purple) 8.55, S R21 (blue) 17.29, M this work (orange) 26.08, M C25 (cyan) 15.54, M R21 (green) 23.39
+300 kpc: S this work (red) 22.97, S C25 (purple) 9.61, S R21 (blue) 21.73, M this work (orange) 35.21, M C25 (cyan) 18.44, M R21 (green) 30.16

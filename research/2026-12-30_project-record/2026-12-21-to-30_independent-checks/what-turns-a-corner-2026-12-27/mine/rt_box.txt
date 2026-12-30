@@ -1,0 +1,21 @@
+box exclude -1.57188
+box one axis turn for each lit seam 0 level a corner -0.83130
+box one axis turn for each lit seam 30 level a corner -0.92074
+box one axis turn for each lit seam 60 level a corner -0.96631
+box one axis turn for each lit seam 90 level a corner -0.95078
+box one axis turn for each lit seam 120 level a corner -0.87417
+box one axis turn for each lit seam 180 level a corner -0.69371
+box one axis turn for each lit seam 240 level a corner -1.04681
+box one axis turn for each lit seam 300 level a corner -1.46194
+box one axis turn for each lit seam 330 level a corner -1.53794
+box one axis turn for each lit seam 360 level a corner -1.42443
+box axes by lot turn for each lit seam 0 level a corner -0.83130
+box axes by lot turn for each lit seam 30 level a corner -1.03776
+box axes by lot turn for each lit seam 60 level a corner -1.04346
+box axes by lot turn for each lit seam 90 level a corner -1.04139
+box axes by lot turn for each lit seam 120 level a corner -1.02007
+box axes by lot turn for each lit seam 180 level a corner -0.85663
+box axes by lot turn for each lit seam 240 level a corner -0.99584
+box axes by lot turn for each lit seam 300 level a corner -1.28241
+box axes by lot turn for each lit seam 330 level a corner -1.38088
+box axes by lot turn for each lit seam 360 level a corner -1.43471

@@ -1,0 +1,25 @@
+one line on one link at 1/137: six-sided wall 0.2258 hops = 102.1 J, four-sided 0.6774 hops = 306.2 J
+box 4: 128 voxels, 7 walls and 12 seams a voxel
+20,000 coils fired: difference of the two links changed on 0 walls; sum changed on 863
+difference odd exactly where the walk crossed an odd number of times: True
+ends found by counting lines out of each place: {(0, 0): 1, (18, 0): -1} walk ended at (18, 0)
+regions with one end of the two inside: 2000 of 2000 have an odd difference on their skin
+
+full count on one corner (range 9)
+one corner, 4 voxels (6 walls, 4 seams) every wall swaps | walls crossed: counted J, wave formula J: 1: 82.9, 82.9, 2: 140.3, 140.3, 3: 185.0, 185.0 | 0 s
+one corner, 4 voxels (6 walls, 4 seams) walls keep the wire | walls crossed: counted J, wave formula J: 1: 63.8, 63.8, 2: 76.6, 76.6, 3: 63.8, 63.8 | 0 s
+
+full count on five voxels, J counted, J by the wave formula (five.py)
+swap range 6 | 1: 77.8, 77.8, 2: 129.9, 129.9, 3: 182.4, 182.3, 4: 248.0, 247.9 | 15 s
+swap range 8 | 1: 77.8, 77.8, 2: 129.9, 129.9, 3: 182.3, 182.3, 4: 247.9, 247.9 | 103 s
+keep range 8 | 1: 53.7, 53.6, 2: 56.2, 55.7, 3: 59.4, 58.5, 4: 88.6, 87.5 | 98 s
+
+  432 voxels, 6-sided walls | walls crossed, J with every wall swapping / with walls that keep the wire: 1: 61 / 20, 2: 114 / 24, 3: 165 / 25, 4: 217 / 25, 5: 268 / 25, 6: 319 / 25
+  432 voxels, 4-sided walls | walls crossed, J with every wall swapping / with walls that keep the wire: 1: 164 / 21, 2: 318 / 24, 3: 472 / 25
+ 2000 voxels, 6-sided walls | walls crossed, J with every wall swapping / with walls that keep the wire: 1: 61 / 20, 2: 114 / 24, 3: 166 / 25, 4: 217 / 26, 5: 268 / 26, 6: 319 / 26, 7: 370 / 26, 8: 421 / 26, 9: 472 / 26, 10: 523 / 26
+ 2000 voxels, 4-sided walls | walls crossed, J with every wall swapping / with walls that keep the wire: 1: 164 / 21, 2: 318 / 24, 3: 472 / 25, 4: 625 / 26, 5: 778 / 26
+ 4394 voxels, 6-sided walls | walls crossed, J with every wall swapping / with walls that keep the wire: 1: 61 / 20, 2: 114 / 24, 3: 166 / 25, 4: 217 / 26, 5: 268 / 26, 6: 319 / 26, 7: 370 / 26, 8: 421 / 26, 9: 473 / 26, 10: 524 / 26, 11: 575 / 26, 12: 626 / 26, 13: 677 / 26
+ 4394 voxels, 4-sided walls | walls crossed, J with every wall swapping / with walls that keep the wire: 1: 164 / 21, 2: 318 / 24, 3: 472 / 25, 4: 625 / 26, 5: 779 / 26, 6: 932 / 26
+each wall more: 51.0 J six-sided, 153.1 J four-sided
+
+own_loops_inf.py: price 14: a half turn of b costs 0.24262 steps on a six-sided wall, 0.23661 on a four-sided one (12^3, 20^3 and 28^3 waves alike); price 20: 0.068, 0.067; price 8: 0.661, 0.666

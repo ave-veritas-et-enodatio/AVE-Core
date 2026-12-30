@@ -1,0 +1,5 @@
+three-contact net: can no longer be drawn flat from 5 steps out (81 places, 93 links)
+four-port net (diamond): can no longer be drawn flat from 3 steps out (41 places, 52 links)
+simple cubic: can no longer be drawn flat from 2 steps out (25 places, 36 links)
+flat square net: flat at every size tried (8 steps)
+circuit on K3,3 (cannot be drawn flat): Z = 0.0582-0.2504j ; swapped partner built with ideal transformers: Z x Z' = 1.000000000000+5.6e-17j

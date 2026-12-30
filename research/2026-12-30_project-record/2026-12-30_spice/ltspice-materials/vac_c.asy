@@ -1,0 +1,17 @@
+Version 4
+SymbolType CELL
+LINE Normal 0 0 0 28
+LINE Normal -16 28 16 28
+LINE Normal -16 36 16 36
+LINE Normal 0 36 0 64
+WINDOW 0 20 12 Left 2
+WINDOW 3 20 52 Left 2
+SYMATTR Value C
+SYMATTR Prefix C
+SYMATTR Description capacitor
+PIN 0 0 NONE 8
+PINATTR PinName 1
+PINATTR SpiceOrder 1
+PIN 0 64 NONE 8
+PINATTR PinName 2
+PINATTR SpiceOrder 2

@@ -1,0 +1,19 @@
+{
+ "version": 8,
+ "written": "2026-12-30 20:11 UTC",
+ "first_written": "2026-12-30 13:34 UTC",
+ "unit_setters": [
+  "c",
+  "h",
+  "e",
+  "G"
+ ],
+ "coarse_move": 0.01,
+ "fine_move": 1e-09,
+ "hit_within_sigmas": 3.0,
+ "quoted_size_m": 1e-31,
+ "hand_picks_count_as_calculated": false,
+ "loops": 2,
+ "law": "known",
+ "meters": "74c9125273cb"
+}

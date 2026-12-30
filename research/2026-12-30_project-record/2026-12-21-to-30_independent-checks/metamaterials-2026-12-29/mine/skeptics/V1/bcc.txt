@@ -1,0 +1,52 @@
+a=1.00 b=-0.25 zeros: {('Gamma', 1): 1, ("P'", 1): 1, ('other', -1): 8, ('N', 1): 6, ('P', 1): 1, ('H', -1): 1} sum of hands 0
+  r at zeros, A=-6 B=3: {('Gamma', 1): [np.float64(-3.0)], ("P'", 1): [np.float64(-3.0)], ('other', -1): [np.float64(-2.25)], ('N', 1): [np.float64(-1.0)], ('P', 1): [np.float64(-3.0)], ('H', -1): [np.float64(9.0)]}
+   g=0.0 m=-9.75 copies 1 net -1 {('H', -1): 1} 
+   g=0.0 m=-9.50 copies 1 net -1 {('H', -1): 1} 
+   g=0.0 m=-9.25 copies 1 net -1 {('H', -1): 1} 
+   g=0.0 m=-9.00 copies 1 net -1 {('H', -1): 1} 
+   g=0.0 m=-8.75 copies 1 net -1 {('H', -1): 1} 
+   g=0.0 m=-8.50 copies 1 net -1 {('H', -1): 1} 
+   g=0.0 m=-8.25 copies 1 net -1 {('H', -1): 1} 
+   g=0.0 m=+0.25 copies 6 net +6 {('N', 1): 6} 
+   g=0.0 m=+0.50 copies 6 net +6 {('N', 1): 6} 
+   g=0.0 m=+0.75 copies 6 net +6 {('N', 1): 6} 
+   g=0.0 m=+1.00 copies 6 net +6 {('N', 1): 6} 
+   g=0.0 m=+1.25 copies 6 net +6 {('N', 1): 6} 
+   g=0.0 m=+1.50 copies 14 net -2 {('other', -1): 8, ('N', 1): 6} 
+   g=0.0 m=+1.75 copies 14 net -2 {('other', -1): 8, ('N', 1): 6} 
+   g=0.0 m=+2.00 copies 8 net -8 {('other', -1): 8} 
+   g=0.0 m=+2.25 copies 11 net -5 {('Gamma', 1): 1, ("P'", 1): 1, ('other', -1): 8, ('P', 1): 1} 
+   g=0.0 m=+2.50 copies 11 net -5 {('Gamma', 1): 1, ("P'", 1): 1, ('other', -1): 8, ('P', 1): 1} 
+   g=0.0 m=+2.75 copies 11 net -5 {('Gamma', 1): 1, ("P'", 1): 1, ('other', -1): 8, ('P', 1): 1} 
+   g=0.0 m=+3.00 copies 11 net -5 {('Gamma', 1): 1, ("P'", 1): 1, ('other', -1): 8, ('P', 1): 1} 
+   g=0.0 m=+3.25 copies 3 net +3 {('Gamma', 1): 1, ("P'", 1): 1, ('P', 1): 1} [('Gamma', 1, np.float64(0.25)), ("P'", 1, np.float64(0.25)), ('P', 1, np.float64(0.25))]
+   g=0.0 m=+3.50 copies 3 net +3 {('Gamma', 1): 1, ("P'", 1): 1, ('P', 1): 1} [('Gamma', 1, np.float64(0.5)), ("P'", 1, np.float64(0.5)), ('P', 1, np.float64(0.5))]
+   g=0.0 m=+3.75 copies 3 net +3 {('Gamma', 1): 1, ("P'", 1): 1, ('P', 1): 1} 
+   g=0.3 m=-9.75 copies 1 net -1 {('H', -1): 1} 
+   g=0.3 m=-9.50 copies 1 net -1 {('H', -1): 1} 
+   g=0.3 m=-9.25 copies 1 net -1 {('H', -1): 1} 
+   g=0.3 m=-9.00 copies 1 net -1 {('H', -1): 1} 
+   g=0.3 m=-8.75 copies 1 net -1 {('H', -1): 1} 
+   g=0.3 m=-8.50 copies 1 net -1 {('H', -1): 1} 
+   g=0.3 m=-8.25 copies 1 net -1 {('H', -1): 1} 
+   g=0.3 m=+0.25 copies 6 net +6 {('N', 1): 6} 
+   g=0.3 m=+0.50 copies 6 net +6 {('N', 1): 6} 
+   g=0.3 m=+0.75 copies 6 net +6 {('N', 1): 6} 
+   g=0.3 m=+1.00 copies 6 net +6 {('N', 1): 6} 
+   g=0.3 m=+1.25 copies 10 net +2 {('other', -1): 4, ('N', 1): 6} 
+   g=0.3 m=+1.50 copies 14 net -2 {('other', -1): 8, ('N', 1): 6} 
+   g=0.3 m=+1.75 copies 15 net -1 {("P'", 1): 1, ('other', -1): 8, ('N', 1): 6} 
+   g=0.3 m=+2.00 copies 9 net -7 {("P'", 1): 1, ('other', -1): 8} 
+   g=0.3 m=+2.25 copies 10 net -6 {('Gamma', 1): 1, ("P'", 1): 1, ('other', -1): 8} 
+   g=0.3 m=+2.50 copies 11 net -5 {('Gamma', 1): 1, ("P'", 1): 1, ('other', -1): 8, ('P', 1): 1} 
+   g=0.3 m=+2.75 copies 11 net -5 {('Gamma', 1): 1, ("P'", 1): 1, ('other', -1): 8, ('P', 1): 1} 
+   g=0.3 m=+3.00 copies 11 net -5 {('Gamma', 1): 1, ("P'", 1): 1, ('other', -1): 8, ('P', 1): 1} 
+   g=0.3 m=+3.25 copies 7 net -1 {('Gamma', 1): 1, ("P'", 1): 1, ('other', -1): 4, ('P', 1): 1} 
+   g=0.3 m=+3.50 copies 3 net +3 {('Gamma', 1): 1, ("P'", 1): 1, ('P', 1): 1} [('Gamma', 1, np.float64(0.5)), ("P'", 1, np.float64(0.8)), ('P', 1, np.float64(0.2))]
+   g=0.3 m=+3.75 copies 2 net +2 {('Gamma', 1): 1, ('P', 1): 1} 
+   g=0.3 m=+4.00 copies 1 net +1 {('P', 1): 1} 
+   g=0.3 m=+4.25 copies 1 net +1 {('P', 1): 1} 
+a=1.00 b=-0.40 zeros: {('Gamma', 1): 1, ('other', -1): 8, ('N', 1): 6, ('P', 1): 1, ('H', -1): 1, ("P'", 1): 1} sum of hands 0
+a=1.00 b=-0.10 zeros: {('Gamma', 1): 1, ('N', 1): 6, ('P', 1): 1, ('other', -1): 8, ("P'", 1): 1, ('H', -1): 1} sum of hands 0
+a=1.00 b=0.25 zeros: {('Gamma', 1): 1, ('N', -1): 6, ('P', -1): 1, ('H', -1): 1, ('other', 1): 8, ("P'", -1): 1} sum of hands 0
+a=0.30 b=-0.50 zeros: {('Gamma', -1): 1, ('N', -1): 6, ('other', 1): 6, ('P', 1): 1, ("P'", 1): 1, ('H', -1): 1} sum of hands 0

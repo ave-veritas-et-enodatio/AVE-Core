@@ -1,0 +1,159 @@
+* material-held.txt   beads whose springs all pull, held at the far ends (Kelvin's labile ether of 1888). Swap this file in a bench and the bench runs the other material.
+* Every spring pulls, so the whole would shrink to nothing if let go. Its walls have to be held in place, and what holds them pulls with 1.5 times the beads' mass x light's pace squared (per volume). Then an endlessly small push along the way costs next to nothing, and
+* only two waves run like light, alike in every direction. The third has pace nought: 20 voxels long it swings at 0.078 of light's beat along 1 1 0 and 0.052 along 1 1 1, 200 voxels long at 0.0079 and 0.0052 (start the sweep of M1 at 0.002 to see it). No endlessly small wave grows, at any length.
+* A FINITE PUSH RUNS AWAY, and this linear bench can't show it. At rest the pull between two layers is at its peak, so a gap that gets wider pulls less. In a body N voxels wide, held at all its walls, a push-pull strain of some 20 / N^2 is enough: 2e-61 for a meter. So this isn't yet a way round the third wave of material-swinging.txt.
+* No other springs whose pull changes smoothly mend that, whatever their number and reach, as long as each joins two beads and a cell holds one bead (sums and proof: check/held_far.py). An extra pull on every spring that grows as the 1.5 power of its stretch helps some: broad pushes with strains of 0.3 then fall back to rest. Layers crowded along a face diagonal still run away from about 0.3, whatever the size.
+* And light's own noise, which strains the springs far more than any field does, rounds that kink off, so the third wave gets a pace again (rough sum). What might mend it: a body whose energy goes as the sum of its three main stretches. Nobody has built that from springs here.
+* Only M1 uses the minus coils. M2, M3 and M4 run plain rows, which is right for sideways waves along 1 0 0. Space can only grow here by adding beads: stretched, the third wave gets a pace.
+* The near springs alone store 1.5 times the beads' mass x light's pace squared. The pressure is negative, like dark energy's. Whoever moves the walls out pays.
+* Lumped, no loss, linear. The springs' settings are chosen by hand so that it comes out. In this net a charge's field has to be a stream of beads and a magnet's a twist, because a twist has no ends for a charge. The stream strains the net until it runs away. Not drawn. Known mechanics (Kelvin claimed it for endlessly small motion only).
+.param atoms_follow=0        ; 1: atoms stretch along with space (sheet M3)
+.param jolt_watts=0        ; watts that one electron gets out of nowhere (sheet M4)
+
+* a spring that pulls less the further it is drawn: a coil of MINUS lh henries from a to ground, written as lh farads behind two gyrators. R1 gives it the loss of a plus coil with the sign turned: without it a .tran of this cell would grow
+.subckt LESS a params: lh=1
+Ga1 0 q a 0 1
+C1 q 0 {lh}
+R1 q 0 {1/(1u+2e-8*Zpart)}
+Ga2 0 a q 0 1
+.ends LESS
+
+.subckt CELL side1 side2 push
+* one bead of an endless net. Its three speeds are three voltages, its mass three capacitors. Every spring pulls: sideways it has the stiffness of its pull (a coil for each of the two sideways directions)
+* 6 near springs: the same pull however far they are drawn, so nothing along the spring, 2 Lseam sideways. 12 diagonal ones: a pull that falls as 1 / length, so -4 Lseam along the spring (LESS), 4 Lseam sideways
+.param nn={sqrt(nx**2+ny**2+nz**2)} pp={sqrt(px**2+py**2+pz**2)}
+.param ux={nx/nn} uy={ny/nn} uz={nz/nn} ax={px/pp} ay={py/pp} az={pz/pp}
+.param bx={uy*az-uz*ay} by={uz*ax-ux*az} bz={ux*ay-uy*ax} kk={TwoPi/cells}
+Cx wx 0 {Cwall}
+Rx wx 0 {Zpart*1e8}
+Cy wy 0 {Cwall}
+Ry wy 0 {Zpart*1e8}
+Cz wz 0 {Cwall}
+Rz wz 0 {Zpart*1e8}
+.param t0={2*sin(kk*(1*ux+(0)*uy+(0)*uz)/2)}
+L0p s0p_0 0 {2*Lseam} Rser=1u Rpar=1e15
+X0p_1 wy 0 s0p_0 s0p_1 WIND n={1*t0}
+R0p s0p_1 0 {Zpart*1e-8}
+L0q s0q_0 0 {2*Lseam} Rser=1u Rpar=1e15
+X0q_1 wz 0 s0q_0 s0q_1 WIND n={1*t0}
+R0q s0q_1 0 {Zpart*1e-8}
+.param t1={2*sin(kk*(0*ux+(1)*uy+(0)*uz)/2)}
+L1p s1p_0 0 {2*Lseam} Rser=1u Rpar=1e15
+X1p_1 wx 0 s1p_0 s1p_1 WIND n={1*t1}
+R1p s1p_1 0 {Zpart*1e-8}
+L1q s1q_0 0 {2*Lseam} Rser=1u Rpar=1e15
+X1q_1 wz 0 s1q_0 s1q_1 WIND n={1*t1}
+R1q s1q_1 0 {Zpart*1e-8}
+.param t2={2*sin(kk*(0*ux+(0)*uy+(1)*uz)/2)}
+L2p s2p_0 0 {2*Lseam} Rser=1u Rpar=1e15
+X2p_1 wx 0 s2p_0 s2p_1 WIND n={1*t2}
+R2p s2p_1 0 {Zpart*1e-8}
+L2q s2q_0 0 {2*Lseam} Rser=1u Rpar=1e15
+X2q_1 wy 0 s2q_0 s2q_1 WIND n={1*t2}
+R2q s2q_1 0 {Zpart*1e-8}
+.param t3={2*sin(kk*(1*ux+(1)*uy+(0)*uz)/2)}
+L3p s3p_0 0 {4*Lseam} Rser=1u Rpar=1e15
+X3p_1 wx 0 s3p_0 s3p_1 WIND n={0.707106781*t3}
+X3p_2 wy 0 s3p_1 s3p_2 WIND n={-0.707106781*t3}
+R3p s3p_2 0 {Zpart*1e-8}
+L3q s3q_0 0 {4*Lseam} Rser=1u Rpar=1e15
+X3q_1 wz 0 s3q_0 s3q_1 WIND n={1*t3}
+R3q s3q_1 0 {Zpart*1e-8}
+X3n s3n_0 LESS params: lh={4*Lseam}
+X3n_1 wx 0 s3n_0 s3n_1 WIND n={0.707106781*t3}
+X3n_2 wy 0 s3n_1 s3n_2 WIND n={0.707106781*t3}
+R3n s3n_2 0 {Zpart*1e-8}
+.param t4={2*sin(kk*(1*ux+(-1)*uy+(0)*uz)/2)}
+L4p s4p_0 0 {4*Lseam} Rser=1u Rpar=1e15
+X4p_1 wx 0 s4p_0 s4p_1 WIND n={-0.707106781*t4}
+X4p_2 wy 0 s4p_1 s4p_2 WIND n={-0.707106781*t4}
+R4p s4p_2 0 {Zpart*1e-8}
+L4q s4q_0 0 {4*Lseam} Rser=1u Rpar=1e15
+X4q_1 wz 0 s4q_0 s4q_1 WIND n={1*t4}
+R4q s4q_1 0 {Zpart*1e-8}
+X4n s4n_0 LESS params: lh={4*Lseam}
+X4n_1 wx 0 s4n_0 s4n_1 WIND n={0.707106781*t4}
+X4n_2 wy 0 s4n_1 s4n_2 WIND n={-0.707106781*t4}
+R4n s4n_2 0 {Zpart*1e-8}
+.param t5={2*sin(kk*(1*ux+(0)*uy+(1)*uz)/2)}
+L5p s5p_0 0 {4*Lseam} Rser=1u Rpar=1e15
+X5p_1 wx 0 s5p_0 s5p_1 WIND n={-0.707106781*t5}
+X5p_2 wz 0 s5p_1 s5p_2 WIND n={0.707106781*t5}
+R5p s5p_2 0 {Zpart*1e-8}
+L5q s5q_0 0 {4*Lseam} Rser=1u Rpar=1e15
+X5q_1 wy 0 s5q_0 s5q_1 WIND n={1*t5}
+R5q s5q_1 0 {Zpart*1e-8}
+X5n s5n_0 LESS params: lh={4*Lseam}
+X5n_1 wx 0 s5n_0 s5n_1 WIND n={0.707106781*t5}
+X5n_2 wz 0 s5n_1 s5n_2 WIND n={0.707106781*t5}
+R5n s5n_2 0 {Zpart*1e-8}
+.param t6={2*sin(kk*(1*ux+(0)*uy+(-1)*uz)/2)}
+L6p s6p_0 0 {4*Lseam} Rser=1u Rpar=1e15
+X6p_1 wx 0 s6p_0 s6p_1 WIND n={0.707106781*t6}
+X6p_2 wz 0 s6p_1 s6p_2 WIND n={0.707106781*t6}
+R6p s6p_2 0 {Zpart*1e-8}
+L6q s6q_0 0 {4*Lseam} Rser=1u Rpar=1e15
+X6q_1 wy 0 s6q_0 s6q_1 WIND n={1*t6}
+R6q s6q_1 0 {Zpart*1e-8}
+X6n s6n_0 LESS params: lh={4*Lseam}
+X6n_1 wx 0 s6n_0 s6n_1 WIND n={0.707106781*t6}
+X6n_2 wz 0 s6n_1 s6n_2 WIND n={-0.707106781*t6}
+R6n s6n_2 0 {Zpart*1e-8}
+.param t7={2*sin(kk*(0*ux+(1)*uy+(1)*uz)/2)}
+L7p s7p_0 0 {4*Lseam} Rser=1u Rpar=1e15
+X7p_1 wy 0 s7p_0 s7p_1 WIND n={0.707106781*t7}
+X7p_2 wz 0 s7p_1 s7p_2 WIND n={-0.707106781*t7}
+R7p s7p_2 0 {Zpart*1e-8}
+L7q s7q_0 0 {4*Lseam} Rser=1u Rpar=1e15
+X7q_1 wx 0 s7q_0 s7q_1 WIND n={1*t7}
+R7q s7q_1 0 {Zpart*1e-8}
+X7n s7n_0 LESS params: lh={4*Lseam}
+X7n_1 wy 0 s7n_0 s7n_1 WIND n={0.707106781*t7}
+X7n_2 wz 0 s7n_1 s7n_2 WIND n={0.707106781*t7}
+R7n s7n_2 0 {Zpart*1e-8}
+.param t8={2*sin(kk*(0*ux+(1)*uy+(-1)*uz)/2)}
+L8p s8p_0 0 {4*Lseam} Rser=1u Rpar=1e15
+X8p_1 wy 0 s8p_0 s8p_1 WIND n={-0.707106781*t8}
+X8p_2 wz 0 s8p_1 s8p_2 WIND n={-0.707106781*t8}
+R8p s8p_2 0 {Zpart*1e-8}
+L8q s8q_0 0 {4*Lseam} Rser=1u Rpar=1e15
+X8q_1 wx 0 s8q_0 s8q_1 WIND n={1*t8}
+R8q s8q_1 0 {Zpart*1e-8}
+X8n s8n_0 LESS params: lh={4*Lseam}
+X8n_1 wy 0 s8n_0 s8n_1 WIND n={0.707106781*t8}
+X8n_2 wz 0 s8n_1 s8n_2 WIND n={-0.707106781*t8}
+R8n s8n_2 0 {Zpart*1e-8}
+X11 wx 0 side1 h11 WIND n={ax}
+X12 wy 0 h11 h12 WIND n={ay}
+X13 wz 0 h12 0 WIND n={az}
+X21 wx 0 side2 h21 WIND n={bx}
+X22 wy 0 h21 h22 WIND n={by}
+X23 wz 0 h22 0 WIND n={bz}
+X31 wx 0 push h31 WIND n={ux}
+X32 wy 0 h31 h32 WIND n={uy}
+X33 wz 0 h32 0 WIND n={uz}
+.ends CELL
+
+.subckt ROW10 x1 y1 x2 y2 params: from=0
+* ten cubes in a row: ten coils, ten capacitors in each line. Lumped, no loss
+Xx0 x1 xm1 STEP
+Xx1 xm1 xm2 STEP
+Xx2 xm2 xm3 STEP
+Xx3 xm3 xm4 STEP
+Xx4 xm4 xm5 STEP
+Xx5 xm5 xm6 STEP
+Xx6 xm6 xm7 STEP
+Xx7 xm7 xm8 STEP
+Xx8 xm8 xm9 STEP
+Xx9 xm9 x2 STEP
+Xy0 y1 ym1 STEP
+Xy1 ym1 ym2 STEP
+Xy2 ym2 ym3 STEP
+Xy3 ym3 ym4 STEP
+Xy4 ym4 ym5 STEP
+Xy5 ym5 ym6 STEP
+Xy6 ym6 ym7 STEP
+Xy7 ym7 ym8 STEP
+Xy8 ym8 ym9 STEP
+Xy9 ym9 y2 STEP
+.ends ROW10

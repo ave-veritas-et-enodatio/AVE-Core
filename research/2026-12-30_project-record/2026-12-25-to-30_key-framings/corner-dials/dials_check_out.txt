@@ -1,0 +1,12 @@
+angle between two seams: 109.4712 degrees
+aba=bab for a third of a turn, all 12 pairs, largest miss 2.3e-16
+click  90 degrees fits axes 90.00 degrees apart
+click 108 degrees fits axes 103.65 degrees apart
+click 120 degrees fits axes 109.47 degrees apart
+click 180 degrees fits axes 120.00 degrees apart
+three clicks at one port = minus one: True
+tie chi^2 = W^3 - 108 t^4, miss 2.7e-16
+straight through: rounds against the seams 2.000, between the axes 3.000
+click by click (first click W, chi; second click W, chi): [(-1.0, -1.0, -1.0, -1.0), (-1.0, -1.0, 1.0, 1.0), (1.0, 1.0, -1.0, -1.0), (1.0, 1.0, 1.0, 1.0)]
+smallest chi on the way through a click 0.6296, smallest W 0.4815
+joules: [363, 371, 357, 285, 375, 105, 1, 2338, 1975]

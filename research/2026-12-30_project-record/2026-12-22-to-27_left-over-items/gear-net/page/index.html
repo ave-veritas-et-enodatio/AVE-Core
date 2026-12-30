@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Magnetic gear net</title>
+<meta name="claude:search" content="A moving net of magnetic rotors drawn on the walls of a honeycomb of voxels, on a petrol green ground. Send a wobble through it, turn one rotor by hand until a pole slips, or put down a plus and a minus, and watch the energy bars for what went in, what is stored and what came back. Below it are one seam as a three-shaft differential with its torque curve, and rings of three and four rotors. Also: coupled pendulum simulation, magnetic gear train, lattice electrodynamics, light as a wave in a circuit.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111b1d);--ink:light-dark(#14262a,#ecf1f0);--soft:light-dark(#51656a,#a3b3b5);--line:light-dark(#cfd8d9,#33454a);--link:light-dark(#0b6a76,#6fd0d9);--focus:light-dark(#0b6a76,#ffcf33);
+ --turn:light-dark(#d8321f,#ff5b49);--strain:light-dark(#c98a00,#eab000);--back:light-dark(#0089a0,#35b6c0);--out:light-dark(#9fb0b3,#64797d);
+ --pale:light-dark(#fff,#f4f0e6);--red:light-dark(#e23a26,#ff5b49);--rim:light-dark(#14262a,#111b1d);--shaft:light-dark(#14262a,#a3b3b5);--dull:light-dark(#d5dddd,#5d7276);--dullred:light-dark(#aebcbd,#43575b);--flux:light-dark(#ffcf33,#ffcf33);--mark:light-dark(#14262a,#ecf1f0);--onflux:light-dark(#14262a,#111b1d);--cell:light-dark(#e2ebec,#1e2f33);--cellon:light-dark(#cbdadc,#2a4146)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+.deep{--bg:light-dark(#0b4a52,#073239);--cell:light-dark(#176874,#0e4a53);--cellon:light-dark(#238797,#17616d);--ink:#fff;--soft:#c3dcde;--line:light-dark(#2c6e77,#235860);--link:#ffcf33;--focus:#ffcf33;
+ --turn:#ff5b49;--strain:#eab000;--back:#35b6c0;--out:#8fb0b4;
+ --pale:#fbf6ea;--red:#ff4d3d;--rim:#06292e;--shaft:#a7cfd3;--dull:#5b8c93;--dullred:#40727a;--flux:#ffcf33;--mark:#fff;--onflux:#06292e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Barlow,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.deep{background:var(--bg);color:var(--ink)}
+section{padding:clamp(28px,4vw,52px) max(4vw,16px)}
+section>div{max-width:1240px;margin:auto}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;font-weight:600;letter-spacing:-.01em;margin:0 0 10px}
+h2{font-size:clamp(25px,3vw,34px);line-height:1.12;font-weight:600;margin:0 0 10px;text-wrap:balance}
+h3{font-size:19px;line-height:1.25;font-weight:600;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+b,strong{font-weight:600}
+a{color:var(--link)}
+.seam canvas{margin-top:6px}
+.note{font-size:15px;line-height:1.45;color:var(--soft)}
+.two{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 44px}
+.bar{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:0 0 12px}
+button{font:500 17px/1.15 Barlow,"Helvetica Neue",Arial,sans-serif;min-height:44px;padding:4px 16px;border:1.5px solid var(--ink);border-radius:8px;background:none;color:var(--ink);cursor:pointer}
+button.go{background:var(--flux);border-color:var(--flux);color:#06292e}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.set{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;border:0;margin:0;padding:0}
+.set>span{font-weight:500}
+.seg{display:flex;border:1.5px solid var(--ink);border-radius:8px;overflow:hidden}
+.seg label{position:relative;display:flex;align-items:center;min-height:44px;padding:0 13px;font-weight:500;cursor:pointer}
+.seg label+label{border-left:1.5px solid var(--ink)}
+.seg input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.seg label:has(:checked){background:var(--ink);color:var(--bg)}
+.tick{display:flex;align-items:center;gap:8px;min-height:44px;padding-right:8px;font-weight:500;cursor:pointer}
+.tick input{width:20px;height:20px;margin:0;accent-color:var(--ink)}
+input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:var(--ink);cursor:pointer}
+.seg label:has(:focus-visible),button:focus-visible,canvas:focus-visible,input:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+canvas{display:block;width:100%;touch-action:pan-y}
+.first{display:grid;grid-template-columns:minmax(0,1fr);gap:14px 44px}.first>*{margin:0}.first .head p:last-child{margin:0}
+.say{min-height:10.5em}
+.books{display:grid;gap:7px;margin:0 0 6px;font-variant-numeric:tabular-nums}
+.books div.track{display:flex;gap:2px;height:16px;background:var(--line);border-radius:3px;overflow:hidden}
+.books .track i{display:block;flex:none;height:100%}
+.books{align-content:start}.books ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(215px,100%),1fr));gap:2px 20px;margin:0;padding:0;font-size:16px}
+.books li{white-space:nowrap}
+.books li i{display:inline-block;width:.72em;height:.72em;border-radius:2px;margin-right:.4em}
+.books li b{margin-left:.3em}
+.i-put{background:var(--ink)}.i-turning{background:var(--turn)}.i-strain{background:var(--strain)}.i-back{background:var(--back)}.i-out{background:var(--out)}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;font-weight:400;vertical-align:baseline;padding:9px 18px 9px 0;border-top:1px solid var(--line)}
+thead th{font-weight:600;border-top:0;border-bottom:1.5px solid var(--ink)}
+tbody tr:first-child td{border-top:0}
+.list{margin:0;padding-left:1.1em;max-width:66ch}.list li{margin:0 0 9px}
+.key{white-space:nowrap}
+.key svg{width:1.15em;height:1.15em;vertical-align:-.2em;margin-right:.25em}
+[hidden]{display:none!important}
+@media(min-width:600px){.say{min-height:7.5em}}
+@media(min-width:840px){.first{grid-template:"head keys" "acts acts" "net net" "say books" "more more"/minmax(0,1fr) minmax(0,1fr)}.head{grid-area:head}.keys{grid-area:keys;align-self:end}#net{grid-area:net}.acts{grid-area:acts}.say{grid-area:say}#netbooks{grid-area:books}.more{grid-area:more}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.seam{align-items:end}}
+@media(max-width:600px){.acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.acts button{padding:4px 8px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{border:0;padding:1px 0}.stack td:first-child{font-weight:600}.stack td[data-l]::before{content:attr(data-l);color:var(--soft)}}
+</style>
+</head>
+<body>
+
+<section class="deep" aria-labelledby="top"><div class="first">
+<div class="head">
+<h1 id="top">Magnetic gear net</h1>
+<p>Where two voxels touch is a wall, and every wall is a rotor. Where three walls meet is a seam, and every seam is a magnetic differential that holds the sum of its three rotors’ angles.</p>
+<p class="note">An illustration. Your browser works out the coupled-rotor equations as you watch. It is not a run of the AVE engine.</p>
+</div>
+<div class="bar acts">
+<button type="button" id="wobble" class="go">Send a wobble</button>
+<button type="button" id="slip">Force a pole slip</button>
+<button type="button" id="slow">Same turn, slowly</button>
+<button type="button" id="pair">Put down + and −</button>
+</div>
+<canvas id="net" tabindex="0" role="application" aria-label="A strip of six-sided voxels. Each wall between two voxels carries a rotor, half red and half white. One rotor has a ring with a knob: drag the knob, or use the left and right arrow keys, to turn it by hand."></canvas>
+<p class="say" id="say" aria-live="polite"></p>
+<div class="books" id="netbooks"></div>
+<div class="bar more">
+<button type="button" id="play">Pause</button>
+<button type="button" id="clear">Clear</button>
+<label class="tick"><input type="checkbox" id="slowmo">Slow motion</label>
+<fieldset class="set"><span id="endsname">Both ends</span><div class="seg" role="radiogroup" aria-labelledby="endsname">
+<label><input type="radio" name="ends" id="ends-load" value="load" checked>Matched</label>
+<label><input type="radio" name="ends" id="ends-free" value="free">Open</label>
+<label><input type="radio" name="ends" id="ends-clamped" value="clamped">Shorted</label>
+</div></fieldset>
+</div>
+<p class="note keys"><span class="key"><svg viewBox="-10 -10 20 20" aria-hidden="true"><circle r="8" fill="var(--flux)"/><circle r="2.6" fill="var(--onflux)"/></svg>Dot:</span> this seam’s three angles don’t add up to zero, and flux points toward you. <span class="key"><svg viewBox="-10 -10 20 20" aria-hidden="true"><circle r="8" fill="var(--flux)"/><path d="M-3.6-3.6 3.6 3.6M3.6-3.6-3.6 3.6" stroke="var(--onflux)" stroke-width="2.4"/></svg>Cross:</span> flux points away. The bigger the mark, the more strain. Gray rotors along the top and bottom are clamped, like the two conductors of a line. Tap any other rotor to pick it, then drag its knob. Energies are in units of T, the most torque one seam can pull.</p>
+</div></section>
+
+<section aria-labelledby="one"><div>
+<h2 id="one">One seam holds a sum, and slips by whole turns</h2>
+<div class="two seam">
+<div>
+<p>The rotors sit on the walls again, close up. Turn the first one with the slider. Hold both others and the seam has to give. Let one or both go and they turn back, so that the sum still holds.</p>
+<p class="note">Real magnetic gears do this. The pull goes with the sine of one angle (<a href="https://bpb-us-e2.wpmucdn.com/labs.utdallas.edu/dist/9/93/files/2021/09/Magnetic-Gear-Dynamics-IEMDC-2019.pdf">Gardner and Toliyat, 2019</a>), and when inner magnets, outer magnets and steel pole pieces are all free to turn, that angle is a sum over the three shafts, each counted by its poles (<a href="https://iris.polito.it/retrieve/handle/11583/2976288/994226">Filippini and others, 2023</a>).</p>
+<canvas id="seam" role="img" aria-label="Three rotors joined by shafts to one seam."></canvas>
+</div>
+<div>
+<label for="crank" id="cranklabel">First rotor</label>
+<input type="range" id="crank" min="0" max="360" step="1" value="60">
+<div class="bar"><label class="tick"><input type="checkbox" id="hold1" checked>Hold the second</label><label class="tick"><input type="checkbox" id="hold2" checked>Hold the third</label><button type="button" id="again">Start over</button></div>
+<canvas id="curve" role="img" aria-label="Torque on each shaft against the sum of the three angles: a sine, strongest at 90 degrees, zero at 180 and at 360."></canvas>
+<p id="seamsay" aria-live="polite" style="min-height:4.5em;margin-top:10px"></p>
+<div class="books" id="seambooks"></div>
+</div>
+</div>
+</div></section>
+
+<section class="deep" aria-labelledby="rings"><div>
+<h2 id="rings">Three in a ring strain, four don’t</h2>
+<p>Here the rotors sit in the voxels, and each wall has a wish for the two beside it. Light’s walls have no such wish, so this is another angle than light’s. Drag any rotor and the rest follow.</p>
+<div class="bar">
+<fieldset class="set"><span id="wishname">Each wall wants</span><div class="seg" role="radiogroup" aria-labelledby="wishname">
+<label><input type="radio" name="wish" id="wish-half" value="half" checked>A half turn</label>
+<label><input type="radio" name="wish" id="wish-mesh" value="mesh">Meshed gears</label>
+</div></fieldset>
+<fieldset class="set"><span id="ringname">Rings</span><div class="seg" role="radiogroup" aria-labelledby="ringname">
+<label><input type="radio" name="ring" id="ring-open" value="open">Cut</label>
+<label><input type="radio" name="ring" id="ring-closed" value="closed" checked>Closed</label>
+</div></fieldset>
+<button type="button" id="round">Turn one all the way round</button>
+</div>
+<canvas id="ringcanvas" role="img" aria-label="On the left three rotors round one seam, on the right four rotors in a ring. Drag a rotor to turn it."></canvas>
+<div class="two" style="grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;margin-top:8px">
+<div><h3>Ring of three</h3><div class="books" id="book3"></div></div><div><h3>Ring of four</h3><div class="books" id="book4"></div></div>
+</div>
+<p id="ringsay" aria-live="polite" style="min-height:6em;margin-top:14px"></p>
+<p class="note">Energies are in units of W. A wall costs nothing when it has its wish and 2 W when it has the opposite. Friction was added here so that the rings settle. Without it they never would, unless the half W could run off as a wobble.</p>
+</div></section>
+
+<section aria-labelledby="map"><div>
+<h2 id="map">What stands for what</h2>
+<table class="stack">
+<thead><tr><th>On the gear net</th><th>In a circuit</th><th>In light and charge</th></tr></thead>
+<tbody>
+<tr><td>A rotor’s speed</td><td>Voltage across a wall</td><td>Electric field</td></tr>
+<tr><td>A rotor’s inertia</td><td>Capacitance of a wall</td><td>ε₀, how much energy an electric field holds</td></tr>
+<tr><td>How far a seam’s sum is off</td><td>Flux through the loop round a seam</td><td>Magnetic field</td></tr>
+<tr><td>A seam’s torque, up to pull-out</td><td>Current in that loop, up to a largest one</td><td>Magnetic field strength, H</td></tr>
+<tr><td>How easily a seam gives</td><td>Inductance of that loop</td><td>μ₀, how much flux a field H makes</td></tr>
+<tr><td>A wobble</td><td>A wave on a line</td><td>Light</td></tr>
+<tr><td>The load that soaks it all up</td><td>Impedance of the line</td><td>377 ohms</td></tr>
+<tr><td>One pole slip</td><td>A phase slip</td><td>One count of magnetic flux, h/e. Not charge</td></tr>
+<tr><td>Angular momentum put on a voxel’s walls</td><td>Charge on a plate</td><td>Electric charge, whole if it comes in steps of ħ</td></tr>
+</tbody>
+</table>
+<div class="two" style="margin-top:34px">
+<div>
+<h3>What this can’t show</h3>
+<ul class="list">
+<li><b>That the vacuum is made of voxels.</b> A net of coils and capacitors has the same equations, so a match is no evidence.</li>
+<li><b>Light’s second sideways wave.</b> A flat cut has room for one. In solid foam the same rule gives exactly two.</li>
+<li><b>Why charge is whole.</b> A rotor here can turn at any speed. The steps of ħ would have to be put in.</li>
+<li><b>Color, or an electron’s two halves.</b> Angles that only add can’t mix, and both of those need mixing.</li>
+</ul>
+</div>
+<div>
+<h3>What was put in by hand</h3>
+<ul class="list">
+<li><b>No friction inside the net.</b> Energy leaves only through a load at the ends or through a hand. In the rings, friction is added so that they settle.</li>
+<li><b>All walls and seams alike,</b> with inertia and pull-out torque set to 1. So no voxel size, 377 ohms or 1/137 can come out.</li>
+<li><b>The half turn in the rings.</b> Nothing here says why a wall should want one.</li>
+</ul>
+<h3 style="margin-top:18px">What pays for the gap</h3>
+<p>For the seam and the rings the bars add up exactly. For the net a small gap is shown beside them. It comes from working in steps of a hundredth of a unit of time, and shorter steps shrink it.</p>
+</div>
+</div>
+<p class="note" style="margin-top:18px">How it was checked: a second program, with its own way of building the net and of stepping through time, gave the same energies for all four buttons to within 0.001 T. Claude wrote both programs, so this is not an independent audit.</p>
+</div></section>
+
+<script src="gears.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

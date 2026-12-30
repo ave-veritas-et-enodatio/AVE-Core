@@ -1,0 +1,21 @@
+whole-turn kick 2 pi hbar/s: s=1.62e-35 m: 41 kg m/s, s=1e-31 m: 0.00663 kg m/s, s=3.7e-31 m: 0.00179 kg m/s, s=1.07e-22 m: 6.19e-12 kg m/s
+68 suns: R 2.005e+05 m, R/c 0.000669 s, energy 1.21e+49 J
+--- moving hole
+s=1.62e-35 m: hbar/(c s) = 2.18e-08 kg = 1.3e+19 proton weights; hole off by 1 percent after 8.9e+37 lost waves (at -0.7), 1.5e+11 kg of protons; digits to trim (all of a star in protons, 1 percent): 21.0
+s=1e-31 m: hbar/(c s) = 3.52e-12 kg = 2.1e+15 proton weights; hole off by 1 percent after 5.5e+41 lost waves (at -0.7), 9.2e+14 kg of protons; digits to trim (all of a star in protons, 1 percent): 17.2
+s=3.5e-29 m: hbar/(c s) = 1.01e-14 kg = 6e+12 proton weights; hole off by 1 percent after 1.9e+44 lost waves (at -0.7), 3.2e+17 kg of protons; digits to trim (all of a star in protons, 1 percent): 14.6
+s=1.07e-22 m: hbar/(c s) = 3.29e-21 kg = 2e+06 proton weights; hole off by 1 percent after 5.9e+50 lost waves (at -0.7), 9.8e+23 kg of protons; digits to trim (all of a star in protons, 1 percent): 8.1
+parts would have to be wider than a proton wave: 0.7 hbar/(mp c)/0.01 = 1.5e-14 m
+energy of speeding up to 370 km/s: a proton 1.14e-16 J ; a lost wave, -0.7 hbar/(c s): -0.169 J, -1.0: -0.241 J at 1e-31 m
+--- hardest light seen 3.7e15 eV: widest rows that carry it, 2 hbar c/E = 1.07e-22 m ; hbar c/E = 5.33e-23 m
+most resistance to a stretch allowed: 2.28e+10 Pa
+   s=1.62e-35 m: noise resists by 3.3e+113 J/m^3, over the limit by 10^103.2
+   s=1e-31 m: noise resists by 2.2e+98 J/m^3, over the limit by 10^88.0
+   s=3.7e-31 m: noise resists by 1.2e+96 J/m^3, over the limit by 10^85.7
+   s=3.5e-29 m: noise resists by 1.5e+88 J/m^3, over the limit by 10^77.8
+   s=1.07e-22 m: noise resists by 1.7e+62 J/m^3, over the limit by 10^51.9
+   s=5.33e-23 m: noise resists by 2.8e+63 J/m^3, over the limit by 10^53.1
+--- squeeze at an inner edge if there is no shortest wave: momentum grows as exp(kappa t)
+   slope 1 c/R: one fold 0.000669 s, 136 folds till one proton holds what the hole weighs: 0.0907 s
+   slope 5 c/R: one fold 0.000134 s, 136 folds till one proton holds what the hole weighs: 0.0181 s
+   on rows 1e-31 m the squeeze ends at the width of a part, after 35 folds, 0.00472 s; energy of such a wave in the rows frame up to 6.32e+05 J

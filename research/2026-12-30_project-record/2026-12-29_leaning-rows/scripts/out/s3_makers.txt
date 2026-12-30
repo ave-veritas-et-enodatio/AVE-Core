@@ -1,0 +1,22 @@
+A. Rows pumped in step: both carriers of a still line wave together, eps=1+a cos(gz-Wt), mu=1+a cos(gz-Wt+phase). u = W/(g c)
+   by averaging: lean = -(a^2/2) cos(phase) u/(1-u^2)   (checked here on 13 side waves)
+   depth 0.10, u=0.5, phase 0.00: pace with the pump 0.995012, against 1.001670, lean -3.329e-03, formula -3.333e-03
+   depth 0.10, u=0.5, phase 3.14: pace with the pump 1.001668, against 0.995029, lean +3.320e-03, formula +3.333e-03
+   depth 0.10, u=0.5, phase 1.57: pace with the pump 0.998331, against 0.998337, lean -2.742e-06, formula -2.041e-19
+   depth 0.10, u=2.0, phase 0.00: pace with the pump 1.010205, against 1.003348, lean +3.428e-03, formula +3.333e-03
+   depth 0.02, u=0.3, phase 0.00: pace with the pump 0.999914, against 1.000046, lean -6.593e-05, formula -6.593e-05
+   depth for a lean of 3.43e-12 (the Earth's 370 km/s, at the ground) at u=1/2: 3.2e-06
+   depth for a lean of 7.15e-16 (the Earth's turning, at the ground) at u=1/2: 4.6e-08
+   depth for a lean of 1.00e-01 (one part in ten) at u=1/2: 5.5e-01
+
+B. A wind that is pushed: stream of a second stuff, density rho, between still rows; light on the rows feels wind w as +w.P
+   energy rho w^2/2 + w.P -> lowest at w = -P/rho: against the motion. (Same rule as S1.)
+
+C. Frozen arrows: a link with an arrow crossed with a magnet leans. Its own energy has a floor only for lean below light's pace:
+   lean 0.5: lowest share of the link energy +0.50
+   lean 1.0: lowest share of the link energy +0.00
+   lean 1.5: lowest share of the link energy -0.50
+
+D. Taking momentum in and matching the slowing
+   if the whole lean is off Einstein's by the share e: alpha_1 = 8e, alpha_2 = e in the usual test numbers.
+   |alpha_1| < some 4e-5 -> e < 5e-6; |alpha_2| < 1.6e-9 -> e < 1.6e-9

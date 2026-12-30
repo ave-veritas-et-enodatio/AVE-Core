@@ -1,0 +1,15 @@
+plane, 60 parts, pace 0.10 c: 251.8 levels at rest, -6.3 when it moves: -0.65 hbar/(c s)
+plane, 60 parts, pace 0.20 c: 251.8 levels at rest, -25.3 when it moves: -0.65 hbar/(c s)
+plane, 120 parts, pace 0.10 c: 1007.2 levels at rest, -26.2 when it moves: -0.67 hbar/(c s)
+plane, 120 parts, pace 0.20 c: 1007.2 levels at rest, -107.2 when it moves: -0.69 hbar/(c s)
+   all together -0.679
+space, 10 parts, pace 0.20 c: 14.5 levels at rest, -1.5 when it moves: -0.76 hbar/(c s)
+space, 12 parts, pace 0.20 c: 24.0 levels at rest, -1.0 when it moves: -0.29 hbar/(c s)
+space, 14 parts, pace 0.20 c: 37.0 levels at rest, -1.5 when it moves: -0.28 hbar/(c s)
+space, 15.5 parts, pace 0.20 c: 51.0 levels at rest, -4.0 when it moves: -0.54 hbar/(c s)
+space, 17 parts, pace 0.20 c: 68.0 levels at rest, -10.5 when it moves: -1.08 hbar/(c s)
+space, 18.5 parts, pace 0.20 c: 84.0 levels at rest, -8.0 when it moves: -0.64 hbar/(c s)
+space, 20 parts, pace 0.20 c: 106.5 levels at rest, -9.5 when it moves: -0.60 hbar/(c s)
+space, 22 parts, pace 0.20 c: 145.5 levels at rest, -16.5 when it moves: -0.78 hbar/(c s)
+space, 24 parts, pace 0.20 c: 184.5 levels at rest, -17.0 when it moves: -0.62 hbar/(c s)
+   all together -0.665

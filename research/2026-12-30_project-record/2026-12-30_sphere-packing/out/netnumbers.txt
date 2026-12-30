@@ -1,0 +1,7 @@
+net       each link reads (2/ports)    voltage on a held unit: here, closed form          stored in its field, times alpha hbar c / step
+srs       0.666666667 to 0.666666667 (0.666666667)   0.78219681  none known to us    2 x ports x share x voltage = 0.868802
+diamond   0.500000000 to 0.500000000 (0.500000000)   0.44822040  0.448220394388    2 x ports x share x voltage = 1.219473
+cubes     0.333333333 to 0.333333333 (0.333333333)   0.25273101  0.252731009859    2 x ports x share x voltage = 1.587956
+bcc       0.250000000 to 0.250000000 (0.250000000)   0.17415049  0.174150491211    2 x ports x share x voltage = 1.895244
+fcc       0.166666667 to 0.166666667 (0.166666667)   0.11205510  0.112055098597    2 x ports x share x voltage = 1.991391
+light's noise on cubes, hbar c / step (two waves, half a quantum each): 2.38760224  on ever finer sets ['2.38760240', '2.38760225', '2.38760224']

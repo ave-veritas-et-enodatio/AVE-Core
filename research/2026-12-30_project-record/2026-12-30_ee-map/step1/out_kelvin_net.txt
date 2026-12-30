@@ -1,0 +1,19 @@
+PASS count: 6 ways to move in a cell less 4 stiff bars leaves {2} waves, at 2000 random wavelengths
+     flywheels on the bars : slowest 0.816497 fastest 1.154700, ratio 1.4142135
+     flywheels on the balls: slowest 0.500000 fastest 0.500000, ratio 1.0000002
+PASS flywheels on the bars: directions differ: light would run 41 % faster one way than another
+PASS flywheels in the balls: all directions alike: ratio 1.00000018 at a wavelength of 6283 bars
+     wavelength   20.9 bars: split 1.65e-02
+     wavelength   62.8 bars: split 1.81e-03
+     wavelength  209.4 bars: split 1.63e-04
+     softest wave found over 4000 wavelengths: beat^2 0.0007
+PASS NOT FINISHED: flywheels in the balls leave soft spots: beat falls to nought at a wavelength of 2.685 bars along the face diagonals (12 directions)
+     turning                energy, flywheels on bars 0.6667, in balls 0.5000
+     shear off the axes     energy, flywheels on bars 2.0000, in balls 0.0000
+     shear along the axes   energy, flywheels on bars 0.6667, in balls 0.0000
+PASS bars can't swell: so there's no third wave
+PASS flywheels in the balls: it resists turning only: MacCullagh's medium of 1839
+PASS bars that give bring the third wave back: bars 50 times as stiff as the flywheels: third wave at 6.7 times light's pace
+PASS a flywheel is a gyrator with a coil behind it, and looks like a spring: push back per tilt 5000.0, 2H^2/I = 5000.0
+PASS a steady tilt runs the gimbals over: tilt of 0.001: gimbal past 1 radian after 20.0, I/(H tilt) = 20.0
+9 of 9

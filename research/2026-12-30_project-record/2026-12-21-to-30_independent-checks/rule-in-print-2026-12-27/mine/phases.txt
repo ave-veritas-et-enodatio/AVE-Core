@@ -1,0 +1,17 @@
+---- phases and slipping
+turn 120: off by: braid rule 0.000, (ABA)^2 against (AB)^3 0.000, three clicks against a full turn 0.000, exclusion (a then b back, real part) 0.000
+turn 118: off by: braid rule 0.020, (ABA)^2 against (AB)^3 0.020, three clicks against a full turn 0.043, exclusion (a then b back, real part) 0.020
+turn 113: off by: braid rule 0.070, (ABA)^2 against (AB)^3 0.073, three clicks against a full turn 0.149, exclusion (a then b back, real part) 0.073
+turn 107: off by: braid rule 0.128, (ABA)^2 against (AB)^3 0.139, three clicks against a full turn 0.273, exclusion (a then b back, real part) 0.138
+turn 92: off by: braid rule 0.258, (ABA)^2 against (AB)^3 0.310, three clicks against a full turn 0.546, exclusion (a then b back, real part) 0.310
+both rules at once, exclusion cos g = -cot^2(phi/2) and braid cos g = cos phi/(1-cos phi): [120, 240]
+orders of all closed-parity paths [1, 2, 4, 4, 4, 4, 4, 4] | of all 24 turns [1, 2, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 6, 6, 6, 6, 6, 6, 6, 6]
+pairs that commute among the four clicks: 0
+split 0 1 | 2 3 product (-1+0j) commute True
+split 0 2 | 1 3 product (1+0j) commute True
+split 0 3 | 1 2 product (-1+0j) commute True
+a half unit turning about a seam: its two numbers turn at rates [-0.5  0.5]
+A 1 ring -2.0 curl / ring -1.0 knotted ring / ring -1.0
+A -1 ring -2.0 curl / ring 1.0 knotted ring / ring 1.0
+A 1j ring (2+0j) curl / ring -1j knotted ring / ring -1j
+A (0.966+0.259j) ring (-1.732-0j) curl / ring (-0.707+0.707j) knotted ring / ring (-1.225-1.225j)

@@ -1,0 +1,12 @@
+hands on, loss  5.8 (ks)^2, 1.00 swaps a beat: cut at one voxel 0.196, at a tenth 0.055 (free end)
+hands on, loss  5.8 (ks)^2, 0.10 swaps a beat: cut at one voxel 0.757, at a tenth 0.196 (free end)
+hands on, loss  5.8 (ks)^2, 0.01 swaps a beat: cut at one voxel 0.972, at a tenth 0.757 (free end)
+hands on, loss 15.0 (ks)^2, 1.00 swaps a beat: cut at one voxel 0.103, at a tenth 0.042 (free end)
+hands on, loss 15.0 (ks)^2, 0.10 swaps a beat: cut at one voxel 0.513, at a tenth 0.103 (free end)
+hands on, loss 15.0 (ks)^2, 0.01 swaps a beat: cut at one voxel 0.930, at a tenth 0.513 (free end)
+limit without a last voxel: free 0.021, e^-pi mu 0.138
+bonds lose 10% at each halving: back 0.0009
+bonds lose 15% at each halving: back 0.0021
+bonds lose 19% at each halving: back 0.0035
+bonds lose 25% at each halving: back 0.0064
+bonds lose 50% at each halving: back 0.0316

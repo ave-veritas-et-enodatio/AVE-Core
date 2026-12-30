@@ -1,0 +1,97 @@
+['flashes', 'links', 'ours', 'readings', 'rows', 'smooth', 'strings'] 413 Counter({'in': 176, 'open': 147, 'itself': 35, 'hand': 30, 'line 11': 12, 'line 9': 6, 'line 12': 3, 'fails': 3, 'line 2': 1})
+[['line', 'kind', 'mark', 'before'], ['1', 'smooth', 'in', 'in'], ['1', 'ours', 'hand', 'hand']]
+Counter({'all': 71, 'G1=G2': 24, 'A=G1': 8, 'A=G2': 7, 'three': 2})
+lines1-14 98 Counter({'all': 57, 'G1=G2': 24, 'A=G1': 8, 'A=G2': 7, 'three': 2})
+G1 vs G2 same 81 A vs G1 65 A vs G2 64
+1	smooth	in	itself	itself	G1=G2
+1	ours	hand	open	open	G1=G2
+1	rows	hand	itself	itself	G1=G2
+1	flashes	hand	hand	open	A=G1
+1	links	in	itself	itself	G1=G2
+1	strings	in	itself	itself	G1=G2
+2	rows	in	hand	hand	G1=G2
+2	flashes	open	hand	hand	G1=G2
+2	readings	open	open	hand	A=G1
+2	links	in	hand	hand	G1=G2
+2	strings	in	hand	hand	G1=G2
+3	ours	hand	hand	in	A=G1
+4	readings	in	open	hand	three
+4	links	itself	hand	hand	G1=G2
+5	strings	in	itself	in	A=G2
+6	smooth	hand	in	in	G1=G2
+6	ours	hand	in	in	G1=G2
+6	flashes	hand	open	open	G1=G2
+6	strings	open	hand	hand	G1=G2
+7	rows	in	hand	hand	G1=G2
+7	flashes	open	open	hand	A=G1
+7	readings	hand	open	hand	A=G2
+7	links	in	hand	hand	G1=G2
+7	strings	hand	in	hand	A=G2
+8	rows	itself	hand	hand	G1=G2
+8	readings	open	open	hand	A=G1
+9	readings	hand	open	hand	A=G2
+9	links	itself	hand	hand	G1=G2
+9	strings	itself	hand	hand	G1=G2
+10	flashes	open	hand	open	A=G2
+10	links	in	itself	itself	G1=G2
+11	rows	open	hand	open	A=G2
+11	readings	open	open	hand	A=G1
+12	ours	hand	hand	in	A=G1
+12	readings	open	open	hand	A=G1
+13	rows	in	hand	hand	G1=G2
+13	readings	hand	open	hand	A=G2
+13	links	in	open	open	G1=G2
+14	ours	hand	in	in	G1=G2
+14	readings	hand	open	in	three
+14	links	hand	fails	fails	G1=G2
+A {'smooth': 13, 'ours': 4, 'rows': 9, 'flashes': 2, 'readings': 3, 'links': 9, 'strings': 8}
+G1 {'smooth': 14, 'ours': 6, 'rows': 6, 'flashes': 2, 'readings': 2, 'links': 4, 'strings': 7}
+G2 {'smooth': 14, 'ours': 8, 'rows': 6, 'flashes': 2, 'readings': 3, 'links': 4, 'strings': 6}
+coarse G1G2 82 AG1 70 AG2 68
+readings 392 G1=G2 314 A=G1 283 A=G2 269 missing set()
+('1', 'links', 'in', 'itself') 3
+('1', 'ours', 'in', 'open') 1
+('1', 'rows', 'in', 'itself') 1
+('1', 'rows', 'open', 'itself') 2
+('1', 'smooth', 'in', 'itself') 3
+('1', 'strings', 'in', 'itself') 3
+('2', 'flashes', 'open', 'itself') 1
+('2', 'links', 'in', 'itself') 2
+('2', 'links', 'in', 'open') 2
+('2', 'rows', 'in', 'hand') 1
+('2', 'strings', 'in', 'hand') 1
+('2', 'strings', 'in', 'itself') 2
+('3', 'ours', 'hand', 'in') 3
+('3', 'rows', 'in', 'hand') 1
+('4', 'links', 'itself', 'open') 2
+('4', 'links', 'line 12', 'open') 1
+('4', 'ours', 'line 12', 'in') 1
+('4', 'readings', 'line 12', 'open') 1
+('6', 'flashes', 'hand', 'open') 1
+('6', 'links', 'in', 'open') 1
+('6', 'ours', 'hand', 'in') 1
+('6', 'readings', 'hand', 'in') 1
+('6', 'smooth', 'hand', 'in') 1
+('6', 'strings', 'open', 'hand') 1
+('7', 'links', 'in', 'open') 1
+('7', 'rows', 'in', 'hand') 1
+('8', 'rows', 'itself', 'hand') 2
+('8', 'strings', 'itself', 'hand') 1
+('9', 'links', 'itself', 'open') 1
+('9', 'ours', 'hand', 'in') 2
+('9', 'ours', 'in', 'open') 1
+('9', 'readings', 'in', 'open') 1
+('9', 'strings', 'itself', 'hand') 1
+('10', 'links', 'in', 'itself') 3
+('11', 'strings', 'open', 'hand') 1
+('11', 'strings', 'open', 'in') 2
+('12', 'ours', 'open', 'in') 1
+('13', 'links', 'line 11', 'open') 3
+('13', 'links', 'in', 'open') 2
+('13', 'ours', 'line 11', 'in') 1
+('13', 'ours', 'line 11', 'hand') 2
+('13', 'rows', 'in', 'hand') 2
+('14', 'links', 'in', 'fails') 1
+('14', 'links', 'open', 'fails') 1
+('14', 'ours', 'hand', 'in') 2
+('14', 'strings', 'hand', 'in') 1

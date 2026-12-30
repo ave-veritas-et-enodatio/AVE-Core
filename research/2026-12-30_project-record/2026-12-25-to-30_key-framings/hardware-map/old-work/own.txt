@@ -1,0 +1,21 @@
+V3: energy that moves the edge out over a mirror one part out
+   9.62 suns, parts 3.50e-29 m: 6.52e-19 J = 4.07e+00 eV
+   9.62 suns, parts 1.00e-31 m: 5.32e-24 J = 3.32e-05 eV
+   9.62 suns, parts 1.62e-35 m: 1.39e-31 J = 8.68e-13 eV
+  65.00 suns, parts 3.50e-29 m: 9.65e-20 J = 6.03e-01 eV
+  65.00 suns, parts 1.00e-31 m: 7.88e-25 J = 4.92e-06 eV
+  65.00 suns, parts 1.62e-35 m: 2.06e-32 J = 1.28e-13 eV
+  67.90 suns, parts 3.50e-29 m: 9.24e-20 J = 5.77e-01 eV
+  67.90 suns, parts 1.00e-31 m: 7.54e-25 J = 4.71e-06 eV
+  67.90 suns, parts 1.62e-35 m: 1.97e-32 J = 1.23e-13 eV
+  a wave of 1e+46 J moves the edge out by 165 m
+  a wave of 1e+47 J moves the edge out by 1653 m
+  merger wave over what fits: 1.3e+70 to 1.3e+71
+V4: a state of rest, no lean: alpha_1 = -4(1+gamma): slowing alone -4, slowing and stretching -8
+  over the limit by 114285.71428571429 228571.42857142858
+  Gravity Probe B: 37.2 +- 7.2 against none: 5.166666666666667 sigma
+  lean at the ground, one way against the other, for the Earth under way: 4U v/c = 3.436509305463868e-12
+  for its turning, at the equator: 2GJ/(c^3 r^2) = 7.134773986685337e-16  both ways 1.4269547973370675e-15
+Delay in a hole of 67.9 suns, small wave on rows in rings (parts 1e-31, 3.5e-29 m), 250 Hz
+  parts 1.0e-31 m: turning at N=2.62e-37, true distance 1.05 parts, about 0.23 s
+  parts 3.5e-29 m: turning at N=9.17e-35, true distance 1.05 parts, about 0.21 s

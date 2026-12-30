@@ -1,0 +1,38 @@
+--- 1. The size, two ways (natural units, electron weight 1, b = eB/m^2, energy of the filled levels per volume)
+  b=0.02: levels 4.502135e-11, integral 4.502135e-11; share per b^4 times 360 pi^2: 0.99977 and 0.99977 (1 for small b)
+  b=0.05: levels 1.756548e-09, integral 1.756548e-09; share per b^4 times 360 pi^2: 0.99858 and 0.99858 (1 for small b)
+  both fields alike: L(b,f)-L(b)-L(f) = -2 + q units of the pure one -> q = 7.0003 (7 expected)
+A_e = 1.32467e-24 per T^2
+slowing, light polarised ACROSS the magnet 5.2987e-24, ALONG it 9.2727e-24; split first load 3.9740e-24
+with the next load (Ritus 1975, as in 2611.04531 eq. 2): a=4.0413 b=7.0848 split 3.0436 A_e = 4.0317e-24 per T^2 (+1.45 %)
+size of a load after that, if its number is 10 to 100: 5e-05 to 5e-04 of it
+--- 2. In circuit words, per metre of line, magnet B, x = A_e B^2
+  across: C down 4x, L up 12x -> pace down 4x, ohms up 8x.  along: C up 10x, L up 4x -> pace down 7x, ohms down 3x
+  2.5 T: split 2.520e-23, one part in 3.97e+22; ohms change +2.5e-20 and -9.4e-21
+  5.3 T: split 1.133e-22, one part in 8.83e+21; ohms change +1.1e-19 and -4.2e-20
+  9.5 T: split 3.639e-22, one part in 2.75e+21; ohms change +3.6e-19 and -1.4e-19
+--- 3. Who else adds
+  muon 5.5e-10, tau 6.8e-15, W about 2e-20 (same power law)
+  neutral pion in between: 7.2e-11 of the 7; charged pions about 8e-11
+  1/137: cesium against rubidium differ by 1.2e-09, the split goes as its square: 2.3e-09
+  the electron's weight to 3e-10, fourth power: 1.2e-9
+  a second light charge of weight m adds (0.511/m)^4: at 5.11 MeV 1e-04
+--- 4. Meters
+  PVLAS 2020, 2.5 T: (12 +- 17)e-23 -> 4.8 +- 6.7 times the number
+  PVLAS: B^2 L = 10 T^2 m, one light lags the other by 4.032e-23 m (first load 3.974e-23), 2.4e-08 of a proton's width (1.68e-15 m)
+  DESY, 24 magnets: B^2 L = 5990 T^2 m, one light lags the other by 2.415e-20 m (first load 2.380e-20), 1.4e-05 of a proton's width (1.68e-15 m)
+  DESY: signal 3 noises after 1.6e6 s = 18.5 days, so +-33 %; five after 51 days, +-10 % after 206 days
+  HIBEF 2026: counts at most 7e4 times the expected -> split at most 265 times; flipped over unflipped (3/11)^2 = 0.0744, with next load 0.0748
+--- 5. What other laws give, slowing across : along, split, in units of A_e
+  a light charge with a half unit (the electron)       4.00 : 7.00   split +3.00
+  a light charge without a half unit                   1.75 : 0.25   split -1.50
+  ceiling on both fields together (Born, Infeld)       4.00 : 4.00   split +0.00   (size free, only the pattern counts)
+  only the first invariant                             4.00 : 0.00   split -4.00   (size free, only the pattern counts)
+  only the second invariant                            0.00 : 7.00   split +7.00   (size free, only the pattern counts)
+--- 6. Could the medium add its own share? Ceiling field of a stuff whose own share equals the known split, slowing = B^2/(2 Bc^2)
+  Bc = 3.52e+11 T, Ec = 1.06e+20 V/m
+  light on light at ATLAS (Born-Infeld scale over 100 GeV, 1703.08450): a flat share is under 4e-17 of the electron's
+--- 7. Energy
+  5.3 T stores 1.1177e+07 J/m3; the bend takes 7.4e-23 of it off, 8.3e-16 J/m3: the coil needs that much less current for the same B
+  in the bore of 24 magnets (212 m, 55 mm wide, by hand): 5.6e+06 J in the field, 4.2e-16 J the bend's
+  light: in = out. It only arrives later, by 8.1e-29 s on the way across, no loss below pair making

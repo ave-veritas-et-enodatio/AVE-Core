@@ -1,0 +1,35 @@
+* 13-three-drawings-one-echo.asc : the same circuit as text, read back from the drawing. Use this one if the drawing gives trouble
+* 13-three-drawings-one-echo.asc
+V1 N001 0 AC 2
+Rs1 N001 a1 {Zown}
+Rb1 b1 0 {Zown}
+X1 a1 b1 c1 N002 ONEWIDTH up=1 dn=1
+Rc1 c1 0 {Zown}
+Rd1 N002 0 {Zown}
+V2 N003 0 AC 2
+Rs2 N003 a2 {Zown}
+Rb2 b2 0 {Zown}
+X2 a2 b2 c2 N004 COILWIDTH
+Rc2 c2 0 {Zown}
+Rd2 N004 0 {Zown}
+V3 N005 0 AC 2
+Rs3 N005 a3 {Zown}
+Rb3 b3 0 {Zown}
+X3 a3 b3 c3 N006 ONEWIDTH up=1 dn=-1
+Rc3 c3 0 {Zown}
+Rd3 N006 0 {Zown}
+.include vacuum.lib
+.include particle-electron.txt
+.param fref={ftest/1.25}
+.ac lin 301 {0.01*fref/SLOW} {3.01*fref/SLOW}
+.options meascplxfmt=cartesian
+.meas ac electron_slow FIND mag(V(a1)-1)**2+mag(V(b1))**2 AT={0.01*fref/SLOW}
+.meas ac electron_rest FIND mag(V(a1)-1)**2+mag(V(b1))**2 AT={1*fref/SLOW}
+.meas ac electron_twice FIND mag(V(a1)-1)**2+mag(V(b1))**2 AT={2*fref/SLOW}
+.meas ac coil_slow FIND mag(V(a2)-1)**2+mag(V(b2))**2 AT={0.01*fref/SLOW}
+.meas ac coil_rest FIND mag(V(a2)-1)**2+mag(V(b2))**2 AT={1*fref/SLOW}
+.meas ac coil_twice FIND mag(V(a2)-1)**2+mag(V(b2))**2 AT={2*fref/SLOW}
+.meas ac volts_slow FIND mag(V(a3)-1)**2+mag(V(b3))**2 AT={0.01*fref/SLOW}
+.meas ac volts_rest FIND mag(V(a3)-1)**2+mag(V(b3))**2 AT={1*fref/SLOW}
+.meas ac volts_twice FIND mag(V(a3)-1)**2+mag(V(b3))**2 AT={2*fref/SLOW}
+.end
