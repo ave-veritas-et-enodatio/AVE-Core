@@ -115,7 +115,7 @@ Manuscript relationship: Volume 3 covers macroscopic phenomena — gravity, cosm
 | `plot_meissner_gear_train.py` | Meissner effect gear train analogy |
 | `plot_optical_metric.py` | Optical metric visualization |
 | `simulate_black_hole_core.py` | Black hole interior regime mapping |
-| `simulate_bullet_cluster_fdtd.py` | Bullet cluster dark matter via FDTD |
+| `simulate_bullet_cluster_fdtd.py` | Two prescribed halos crossing (no FDTD, no gas, no light); the Bullet Cluster test is `derive_bullet_cluster_offset.py`: missed, July 2026 |
 | `simulate_cosmology_bao.py` | BAO scale from AVE cosmological parameters |
 | `simulate_dark_matter_detectors.py` | Dark matter detector sensitivity predictions |
 | `simulate_entropy_noise_scattering.py` | Entropy-noise scattering on vacuum grid |

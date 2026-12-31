@@ -15,7 +15,7 @@ Saturation gradient" — that print statement was unsupported by the code (which
 computes Shapiro, not any AVE-distinct DM observable). The C13-VLBI-DARK matrix
 row that depended on this driver was retired/split 2026-05-16; the actual derived
 AVE DM observables live in simulate_galactic_rotation_curve.py (a_0 + saturation
-kernel) and simulate_bullet_cluster_fdtd.py (TT shockwave + a_0). See:
+kernel); the Bullet Cluster one missed, July 2026 (derive_bullet_cluster_offset.py). See:
 - manuscript/ave-kb/claim-quality-closure-roadmap.md §0.5 scope-correction changelog
 - manuscript/ave-kb/common/divergence-test-substrate-map.md rows C13a/C13b/C13c
 
@@ -74,7 +74,7 @@ def simulate_vlbi_and_dama_parallax() -> None:
     print("\n=> RESULT: Crystal density ratios are computable but the DAMA-amplitude prediction itself is unfinished.")
     print("   Forward AVE-distinct DM observables with derivation chains live in:")
     print("   - simulate_galactic_rotation_curve.py (a_0 + saturation kernel)")
-    print("   - simulate_bullet_cluster_fdtd.py (a_0 + TT shockwave)")
+    print("   - derive_bullet_cluster_offset.py (Bullet Cluster offset: missed, July 2026)")
 
 
 if __name__ == "__main__":

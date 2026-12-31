@@ -1,12 +1,18 @@
 """
-Generates 2D static stills of the Axiom-4 Bullet-Cluster collision sequence
-to embed directly into the manuscript.
+Generates 2D static stills of two prescribed halos crossing.
+
+[2026-12-31] AVE does not yet explain the Bullet Cluster, and this picture does
+not test it: masses and places are typed in, there is no gas, and no light is
+bent. Volume 3 no longer shows it. The label "Offset halo" is reworded and the
+arrow "Stalled gas" taken out below; the tracked bullet_annotated_stills.png is
+older and still carries both.
 
 Each panel shows the AVE saturation "drag" field (g_eff - g_N, the back-EMF
 lattice response summed over both colliding cores) as a heatmap, with the two
-baryonic point masses overlaid. Three phases trace the collision: pre-collision,
-kinematic crossing, and the post-crossing spatial offset that is the
-Bullet-Cluster signature.
+baryonic point masses overlaid. Three phases: before, during and after the
+crossing. (Prior wording, per Rule 12: "the post-crossing spatial offset that is
+the Bullet-Cluster signature".) Each halo stays centered on its own point, so no
+offset comes out.
 
 Physics is unchanged from the original driver; this version restyles through the
 shared house style (ave.viz.style) — white print background, Okabe-Ito palette,
@@ -42,11 +48,11 @@ def extract_bullet_stills() -> None:
     mass_bullet = 1e13 * M_SUN
 
     # 3 Distinct time snapshots (Positions in KPC)
-    # 0 = Approaching, 1 = Cores Overlapping, 2 = Exiting (Offset map)
+    # 0 = Approaching, 1 = Cores Overlapping, 2 = Exiting
     phases = [
         {"main_x": -900, "bullet_x": 900},   # Phase 1: Pre-Collision
         {"main_x": -100, "bullet_x": 100},   # Phase 2: Kinematic Crossing
-        {"main_x": 400, "bullet_x": -500},   # Phase 3: Spatial Offset
+        {"main_x": 400, "bullet_x": -500},   # Phase 3: After the Crossing
     ]
 
     fig, axes = plt.subplots(1, 3, figsize=style.figsize("wide"))
@@ -115,19 +121,14 @@ def extract_bullet_stills() -> None:
             )
         if i == 2:
             ax.annotate(
-                "Offset halo\n(saturation drag)",
+                "Halo of the main point\n(saturation drag)",  # [2026-12-31; prior label: "Offset halo"]
                 xy=(phase["main_x"], 150), xytext=(phase["main_x"], 850),
                 arrowprops=dict(facecolor=style.COLORS["muted"],
                                 edgecolor=style.COLORS["muted"], shrink=0.05),
                 color=style.COLORS["muted"], ha="center",
             )
-            ax.annotate(
-                "Stalled gas",
-                xy=(phase["main_x"] - 200, 0), xytext=(phase["main_x"] - 200, -850),
-                arrowprops=dict(facecolor=style.COLORS["comparison"],
-                                edgecolor=style.COLORS["comparison"], shrink=0.05),
-                color=style.COLORS["comparison"], ha="center",
-            )
+            # [2026-12-31: a "Stalled gas" arrow stood here, at a set spot 200 kpc to the
+            #  left of the main point. No gas is modeled, so it is taken out.]
 
         ax.set_xlabel(style.axis_label("Position", "x", "kpc"))
         if i == 0:

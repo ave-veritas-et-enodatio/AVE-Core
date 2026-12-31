@@ -17,10 +17,14 @@ What the script ACTUALLY does:
   5. Linearly superposes the two static halos at each timestep
   6. Plots resulting 1D strain field
 
-This is the CORRECT computation for the bullet-cluster mechanism per the
-2026-05-17 reframe: ponderomotive-class substrate-strain halos co-moving with
-stellar cluster centers + standard Einstein lensing through Gordon optical
-metric tracks halos. No propagating TT shockwave needed.
+[2026-12-31] AVE does not yet explain the Bullet Cluster, and this script does
+not test it: masses, places and speeds are typed in, there is no gas, and no
+light is bent. The test is derive_bullet_cluster_offset.py: missed, July 2026
+(research/2026-07-11_C13b_bullet_cluster_result.md). Prior wording, preserved
+per Rule 12: "This is the CORRECT computation for the bullet-cluster mechanism
+per the 2026-05-17 reframe: ponderomotive-class substrate-strain halos
+co-moving with stellar cluster centers + standard Einstein lensing through
+Gordon optical metric tracks halos. No propagating TT shockwave needed."
 
 Reframe summary (per research/2026-05-17_C13b_bullet_cluster_prereg.md +
 Grant adjudication 2026-05-17 evening):
@@ -34,9 +38,11 @@ Grant adjudication 2026-05-17 evening):
 - Lensing peak tracks halos (standard Einstein deflection through Gordon
   optical metric)
 - Offset = geometric separation (~150 kpc projected for 1E 0657-558)
+  [2026-12-31: the measured distance put in, not computed]
 
-The script's STATIC HALO SUPERPOSITION approach IS the correct AVE mechanism
-(interpretation γ from the prereg). The "FDTD" name is a vestigial artifact
+The script's STATIC HALO SUPERPOSITION follows interpretation γ from the prereg,
+the mechanism as proposed. (Prior wording, per Rule 12: "approach IS the correct
+AVE mechanism (interpretation γ from the prereg)".) The "FDTD" name is a vestigial artifact
 from the prior Vol 1 Ch 4 TT-shockwave framing that the prereg retired.
 
 Recommended cleanup (Class B per driver-script honesty audit pattern):
@@ -56,9 +62,12 @@ from ave_path_util import sim_output
 
 def simulate_bullet_cluster_fdtd() -> None:
     """
-    Simulates the Bullet Cluster collision purely via first-principles scaling.
-    Replaces empirical Gaussians with Absolute Metric Drag operators (A0_LATTICE)
-    derived explicitly from H_INFINITY and the topological unknot.
+    Draws the halo rule around two point masses that are moved by hand, and adds
+    the two halos. Masses, places and speeds are typed in. No gas, no light.
+    [2026-12-31; prior wording, per Rule 12: "Simulates the Bullet Cluster
+    collision purely via first-principles scaling. Replaces empirical Gaussians
+    with Absolute Metric Drag operators (A0_LATTICE) derived explicitly from
+    H_INFINITY and the topological unknot."]
     """
     KPC = 3.086e19  # m
 
@@ -129,7 +138,8 @@ def simulate_bullet_cluster_fdtd() -> None:
             label="Topological Lensing Halo (Dark Matter)",
         )
 
-        # Bare Baryonic Matter (Newtonian gas shock centers)
+        # Newtonian pull of the two typed-in points; no gas is modeled
+        # [2026-12-31; prior comment: "Bare Baryonic Matter (Newtonian gas shock centers)"]
         ax.plot(x_axis_kpc, gN / norm_factor, color="grey", linestyle=":", alpha=0.5)
         ax.axvline(p_main, color="red", linestyle="solid", alpha=0.9, label="Main Cluster Core")
         ax.axvline(p_bullet, color="blue", linestyle="solid", alpha=0.9, label="Bullet Cluster Core")
@@ -140,8 +150,10 @@ def simulate_bullet_cluster_fdtd() -> None:
 
         if i == 0:
             ax.set_title(
-                "First-Principles Bullet Cluster Topo-Lensing Crossing"
-                "\nDriven entirely by absolute constants (G, m_e, ALPHA)",
+                # [2026-12-31; prior title, per Rule 12: "First-Principles Bullet Cluster
+                #  Topo-Lensing Crossing" / "Driven entirely by absolute constants (G, m_e, ALPHA)"]
+                "Two prescribed halos crossing (AVE's halo rule)"
+                "\nMasses, places and speeds typed in; no gas, no light",
                 pad=15,
             )
             ax.legend(loc="upper right")

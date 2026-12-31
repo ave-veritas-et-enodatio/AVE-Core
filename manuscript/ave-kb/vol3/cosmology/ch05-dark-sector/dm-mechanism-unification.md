@@ -11,12 +11,12 @@ claims: [clm-tt8j0v]
 
 > **[Resultbox]** *Three Dark-Sector Observables, One K4 Cosserat Substrate*
 >
-> Three independently-validated AVE dark-sector mechanisms share one foundational substrate (K4 Cosserat micropolar lattice with Axiom 4 saturation) but operate via THREE DISTINCT OPERATORS. The unification is **at the substrate level (shared)**, NOT at the operator level (mechanistically distinct):
+> Three ~~independently-validated~~ AVE dark-sector mechanisms 🔴 **[2026-12-31 — not all validated: limb (ii), the cluster, missed in July 2026]** share one foundational substrate (K4 Cosserat micropolar lattice with Axiom 4 saturation) but operate via THREE DISTINCT OPERATORS. The unification is **at the substrate level (shared)**, NOT at the operator level (mechanistically distinct):
 >
 > | Limb | Operator | Scale | Observable | Empirical anchor |
 > |---|---|---|---|---|
 > | (i) Galactic rotation | $\eta_{eff}$ saturation kernel + Hoop Stress 2π projection → $a_0 = cH_\infty/(2\pi)$ | Cosmic / galactic | Rotation curves + Tully-Fisher | SPARC 135-galaxy benchmark CONFIRMED (11.5% Q=1 mean |residual|) |
-> | (ii) Ponderomotive halos | Ax2 TKI + Ax4 substrate-strain halo + Einstein lensing through Gordon optical metric | Cluster | Lensing offset from gas | Bullet cluster ~150 kpc geometric offset (qualitatively confirmed) |
+> | (ii) Ponderomotive halos | Ax2 TKI + Ax4 substrate-strain halo + Einstein lensing through Gordon optical metric | Cluster | Lensing offset from gas | ~~Bullet cluster~~ ~150 kpc ~~geometric offset (qualitatively confirmed)~~ **Missed, July 2026** 🔴 **[2026-12-31]** |
 > | (iii) Parametric coupling | Ax4 vacuum varactor + α-slew refresh + Hoop Stress 2π projection → $\nu_{slew} = (\alpha/2\pi)\omega_{Compton}$ + parametric kernel | Substrate / atomic | DAMA detection events at $\alpha m_e c^2$ | DAMA 0.6% derived rate match + cross-detector predictions (cycle-12 canonical) |
 >
 > **Honest scope (per ave-discrimination-check Step 1.5)**: this is NOT one-Lagrangian deep-unification. The framework offers **one substrate physics with three distinct operators**. Two of three (limbs i + iii) share the **Hoop Stress 2π projection sub-pattern**; limb (ii) uses a different operator class (ponderomotive substrate-strain halo, geometric not 2π-projected).
@@ -27,7 +27,7 @@ The K4 Cosserat micropolar lattice is the substrate of AVE — a chiral $I4_132$
 
 1. **At cosmic + galactic scale**: substrate Hubble-flow drift projects onto closed orbital loops via the Hoop Stress 2π geometric factor. The substrate-native acceleration scale $a_0 = cH_\infty/(2\pi) \approx 1.07 \times 10^{-10}$ m/s² emerges as the universal floor. Galactic rotation curves see the saturated-kernel transition between Keplerian ($g \gg a_0$) and deep-MOND ($g \ll a_0$) regimes.
 
-2. **At cluster scale**: cluster-mass baryons generate substrate-strain halos via Axiom 2 TKI + Axiom 4 saturation. The halos co-move with their source masses, pass through each other ballistically during cluster collisions (long-wavelength linear regime), while gas decouples (atomic-scale collisional). Gravitational lensing through the Gordon optical metric tracks the halos, not the gas — producing the observed offset between lensing peak and X-ray-emitting gas.
+2. **At cluster scale**: cluster-mass baryons generate substrate-strain halos via Axiom 2 TKI + Axiom 4 saturation. The halos co-move with their source masses, pass through each other ballistically during cluster collisions (long-wavelength linear regime), while gas decouples (atomic-scale collisional). Gravitational lensing through the Gordon optical metric tracks the halos, not the gas ~~— producing the observed offset between lensing peak and X-ray-emitting gas.~~ 🔴 **[2026-12-31 — as proposed. Missed, July 2026: with the measured gas and stars the rule's lens peaks on the gas]**
 
 3. **At substrate / atomic scale**: the substrate's intrinsic refresh rate is the α-slew $\nu_{slew} = (\alpha/2\pi)\omega_{Compton} \approx 9.02 \times 10^{17}$ Hz — itself a Hoop Stress 2π projection of the electron's Compton drift through Axiom 4 saturation back-reaction. This refresh modulates $C_{eff}(t)$ of every bulk lattice node, producing parametric coupling into any embedded LC apparatus. Coherent crystal lattices (DAMA NaI(Tl)) phase-lock to this refresh and detect at $\alpha m_e c^2 = 3.728$ keV; liquid Xe (XENONnT) fails the regenerative threshold and observes null.
 
@@ -51,17 +51,17 @@ $$g_{eff} = g_N + \sqrt{g_N a_0}\,\sqrt{1 - (g_N/a_0)^2}$$
 
 ## §3 — Limb (ii): Ponderomotive substrate-strain halos → bullet cluster
 
-**Canonical derivation**: [`vol1/dynamics/ch4-continuum-electrodynamics/bullet-cluster.md`](../../../vol1/dynamics/ch4-continuum-electrodynamics/bullet-cluster.md) (rewritten 2026-05-17 per Grant adjudication (γ)). Each cluster's baryonic mass generates an inhomogeneous substrate-strain halo via Axiom 2 (TKI: charge as geometric dislocation) + Axiom 4 (saturation). The halo extends well beyond the gas distribution and co-moves with the stellar source mass.
+**Canonical derivation**: [`vol1/dynamics/ch4-continuum-electrodynamics/bullet-cluster.md`](../../../vol1/dynamics/ch4-continuum-electrodynamics/bullet-cluster.md) (rewritten 2026-05-17 per Grant adjudication (γ)). Each cluster's baryonic mass generates an inhomogeneous substrate-strain halo via Axiom 2 (TKI: charge as geometric dislocation) + Axiom 4 (saturation). The halo extends well beyond the gas distribution and co-moves with the stellar source mass. 🔴 **[2026-12-31 — that the halo goes with the stars is asserted, not derived; see the last section of that page]**
 
-**Mechanism**:
+**Mechanism, as proposed (missed, July 2026)**:
 - Halo strain amplitude scales with baryonic mass via Ax2 TKI coupling
 - Halo extent set by Ax4 saturation scale at galactic-to-cluster transition
 - Cluster collision: halos pass through ballistically (long-wavelength linear regime, $\lambda \gg$ atomic scale); gas decouples (atomic-scale collisional)
 - Lensing via standard Einstein deflection through Gordon optical metric tracks the halos
 
-**Key observable**: spatial offset between gravitational lensing peak and baryonic gas in merging-cluster systems. For 1E 0657-558 (Bullet Cluster): $\sim 150$ kpc projected offset — geometric separation between post-collision cluster centers, matches empirical.
+**Key observable**: spatial offset between gravitational lensing peak and baryonic gas in merging-cluster systems. For 1E 0657-558 (Bullet Cluster): $\sim 150$ kpc projected offset — geometric separation between post-collision cluster centers, ~~matches empirical.~~ 🔴 **[2026-12-31 — that separation is the measurement, put in. Computed, the lens lands about 5 kpc from the gas]**
 
-**Empirical status (2026-05-17)**: Qualitatively confirmed via single-cluster geometric match. Quantitative cross-cluster lensing-vs-baryon correlation test pending engineering work (SLOAN + HST + Chandra cross-correlation across N merging-cluster systems per matrix C13b row).
+**Empirical status (2026-12-31): Missed, July 2026.** AVE does not yet explain this cluster ([result](../../../../../research/2026-07-11_C13b_bullet_cluster_result.md)). ~~**Empirical status (2026-05-17)**: Qualitatively confirmed via single-cluster geometric match.~~ Quantitative cross-cluster lensing-vs-baryon correlation test pending engineering work (SLOAN + HST + Chandra cross-correlation across N merging-cluster systems per matrix C13b row).
 
 **This limb is NOT a 2π projection**: the operator is a static substrate-strain halo (geometric, Ax2 + Ax4) — distinct from the Hoop Stress 2π pattern that limbs (i) + (iii) share.
 
@@ -142,7 +142,7 @@ The C13c row at [`common/divergence-test-substrate-map.md`](../../../common/dive
 - **Honestly scopes the ponderomotive sub-family** (limb ii) as separate-operator-same-substrate
 - **Closes cycle-12 derivation chain** for limb (iii) parametric coupling kernel (was "awaits proportionality-constant derivation")
 
-**META row status update**: from "PARTIAL-PASS — empirical anchors on 2/3 limbs, formal unification TBD" → "**PARTIAL-PASS — empirical anchors on 2/3 limbs with limb (iii) derivation-canonical 2026-05-17; substrate-level unification CANONICAL; operator-level one-Lagrangian unification NOT ACHIEVED (intentionally; three distinct operators honestly scoped)**."
+**META row status update**: from "PARTIAL-PASS — empirical anchors on 2/3 limbs, formal unification TBD" → "**PARTIAL-PASS — empirical anchors on 2/3 limbs with limb (iii) derivation-canonical 2026-05-17; substrate-level unification CANONICAL; operator-level one-Lagrangian unification NOT ACHIEVED (intentionally; three distinct operators honestly scoped)**." 🔴 **[2026-12-31 — 1/3, not 2/3: limb (ii) missed in July 2026, which leaves limb (i)]**
 
 **Per ave-discrimination-check Step 1.5**: claiming a "deep unification" that doesn't exist would be exactly the explanatory-flexibility failure mode that cycle-11 reviewer flagged. The honest framework is one substrate with three operators; saying so is the discipline-correct closure.
 
@@ -151,10 +151,10 @@ The C13c row at [`common/divergence-test-substrate-map.md`](../../../common/dive
 | Limb | Anchor | Status |
 |---|---|---|
 | (i) Galactic rotation | SPARC 135-galaxy benchmark | **CONFIRMED** 11.5% Q=1 mean |residual|; zero free parameters |
-| (ii) Bullet cluster | 1E 0657-558 lensing-vs-gas offset | **Qualitatively CONFIRMED** ~150 kpc geometric match |
+| (ii) Bullet cluster | 1E 0657-558 lensing-vs-gas offset | ~~**Qualitatively CONFIRMED**~~ ~150 kpc ~~geometric match~~ **Missed, July 2026** 🔴 **[2026-12-31]** |
 | (iii) DAMA + cross-detector | DAMA NaI(Tl)+ rate; COSINE/ANAIS−; MAJORANA−; XENONnT−; KIMS−; Sapphire forward | **CANONICAL CYCLE-12** rate match 0.6% derived consequence; cross-detector constraints anchored; XENONnT null derived |
 
-Three operator instances; three distinct empirical anchor classes; one shared substrate physics validated across cosmic, cluster, and atomic scales.
+Three operator instances; three distinct empirical anchor classes; one shared substrate physics ~~validated across cosmic, cluster, and atomic scales.~~ 🔴 **[2026-12-31 — not at the cluster scale: missed, July 2026]**
 
 ## §8 — Predictions where limbs interact
 
@@ -165,7 +165,7 @@ Per [`cosmological-constant-closure.md`](cosmological-constant-closure.md): $\rh
 $v_{substrate} = \alpha c/(2\pi) \approx 348$ km/s **specifically for LSR-class local-region kinematics** (Sun + nearby thin-disk stars within ~150 pc). Shares Hoop Stress 2π structure with limbs (i) + (iii). Gaia DR3 thin-disk magnitude anchor at 375 km/s (9% above prediction at LSR scope); FLOOR interpretation falsified by halo stars; **GC test 2026-05-17 night Outcome III** ([`research/2026-05-17_substrate_equilibrium_velocity_GLOBULAR_CLUSTER_result.md`](../../../../../research/2026-05-17_substrate_equilibrium_velocity_GLOBULAR_CLUSTER_result.md)) confirms substrate-velocity prediction does NOT extend to GC-class populations (median 564 km/s, cosmic-flow dominated). Prediction now scoped to LSR-class only; not a universal "decoupled-population" floor.
 
 **Cross-limb prediction C — η_eff drag connects galactic rotation (i) to ponderomotive halos (ii)**:
-The Ax4 saturation kernel that produces $\eta_{eff}$ at galactic scale (limb i) is the same Ax4 kernel that produces the ponderomotive substrate-strain halo at cluster scale (limb ii). Quantitative cross-validation: derive bullet cluster halo magnitude from same substrate parameters that give MOND $a_0$. Pending derivation work.
+The Ax4 saturation kernel that produces $\eta_{eff}$ at galactic scale (limb i) is the same Ax4 kernel that produces the ponderomotive substrate-strain halo at cluster scale (limb ii). Quantitative cross-validation: derive bullet cluster halo magnitude from same substrate parameters that give MOND $a_0$. ~~Pending derivation work.~~ 🔴 **[2026-12-31 — computed in July 2026 with limb (i)'s rule: missed. A halo size of limb (ii)'s own is still not derived]**
 
 **Cross-limb prediction D — Parametric coupling at lab scale (limb iii → AVE-PONDER)**:
 The parametric coupling kernel canonical at substrate scale (limb iii) should manifest at lab scale in AVE-PONDER ponderomotive apparatus. Cross-repo prediction: parametric coupling efficiency for AVE-PONDER device geometry should derive from the same kernel with apparatus-scale Q and δ_C values.
@@ -176,13 +176,13 @@ The parametric coupling kernel canonical at substrate scale (limb iii) should ma
 
 1. **Quantitative cross-cluster lensing-vs-baryon correlation test** for limb (ii) — engineering work (SLOAN + HST + Chandra cross-correlation across N merging-cluster systems); see matrix C13b
 2. **Extra-galactic substrate-velocity test** for cross-limb prediction B — globular clusters + halo stars decoupled from LSR bulk motion; ~1-2 sessions
-3. **Quantitative derivation of bullet-cluster halo magnitude** from same substrate parameters as $a_0$ — closes cross-limb prediction C
+3. **Quantitative derivation of bullet-cluster halo magnitude** from same substrate parameters as $a_0$ — closes cross-limb prediction C 🔴 **[2026-12-31 — limb (i)'s rule missed in July 2026; a derivation would also have to say what counts as one body and what pays for the halo]**
 4. **AVE-PONDER lab-scale parametric coupling prediction** — closes cross-limb prediction D; cross-repo work
 5. **One-Lagrangian unification** (if achievable) — likely NOT achievable; three distinct operators are the honest framework structure
 
 **NOT open** (canonical):
 - Limb (i) galactic rotation operator: CANONICAL per Vol 3 Ch 5 (SPARC-confirmed)
-- Limb (ii) bullet cluster operator: CANONICAL per Vol 1 Ch 4 bullet-cluster.md (Grant (γ) adjudicated 2026-05-17)
+- Limb (ii) bullet cluster operator: CANONICAL per Vol 1 Ch 4 bullet-cluster.md (Grant (γ) adjudicated 2026-05-17) 🔴 **[2026-12-31 — canonical as the reading of the mechanism; the cluster itself is not yet explained: missed, July 2026]**
 - Limb (iii) parametric coupling operator: CANONICAL per Vol 4 Ch 1 parametric-coupling-kernel.md (cycle-12 2026-05-17)
 - Hoop Stress 2π substrate motif: CANONICAL per Vol 1 Ch 4 mond-hoop-stress.md §4.5
 

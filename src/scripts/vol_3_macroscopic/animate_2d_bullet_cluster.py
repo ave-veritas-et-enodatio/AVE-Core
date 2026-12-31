@@ -1,6 +1,10 @@
 """
 2D rotating-slice animation of the Bullet Cluster Merger.
 
+[2026-12-31] AVE does not yet explain the Bullet Cluster (missed, July 2026).
+This animation shows the mechanism as proposed, with masses, places and speeds
+typed in, no gas and no light.
+
 Visualizes (does NOT formally prove) the AVE ponderomotive-halo mechanism:
 each cluster's mass generates a substrate-strain halo via Ax2 TKI + Ax4
 saturation (A0_LATTICE = c H_inf / 2pi); halos linearly superpose during
@@ -113,7 +117,8 @@ def animate_2d_bullet_cluster() -> None:
 
     # Style Axis
     ax.set_title(
-        "First-Principles Topological Lensing (Dark Matter) \n 2D Radial Metric Strain",
+        # [2026-12-31; prior title, per Rule 12: "First-Principles Topological Lensing (Dark Matter)"]
+        "Two prescribed halos (AVE's halo rule), no gas, no light \n 2D Radial Metric Strain",
         color="white",
         pad=20,
     )

@@ -27,8 +27,9 @@ This script is preserved as an ILLUSTRATIVE figure renderer for the
 manuscript pipeline. For AVE-distinct prediction COMPUTATION (not just
 visualization), see:
   - simulate_galactic_rotation_curve.py (a_0 + saturation kernel)
-  - simulate_bullet_cluster_fdtd.py (static halo superposition; see docstring
-    for the 2026-05-17 ponderomotive-halo reframe)
+  - derive_bullet_cluster_offset.py (Bullet Cluster offset: missed, July 2026).
+    [2026-12-31: this entry named simulate_bullet_cluster_fdtd.py, which draws
+    two prescribed halos and computes no offset]
   - sparc_catalog_ingest.py (SPARC 135-galaxy benchmark, 11.5% Q=1 mean
     |residual| at zero parameters)
 

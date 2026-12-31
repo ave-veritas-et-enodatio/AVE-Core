@@ -1077,12 +1077,12 @@ Candidate formula for the DAMA rate magnitude from matched-impedance coupling be
 ## DM-Mechanism Unification (Substrate-Shared, Operator-Distinct)
 <!-- id: clm-tt8j0v -->
 
-Three independently-validated AVE dark-sector observables share one foundational substrate (K4 Cosserat micropolar lattice + Axiom 4) but operate through three distinct operators: galactic rotation via the $\eta_{eff}$ saturation kernel, cluster (bullet) via a ponderomotive halo, and atomic-scale via parametric coupling. Unification is at the substrate level (shared Ax1 + Ax4), not at the operator level; limbs i + iii sit in a Hoop-Stress $2\pi$ projection sub-family (`mond-hoop-stress.md §4.5`) while limb ii (cluster) is a separate ponderomotive operator class (C13c META row of the divergence-test substrate map).
+Three ~~independently-validated~~ AVE dark-sector observables 🔴 **[2026-12-31 — not all validated: limb ii, the cluster, missed in July 2026]** share one foundational substrate (K4 Cosserat micropolar lattice + Axiom 4) but operate through three distinct operators: galactic rotation via the $\eta_{eff}$ saturation kernel, cluster (bullet) via a ponderomotive halo, and atomic-scale via parametric coupling. Unification is at the substrate level (shared Ax1 + Ax4), not at the operator level; limbs i + iii sit in a Hoop-Stress $2\pi$ projection sub-family (`mond-hoop-stress.md §4.5`) while limb ii (cluster) is a separate ponderomotive operator class (C13c META row of the divergence-test substrate map).
 
 - _Specific Claims_
   - Three DM observables are unified at the substrate level (shared K4 + Ax4) while remaining operator-distinct.
   - Limbs i (cosmic) + iii (atomic) share the Hoop-Stress $2\pi$ projection; limb ii (cluster) is a distinct ponderomotive operator.
-  - Cross-limb predictions: cosmological constant from $a_0$; substrate-equilibrium velocity from Hoop-Stress $2\pi$; $\eta_{eff}$ drag connecting rotation to bullet cluster; AVE-PONDER lab-scale parametric coupling.
+  - Cross-limb predictions: cosmological constant from $a_0$; substrate-equilibrium velocity from Hoop-Stress $2\pi$; $\eta_{eff}$ drag connecting rotation to bullet cluster; AVE-PONDER lab-scale parametric coupling. 🔴 **[2026-12-31 — the rotation rule, carried to this cluster, missed in July 2026]**
 - _Specific Non-Claims and Caveats_
   - Explicitly NOT a one-Lagrangian deep unification (intentionally): three observables, three operators, one substrate.
 
@@ -1098,9 +1098,9 @@ Three independently-validated AVE dark-sector observables share one foundational
   - `clm-b27pnp` (Vol 3 DAMA α-slew — limb iii, solidity X)
   - `clm-6t3p6x` (Vol 4 parametric coupling kernel — shared vacuum-varactor operator, solidity X) [vol3→vol4 exception, D11]
 - solidity: 0.40 (do not build on, rework needed) [= min(0.70, 0.40)]
-- rationale: This is a **classification/synthesis** claim and it closes cleanly *as such*: three dark-sector observables share one substrate (Ax1+Ax4) but operate via three distinct operators, with limbs i+iii sharing the Hoop-Stress $2\pi$ projection sub-pattern and limb ii (cluster) a separate ponderomotive class. The leaf is disciplined — it explicitly states this is NOT a one-Lagrangian deep unification and scopes each limb to its own canonical derivation. Band at disclosed-bound rather than higher because the unification claim is only as solid as the disclosed-partial limbs it aggregates (limb iii post-hoc, limb ii qualitatively confirmed) and limb iii's parametric kernel is vol4-canonical (omitted as cyclic dep).
+- rationale: This is a **classification/synthesis** claim and it closes cleanly *as such*: three dark-sector observables share one substrate (Ax1+Ax4) but operate via three distinct operators, with limbs i+iii sharing the Hoop-Stress $2\pi$ projection sub-pattern and limb ii (cluster) a separate ponderomotive class. The leaf is disciplined — it explicitly states this is NOT a one-Lagrangian deep unification and scopes each limb to its own canonical derivation. Band at disclosed-bound rather than higher because the unification claim is only as solid as the disclosed-partial limbs it aggregates (limb iii post-hoc, limb ii ~~qualitatively confirmed~~ missed, July 2026 🔴 **[2026-12-31]**) and limb iii's parametric kernel is vol4-canonical (omitted as cyclic dep).
 - strengthen-by:
-  - Close the cross-limb predictions (bullet-cluster halo magnitude from the same parameters as $a_0$; AVE-PONDER lab-scale parametric coupling) to make the "shared substrate" claim quantitatively load-bearing rather than structural.
+  - Close the cross-limb predictions (bullet-cluster halo magnitude from the same parameters as $a_0$; AVE-PONDER lab-scale parametric coupling) to make the "shared substrate" claim quantitatively load-bearing rather than structural. 🔴 **[2026-12-31 — the halo of the bullet cluster was computed from that rule in July 2026: a miss]**
   - Firm up the weakest limb (iii, DAMA rate, currently post-hoc) so the unification does not inherit an asserted-partial branch.
 
 ---

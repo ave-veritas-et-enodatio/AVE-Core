@@ -1,9 +1,14 @@
 """
 30-second Bullet Cluster timelapse visualization.
 
-Visualizes the linear-superposition offset physics of macroscopic lensing
-halos per the AVE ponderomotive-halo mechanism (see simulate_bullet_cluster_
-fdtd.py docstring for 2026-05-17 audit + Grant adjudication reframing).
+[2026-12-31] AVE does not yet explain the Bullet Cluster (missed, July 2026).
+This timelapse shows the mechanism as proposed, with masses, places and speeds
+typed in, no gas and no light.
+
+Visualizes the linear superposition of two halos per the AVE ponderomotive-halo
+mechanism (see simulate_bullet_cluster_fdtd.py docstring for 2026-05-17 audit +
+Grant adjudication reframing). (Prior wording, per Rule 12: "the
+linear-superposition offset physics of macroscopic lensing halos".)
 Computes a continuous animation of static-halo superposition under prescribed
 cluster kinematics — does NOT compute propagating wave dynamics or any
 FDTD-class field evolution.
@@ -116,7 +121,8 @@ def animate_bullet_cluster() -> None:
             )
 
             # Add tracking
-            ax.set_title("First-Principles Topological Lensing (A0 Metric Extension)", color="white", pad=35)
+            # [2026-12-31; prior title, per Rule 12: "First-Principles Topological Lensing (A0 Metric Extension)"]
+            ax.set_title("Two prescribed halos (AVE's halo rule), no gas, no light", color="white", pad=35)
             ax.text(
                 0.5,
                 1.02,
