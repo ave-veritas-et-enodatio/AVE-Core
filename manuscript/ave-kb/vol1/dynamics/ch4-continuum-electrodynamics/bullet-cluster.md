@@ -83,7 +83,7 @@ AVE does not yet explain the Bullet Cluster. Its light-bending peaks on the gala
 
 🔴 **[2026-12-31 — reworded on Grant's go. The mechanism above is kept as the proposal it was.]** The July test is [`research/2026-07-11_C13b_bullet_cluster_result.md`](../../../../../research/2026-07-11_C13b_bullet_cluster_result.md): computed from the halo rule, the lens peaks about 5 kpc from the gas where 150 to 194 kpc is measured (−4.8σ). It was booked as a miss on 2026-07-13, Grant-ruled. That run took the stars 13 to 40 times and the bullet's gas 12 times too heavy; with the measured weights the verdict is the same.
 
-**The halo rule against the measurements.** The rule is the one for galaxies, $g_{eff} = g_N + \sqrt{g_N a_0}\,\sqrt{1 - (g_N/a_0)^2}$, with nothing added where $g_N \ge a_0$ and AVE's own $a_0 = 1.07 \times 10^{-10}$ m/s². It is given the measured gas, and stars at 2 solar masses per unit of light.
+**The halo rule against the measurements.** The rule is the one for galaxies, $g_{eff} = g_N + \sqrt{g_N a_0} \cdot \sqrt{1 - (g_N/a_0)^2}$, with nothing added where $g_N \ge a_0$ and AVE's own $a_0 = 1.07 \times 10^{-10}$ m/s². It is given the measured gas, and stars at 2 solar masses per unit of light.
 
 | What bends the light | The small cluster's lens peaks | Galaxies over gas, small cluster | Strength κ, big cluster | Strength κ, small cluster |
 |---|---|---|---|---|
